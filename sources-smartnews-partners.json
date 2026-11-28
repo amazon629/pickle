@@ -9,9 +9,8 @@
     "tolerate_errors": true,
     "translate": true,
     "translate_max_per_run": 20,
-    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
     "ntfy_topic": "kiwi-sn-partners-7k3m9x",
-    "board_url": "https://amazon629.github.io/pickle/smartnews-partners.html"
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
   },
   "sources": [
     {
@@ -813,6 +812,17 @@
     {
       "id": "snp_37",
       "type": "google_news",
+      "name": "株式会社ADKマーケティング・ソリューションズ",
+      "query": "\"ADKマーケティング・ソリューションズ\"",
+      "must_match": [
+        "ADKマーケティング・ソリューションズ"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "snp_38",
+      "type": "google_news",
       "name": "Supership株式会社",
       "query": "\"Supership\"",
       "must_match": [
@@ -822,7 +832,7 @@
       "enabled": true
     },
     {
-      "id": "snp_38",
+      "id": "snp_39",
       "type": "google_news",
       "name": "qowla株式会社",
       "query": "\"qowla\"",
@@ -833,7 +843,7 @@
       "enabled": true
     },
     {
-      "id": "snp_39",
+      "id": "snp_40",
       "type": "google_news",
       "name": "カタリナマーケティングジャパン株式会社",
       "query": "\"カタリナマーケティングジャパン\"",
@@ -844,7 +854,7 @@
       "enabled": true
     },
     {
-      "id": "snp_40",
+      "id": "snp_41",
       "type": "google_news",
       "name": "スイミー株式会社",
       "query": "\"スイミー株式会社\"",
@@ -900,7 +910,7 @@
       ]
     },
     {
-      "id": "snp_41",
+      "id": "snp_42",
       "type": "google_news",
       "name": "タイズ株式会社",
       "query": "\"タイズ株式会社\" -リンク -転職",
@@ -949,7 +959,7 @@
       ]
     },
     {
-      "id": "snp_42",
+      "id": "snp_43",
       "type": "google_news",
       "name": "トランスコスモス株式会社",
       "query": "\"トランスコスモス\"",
@@ -960,7 +970,7 @@
       "enabled": true
     },
     {
-      "id": "snp_43",
+      "id": "snp_44",
       "type": "google_news",
       "name": "合同会社未踏",
       "query": "\"合同会社未踏\"",
@@ -1009,7 +1019,7 @@
       ]
     },
     {
-      "id": "snp_44",
+      "id": "snp_45",
       "type": "google_news",
       "name": "有限会社エレガント",
       "query": "\"有限会社エレガント\"",
@@ -1058,7 +1068,7 @@
       ]
     },
     {
-      "id": "snp_45",
+      "id": "snp_46",
       "type": "google_news",
       "name": "株式会社 保険市場",
       "query": "\"株式会社保険市場\"",
@@ -1071,7 +1081,7 @@
       "enabled": true
     },
     {
-      "id": "snp_46",
+      "id": "snp_47",
       "type": "google_news",
       "name": "株式会社GivingBack",
       "query": "\"株式会社GivingBack\"",
@@ -1082,7 +1092,7 @@
       "enabled": true
     },
     {
-      "id": "snp_47",
+      "id": "snp_48",
       "type": "google_news",
       "name": "株式会社I＆S BBDO",
       "query": "\"I＆S BBDO\"",
@@ -1093,7 +1103,7 @@
       "enabled": true
     },
     {
-      "id": "snp_48",
+      "id": "snp_49",
       "type": "google_news",
       "name": "株式会社Metamon",
       "query": "\"Metamon\"",
@@ -1104,7 +1114,7 @@
       "enabled": true
     },
     {
-      "id": "snp_49",
+      "id": "snp_50",
       "type": "google_news",
       "name": "株式会社N8",
       "query": "\"株式会社N8\"",
@@ -1116,7 +1126,7 @@
       "enabled": true
     },
     {
-      "id": "snp_50",
+      "id": "snp_51",
       "type": "google_news",
       "name": "株式会社SARUCREW",
       "query": "\"SARUCREW\"",
@@ -1127,7 +1137,7 @@
       "enabled": true
     },
     {
-      "id": "snp_51",
+      "id": "snp_52",
       "type": "google_news",
       "name": "株式会社Sweeet",
       "query": "\"Sweeet\"",
@@ -1139,7 +1149,7 @@
       "enabled": true
     },
     {
-      "id": "snp_52",
+      "id": "snp_53",
       "type": "google_news",
       "name": "株式会社WonderSpace",
       "query": "\"WonderSpace\"",
@@ -1150,7 +1160,7 @@
       "enabled": true
     },
     {
-      "id": "snp_53",
+      "id": "snp_54",
       "type": "google_news",
       "name": "株式会社bibittt",
       "query": "\"bibittt\"",
@@ -1161,7 +1171,7 @@
       "enabled": true
     },
     {
-      "id": "snp_54",
+      "id": "snp_55",
       "type": "google_news",
       "name": "株式会社milkyway",
       "query": "\"株式会社milkyway\"",
@@ -1210,7 +1220,7 @@
       ]
     },
     {
-      "id": "snp_55",
+      "id": "snp_56",
       "type": "google_news",
       "name": "株式会社prisma",
       "query": "\"株式会社prisma\"",
@@ -1272,7 +1282,7 @@
       ]
     },
     {
-      "id": "snp_56",
+      "id": "snp_57",
       "type": "google_news",
       "name": "株式会社はこ",
       "query": "\"株式会社はこ\"",
@@ -1321,7 +1331,7 @@
       ]
     },
     {
-      "id": "snp_57",
+      "id": "snp_58",
       "type": "google_news",
       "name": "株式会社アドスタイル",
       "query": "\"株式会社アドスタイル\"",
@@ -1370,7 +1380,7 @@
       ]
     },
     {
-      "id": "snp_58",
+      "id": "snp_59",
       "type": "google_news",
       "name": "株式会社イングリッツリー",
       "query": "\"イングリッツリー\"",
@@ -1381,7 +1391,7 @@
       "enabled": true
     },
     {
-      "id": "snp_59",
+      "id": "snp_60",
       "type": "google_news",
       "name": "株式会社デジタルアイデンティティ",
       "query": "\"株式会社デジタルアイデンティティ\"",
@@ -1432,7 +1442,7 @@
       ]
     },
     {
-      "id": "snp_60",
+      "id": "snp_61",
       "type": "google_news",
       "name": "株式会社フィードフォース",
       "query": "\"フィードフォース\"",
@@ -1443,7 +1453,7 @@
       "enabled": true
     },
     {
-      "id": "snp_61",
+      "id": "snp_62",
       "type": "google_news",
       "name": "株式会社メディックス",
       "query": "\"メディックス\"",
@@ -1494,7 +1504,7 @@
       ]
     },
     {
-      "id": "snp_62",
+      "id": "snp_63",
       "type": "google_news",
       "name": "株式会社ワンスター",
       "query": "\"株式会社ワンスター\"",
@@ -1543,7 +1553,7 @@
       ]
     },
     {
-      "id": "snp_63",
+      "id": "snp_64",
       "type": "google_news",
       "name": "株式会社CARTA COMMUNICATIONS",
       "query": "\"CARTA COMMUNICATIONS\"",
@@ -1554,7 +1564,7 @@
       "enabled": true
     },
     {
-      "id": "snp_64",
+      "id": "snp_65",
       "type": "google_news",
       "name": "株式会社D2C R",
       "query": "\"D2C R\"",
@@ -1566,7 +1576,7 @@
       "enabled": true
     },
     {
-      "id": "snp_65",
+      "id": "snp_66",
       "type": "google_news",
       "name": "株式会社Hide&Seek",
       "query": "\"株式会社Hide&Seek\"",
@@ -1615,7 +1625,7 @@
       ]
     },
     {
-      "id": "snp_66",
+      "id": "snp_67",
       "type": "google_news",
       "name": "オライオン・トレーディング・ジャパン株式会社",
       "query": "\"オライオントレーディングジャパン\" OR \"オライオン・トレーディング・ジャパン\"",
@@ -1626,7 +1636,7 @@
       "enabled": true
     },
     {
-      "id": "snp_67",
+      "id": "snp_68",
       "type": "google_news",
       "name": "リンクシェア・ジャパン株式会社",
       "query": "\"リンクシェア・ジャパン\"",
@@ -1637,7 +1647,7 @@
       "enabled": true
     },
     {
-      "id": "snp_68",
+      "id": "snp_69",
       "type": "google_news",
       "name": "株式会社BHK",
       "query": "\"株式会社BHK\"",
@@ -1686,7 +1696,7 @@
       ]
     },
     {
-      "id": "snp_69",
+      "id": "snp_70",
       "type": "google_news",
       "name": "株式会社Best Relation",
       "query": "\"株式会社Best Relation\"",
@@ -1735,7 +1745,7 @@
       ]
     },
     {
-      "id": "snp_70",
+      "id": "snp_71",
       "type": "google_news",
       "name": "株式会社HELIOS",
       "query": "\"株式会社HELIOS\"",
@@ -1784,7 +1794,7 @@
       ]
     },
     {
-      "id": "snp_71",
+      "id": "snp_72",
       "type": "google_news",
       "name": "株式会社SMD",
       "query": "\"株式会社SMD\"",
@@ -1796,7 +1806,7 @@
       "enabled": true
     },
     {
-      "id": "snp_72",
+      "id": "snp_73",
       "type": "google_news",
       "name": "株式会社T-Lab",
       "query": "\"T-Lab\"",
@@ -1807,7 +1817,7 @@
       "enabled": true
     },
     {
-      "id": "snp_73",
+      "id": "snp_74",
       "type": "google_news",
       "name": "株式会社Tasteee",
       "query": "\"Tasteee\"",
@@ -1818,7 +1828,7 @@
       "enabled": true
     },
     {
-      "id": "snp_74",
+      "id": "snp_75",
       "type": "google_news",
       "name": "株式会社TeN",
       "query": "\"株式会社TeN\"",
@@ -1867,7 +1877,7 @@
       ]
     },
     {
-      "id": "snp_75",
+      "id": "snp_76",
       "type": "google_news",
       "name": "株式会社shiroiro",
       "query": "\"株式会社shiroiro\"",
@@ -1916,7 +1926,7 @@
       ]
     },
     {
-      "id": "snp_76",
+      "id": "snp_77",
       "type": "google_news",
       "name": "株式会社sizebook",
       "query": "\"sizebook\"",
@@ -1927,7 +1937,7 @@
       "enabled": true
     },
     {
-      "id": "snp_77",
+      "id": "snp_78",
       "type": "google_news",
       "name": "株式会社アシロ",
       "query": "\"アシロ\"",
@@ -1938,7 +1948,7 @@
       "enabled": true
     },
     {
-      "id": "snp_78",
+      "id": "snp_79",
       "type": "google_news",
       "name": "株式会社アップデイト",
       "query": "\"株式会社アップデイト\"",
@@ -1987,7 +1997,7 @@
       ]
     },
     {
-      "id": "snp_79",
+      "id": "snp_80",
       "type": "google_news",
       "name": "株式会社カカクコム",
       "query": "\"カカクコム\"",
@@ -1998,7 +2008,7 @@
       "enabled": true
     },
     {
-      "id": "snp_80",
+      "id": "snp_81",
       "type": "google_news",
       "name": "株式会社キュービック",
       "query": "\"株式会社キュービック\"",
@@ -2048,7 +2058,7 @@
       ]
     },
     {
-      "id": "snp_81",
+      "id": "snp_82",
       "type": "google_news",
       "name": "株式会社セレス",
       "query": "\"株式会社セレス\"",
@@ -2097,7 +2107,7 @@
       ]
     },
     {
-      "id": "snp_82",
+      "id": "snp_83",
       "type": "google_news",
       "name": "株式会社デジタリフト",
       "query": "\"デジタリフト\"",
@@ -2108,7 +2118,7 @@
       "enabled": true
     },
     {
-      "id": "snp_83",
+      "id": "snp_84",
       "type": "google_news",
       "name": "株式会社ハニービークロスメディア",
       "query": "\"ハニービークロスメディア\"",
@@ -2119,7 +2129,7 @@
       "enabled": true
     },
     {
-      "id": "snp_84",
+      "id": "snp_85",
       "type": "google_news",
       "name": "株式会社ピケポップ",
       "query": "\"ピケポップ\"",
@@ -2130,7 +2140,7 @@
       "enabled": true
     },
     {
-      "id": "snp_85",
+      "id": "snp_86",
       "type": "google_news",
       "name": "株式会社フェズ",
       "query": "\"フェズ\"",
@@ -2141,7 +2151,7 @@
       "enabled": true
     },
     {
-      "id": "snp_86",
+      "id": "snp_87",
       "type": "google_news",
       "name": "株式会社フォースリー",
       "query": "\"株式会社フォースリー\"",
@@ -2190,7 +2200,7 @@
       ]
     },
     {
-      "id": "snp_87",
+      "id": "snp_88",
       "type": "google_news",
       "name": "株式会社マーケティングワン",
       "query": "\"株式会社マーケティングワン\"",
@@ -2239,7 +2249,7 @@
       ]
     },
     {
-      "id": "snp_88",
+      "id": "snp_89",
       "type": "google_news",
       "name": "株式会社メンバーズ",
       "query": "\"株式会社メンバーズ\"",
@@ -2288,7 +2298,7 @@
       ]
     },
     {
-      "id": "snp_89",
+      "id": "snp_90",
       "type": "google_news",
       "name": "株式会社ラフ",
       "query": "\"株式会社ラフ\"",
@@ -2300,7 +2310,7 @@
       "enabled": true
     },
     {
-      "id": "snp_90",
+      "id": "snp_91",
       "type": "google_news",
       "name": "株式会社ヴァンクリーフ",
       "query": "\"株式会社ヴァンクリーフ\"",

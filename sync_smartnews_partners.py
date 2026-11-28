@@ -40,12 +40,14 @@ import urllib.request
 import xml.etree.ElementTree as ET
 import zipfile
 from concurrent.futures import ThreadPoolExecutor
+from html import unescape
 
 from news_supplements import apply_supplements
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_XLSX = os.path.join(BASE_DIR, "..", "downloads", "smartnews-partners-2025-2026.xlsx")
 DEFAULT_OUT = os.path.join(BASE_DIR, "sources-smartnews-partners.json")
+OFFICIAL_PARTNER_URL = "https://ads.smartnews.com/home/agency/partner/"
 
 SHEET_2026 = "2026年認定企業一覧"
 SHEET_2025 = "2025年認定企業一覧"
@@ -350,6 +352,50 @@ def load_companies(xlsx: str) -> list:
             by_key[key] = entry
             companies.append(entry)
 
+    return companies, by_key
+
+
+def fetch_official_partners(url: str = OFFICIAL_PARTNER_URL) -> list:
+    """公式パートナー一覧ページから現在の認定企業 (rank, name) を抽出する。"""
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=20) as res:
+        html = res.read().decode("utf-8", errors="replace")
+    sections = re.split(r"<h3[^>]*>(.*?)</h3>", html, flags=re.S)
+    results = []
+    for i in range(1, len(sections), 2):
+        rank = re.sub(r"<[^>]+>", "", sections[i]).strip()
+        if rank not in RANK_ORDER:
+            continue
+        body = sections[i + 1].split("</section>")[0]
+        for m in re.finditer(
+            r'<li class="p-partner_list_item">\s*<a href="[^"]*"[^>]*>.*?<p class="p-partner_name">(.*?)</p>',
+            body,
+            flags=re.S,
+        ):
+            raw = unescape(re.sub(r"<[^>]+>", "", m.group(1)).strip())
+            if raw:
+                results.append((rank, raw))
+    return results
+
+
+def merge_official_partners(companies: list, by_key: dict, web_partners: list) -> list:
+    """Excel 未掲載の企業があれば末尾ではなくランク順に差し込む。"""
+    added = []
+    for rank, raw in web_partners:
+        name = PAREN_TAIL_RE.sub("", ALIASES.get(raw, raw)).strip()
+        key = dedupe_key(name)
+        if key in by_key:
+            continue
+        entry = {"name": name, "rank": rank, "years": {2026}}
+        by_key[key] = entry
+        companies.append(entry)
+        added.append((rank, name))
+    if added:
+        print(f"公式ページから新規 {len(added)}社を追加: " + "、".join(f"{n}({r})" for r, n in added))
+    return companies
+
+
+def sort_companies(companies: list) -> list:
     # 2026年のランク順（同ランクはシート順）。2025年のみの企業は末尾に回す。
     def sort_key(item):
         idx, company = item
@@ -357,8 +403,7 @@ def load_companies(xlsx: str) -> list:
             return (0, RANK_ORDER.get(company["rank"], 9), idx)
         return (1, RANK_ORDER.get(company["rank"], 9), idx)
 
-    ordered = [c for _, c in sorted(enumerate(companies), key=sort_key)]
-    return ordered
+    return [c for _, c in sorted(enumerate(companies), key=sort_key)]
 
 
 # ------------------------------------------------------------------- checking
@@ -423,13 +468,21 @@ def main(argv=None) -> int:
     ap.add_argument("--check", action="store_true", help="各社のクエリを実際に引いて件数を表示")
     ap.add_argument("--workers", type=int, default=3, help="--check の並列数（増やすと 429 になりやすい）")
     ap.add_argument("--show-samples", action="store_true", help="--check で残った見出しの例も出す")
+    ap.add_argument("--no-web", action="store_true", help="公式ページからの差分取得を行わない")
     args = ap.parse_args(argv)
 
     if not os.path.exists(args.xlsx):
         print(f"Excel がありません: {args.xlsx}", file=sys.stderr)
         return 2
 
-    companies = load_companies(args.xlsx)
+    companies, by_key = load_companies(args.xlsx)
+    if not args.no_web:
+        try:
+            web_partners = fetch_official_partners()
+            companies = merge_official_partners(companies, by_key, web_partners)
+        except Exception as exc:  # noqa: BLE001
+            print(f"公式ページ取得をスキップ ({exc})", file=sys.stderr)
+    companies = sort_companies(companies)
     sources = [build_source(c, i + 1) for i, c in enumerate(companies)]
     # news-supplements.json の補完（PR TIMES 企業RSS・公式サイトのお知らせ）を足す
     sources = apply_supplements("smartnews-partners", sources)
