@@ -406,6 +406,7 @@ def make_document(sources: list) -> dict:
             "tolerate_errors": True,
             "translate": True,
             "translate_max_per_run": 20,
+            "ntfy_topic": "kiwi-sn-partners-7k3m9x",
             "user_agent": (
                 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                 "(KHTML, like Gecko) Chrome/126.0 Safari/537.36"
