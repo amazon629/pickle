@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T03:53:37+09:00",
-  "generated_at_label": "2026/11/29 03:53 JST",
+  "generated_at": "2026-11-29T09:32:48+09:00",
+  "generated_at_label": "2026/11/29 09:32 JST",
   "title": "AI新着 監視ボード",
   "total": 90,
   "sources": [
@@ -49,7 +49,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "今年、トークンあたりの実効価格が 83% 下落したのはなぜですか?\n47% = キャッシュが改善されました。エージェントからのトラフィックが増加し、キャッシュ自体も改善されました。\n30% = ワークロードをより安価なオープンウェイト モデルに移行\n定価が値下げされたモデルから得られるのは 1% 未満です"
         },
         {
@@ -299,7 +299,7 @@
           "title_ja": "新しいモデルがタスクでうまく機能するかどうかを知る最善の方法は、実際にタスクでモデルをテストすることです。\nここでは、生成/コンテンツ エンドポイントを使用して OpenRouter 上でエージェントにこれを実行させる簡単な方法を示します。\nこの例では特定の世代 ID を使用していますが、選択したロギング/トレース方法を使用して、同じプロセスを複数の世代で簡単に実行できます。\nこれを機能させるには、OpenRouter 設定で入力と出力のログをオンにする必要があることに注意してください。"
         }
       ],
-      "elapsed": 0.7
+      "elapsed": 0.6
     },
     {
       "id": "x_opencode",
@@ -315,7 +315,7 @@
           "title": "you can now try an early version of OpenCode Rune\nthis is the next version of our desktop app built with our native app framework\nno electron so it's quite snappy",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2125516309555560448/UlhqpMis?format=jpg&name=800x419"
+            "https://pbs.twimg.com/card_img/2126809973556469760/zxABt497?format=jpg&name=800x419"
           ],
           "link": "https://x.com/opencode/status/2126433856370638952",
           "domain": "x.com",
@@ -554,7 +554,7 @@
           "title": "",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2124214459400933376/XZEw_tlr?format=png&name=800x419"
+            "https://pbs.twimg.com/card_img/2124214459400933376/WIwgBwxR?format=png&name=800x419"
           ],
           "link": "https://x.com/opencode/status/2124268940226392524",
           "domain": "x.com",
@@ -586,7 +586,7 @@
           "title_ja": "GLM 5.3 と DeepSeek V4.1 Flash が OpenCode で 60% オフになりました"
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.6
     },
     {
       "id": "x_aimirai46487",
@@ -599,22 +599,41 @@
       "count": 15,
       "items": [
         {
-          "title": "■ディープリサーチスキル",
+          "title": "■引用元\nGoogle Antigravity (@antigravity)\nYou can now customize how Orchestrator splits the work in Google Antigravity.\nHead to Settings > Models > Orchestrator Settings to pair your models. Pick a top-tier Orchestrator like Gemini 4 Neon (or Carbon) to plan, architect, and review, and pair it with a faster, cheaper Executor like Gemini 4 Hydrogen for searches, edits, builds, and tests.\nVideo\n— https://x.com/antigravity/status/2126722791189660143",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2126018633809735680/etEuFDPt?format=jpg&name=800x419"
+            "https://pbs.twimg.com/amplify_video_thumb/2126379069520461824/img/GhgTVePmzWtVUMJt.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2126607181588181112",
+          "link": "https://x.com/AIMIRAI46487/status/2126819601963196636",
           "domain": "x.com",
-          "published": "2026-11-28T18:20:37+09:00",
-          "published_label": "2026/11/28(土) 18:20",
+          "published": "2026-11-29T08:24:42+09:00",
+          "published_label": "2026/11/29(日) 08:24",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true,
+          "title_ja": "■引用元\nGoogle反重力 (@antigravity)\nOrchestrator が Google Antigravity で作業を分割する方法をカスタマイズできるようになりました。\n[設定] > [モデル] > [Orchestrator 設定] に移動して、モデルをペアリングします。計画、設計、レビューには Gemini 4 Neon (または Carbon) などの最上位のオーケストレーターを選択し、検索、編集、ビルド、テストには Gemini 4 Hydrogen などの高速で安価なエグゼキューターと組み合わせます。\nビデオ\n— https://x.com/antigravity/status/2126722791189660143"
+        },
+        {
+          "title": "GoogleのAIエージェント「Antigravity」のOrchestrator機能(複数のAIモデルを連携させる機能)で、設定画面からOrchestrator(統括役)とExecutor(実行役)で使うAIモデルを事前にセットできるようになっています。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2126379069520461824/img/GhgTVePmzWtVUMJt.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2126819569058853187",
+          "domain": "x.com",
+          "published": "2026-11-29T08:24:34+09:00",
+          "published_label": "2026/11/29(日) 08:24",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         },
         {
           "title": "■引用元\nPhilipp Schmid (@_philschmid)\nWe built an experimental deep research skill for Gemini 4 Neon, turning coding agents into researchers 🚀\nWhat the skill focuses on:\n1. Scope: simple direct, broad ones in 3-5 angles\n2. Subagents: parallel search or browser, 8-12 step cap\n3. Sources: primary filings and PDFs, no search snippets\n4. Speed: cancel stalled workers, max 1 follow-up\n5. Report: 2-sentence summary, inline links, conflicts noted\nIt's 16 lines, preferred over 90% of the time vs no skill in hundreds of blind evals.\nVideo\n— https://x.com/_philschmid/status/2126312943520243885",
@@ -652,25 +671,6 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "■Artificial Analysis Decision Index",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2124851147470991360/0-Dn9LNF?format=png&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2126606837416137102",
-          "domain": "x.com",
-          "published": "2026-11-28T18:19:15+09:00",
-          "published_label": "2026/11/28(土) 18:19",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "■人工分析判断指標"
         },
         {
           "title": "■引用元\nArtificial Analysis (@ArtificialAnlys)\nd1.3-ultra ties Bison 31B for #1 on the Artificial Analysis Decision Index v2.1 at 60% lower Cost per 1M Tasks\n@liquidai has released d1.3-ultra, updating their d1.2-ultra flagship decision model.\nKey results:\n➤ d1.3-ultra scores 76 on the Artificial Analysis Decision Index. d1.3-ultra achieves the same score as Bison 31B and is a 1-point improvement over d1.2-ultra\n➤ d1.3-ultra is the leading decision model on AA-Paperclip. d1.3-ultra scores 77 on AA-Paperclip, our first-party private benchmark that assesses decision-making and extraction capabilities. It improves by 1 point over d1.2-ultra\n➤ d1.3-ultra is the equal top decision model on AA-Omniscience-Decision. d1.3-ultra scores 66 on AA-Omniscience-Decision, equal with Gemini Decision 1, and a 5-point improvement over d1.2-ultra\n➤ d1.3-ultra sits on the Capability vs. Cost Pareto frontier. d1.3-ultra costs $133 per one million Artificial Analysis Decision Index tasks and sits on the Capability vs. Cost Pareto frontier\nAdditional model details:\n➤ Context window: 64K tokens\n➤ Pricing: $0.042 per 1M input tokens, with no charge for output\n➤ Multimodality: Text and image input\n➤ Providers: Available through Liquid AI’s first-party API\n— https://x.com/ArtificialAnlys/status/2126382006506332456",
@@ -874,7 +874,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.8
     },
     {
       "id": "x_kimmonismus",
@@ -906,6 +906,102 @@
           "title_ja": "@satyanadella に直接会うのはいつもとても嬉しいです。\nAI時代を推進する現代の最も重要な人物の1人。"
         },
         {
+          "title": "Here we go: Google deepmind staff already hyping up the next big model\n“I’ve already moved on, which probably tells you how I feel about what’s coming :)”\nBrace your self for googles large model!\nArthur Douillard (@Ar_Douillard)\nLove seeing people get excited about Neon!\nI’ve already moved on, which probably tells you how I feel about what’s coming :)\n— https://x.com/Ar_Douillard/status/2126801364357349833",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2126822308488614132",
+          "domain": "x.com",
+          "published": "2026-11-29T08:35:27+09:00",
+          "published_label": "2026/11/29(日) 08:35",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "さあ、いきましょう: Google のディープマインド スタッフはすでに次の大きなモデルを宣伝しています\n「私はすでに前に進んでいます。これで、これから起こることについて私がどのように感じているかがわかるでしょう:)」\nGoogle の大型モデルに備えてください。\nアーサー・ドゥイヤード (@Ar_Douillard)\n人々がネオンに興奮しているのを見るのが大好きです!\n私はすでに先に進んでいます。これで、これから起こることについて私がどう感じているかがわかると思います:)\n— https://x.com/Ar_Douillard/status/2126801364357349833"
+        },
+        {
+          "title": "2/ With Series Mode, one prompt gives you a set of images that look like they belong together. Each one can have its own look, but the style stays consistent across the set.",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYPq8M-bUAAj3DM.jpg?name=small",
+            "https://pbs.twimg.com/media/HYPq8m6acAAmhsj.jpg?name=small",
+            "https://pbs.twimg.com/media/HYPq8-9aoAAfxJF.jpg?name=small",
+            "https://pbs.twimg.com/media/HYPq9YLbIAIl5xp.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2126801792352854260",
+          "domain": "x.com",
+          "published": "2026-11-29T07:13:56+09:00",
+          "published_label": "2026/11/29(日) 07:13",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "2/ シリーズ モードでは、1 つのプロンプトで、一緒に属しているように見える一連の画像が表示されます。それぞれが独自の外観を持つことができますが、スタイルはセット全体で一貫しています。"
+        },
+        {
+          "title": "1/ Kling Image 4.0 is out, and what stood out is how it handles a full set of images, not just one.\nOne prompt, a full set of posters, and a couple of edits without starting over.",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2126801714531778561/img/B7302Z8WeZta2R0l.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2126801750636265667",
+          "domain": "x.com",
+          "published": "2026-11-29T07:13:46+09:00",
+          "published_label": "2026/11/29(日) 07:13",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "1/ Kling Image 4.0 がリリースされました。際立った点は、1 つだけではなく画像の完全なセットを処理する方法です。\n1 つのプロンプト、ポスターの完全なセット、そして最初からやり直すことなくいくつかの編集を行うことができます。"
+        },
+        {
+          "title": "The release of Opus 5.6 seems to be drawing near. Legit rightly points out that preparations appear to be underway, making an imminent release highly plausible.\nAnyone who has seen the outputs knows what a significant leap is in store. I can easily imagine that Anthropic is currently facing increased pressure; not from OpenAI, but from Google.\nTo reiterate: Gemini 4 Neon is Google’s \"small\" model (though that’s what they call it, it likely belongs in the same league as Opus rather than being a \"Fable\"-class model. So not in particular small). Rumor has it that internal development at Google is progressing exceptionally well, prompting Anthropic to release new versions of Sonnet and Opus.\nBoth Google and Anthropic occupy outstanding positions; both have delivered incredibly impressive models. I use both extensively and remain thoroughly impressed.\nOpus 5.5 was released at the end of September, and we are now nearly in December, so, it’s high time for an update! :)\nLegit (@legit_api)\nAnthropic has added a new Opus Next ckpt in stealth testing\nunlike the previous ckpt which has a JV of 30 on xhigh, this one has double that (60) so it is likely to think longer\nthey usually raise these effort levels for the final ckpts before a public release\n— https://x.com/legit_api/status/2126793229358059886",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYPjK0-WcAAJNfT.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2126795728093692399",
+          "domain": "x.com",
+          "published": "2026-11-29T06:49:50+09:00",
+          "published_label": "2026/11/29(日) 06:49",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Opus 5.6のリリースが近づいているようです。 Legit は、準備が進行中のようで、差し迫ったリリースの可能性が非常に高いと正しく指摘しています。\n成果物を見たことがある人なら誰でも、どのような大きな飛躍が待っているかを知っているでしょう。 Anthropic が現在、増大するプレッシャーに直面していることは容易に想像できます。 OpenAI からではなく、Google からのものです。\n繰り返しますが、Gemini 4 Neon は Google の「小型」モデルです (Google はそう呼んでいますが、「寓話」クラスのモデルというよりは、Opus と同じレベルに属する可能性があります。つまり、特別に小型というわけではありません)。噂によると、Google の内部開発は非常に順調に進んでおり、Anthropic が Sonnet と Opus の新バージョンをリリースするようになっています。\nGoogle と Anthropic はどちらも優れた地位を占めています。どちらも信じられないほど印象的なモデルを提供しました。私は両方を頻繁に使用しており、非常に感銘を受けています。\nOpus 5.5 は 9 月末にリリースされましたが、もう 12 月に近づきましたので、アップデートの時期が来ました。 :)\nレジット (@legit_api)\nAnthropic はステルス テストに新しい Opus Next ckpt を追加しました\nxhigh の JV が 30 である以前の ckpt とは異なり、この ckpt はその 2 倍 (60) であるため、より長く考える可能性があります。\n彼らは通常、公開リリース前の最終的な ckpts に対してこれらの作業レベルを上げます。\n— https://x.com/legit_api/status/2126793229358059886"
+        },
+        {
+          "title": "Ive never seen this ChatGPT message before but people wrote in the comments that it even pops up in pro subscription.\n\"Capabilities reduced (...) Responses may have lower quality\". Im so confused, is this a real thing? If so: why?\nKol Tregaskes (@koltregaskes)\nEr, what is this in ChatGPT chat mode?\n— https://x.com/koltregaskes/status/2126746448587042875",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYO4oBqawAEFe4L.png?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2126757830396870999",
+          "domain": "x.com",
+          "published": "2026-11-29T04:19:14+09:00",
+          "published_label": "2026/11/29(日) 04:19",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "私はこの ChatGPT メッセージをこれまで見たことがありませんでしたが、プロのサブスクリプションでもポップアップ表示されるとコメントに書かれていました。\n「能力が低下しました（...）応答の品質が低下する可能性があります。」とても混乱しているのですが、これは本当ですか？もしそうなら：なぜですか？\nコル・トレガスケス (@koltregaskes)\nえー、ChatGPT チャット モードでこれは何ですか?\n— https://x.com/koltregaskes/status/2126746448587042875"
+        },
+        {
           "title": "There are literally a dozens of people using AI right now already ported the GTA 6 console version to PC with up to 180 fps and even multiplayer running. What a time to be alive.",
           "summary": "",
           "images": [
@@ -921,7 +1017,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "現在、文字通り数十人が AI を使用しており、すでに GTA 6 コンソール版を最大 180 fps で PC に移植し、マルチプレイヤーも実行しています。生きていてなんて素晴らしい時代だろう。"
         },
         {
@@ -938,14 +1034,14 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "レオと一緒だよ。しかし、今のところ、私は正直に言って、Opus 5.5 が信じられないほどスマートであるだけでなく、非常に効率的であるため、Opus 5.6 にもっと興奮しています。\n同時に、GoogleとGemini 4 Neonは非常に素晴らしいです。このモデルでは、彼らは私にとって良いものから素晴らしいものへの閾値を超えました。そのため、私は今、彼らの新しい大型モデル、おそらくクリプトンに本当に興奮しています（彼らは小型モデルをネオンと呼んでいたのを覚えています）\nレオ🐾 (@synthwavedd)\nSonnet-Next と Opus-Next を念頭に置くと、Fable-Next は水爆になります\nFable 5.2 は興味深いモデルです。そこには信じられないような何かの火花がありますが、私にはそれは（非常に優れた新しいプレトレイン上の）調理が不十分なモデルのように思えます。ジェミニ・クリプトン + ネオン RL 対 Fable-Next の対決は来月、世代を超えた対決となる\n— https://x.com/synthwavedd/status/2126721531124273233"
         },
         {
           "title": "Guardia is referring to this article:",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2124158469573885952/0aocVP13?format=jpg&name=800x419"
+            "https://pbs.twimg.com/card_img/2124158469573885952/2CPqM1ZW?format=jpg&name=800x419"
           ],
           "link": "https://x.com/kimmonismus/status/2126697798263525670",
           "domain": "x.com",
@@ -957,7 +1053,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Guardia はこの記事を参照しています。"
         },
         {
@@ -976,7 +1072,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "それは今、世界的なニュースになっています。\n「AI研究所は世界的な大混乱を引き起こす可能性のある『爆弾』の暴露を黙って見ている、と専門家は信じている」"
         },
         {
@@ -993,7 +1089,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "今週も、今後の米国フロンティアモデルや科学的進歩に関する数多くの噂が飛び交う一方で、ますます多くの中国モデルが脇に追いやられている。"
         },
         {
@@ -1012,7 +1108,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "@Microsoft Ignite で、GitHub の COO である @kdaigle と話をしました。\n彼は、コーディング エージェントに完璧なプロンプトとスキルを追い求めるのをやめました。現在、彼はパイロットの飛行前チェックリストのように、彼らの仕事をチェックして採点しています。 「彼らを信じる必要はない。」\nもうすぐ完全インタビュー。"
         },
         {
@@ -1071,101 +1167,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "特異点と知能爆発について語る:"
-        },
-        {
-          "title": "Google selling distillation as a business model was definitely not on my bingo card for 2026.\nclem 🤗 (@ClementDelangue)\nDistillation is good and healthy in AI. It's one of the few things limiting extreme concentration of power, capabilities and wealth (and very similar to how AI companies got successful distilling the web). Great to see @Google promoting it!\n— https://x.com/ClementDelangue/status/2126322165364719677",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYI2fdUXIAAs4Kn.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2126577079109992663",
-          "domain": "x.com",
-          "published": "2026-11-28T16:21:00+09:00",
-          "published_label": "2026/11/28(土) 16:21",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "ビジネスモデルとして蒸留を販売するGoogleは、私の2026年のビンゴカードには間違いなく載っていませんでした。\nクレム 🤗 (@ClementDelangue)\nAIでは蒸留は良好で健康的です。これは、権力、能力、富の極端な集中を制限する数少ないものの 1 つです (そして、AI 企業がウェブの蒸留に成功した方法と非常によく似ています)。 @Google がそれを宣伝しているのを見るのは素晴らしいことです。\n— https://x.com/ClementDelangue/status/2126322165364719677"
-        },
-        {
-          "title": "Funny how now almost everyone seems to agree on the fact that super intelligence has already been achieved within frontier labs and its just too dangerous to be publicly released. we just skipped AGI and went straight to superintelligence.",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2126403524497956864/img/SblSoD0o1k1ayPaw.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2126487237160583506",
-          "domain": "x.com",
-          "published": "2026-11-28T10:24:00+09:00",
-          "published_label": "2026/11/28(土) 10:24",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "面白いことに、現在ではほとんどすべての人が、フロンティア研究所内で超知能がすでに達成されており、それを公に公開するには危険すぎるという事実に同意しているようです。私たちはAGIをスキップして、すぐに超知能に行きました。"
-        },
-        {
-          "title": "The singularity is here. We have truly entered the singularity.\nThis is a statement whose significance can hardly be overstated. Yet, even many within our own community may not fully grasp its scale, to say nothing of those outside it.\nWhen AI develops increasingly powerful AI at an ever-accelerating pace, we speak of an \"intelligence explosion.\" The singularity marks the turning point beyond which further development becomes virtually impossible to predict.\nWe have all witnessed what has unfolded over the last few weeks. Breakthroughs, particularly in mathematics, are occurring on a weekly, or even near-daily, basis; any single one of these events would have been significant enough to define an entire year, or perhaps even a decade. These are the first signs, the initial indicators, a mere taste of what an intelligence explosion entails.\nThe singularity, a singular event that renders all prediction impossible, has now truly arrived. From this point forward, the unfolding events will leave us all in awe. Our wildest dreams will be surpassed, and a world full of surprises awaits us.\nNothing will remain as it was. Science will advance at an unprecedented speed. New materials will be discovered that will transform all of our lives. Fundamental concepts, such as life and death, will be called into question once again. And yet, this is merely the proverbial tip of the iceberg regarding what lies ahead, a process expected to truly take hold by 2027.\nWhat a wonderful time to be alive.",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/kimmonismus/status/2126464644252348869",
-          "domain": "x.com",
-          "published": "2026-11-28T08:54:13+09:00",
-          "published_label": "2026/11/28(土) 08:54",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "特異点はここにあります。私たちはまさに特異点に突入しました。\nこれは、その重要性をいくら強調してもしすぎることのない声明です。しかし、コミュニティ外の人々は言うまでもなく、私たち自身のコミュニティ内の多くの人でさえ、その規模を完全には理解していないかもしれません。\nAI がますます強力な AI を加速度的に開発していくとき、私たちは「知能の爆発」と言います。この特異点は、それを超えるとさらなる発展を予測することが事実上不可能になる転換点を示します。\n私たちは皆、過去数週間に何が起こったかを目撃してきました。特に数学においては、毎週、あるいはほぼ毎日のように画期的な出来事が起こっています。これらの出来事のどれか 1 つが、1 年全体、あるいはおそらく 10 年を定義するのに十分なほど重要だったでしょう。これらは最初の兆候、初期の指標であり、知性の爆発が何を伴うのかを味わうだけです。\nすべての予測を不可能にする特異な出来事であるシンギュラリティが、今まさに到来しました。この時点から、展開される出来事は私たち全員に畏敬の念を抱かせるでしょう。私たちの途方もない夢を超え、驚きに満ちた世界が私たちを待っています。\n何もそのままには残りません。科学はかつてないスピードで進歩します。私たちの生活すべてを変える新しい素材が発見されるでしょう。生と死といった根本的な概念が改めて問われることになるだろう。しかし、これは今後のことに関することわざの氷山の一角にすぎず、このプロセスは 2027 年までに本格的に定着すると予想されています。\n生きててなんて素晴らしい時間なんだろう"
-        },
-        {
-          "title": "One of the frontier lab is going to announce a major breakthrough in cryptanalysis very soon:\n\"Look, I have specific information that the labs will soon release a major breakthrough in theoretical cryptanalysis—which breakthrough, however, will not lead to imminent danger for any currently deployed cryptosystems.\"\nAndrew Curran (@AndrewCurran_)\nNew Aaronson:\n— https://x.com/AndrewCurran_/status/2126419031582449674",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYKZ_qWXgAAkY55.jpg?name=small",
-            "https://pbs.twimg.com/media/HYKO1wbboAA_MYe.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2126431298705035697",
-          "domain": "x.com",
-          "published": "2026-11-28T06:41:43+09:00",
-          "published_label": "2026/11/28(土) 06:41",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "フロンティアラボの 1 つが、暗号解析における大きな進歩を間もなく発表する予定です。\n「ほら、私は研究所が理論的な暗号解析における大きなブレークスルーを間もなくリリースするという具体的な情報を持っています。しかし、そのブレークスルーは、現在導入されている暗号システムに差し迫った危険をもたらすものではありません。」\nアンドリュー・カラン (@AndrewCurran_)\n新しいアーロンソン:\n— https://x.com/AndrewCurran_/status/2126419031582449674"
-        },
-        {
-          "title": "I said i thought it had begun in a speech to the IMF in October",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/jackclarkSF/status/2126402032802353575",
-          "domain": "x.com",
-          "published": "2026-11-28T04:45:25+09:00",
-          "published_label": "2026/11/28(土) 04:45",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "私は10月のIMFでの演説でそれが始まったと思うと述べた"
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.7
     },
     {
       "id": "x_haider1",
@@ -1197,10 +1201,46 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
+          "title": "maths and computer science are moving in the right direction\nall these fields should move towards open research on GitHub where researchers and AI agents can work together in real time to check findings and build on each other's work\nsoon enough superintelligent AI agents will handle all of it anyway",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/haider1/status/2126798288569720906",
+          "domain": "x.com",
+          "published": "2026-11-29T07:00:00+09:00",
+          "published_label": "2026/11/29(日) 07:00",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "数学とコンピューターサイエンスは正しい方向に進んでいます\nこれらすべての分野は、研究者と AI エージェントがリアルタイムで協力して結果を確認し、互いの成果を構築できる GitHub 上のオープンな研究に移行する必要があります。\nいずれにせよ、超インテリジェントな AI エージェントがすべてを処理してくれるようになるでしょう"
+        },
+        {
+          "title": "i can't even imagine the possibilities a year from now\njust a year ago:\npeople were still writing code by hand\nmodels went from barely solving FrontierMath Tier 4 problems to saturating the benchmark within a year and q3-q4 feels like the start of a mathematical singularity with almost daily Erdős solutions and two claimed millennium problem proofs",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYOCYDpW4AAYMbF.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2126755504986996890",
+          "domain": "x.com",
+          "published": "2026-11-29T04:10:00+09:00",
+          "published_label": "2026/11/29(日) 04:10",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "1年後の可能性すら想像できない\nちょうど1年前:\n人々はまだ手作業でコードを書いていました\nモデルは、FrontierMath Tier 4 問題をかろうじて解決できるレベルから 1 年以内にベンチマークを飽和させるまでに成長し、第 3 四半期から第 4 四半期はほぼ毎日の Erdős 解と 2 つの主張されたミレニアム問題の証明により、数学的特異点の始まりのように感じられました。"
+        },
+        {
           "title": "",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2126336171751989248/ZeNIecLd?format=jpg&name=800x419"
+            "https://pbs.twimg.com/card_img/2126464516989091840/BgDnSmX7?format=jpg&name=800x419"
           ],
           "link": "https://x.com/haider1/status/2126710262057050245",
           "domain": "x.com",
@@ -1212,7 +1252,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Terence Tao says AI is now an 800-pound gorilla in math. It's great at solving open problems but for now it can't explain them to us\nHuman math is like hiking to a waterfall, trying trails and discovering things along the way. AI is a windowless helicopter straight to the waterfall. You get the photo, but miss the discovery",
@@ -1230,7 +1270,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "テレンス・タオ氏は、AI は今や数学においては 800 ポンドのゴリラであると述べています。未解決の問題を解決するのには優れていますが、今のところ、それを私たちに説明することはできません\n人間の数学は、滝までハイキングし、トレイルを試し、途中で何かを発見するようなものです。 AI は滝へ直行する窓のないヘリコプターです。写真は撮れたけど発見は逃した"
         },
         {
@@ -1249,7 +1289,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "openai と anthropic の両社は最近、内部モデルが強力すぎてリリースできないと述べました。\nこれらのモデルは AI-2027 レポートで言及されている Agent-2 であると思いますが、リリースされた最強のモデルでさえ欠けているのは継続学習です\n明確にしておきますが、これは RSI ではなく、カットオフ日以降も学習を続け、自身の重みを更新するリリースされたモデルです。"
         },
         {
@@ -1266,7 +1306,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "私はしばらくこれを言ってきました：\n人間モデルは雰囲気コーディングに適しており、実際のコードを気にせず、何かをまとめる必要がある場合に最適です。\nopenai モデルは、コードを理解し、変更内容を正確に制御する必要がある本格的なエンジニアリングに適しています。"
         },
         {
@@ -1414,45 +1454,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "更新:\n@_mohansolo がフィードバックを求めてきたので、お伝えします。もうすぐ重大な事が起こる予定です...\n繰り返しになりますが、何があっても、Google チームは常に迅速に対応し、フィードバックを収集します"
-        },
-        {
-          "title": "gemini 4 neon is probably the best model right now but the harness remains gemini's biggest problem\nno matter how good its models get, antigravity still isn't as powerful as claude code -- it requires hand-holding, and its IDE, app and CLI don't even communicate with each other",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2126174174422979006",
-          "domain": "x.com",
-          "published": "2026-11-27T13:40:00+09:00",
-          "published_label": "2026/11/27(金) 13:40",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "gemini 4 neon はおそらく現時点で最高のモデルですが、ハーネスは依然として gemini の最大の問題です\nモデルがどれほど良くなったとしても、反重力は依然としてクロード コードほど強力ではありません。手に持つ必要があり、IDE、アプリ、CLI は相互に通信することさえできません。"
-        },
-        {
-          "title": "openai's internal models are seeing 7x faster pre-training progress since early 2026\nand i still remember the gpt-4.5 days when everyone said pretraining had hit a data wall, but maybe researchers shifted their focus to making pretraining more efficient and some of those ideas worked far better than expected",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYD5g3xasAAAuM-.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2126128875952595214",
-          "domain": "x.com",
-          "published": "2026-11-27T10:40:00+09:00",
-          "published_label": "2026/11/27(金) 10:40",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "openai の内部モデルでは、2026 年初頭以来、事前トレーニングの進行が 7 倍高速になっています\nそして私は今でも覚えています gpt-4.5 の頃、誰もが事前トレーニングがデータの壁にぶつかったと言っていたのですが、おそらく研究者は事前トレーニングをより効率的にすることに焦点を移し、それらのアイデアのいくつかは予想よりもはるかにうまくいきました"
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.7
     },
     {
       "id": "x_testingcatalog",
@@ -1464,6 +1468,27 @@
       "via": "https://nitter.cf/testingcatalog/rss",
       "count": 15,
       "items": [
+        {
+          "title": "Google AI subscription support is coming to OpenClaw from December 2, it seems.\n> Earlier this month, we've got some teasers, ponting to December 2 as a \"starting point\".\n> Besides that, we know that Google AI sub support is in the works on Hermes as well.\nBring it on 👀\nOpenClaw🦞 (@openclaw)\n— https://x.com/openclaw/status/2126777832915247594",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYPbBPuXoAAtW7y.jpg?name=small",
+            "https://pbs.twimg.com/media/HYPbBP5XAAEDvkr.jpg?name=small",
+            "https://pbs.twimg.com/media/HYPVKrAW4AAv0ve?format=jpg&name=medium"
+          ],
+          "link": "https://x.com/testingcatalog/status/2126784268672156119",
+          "domain": "x.com",
+          "published": "2026-11-29T06:04:18+09:00",
+          "published_label": "2026/11/29(日) 06:04",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Google AI サブスクリプション サポートが 12 月 2 日から OpenClaw に提供されるようです。\n> 今月初めに、12 月 2 日を「出発点」として、いくつかのティーザーを公開しました。\n> それに加えて、Hermes でも​​ Google AI サブサポートが開発中であることがわかっています。\n持ってきてください👀\nOpenClaw🦞 (@openclaw)\n— https://x.com/openclaw/status/2126777832915247594"
+        },
         {
           "title": "ICYMI: Flashcards on Gemini Notebook can now include Images too.",
           "summary": "",
@@ -1480,7 +1505,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "ICYMI: Gemini Notebook のフラッシュカードに画像も含められるようになりました。"
         },
         {
@@ -1499,7 +1524,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Google は、Gemini Notebook のフラッシュカードを「間隔をあけた繰り返し」方式を使用するようにアップグレードする予定です。\n> 間隔反復法とは、情報を一度に詰め込むのではなく、徐々に間隔をあけて復習する学習法です。\n> 何かを正確に思い出すたびに、次の復習までの間隔が長くなり、総学習時間を短縮しながら事実を長期記憶に移すことができます。\n真剣にドイツ語をもう一度勉強しなければなりません 👀"
         },
         {
@@ -1727,28 +1752,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "OPENAI 🔥: GPT 6.2 Astra の使用量は 40% 早く消費されます。 GPT 6.2 Sol では 25% 高速化しました。これはすべて、起動時の使用量計算に関する最初の問題によるものです。\n> 良い面としては、新しいバンク リセットが Go、Plus、Pro、Business プランに導入されることです。\n個人的に、私は GPT 6.2 モデルを使用していないので、とにかく代わりに GPT 6.1 Sol を使い続ける必要がありました。\nティボ (@thsottiaux)\nGPT-6.2 のリリース時に請求ミスを犯し、ほとんどのユーザーに対して GPT-6.2 Astra および Sol の使用量を誤って割引してしまいました。\nこの問題は修正されたため、同じ作業でプランの使用量枠がより多く使用されるようになります。先週と比較すると、GPT-6.2 Astra では 40% 早く、Sol では 25% 早く限界に到達します。これらは 6 Astra や 6.1 Sol と比較してさらに使用されていることがわかります。他のモデルは影響を受けず、過去の使用量との差額は請求されません。\n間違いをお詫びする小さなしるしとして、Go、Plus、Pro、Business の全員にバンク リセットを 1 つ追加します。\n— https://x.com/thsottiaux/status/2125784147889393806"
-        },
-        {
-          "title": "SpaceXSI is developing a new Quick Chat feature for Grok Bot, with the option to assign a hotkey to launch a quick chat window.\n> \"Message your main Bot from any app, even when the Grok Bot window is closed.\"\n\"Option+Space\" is already launching 5 different quick chat windows on my machine - looks like I will have 6 of them soon.",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYAtJ5dXQAAtGka.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2125749051048046703",
-          "domain": "x.com",
-          "published": "2026-11-26T09:30:42+09:00",
-          "published_label": "2026/11/26(木) 09:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "SpaceXSI は、ホットキーを割り当ててクイック チャット ウィンドウを起動するオプションを備えた、Grok Bot 用の新しいクイック チャット機能を開発しています。\n> 「Grok Bot ウィンドウが閉じているときでも、どのアプリからでもメイン Bot にメッセージを送信できます。」\n私のマシンでは、「Option+Space」ですでに 5 つの異なるクイック チャット ウィンドウが起動しています。間もなく 6 つになるようです。"
         }
       ],
-      "elapsed": 2.6
+      "elapsed": 3.2
     }
   ]
 }
