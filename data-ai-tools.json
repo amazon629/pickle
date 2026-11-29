@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T09:32:48+09:00",
-  "generated_at_label": "2026/11/29 09:32 JST",
+  "generated_at": "2026-11-29T17:41:37+09:00",
+  "generated_at_label": "2026/11/29 17:41 JST",
   "title": "AI新着 監視ボード",
   "total": 90,
   "sources": [
@@ -299,7 +299,7 @@
           "title_ja": "新しいモデルがタスクでうまく機能するかどうかを知る最善の方法は、実際にタスクでモデルをテストすることです。\nここでは、生成/コンテンツ エンドポイントを使用して OpenRouter 上でエージェントにこれを実行させる簡単な方法を示します。\nこの例では特定の世代 ID を使用していますが、選択したロギング/トレース方法を使用して、同じプロセスを複数の世代で簡単に実行できます。\nこれを機能させるには、OpenRouter 設定で入力と出力のログをオンにする必要があることに注意してください。"
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.7
     },
     {
       "id": "x_opencode",
@@ -329,25 +329,6 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "OpenCode Rune の初期バージョンを試せるようになりました\nこれは、ネイティブ アプリ フレームワークで構築されたデスクトップ アプリの次のバージョンです\n電子がないので非常にきびきびしています"
-        },
-        {
-          "title": "Hex does meetings now. Your robots can follow along and search past transcripts.\n100% free & local, as usual.\nHere's a normal video about it ↓",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2126101740378562560/img/H4DKo1pVdFjEyRNu.jpg?name=small"
-          ],
-          "link": "https://x.com/kitlangton/status/2126102192264523896",
-          "domain": "x.com",
-          "published": "2026-11-27T08:53:58+09:00",
-          "published_label": "2026/11/27(金) 08:53",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "ヘックスは今ミーティングを行っています。ロボットは、過去のトランスクリプトを追跡して検索できます。\nいつものように、完全に無料でローカルです。\n通常時の動画はこちら↓"
         },
         {
           "title": "",
@@ -406,25 +387,6 @@
           "title_ja": "ビデオ モデルを備えたプロバイダーが接続されている場合、OpenCode にビデオ生成ツールが追加されました。\nOpenCode Console を使用している場合は、grokimagine と geminiomni にアクセスできます。\nそれを使ってこのようなものを作ることができます"
         },
         {
-          "title": "A little blog post showing some examples of psychoscript.",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2125733196834746368/9IDDCo7h?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/jlongster/status/2125733194091872314",
-          "domain": "x.com",
-          "published": "2026-11-26T08:27:42+09:00",
-          "published_label": "2026/11/26(木) 08:27",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "サイコスクリプトの例をいくつか示す小さなブログ投稿。"
-        },
-        {
           "title": "we extracted the runtime powering codemode into a standalone project\nit's a simple package (no wasm) that can directly execute js and pause/resume it mid execution\na rust implementation is in the works so native apps can use js as a scripting language",
           "summary": "",
           "images": [
@@ -442,26 +404,6 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "ランタイムを強化するコードモードをスタンドアロン プロジェクトに抽出しました。\nこれは、js を直接実行し、実行中に一時停止/再開できるシンプルなパッケージ (wasm なし) です。\nネイティブ アプリがスクリプト言語として js を使用できるように、Rust の実装が進行中です。"
-        },
-        {
-          "title": "custom @anomalyco jacket for ian’s solo journey to the south pole",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HX_gVe_WMAEkN4B.jpg?name=small",
-            "https://pbs.twimg.com/media/HX_gVe-WIAAvi76.jpg?name=small"
-          ],
-          "link": "https://x.com/MichelleBakels/status/2125664214333427729",
-          "domain": "x.com",
-          "published": "2026-11-26T03:53:36+09:00",
-          "published_label": "2026/11/26(木) 03:53",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "イアンの南極への一人旅用にカスタム @anomalyco ジャケット"
         },
         {
           "title": "Gimme Kimi Phase 1\n$60 of Kimi K3.1 Pro usage for $10\navailable to all OpenCode Go subscribers",
@@ -515,25 +457,6 @@
           "title_ja": "今週、HungerG (ステルス モデル) が OpenCode Go サブスクライバーに無料で提供されます\n1M コンテキスト\nマルチモーダル\nデータに関するトレーニングはありません"
         },
         {
-          "title": "the engine gives us absolute control over everything\nwe can switch character, style, pose, attitude, and design details in an instant",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HX13_i8XoAEJspP.jpg?name=small"
-          ],
-          "link": "https://x.com/iamdavidhill/status/2124986830236106897",
-          "domain": "x.com",
-          "published": "2026-11-24T07:01:55+09:00",
-          "published_label": "2026/11/24(火) 07:01",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "エンジンはすべてを完全に制御します\nキャラクター、スタイル、ポーズ、態度、デザインの詳細を瞬時に切り替えることができます"
-        },
-        {
           "title": "OpenCode 2.4.0 ships with a new automation tool\nyour agent can create automations that run on schedule or react to mcp events\nthey can trigger prompts, shell commands, or a code mode script that can access your mcp tools",
           "summary": "",
           "images": [],
@@ -554,7 +477,7 @@
           "title": "",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2124214459400933376/WIwgBwxR?format=png&name=800x419"
+            "https://pbs.twimg.com/card_img/2126175032150028288/X3joL6l2?format=png&name=800x419"
           ],
           "link": "https://x.com/opencode/status/2124268940226392524",
           "domain": "x.com",
@@ -584,9 +507,82 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "GLM 5.3 と DeepSeek V4.1 Flash が OpenCode で 60% オフになりました"
+        },
+        {
+          "title": "OpenCode Console now supports keyless auth\ncalling models from CI or anywhere that supports OIDC no longer requires long lived API tokens",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HXoYMxyW0AA12XL.jpg?name=small"
+          ],
+          "link": "https://x.com/opencode/status/2124037654639468759",
+          "domain": "x.com",
+          "published": "2026-11-21T16:10:14+09:00",
+          "published_label": "2026/11/21(土) 16:10",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "OpenCode コンソールがキーレス認証をサポートするようになりました\nCI または OIDC をサポートする場所からのモデルの呼び出しに、有効期間の長い API トークンが必要なくなりました"
+        },
+        {
+          "title": "whoever finds and posts a pic of dax's favorite ice cream shop in GTA6 gets 1 year of OpenCode Go for free\nhint he lives in Peacock Bay",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/opencode/status/2123297341679554787",
+          "domain": "x.com",
+          "published": "2026-11-19T15:08:29+09:00",
+          "published_label": "2026/11/19(木) 15:08",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "GTA6 でダックスのお気に入りのアイスクリーム ショップの写真を見つけて投稿した人には、1 年間の OpenCode Go が無料で提供されます\n彼がピーコック湾に住んでいることをほのめかす"
+        },
+        {
+          "title": "44% of our tokens today were served by our own GPUs\nthat's 16T tokens and we have 10x the hardware coming online in the next few months\nlet's go",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2123214018655535104/img/YCJEuEfbygYKxjIg.jpg?name=small"
+          ],
+          "link": "https://x.com/opencode/status/2123214984389771684",
+          "domain": "x.com",
+          "published": "2026-11-19T09:41:14+09:00",
+          "published_label": "2026/11/19(木) 09:41",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "現在のトークンの 44% は独自の GPU によって提供されていました\nこれは 16T トークンに相当し、今後数か月以内に 10 倍のハードウェアがオンラインになる予定です\n行きましょう"
+        },
+        {
+          "title": "",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2124855549883981824/JDacYOEs?format=png&name=800x419"
+          ],
+          "link": "https://x.com/opencode/status/2123106134689206524",
+          "domain": "x.com",
+          "published": "2026-11-19T02:28:42+09:00",
+          "published_label": "2026/11/19(木) 02:28",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 1.4
     },
     {
       "id": "x_aimirai46487",
@@ -614,7 +610,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "■引用元\nGoogle反重力 (@antigravity)\nOrchestrator が Google Antigravity で作業を分割する方法をカスタマイズできるようになりました。\n[設定] > [モデル] > [Orchestrator 設定] に移動して、モデルをペアリングします。計画、設計、レビューには Gemini 4 Neon (または Carbon) などの最上位のオーケストレーターを選択し、検索、編集、ビルド、テストには Gemini 4 Hydrogen などの高速で安価なエグゼキューターと組み合わせます。\nビデオ\n— https://x.com/antigravity/status/2126722791189660143"
         },
         {
@@ -633,7 +629,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "■引用元\nPhilipp Schmid (@_philschmid)\nWe built an experimental deep research skill for Gemini 4 Neon, turning coding agents into researchers 🚀\nWhat the skill focuses on:\n1. Scope: simple direct, broad ones in 3-5 angles\n2. Subagents: parallel search or browser, 8-12 step cap\n3. Sources: primary filings and PDFs, no search snippets\n4. Speed: cancel stalled workers, max 1 follow-up\n5. Report: 2-sentence summary, inline links, conflicts noted\nIt's 16 lines, preferred over 90% of the time vs no skill in hundreds of blind evals.\nVideo\n— https://x.com/_philschmid/status/2126312943520243885",
@@ -906,6 +902,25 @@
           "title_ja": "@satyanadella に直接会うのはいつもとても嬉しいです。\nAI時代を推進する現代の最も重要な人物の1人。"
         },
         {
+          "title": "And yet, I frequently hear it claimed that today’s AI possesses no form of creativity.\nAdmittedly, one would first need to agree on a definition that could serve as a basis for discussion. But I am convinced that AI does, in fact, possess creativity, a fact that was already demonstrated many years ago by \"Move 37.\"\nJames Maynard (Fields Medal 2022): \"there are gems in this proof of the Riemann hypothesis, notably a simpler and more concrete proof of the Weil conjectures than Pierre Deligne’s; on that basis alone, this proof is already extraordinary.\"",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2126470199301799936/img/SmOCKzsIelg5cG3E.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2126841188690932119",
+          "domain": "x.com",
+          "published": "2026-11-29T09:50:28+09:00",
+          "published_label": "2026/11/29(日) 09:50",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "それにもかかわらず、今日の AI には創造性がまったくないという主張をよく聞きます。\n確かに、まず議論の基礎となる定義について合意する必要があります。しかし、私は AI が実際には創造性を持っていると確信しており、その事実はすでに何年も前に「Move 37」によって証明されています。\nジェームズ・メイナード (2022 年フィールズ賞): 「リーマン予想のこの証明には宝石があり、特にヴェイユ予想の証明がピエール・ドリーニュのものよりも単純で具体的です。その点だけでも、この証明はすでに並外れたものです。」"
+        },
+        {
           "title": "Here we go: Google deepmind staff already hyping up the next big model\n“I’ve already moved on, which probably tells you how I feel about what’s coming :)”\nBrace your self for googles large model!\nArthur Douillard (@Ar_Douillard)\nLove seeing people get excited about Neon!\nI’ve already moved on, which probably tells you how I feel about what’s coming :)\n— https://x.com/Ar_Douillard/status/2126801364357349833",
           "summary": "",
           "images": [],
@@ -919,7 +934,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "さあ、いきましょう: Google のディープマインド スタッフはすでに次の大きなモデルを宣伝しています\n「私はすでに前に進んでいます。これで、これから起こることについて私がどのように感じているかがわかるでしょう:)」\nGoogle の大型モデルに備えてください。\nアーサー・ドゥイヤード (@Ar_Douillard)\n人々がネオンに興奮しているのを見るのが大好きです!\n私はすでに先に進んでいます。これで、これから起こることについて私がどう感じているかがわかると思います:)\n— https://x.com/Ar_Douillard/status/2126801364357349833"
         },
         {
@@ -941,7 +956,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "2/ シリーズ モードでは、1 つのプロンプトで、一緒に属しているように見える一連の画像が表示されます。それぞれが独自の外観を持つことができますが、スタイルはセット全体で一貫しています。"
         },
         {
@@ -960,7 +975,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "1/ Kling Image 4.0 がリリースされました。際立った点は、1 つだけではなく画像の完全なセットを処理する方法です。\n1 つのプロンプト、ポスターの完全なセット、そして最初からやり直すことなくいくつかの編集を行うことができます。"
         },
         {
@@ -979,7 +994,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Opus 5.6のリリースが近づいているようです。 Legit は、準備が進行中のようで、差し迫ったリリースの可能性が非常に高いと正しく指摘しています。\n成果物を見たことがある人なら誰でも、どのような大きな飛躍が待っているかを知っているでしょう。 Anthropic が現在、増大するプレッシャーに直面していることは容易に想像できます。 OpenAI からではなく、Google からのものです。\n繰り返しますが、Gemini 4 Neon は Google の「小型」モデルです (Google はそう呼んでいますが、「寓話」クラスのモデルというよりは、Opus と同じレベルに属する可能性があります。つまり、特別に小型というわけではありません)。噂によると、Google の内部開発は非常に順調に進んでおり、Anthropic が Sonnet と Opus の新バージョンをリリースするようになっています。\nGoogle と Anthropic はどちらも優れた地位を占めています。どちらも信じられないほど印象的なモデルを提供しました。私は両方を頻繁に使用しており、非常に感銘を受けています。\nOpus 5.5 は 9 月末にリリースされましたが、もう 12 月に近づきましたので、アップデートの時期が来ました。 :)\nレジット (@legit_api)\nAnthropic はステルス テストに新しい Opus Next ckpt を追加しました\nxhigh の JV が 30 である以前の ckpt とは異なり、この ckpt はその 2 倍 (60) であるため、より長く考える可能性があります。\n彼らは通常、公開リリース前の最終的な ckpts に対してこれらの作業レベルを上げます。\n— https://x.com/legit_api/status/2126793229358059886"
         },
         {
@@ -998,7 +1013,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "私はこの ChatGPT メッセージをこれまで見たことがありませんでしたが、プロのサブスクリプションでもポップアップ表示されるとコメントに書かれていました。\n「能力が低下しました（...）応答の品質が低下する可能性があります。」とても混乱しているのですが、これは本当ですか？もしそうなら：なぜですか？\nコル・トレガスケス (@koltregaskes)\nえー、ChatGPT チャット モードでこれは何ですか?\n— https://x.com/koltregaskes/status/2126746448587042875"
         },
         {
@@ -1148,28 +1163,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "レオポルド・アッシェンブレナー氏は、一日の半分を「AIは終わったと考えている金融関係者」と過ごし、残りの半分はモデルが1年以内に仕事を終えると考えているSF関係者と過ごしているという。\n彼の新しい状況認識書簡は、彼がどちらの側にいるのかを明らかにしている。これらは重要な数字です:\n- AIは現在、AI研究を加速しています。アルゴリズムの進歩は 2 ～ 3 倍高速に実行され、全体的な進歩は 1.5 ～ 2 倍になっています。 Anthropic では、人間の研究者が 1 時間働くごとにエージェントが 19 時間の作業を記録しており、エンジニア 1 人あたりに出荷されるコードは 2024 年以降 45 倍以上に増加しています。\n-METR は、Anthropic が以前の約 2 倍の速さでモデルを改善しており、その最大 80% は AI のおかげであると推定しています。そして、Anthropic 自体が S-1 アップデートで、間もなく独自の RSP しきい値 (AI による加速が 2 倍を超える) に達する可能性があると述べていることを思い出してください。\n- 2027 年の予測: 1 年間で AI が進歩するのは中央値 3 年!これは、GPT-4 から Opus 5.5 への、今日のモデルの頂点へのさらなるジャンプです。 2028 年からは「物理 RS​​I」が登場します。AI がチップを設計し (OpenAI の Jalapeño は 9 か月でテープアウトされました)、ロボットがデータセンターを構築します。\n- 次のパラダイム: 「仮想部門」。数百から数千のエージェントがマネージャー エージェントの下で数週間実行されます。 Navier-Stokes 上の OpenAI の 10,000 エージェント群は初期バージョンでした。\n曲線が上に曲がっています。 RSI始めました。"
-        },
-        {
-          "title": "Talking about singularity and intelligence explosion:",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2126299676647522304/img/XIQA11pVrrt4Tlvv.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2126594381008585057",
-          "domain": "x.com",
-          "published": "2026-11-28T17:29:45+09:00",
-          "published_label": "2026/11/28(土) 17:29",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "特異点と知能爆発について語る:"
         }
       ],
-      "elapsed": 0.7
+      "elapsed": 0.8
     },
     {
       "id": "x_haider1",
@@ -1201,13 +1197,13 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
-          "title": "maths and computer science are moving in the right direction\nall these fields should move towards open research on GitHub where researchers and AI agents can work together in real time to check findings and build on each other's work\nsoon enough superintelligent AI agents will handle all of it anyway",
+          "title": "gemini 4 neon is genuinely an incredible model and one underrated thing about it is its AI writing style\ni find neon's writing the most natural followed by claude with astra probably being the worst of the three\ni hope google distill neon into gemma 5, 4.1 or something",
           "summary": "",
           "images": [],
-          "link": "https://x.com/haider1/status/2126798288569720906",
+          "link": "https://x.com/haider1/status/2126946832588636324",
           "domain": "x.com",
-          "published": "2026-11-29T07:00:00+09:00",
-          "published_label": "2026/11/29(日) 07:00",
+          "published": "2026-11-29T16:50:16+09:00",
+          "published_label": "2026/11/29(日) 16:50",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -1215,7 +1211,7 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "数学とコンピューターサイエンスは正しい方向に進んでいます\nこれらすべての分野は、研究者と AI エージェントがリアルタイムで協力して結果を確認し、互いの成果を構築できる GitHub 上のオープンな研究に移行する必要があります。\nいずれにせよ、超インテリジェントな AI エージェントがすべてを処理してくれるようになるでしょう"
+          "title_ja": "gemini 4 neon は本当に素晴らしいモデルですが、過小評価されている点の 1 つは、その AI ライティング スタイルです。\nネオンの文章が最も自然で、次にクロードが続き、アストラはおそらく 3 つの中で最悪だと思います\nGoogleがネオンをgemma 5か4.1か何かに抽出してくれることを願っています"
         },
         {
           "title": "i can't even imagine the possibilities a year from now\njust a year ago:\npeople were still writing code by hand\nmodels went from barely solving FrontierMath Tier 4 problems to saturating the benchmark within a year and q3-q4 feels like the start of a mathematical singularity with almost daily Erdős solutions and two claimed millennium problem proofs",
@@ -1233,7 +1229,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "1年後の可能性すら想像できない\nちょうど1年前:\n人々はまだ手作業でコードを書いていました\nモデルは、FrontierMath Tier 4 問題をかろうじて解決できるレベルから 1 年以内にベンチマークを飽和させるまでに成長し、第 3 四半期から第 4 四半期はほぼ毎日の Erdős 解と 2 つの主張されたミレニアム問題の証明により、数学的特異点の始まりのように感じられました。"
         },
         {
@@ -1456,7 +1452,7 @@
           "title_ja": "更新:\n@_mohansolo がフィードバックを求めてきたので、お伝えします。もうすぐ重大な事が起こる予定です...\n繰り返しになりますが、何があっても、Google チームは常に迅速に対応し、フィードバックを収集します"
         }
       ],
-      "elapsed": 0.7
+      "elapsed": 0.6
     },
     {
       "id": "x_testingcatalog",
@@ -1486,7 +1482,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Google AI サブスクリプション サポートが 12 月 2 日から OpenClaw に提供されるようです。\n> 今月初めに、12 月 2 日を「出発点」として、いくつかのティーザーを公開しました。\n> それに加えて、Hermes でも​​ Google AI サブサポートが開発中であることがわかっています。\n持ってきてください👀\nOpenClaw🦞 (@openclaw)\n— https://x.com/openclaw/status/2126777832915247594"
         },
         {
@@ -1754,7 +1750,7 @@
           "title_ja": "OPENAI 🔥: GPT 6.2 Astra の使用量は 40% 早く消費されます。 GPT 6.2 Sol では 25% 高速化しました。これはすべて、起動時の使用量計算に関する最初の問題によるものです。\n> 良い面としては、新しいバンク リセットが Go、Plus、Pro、Business プランに導入されることです。\n個人的に、私は GPT 6.2 モデルを使用していないので、とにかく代わりに GPT 6.1 Sol を使い続ける必要がありました。\nティボ (@thsottiaux)\nGPT-6.2 のリリース時に請求ミスを犯し、ほとんどのユーザーに対して GPT-6.2 Astra および Sol の使用量を誤って割引してしまいました。\nこの問題は修正されたため、同じ作業でプランの使用量枠がより多く使用されるようになります。先週と比較すると、GPT-6.2 Astra では 40% 早く、Sol では 25% 早く限界に到達します。これらは 6 Astra や 6.1 Sol と比較してさらに使用されていることがわかります。他のモデルは影響を受けず、過去の使用量との差額は請求されません。\n間違いをお詫びする小さなしるしとして、Go、Plus、Pro、Business の全員にバンク リセットを 1 つ追加します。\n— https://x.com/thsottiaux/status/2125784147889393806"
         }
       ],
-      "elapsed": 3.2
+      "elapsed": 3.3
     }
   ]
 }
