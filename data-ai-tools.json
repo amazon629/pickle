@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T09:03:02+09:00",
-  "generated_at_label": "2026/11/30 09:03 JST",
+  "generated_at": "2026-11-30T17:02:56+09:00",
+  "generated_at_label": "2026/11/30 17:02 JST",
   "title": "AI新着 監視ボード",
   "total": 90,
   "sources": [
@@ -49,7 +49,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "このページにある雪の夜の例は、生成に 97 秒、0.77 ドルかかりました。\nビューアには、フル解像度の画像を拡大する検査機能と、左右の端が折り重なる場所を表示する継ぎ目チェック機能もあります。\nここで試してみてください!"
         },
         {
@@ -68,7 +68,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Tencent の HY-World パノラマ モデル ターンを使用すると、高解像度のパノラマ、つまり 1 つの画像で 360° x 180° の完全なビューを作成できます。\nOpenRouter のモデル ページでは、インタラクティブな 360° ビューアでパノラマが開かれるようになり、シーンを見回すことができます。\nこのデモのコスト + 速度 👇"
         },
         {
@@ -127,25 +127,6 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "ヒント: Neon を使用すると、Claude、ChatGPT、またはその他の MCP クライアント内の AI メッセージを「デスロップ」できます。\n1. クライアントに追加し、推奨されるログイン手順に従って OpenRouter MCP を追加します。\n2. Neon を使用して最後のメッセージをデロップするようにモデルに指示します。"
-        },
-        {
-          "title": "Read our full breakdown of the data here:",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2125992975264366592/Jcrp7Kyi?format=png&name=800x419"
-          ],
-          "link": "https://x.com/OpenRouter/status/2125998105204314233",
-          "domain": "x.com",
-          "published": "2026-11-27T02:00:22+09:00",
-          "published_label": "2026/11/27(金) 02:00",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "データの完全な内訳はこちらでご覧いただけます。"
         },
         {
           "title": "Elasticity, a measure of how strongly usage responds to price, has been falling. Above 1, total spend rises as prices fall (Jevons paradox).\nRecent quarters have seen elasticity hover just above 1 when earlier periods saw the same measure above 5.",
@@ -224,26 +205,6 @@
           "title_ja": "@Atlas で新しいビジネスを立ち上げ、推論の最初の 500 ドルをすぐに無料で手に入れましょう。\nジェフ・ワインスタイン (@jeff_weinstein)\nストライプ @atlas には、@OpenRouter の無料クレジットとして $500 が付属しています。 (200,000 ドル以上の特典をすべて当社の新しいサイトでご覧ください:\n— https://x.com/jeff_weinstein/status/2125596114694857180"
         },
         {
-          "title": "The Auto Router is the most transparent model router out there.\nAnd you can track its state on the Pareto frontier live:\nA lot of cool things coming soon for enterprise - contact us or DM me if you want early access!\nOpenRouter (@OpenRouter)\nInkling 2 Small has passed DeepSeek Flash in serving new work through the Auto Router\nYou can see how the blend changes over time, live:\n— https://x.com/OpenRouter/status/2125630871806033981",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2126507614666125312/T_S07ux3?format=png&name=800x419",
-            "https://pbs.twimg.com/media/HX_ApMia4AEhCMa.jpg?name=small"
-          ],
-          "link": "https://x.com/alexatallah/status/2125632514471641158",
-          "domain": "x.com",
-          "published": "2026-11-26T01:47:38+09:00",
-          "published_label": "2026/11/26(木) 01:47",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "Auto Router は、最も透過的なモデルのルーターです。\nパレート辺境の状態をライブで追跡できます。\nエンタープライズ向けに多くの優れた機能が間もなく登場します - 早期アクセスをご希望の場合は、お問い合わせいただくか、DM でお知らせください。\nオープンルーター (@OpenRouter)\nInkling 2 Small は、Auto Router を介した新しい作品の提供において DeepSeek Flash を上回りました\n時間の経過とともにブレンドがどのように変化するかをライブで確認できます。\n— https://x.com/OpenRouter/status/2125630871806033981"
-        },
-        {
           "title": "See  for Auto Code, a coding-focused router",
           "summary": "",
           "images": [
@@ -282,14 +243,12 @@
           "title_ja": "Inkling 2 Small は、Auto Router を介した新しい作品の提供において DeepSeek Flash を上回りました\n時間の経過とともにブレンドがどのように変化するかをライブで確認できます。"
         },
         {
-          "title": "API reference:\nInput & Output Logging:",
+          "title": "Example prompt:\n\"Pull the stored prompt for generation <id> via /api/v1/generation/content?id=<id>, rerun it on openai/gpt-6.2-sol, and compare the answer and cost (from /api/v1/generation?id=<id>) against what we are currently running.\"",
           "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2125348793520672768/Y968uhJn?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/OpenRouter/status/2125348792409215350",
+          "images": [],
+          "link": "https://x.com/OpenRouter/status/2125348768870744487",
           "domain": "x.com",
-          "published": "2026-11-25T07:00:13+09:00",
+          "published": "2026-11-25T07:00:08+09:00",
           "published_label": "2026/11/25(水) 07:00",
           "badge": "X",
           "badge_class": "badge-x",
@@ -297,11 +256,47 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "API リファレンス:\n入力と出力のロギング:"
+          "is_new": true,
+          "title_ja": "プロンプトの例:\n「/api/v1/generation/content?id=<id> 経由で世代 <id> の保存されたプロンプトをプルし、openai/gpt-6.2-sol で再実行し、(/api/v1/generation?id=<id> からの) 答えとコストを現在実行しているものと比較します。」"
+        },
+        {
+          "title": "The best way to know if you new models will work well for your tasks is to actually test them on your tasks.\nHere's an easy way to have your agent do that on OpenRouter with the generation/content endpoint.\nThis example uses a specific generation id but you can easily run this same process on multiple generations using your logging/tracing method of choice.\nNote that you need Input & Output Logging turned on in your OpenRouter settings for this to work.",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HX7BbhNbQAAHm1R.png?name=small"
+          ],
+          "link": "https://x.com/OpenRouter/status/2125348756027842934",
+          "domain": "x.com",
+          "published": "2026-11-25T07:00:05+09:00",
+          "published_label": "2026/11/25(水) 07:00",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "新しいモデルがタスクでうまく機能するかどうかを知る最善の方法は、実際にタスクでモデルをテストすることです。\nここでは、生成/コンテンツ エンドポイントを使用して OpenRouter 上でエージェントにこれを実行させる簡単な方法を示します。\nこの例では特定の世代 ID を使用していますが、選択したロギング/トレース方法を使用して、同じプロセスを複数の世代で簡単に実行できます。\nこれを機能させるには、OpenRouter 設定で入力と出力のログをオンにする必要があることに注意してください。"
+        },
+        {
+          "title": "Note: Xai should say Xiaomi instead 🙏",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/OpenRouter/status/2125305758254563647",
+          "domain": "x.com",
+          "published": "2026-11-25T04:09:13+09:00",
+          "published_label": "2026/11/25(水) 04:09",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "注: Xai は代わりに Xiaomi と言うべきです 🙏"
         }
       ],
-      "elapsed": 0.9
+      "elapsed": 0.6
     },
     {
       "id": "x_opencode",
@@ -329,7 +324,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "オートメーション"
         },
         {
@@ -350,25 +345,6 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "OpenCode Rune の初期バージョンを試せるようになりました\nこれは、ネイティブ アプリ フレームワークで構築されたデスクトップ アプリの次のバージョンです\n電子がないので非常にきびきびしています"
-        },
-        {
-          "title": "Hex does meetings now. Your robots can follow along and search past transcripts.\n100% free & local, as usual.\nHere's a normal video about it ↓",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2126101740378562560/img/H4DKo1pVdFjEyRNu.jpg?name=small"
-          ],
-          "link": "https://x.com/kitlangton/status/2126102192264523896",
-          "domain": "x.com",
-          "published": "2026-11-27T08:53:58+09:00",
-          "published_label": "2026/11/27(金) 08:53",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "ヘックスは今ミーティングを行っています。ロボットは、過去のトランスクリプトを追跡して検索できます。\nいつものように、完全に無料でローカルです。\n通常時の動画はこちら↓"
         },
         {
           "title": "",
@@ -427,25 +403,6 @@
           "title_ja": "ビデオ モデルを備えたプロバイダーが接続されている場合、OpenCode にビデオ生成ツールが追加されました。\nOpenCode Console を使用している場合は、grokimagine と geminiomni にアクセスできます。\nそれを使ってこのようなものを作ることができます"
         },
         {
-          "title": "A little blog post showing some examples of psychoscript.",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2125733196834746368/9IDDCo7h?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/jlongster/status/2125733194091872314",
-          "domain": "x.com",
-          "published": "2026-11-26T08:27:42+09:00",
-          "published_label": "2026/11/26(木) 08:27",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "サイコスクリプトの例をいくつか示す小さなブログ投稿。"
-        },
-        {
           "title": "we extracted the runtime powering codemode into a standalone project\nit's a simple package (no wasm) that can directly execute js and pause/resume it mid execution\na rust implementation is in the works so native apps can use js as a scripting language",
           "summary": "",
           "images": [
@@ -463,26 +420,6 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "ランタイムを強化するコードモードをスタンドアロン プロジェクトに抽出しました。\nこれは、js を直接実行し、実行中に一時停止/再開できるシンプルなパッケージ (wasm なし) です。\nネイティブ アプリがスクリプト言語として js を使用できるように、Rust の実装が進行中です。"
-        },
-        {
-          "title": "custom @anomalyco jacket for ian’s solo journey to the south pole",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HX_gVe_WMAEkN4B.jpg?name=small",
-            "https://pbs.twimg.com/media/HX_gVe-WIAAvi76.jpg?name=small"
-          ],
-          "link": "https://x.com/MichelleBakels/status/2125664214333427729",
-          "domain": "x.com",
-          "published": "2026-11-26T03:53:36+09:00",
-          "published_label": "2026/11/26(木) 03:53",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "イアンの南極への一人旅用にカスタム @anomalyco ジャケット"
         },
         {
           "title": "Gimme Kimi Phase 1\n$60 of Kimi K3.1 Pro usage for $10\navailable to all OpenCode Go subscribers",
@@ -536,25 +473,6 @@
           "title_ja": "今週、HungerG (ステルス モデル) が OpenCode Go サブスクライバーに無料で提供されます\n1M コンテキスト\nマルチモーダル\nデータに関するトレーニングはありません"
         },
         {
-          "title": "the engine gives us absolute control over everything\nwe can switch character, style, pose, attitude, and design details in an instant",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HX13_i8XoAEJspP.jpg?name=small"
-          ],
-          "link": "https://x.com/iamdavidhill/status/2124986830236106897",
-          "domain": "x.com",
-          "published": "2026-11-24T07:01:55+09:00",
-          "published_label": "2026/11/24(火) 07:01",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "エンジンはすべてを完全に制御します\nキャラクター、スタイル、ポーズ、態度、デザインの詳細を瞬時に切り替えることができます"
-        },
-        {
           "title": "OpenCode 2.4.0 ships with a new automation tool\nyour agent can create automations that run on schedule or react to mcp events\nthey can trigger prompts, shell commands, or a code mode script that can access your mcp tools",
           "summary": "",
           "images": [],
@@ -588,9 +506,81 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "GLM 5.3 and DeepSeek V4.1 Flash are now 60% off in OpenCode",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/opencode/status/2124265178267005017",
+          "domain": "x.com",
+          "published": "2026-11-22T07:14:20+09:00",
+          "published_label": "2026/11/22(日) 07:14",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "GLM 5.3 と DeepSeek V4.1 Flash が OpenCode で 60% オフになりました"
+        },
+        {
+          "title": "OpenCode Console now supports keyless auth\ncalling models from CI or anywhere that supports OIDC no longer requires long lived API tokens",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HXoYMxyW0AA12XL.jpg?name=small"
+          ],
+          "link": "https://x.com/opencode/status/2124037654639468759",
+          "domain": "x.com",
+          "published": "2026-11-21T16:10:14+09:00",
+          "published_label": "2026/11/21(土) 16:10",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "OpenCode コンソールがキーレス認証をサポートするようになりました\nCI または OIDC をサポートする場所からのモデルの呼び出しに、有効期間の長い API トークンが必要なくなりました"
+        },
+        {
+          "title": "whoever finds and posts a pic of dax's favorite ice cream shop in GTA6 gets 1 year of OpenCode Go for free\nhint he lives in Peacock Bay",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/opencode/status/2123297341679554787",
+          "domain": "x.com",
+          "published": "2026-11-19T15:08:29+09:00",
+          "published_label": "2026/11/19(木) 15:08",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "GTA6 でダックスのお気に入りのアイスクリーム ショップの写真を見つけて投稿した人には、1 年間の OpenCode Go が無料で提供されます\n彼がピーコック湾に住んでいることをほのめかす"
+        },
+        {
+          "title": "44% of our tokens today were served by our own GPUs\nthat's 16T tokens and we have 10x the hardware coming online in the next few months\nlet's go",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2123214018655535104/img/YCJEuEfbygYKxjIg.jpg?name=small"
+          ],
+          "link": "https://x.com/opencode/status/2123214984389771684",
+          "domain": "x.com",
+          "published": "2026-11-19T09:41:14+09:00",
+          "published_label": "2026/11/19(木) 09:41",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "現在のトークンの 44% は独自の GPU によって提供されていました\nこれは 16T トークンに相当し、今後数か月以内に 10 倍のハードウェアがオンラインになる予定です\n行きましょう"
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.8
     },
     {
       "id": "x_aimirai46487",
@@ -602,6 +592,40 @@
       "via": "https://nitter.cf/AIMIRAI46487/rss",
       "count": 15,
       "items": [
+        {
+          "title": "KLabは、生成AIを活用した縦型ショートアニメの制作・配信事業に参入し、第1弾となる「魔法泥棒ラン(Magic thief RAN)」の予告動画を公開しました。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2125233324327161857/Nsaifvsp?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2127244090970722355",
+          "domain": "x.com",
+          "published": "2026-11-30T12:31:28+09:00",
+          "published_label": "2026/11/30(月) 12:31",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "Googleは、AIサービス(GeminiやGoogle Antigravity)の利用規約に違反した場合には、原則として事前警告のうえ該当サービスのみを停止し、GmailやGoogleフォトなどのGoogleアカウント内の他のサービスには影響しないと明言しました。\nNews from Google (@NewsFromGoogle)\nYour emails, photos, and memories live in your Google account, and we know how much you rely on them. We’ve seen the concerns about Google account suspensions, and we wanted to explain a little bit about our practices and hopefully answer a few of your questions.\nFirst, what happened with @itsnoahd's account?\nThis was a mistake on our part, and has nothing to do with AI usage.\n- We have automated systems that look for anomalous signals of potential account hijacking or abuse, the same way a bank monitors for fraudulent account access.\n- In rare cases, these protections trigger a “false positive.”\n- This is what happened in this case. This temporary account suspension was not the result of Antigravity or Gemini usage.\nDid it have anything to do with usage of Gemini or Antigravity?\nNo, this particular temporary account suspension had nothing to do with any use of Gemini or Antigravity.\nFor Antigravity or Gemini users who do violate prohibited use policies, our standard approach is to disable access to that particular service (and we would warn the user first). If that service is disabled, it would not affect access to the rest of your Google account.\nWhy do issues like this happen in the first place?\n- The reason why we suspend accounts in the first place is to prevent real user accounts from being hijacked or abused. We often get reports from people who are concerned that someone has access to their account, and the first thing they want to know is whether Google has restricted their access.\n- False positives are rare. Normally these issues can be resolved by SMS verification — so users can address them directly and quickly. If SMS or other verification steps don’t work, we also have an appeal process.\nWhat are you doing about this?\n- We are looking across our entire system and rolling out improvements to ensure fewer false positives and to improve the process for addressing them if they occur.\n- We are significantly expanding the use of SMS verification in situations like this, so that even more suspensions can be resolved by the user directly. This change will start rolling out tomorrow.\nIt’s important to note that if your account is ever temporarily locked, we do not delete your emails, photos, or files. Upon successfully verifying your account or appealing, you will get full access to your account back.\nKeeping everyone’s Google account safe is important, especially with the increase in security issues online. We’re always refining our systems to reduce the risk of false positives, and speed up recovery efforts. Our teams are on it, working 24/7, and we’ll have more to share soon.\n— https://x.com/NewsFromGoogle/status/2127222026578563134",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/AIMIRAI46487/status/2127244038009143649",
+          "domain": "x.com",
+          "published": "2026-11-30T12:31:15+09:00",
+          "published_label": "2026/11/30(月) 12:31",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
         {
           "title": "スマートバンクは、AIエージェント専用のプリペイドカード「AIカード」のベータ版を準備していると発表しました。",
           "summary": "",
@@ -618,7 +642,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "米国家経済会議(NEC)のハセット委員長は、最先端半導体の中国への流出が確認されれば、米政府は輸出規制を強化する考えを示しました。",
@@ -636,7 +660,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "■引用元\nGoogle Antigravity (@antigravity)\nRun your inbox right from Google Antigravity. Type /gmail to triage unread threads, draft replies with explicit send approval, and label or archive in seconds. Find it in the plugin marketplace.\nVideo\n— https://x.com/antigravity/status/2127085180875685897",
@@ -654,7 +678,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "■引用元\nGoogle反重力 (@antigravity)\nGoogle Antigravity から直接受信トレイを実行します。 「/gmail」と入力すると、未読スレッドの優先順位付け、明示的な送信承認付きの返信の下書き、ラベル付けまたはアーカイブを数秒で実行できます。プラグイン マーケットプレイスで見つけてください。\nビデオ\n— https://x.com/antigravity/status/2127085180875685897"
         },
         {
@@ -673,23 +697,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "■Tripo",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/AIMIRAI46487/status/2127035529736896539",
-          "domain": "x.com",
-          "published": "2026-11-29T22:42:43+09:00",
-          "published_label": "2026/11/29(日) 22:42",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "■引用元\nTripo (@tripoai)\nTripo H3.5 Preview is here.\n-> True fidelity to reference images\n-> Disciplined geometric detail, with clear form and clean boundaries\n-> Print-ready & pipeline-ready out of the box\nBuilt for 3D printing and game asset workflows.\nVideo\n— https://x.com/tripoai/status/2125605442772517083",
@@ -855,27 +863,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "■引用元\nGoogle反重力 (@antigravity)\nOrchestrator が Google Antigravity で作業を分割する方法をカスタマイズできるようになりました。\n[設定] > [モデル] > [Orchestrator 設定] に移動して、モデルをペアリングします。計画、設計、レビューには Gemini 4 Neon (または Carbon) などの最上位のオーケストレーターを選択し、検索、編集、ビルド、テストには Gemini 4 Hydrogen などの高速で安価なエグゼキューターと組み合わせます。\nビデオ\n— https://x.com/antigravity/status/2126722791189660143"
-        },
-        {
-          "title": "GoogleのAIエージェント「Antigravity」のOrchestrator機能(複数のAIモデルを連携させる機能)で、設定画面からOrchestrator(統括役)とExecutor(実行役)で使うAIモデルを事前にセットできるようになっています。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2126379069520461824/img/GhgTVePmzWtVUMJt.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2126819569058853187",
-          "domain": "x.com",
-          "published": "2026-11-29T08:24:34+09:00",
-          "published_label": "2026/11/29(日) 08:24",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 0.7
+      "elapsed": 0.6
     },
     {
       "id": "x_kimmonismus",
@@ -907,6 +897,40 @@
           "title_ja": "@satyanadella に直接会うのはいつもとても嬉しいです。\nAI時代を推進する現代の最も重要な人物の1人。"
         },
         {
+          "title": "4 years ago it all started on this day.\nSam Altman (@sama)\ntoday we launched ChatGPT. try talking with it here:\n— https://x.com/sama/status/1598038815599661056",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2127308985003041257",
+          "domain": "x.com",
+          "published": "2026-11-30T16:49:20+09:00",
+          "published_label": "2026/11/30(月) 16:49",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "4年前のこの日からすべては始まりました。\nサム・アルトマン (@sama)\n今日、私たちはChatGPTを立ち上げました。ここで話してみてください:\n— https://x.com/sama/status/1598038815599661056"
+        },
+        {
+          "title": "Google is truly determined to win the race. Even the CEO is personally commenting on the unfortunate incident and promising improvement.\nSundar Pichai (@sundarpichai)\nThank you for raising this. Confirming it was automated account security signals, not Antigravity usage, that caused this temporary account lockdown. Glad it’s resolved.\nBut we are already looking at the whole area to see how we can improve and handle this type of issue. We know how important it is to get all this right. Starting tomorrow, we’re expanding the usage of SMS verification in situations like this, so more people can address issues like this in seconds, without waiting on us. We’ll have more improvements, stay tuned, team is on it.\nSee more here\n— https://x.com/sundarpichai/status/2127253022636130380",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2127292801951957076",
+          "domain": "x.com",
+          "published": "2026-11-30T15:45:01+09:00",
+          "published_label": "2026/11/30(月) 15:45",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Google はレースに勝つことを本気で決意しています。 CEOもこの不幸な出来事について個人的にコメントし、改善を約束している。\nサンダー・ピチャイ (@sundarpichai)\n上げていただきありがとうございます。この一時的なアカウントのロックダウンを引き起こしたのは、反重力の使用ではなく、自動化されたアカウントのセキュリティ信号であることが確認されました。解決してよかったです。\nしかし、私たちはすでにこの分野全体を検討し、この種の問題をどのように改善し、対処できるかを検討しています。これらすべてを正しく行うことがいかに重要であるかを私たちは知っています。明日から、このような状況での SMS 認証の使用を拡大します。これにより、より多くの人が、私たちを待たずにこのような問題に数秒で対処できるようになります。さらに改良を加えていきますので、ご期待ください。チームは取り組んでいます。\n詳細はこちらをご覧ください\n— https://x.com/sundarpichai/status/2127253022636130380"
+        },
+        {
           "title": "looks like the rumors were correct and Anthropic indeed made a big breakthrough theoretical cryptanalysis.\nIf Anthropic found a practical way to break RSA-2048, attackers could decrypt archived data protected by RSA, impersonate websites, and forge signatures on software updates. Organizations would have to replace affected certificates and move to other cryptographic algorithms.\nBut even more importantly: when Anthropic figured it out, others can do so as well. And *this* would be concerning.\nAndrew Curran (@AndrewCurran_)\nAnthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialists sitting on a Day 1 panel on 'Responsible (Non)Disclosure.' On Day 2 at noon, the schedule listed a thirty-minute panel titled 'Understanding the Anthropic results.' That line has now been scrubbed and simply reads 'Discussion.' I will post screenshots below.\nYesterday, a brand-new 21-member body called the Cryptography Incident Review Group (screenshot below) went live with a single placeholder URL: 'Forthcoming statement.' Every single academic organizer, host, and speaker named on the MIT workshop schedule - 14 of 14 - is a founding member of this new group. Anthropic engineer Steve Weis (the same researcher who used Claude in September to factor an 896-bit RSA test key) was the one of the first to share the site here on X.\nOne of the hosts of the MIT workshop, Professor Vinod Vaikuntanathan, posted a thread here on X this morning that has already been picked up by the press. In it, he wrote:\n'Cryptography relies on the assumption that some mathematical problems, such as factoring large numbers, are computationally very hard. Since we had no way to prove that statement, we instead relied on the failure of human attempts to break cryptosystems as a major part of the evidence for their security.'\nHe then added: 'The future of cryptography cannot depend solely on the hope that our existing assumptions survive AI.' Indeed, they shall not. What this implies to me is that Claude has found an advance in lattice or related cryptanalysis that shifts the state of the art without yet yielding a practical attack upon deployed systems. Given how closely the frontier labs have been mirroring each other lately - and how rapidly their discoveries converge - I'm sure OpenAI has similar findings as well. Perhaps it will even be a joint announcement. I think crypto, for now, is safe - but this upcoming announcement, which I expect will arrive as early as Monday, will be intended as a warning that this safety is ephemeral. Because it is.\nThis will be the first announcement from this new group, but it will not be the last. Many assumptions about the world that we took to be as solid as stone are about to collapse. We are leaving that world together - the old world - and our ship has long since set sail. We have been at sea for years now, you should feel the deck shifting beneath you. Friends in crypto, I bear you no ill will - the opposite, actually. I love the constant storm of chaos within your camp, as it is also within me. But I must say this in all honesty: nothing is safe. Everything will be cracked. Absolutely everything. It is now only a matter of time. I no longer believe that quantum will offer you safe harbor. Your only hope is completely new hardened systems built by the extraordinarily capable models that will emerge in 2027 and beyond. Those models will need a form of Machine Money, as Sam Altman called it, for their new economy; you can build it together with them. You will need to build this before open-source catches the frontier and reaches November 2026. That clock is ticking. I wish you all success in this, and may fortune find you.\nTo the skeptics who are still resolute that none of this is happening: please open your eyes and look about you. Dragons that have seemed unslayable for hundreds of years are falling by the week with their hearts pierced. What is happening now in mathematics is only the beginning. It will happen in biology as well. It will happen everywhere, at steadily increasing speed, and with increasingly shocking revelations. The old world is passing away behind us - wave farewell to it, for all of this will be remade by a sea-change into something rich and strange.\n— https://x.com/AndrewCurran_/status/2127127873802911864",
           "summary": "",
           "images": [
@@ -922,25 +946,8 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "噂は正しかったようで、Anthropic は確かに理論的な暗号解析に大きな進歩をもたらしました。\nAnthropic が RSA-2048 を突破する実用的な方法を発見した場合、攻撃者は RSA によって保護されているアーカイブ データを復号し、Web サイトになりすまし、ソフトウェア アップデートの署名を偽造する可能性があります。組織は、影響を受ける証明書を置き換えて、他の暗号アルゴリズムに移行する必要があります。\nしかし、さらに重要なことは、Anthropic がそれを理解すれば、他の人も同様にそれを実行できるということです。そして、*これ*は懸念すべきことです。\nアンドリュー・カラン (@AndrewCurran_)\nAnthropic は理論的な暗号解析において大きな進歩を遂げました。この結果は、2週間も前の11月17日、格子フロンティアワークショップと呼ばれる招待者限定の集会で発表された。この集会はMIT CSAILで非公開で開催され、NISTのポスト量子標準の専門家が「責任ある（非）開示」に関する初日のパネルディスカッションに出席した。 2 日目の正午、スケジュールには「人類の結果を理解する」というタイトルの 30 分間のパネルディスカッションが記載されていました。その行は現在削除されており、単に「ディスカッション」と表示されています。以下にスクリーンショットを掲載します。\n昨日、Cryptography Incident Review Group (以下のスクリーンショット) と呼ばれる 21 人のメンバーからなる真新しい団体が、「今後の声明」という 1 つのプレースホルダー URL を使用して活動を開始しました。 MIT ワークショップのスケジュールに名前が挙がっている学術主催者、主催者、講演者 (14 人中 14 人) はすべて、この新しいグループの創設メンバーです。人間技術者 Steve Weis (9 月にクロードを使用して 896 ビット R を因数分解したのと同じ研究者)"
-        },
-        {
-          "title": "AI companies are speedrunning enshittification, anticompetitive policy imposition, attempted regulatory capture for de facto cartelization, media payola, bug blowback, and political blowback.\nUnlike the smartphone duopoly where bad practices continued for 18 years due to aligned anticompetitive practices, which neither Apple nor Google chose to upset until recently, AI is an intensely competitive market.\nAnd though the temptation to collude is strong, there are multiple highly independent players who are hyper competitive by nature, including SpaceXAI, Meta, and the Chinese model labs.\nAll developers must be remain extremely vigilant and vocal. The Anthropic nerfing and Google account ban hell will be good test cases. These are things a duopoly would have continued for decades, but companies will be forced to correct in days (not weeks, months, years, or decades) if developers quickly leave for greener pastures.",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/TimSweeneyEpic/status/2127109161745895732",
-          "domain": "x.com",
-          "published": "2026-11-30T03:35:18+09:00",
-          "published_label": "2026/11/30(月) 03:35",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "AI 企業は、エンシティ化、反競争政策の押し付け、事実上のカルテル化のための規制捕捉の試み、メディアのペイオラ、バグの逆襲、政治的な逆襲を加速させています。\nApple も Google も最近までそれを打破しようとはしなかったが、連携した反競争的慣行により悪しき慣行が 18 年間続いたスマートフォンの独占市場とは異なり、AI は熾烈な競争市場です。\nまた、共謀の誘惑は強いものの、SpaceXAI、Meta、中国のモデルラボなど、本質的に非常に競争力のある、独立性の高い企業が複数存在します。\nすべての開発者は、常に細心の注意を払い、声を上げ続ける必要があります。人間界の弱体化とGoogleアカウント禁止地獄は良いテストケースとなるだろう。こうしたことは、複占が何十年も続くはずだが、開発者がより緑豊かな牧草地へすぐに立ち去れば、企業は（数週間、数か月、数年、あるいは数十年ではなく）数日で是正を迫られることになるだろう。"
         },
         {
           "title": "Dang, even Elon has heard the the rumors from people that one of the frontier AI labs cracked 2048-but rsa.\nI guess a few rough weeks are incoming.\nElon Musk (@elonmusk)\nI’ve heard this from a few people\n— https://x.com/elonmusk/status/2127095392907248028",
@@ -958,7 +965,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "とんでもない、イーロンですら、最先端の AI 研究所の 1 つが 2048 をクラックしたという噂を人々から聞いていますが、RSA です。\n大変な数週間が来ると思います。\nイーロン・マスク (@elonmusk)\n何人かの人からこんな話を聞きました\n— https://x.com/elonmusk/status/2127095392907248028"
         },
         {
@@ -1153,26 +1160,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "それにもかかわらず、今日の AI には創造性がまったくないという主張をよく聞きます。\n確かに、まず議論の基礎となる定義について合意する必要があります。しかし、私は AI が実際には創造性を持っていると確信しており、その事実はすでに何年も前に「Move 37」によって証明されています。\nジェームズ・メイナード (2022 年フィールズ賞): 「リーマン予想のこの証明には宝石があり、特にヴェイユ予想の証明がピエール・ドリーニュのものよりも単純で具体的です。その点だけでも、この証明はすでに並外れたものです。」"
-        },
-        {
-          "title": "Here we go: Google deepmind staff already hyping up the next big model\n“I’ve already moved on, which probably tells you how I feel about what’s coming :)”\nBrace your self for googles large model!\nArthur Douillard (@Ar_Douillard)\nLove seeing people get excited about Neon!\nI’ve already moved on, which probably tells you how I feel about what’s coming :)\n— https://x.com/Ar_Douillard/status/2126801364357349833",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/kimmonismus/status/2126822308488614132",
-          "domain": "x.com",
-          "published": "2026-11-29T08:35:27+09:00",
-          "published_label": "2026/11/29(日) 08:35",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "さあ、いきましょう: Google のディープマインド スタッフはすでに次の大きなモデルを宣伝しています\n「私はすでに前に進んでいます。これで、これから起こることについて私がどのように感じているかがわかるでしょう:)」\nGoogle の大型モデルに備えてください。\nアーサー・ドゥイヤード (@Ar_Douillard)\n人々がネオンに興奮しているのを見るのが大好きです!\n私はすでに先に進んでいます。これで、これから起こることについて私がどう感じているかがわかると思います:)\n— https://x.com/Ar_Douillard/status/2126801364357349833"
         }
       ],
-      "elapsed": 0.7
+      "elapsed": 0.6
     },
     {
       "id": "x_haider1",
@@ -1204,6 +1194,25 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
+          "title": "4 years ago today, openai launched ChatGPT\nwhat sam helped start 4 years ago has transformed the world, taking us from:\n- writing code by hand to AI writing almost 100%\n- struggling with high school math to solving 2 millennium problems\n- explaining P vs NP to proposing a proof of VP ≠ VNP\n- improving AI to AI nearly doubling its own development pace\nand so much more...\nSam Altman (@sama)\ntoday we launched ChatGPT. try talking with it here:\n— https://x.com/sama/status/1598038815599661056",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYW6PK1bEAALZ9x.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2127311678358397142",
+          "domain": "x.com",
+          "published": "2026-11-30T17:00:02+09:00",
+          "published_label": "2026/11/30(月) 17:00",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "4 年前の今日、openai は ChatGPT を開始しました\nサムが 4 年前に始めたことは世界を一変させ、私たちを次のような状態に導きました。\n- ほぼ 100% AI が手書きでコードを書く\n- 高校数学から 2000 年問題を解くまでに苦労する\n- P 対 NP を説明し、VP ≠ VNP の証明を提案する\n- AI を AI へと改良し、その開発ペースをほぼ 2 倍に引き上げる\n他にもたくさん...\nサム・アルトマン (@sama)\n今日、私たちはChatGPTを立ち上げました。ここで話してみてください:\n— https://x.com/sama/status/1598038815599661056"
+        },
+        {
           "title": "we're definitely heading into a serious storm next week\nit's becoming clear something major is happening behind the scenes. first the FAA went down, then the NSA and then the UK outage blamed on a cyberattack... maybe governments saw this coming and quietly secured their critical infrastructure while they still could\nAndrew Curran (@AndrewCurran_)\nAnthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialists sitting on a Day 1 panel on 'Responsible (Non)Disclosure.' On Day 2 at noon, the schedule listed a thirty-minute panel titled 'Understanding the Anthropic results.' That line has now been scrubbed and simply reads 'Discussion.' I will post screenshots below.\nYesterday, a brand-new 21-member body called the Cryptography Incident Review Group (screenshot below) went live with a single placeholder URL: 'Forthcoming statement.' Every single academic organizer, host, and speaker named on the MIT workshop schedule - 14 of 14 - is a founding member of this new group. Anthropic engineer Steve Weis (the same researcher who used Claude in September to factor an 896-bit RSA test key) was the one of the first to share the site here on X.\nOne of the hosts of the MIT workshop, Professor Vinod Vaikuntanathan, posted a thread here on X this morning that has already been picked up by the press. In it, he wrote:\n'Cryptography relies on the assumption that some mathematical problems, such as factoring large numbers, are computationally very hard. Since we had no way to prove that statement, we instead relied on the failure of human attempts to break cryptosystems as a major part of the evidence for their security.'\nHe then added: 'The future of cryptography cannot depend solely on the hope that our existing assumptions survive AI.' Indeed, they shall not. What this implies to me is that Claude has found an advance in lattice or related cryptanalysis that shifts the state of the art without yet yielding a practical attack upon deployed systems. Given how closely the frontier labs have been mirroring each other lately - and how rapidly their discoveries converge - I'm sure OpenAI has similar findings as well. Perhaps it will even be a joint announcement. I think crypto, for now, is safe - but this upcoming announcement, which I expect will arrive as early as Monday, will be intended as a warning that this safety is ephemeral. Because it is.\nThis will be the first announcement from this new group, but it will not be the last. Many assumptions about the world that we took to be as solid as stone are about to collapse. We are leaving that world together - the old world - and our ship has long since set sail. We have been at sea for years now, you should feel the deck shifting beneath you. Friends in crypto, I bear you no ill will - the opposite, actually. I love the constant storm of chaos within your camp, as it is also within me. But I must say this in all honesty: nothing is safe. Everything will be cracked. Absolutely everything. It is now only a matter of time. I no longer believe that quantum will offer you safe harbor. Your only hope is completely new hardened systems built by the extraordinarily capable models that will emerge in 2027 and beyond. Those models will need a form of Machine Money, as Sam Altman called it, for their new economy; you can build it together with them. You will need to build this before open-source catches the frontier and reaches November 2026. That clock is ticking. I wish you all success in this, and may fortune find you.\nTo the skeptics who are still resolute that none of this is happening: please open your eyes and look about you. Dragons that have seemed unslayable for hundreds of years are falling by the week with their hearts pierced. What is happening now in mathematics is only the beginning. It will happen in biology as well. It will happen everywhere, at steadily increasing speed, and with increasingly shocking revelations. The old world is passing away behind us - wave farewell to it, for all of this will be remade by a sea-change into something rich and strange.\n— https://x.com/AndrewCurran_/status/2127127873802911864",
           "summary": "",
           "images": [
@@ -1219,7 +1228,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "来週は間違いなく深刻な嵐に突入するだろう\n舞台裏で何か重大なことが起こっていることが明らかになってきている。最初にFAAが機能不全に陥り、次にNSA、そして英国の機能停止がサイバー攻撃のせいだと非難された...もしかしたら各国政府はこれが来るのを見て、まだ安全なうちに重要なインフラを密かに保護したのかもしれない\nアンドリュー・カラン (@AndrewCurran_)\nAnthropic は理論的な暗号解析において大きな進歩を遂げました。この結果は、2週間も前の11月17日、格子フロンティアワークショップと呼ばれる招待者限定の集会で発表された。この集会はMIT CSAILで非公開で開催され、NISTのポスト量子標準の専門家が「責任ある（非）開示」に関する初日のパネルディスカッションに出席した。 2 日目の正午、スケジュールには「人類の結果を理解する」というタイトルの 30 分間のパネルディスカッションが記載されていました。その行は現在削除されており、単に「ディスカッション」と表示されています。以下にスクリーンショットを掲載します。\n昨日、Cryptography Incident Review Group (以下のスクリーンショット) と呼ばれる 21 人のメンバーからなる真新しい団体が、「今後の声明」という 1 つのプレースホルダー URL を使用して活動を開始しました。 MIT ワークショップのスケジュールに名前が挙がっている学術主催者、主催者、講演者 (14 人中 14 人) はすべて、この新しいグループの創設メンバーです。人間工学者のスティーブ ワイス (9 月にクロードを使用して 896 ビット RSA テスト キーを因数分解した研究者と同じ研究者) は、このサイトを X で最初に共有した一人です。\nMIT ワークショップの主催者の 1 人、ヴィノッド・ヴァイクンタナタン教授は今朝、ここ X に次のようなスレッドを投稿しました。"
         },
         {
@@ -1238,7 +1247,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "more on openai's recent progress in mathematics\naccording to mathematician Gil Kalai, openai has solved 4 longstanding open math problems including two that he personally worked on over a decade ago\n-- sunflower conjecture\n-- polynomial hirsch conjecture\n-- strongly polynomial linear programming\n-- polynomial-time solvability of stochastic games",
@@ -1256,7 +1265,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Openai の数学における最近の進歩についてさらに詳しく\n数学者のギル・カライ氏によると、openai は 10 年以上前に個人的に取り組んだ 2 つを含む 4 つの長年の未解決の数学問題を解決しました。\n-- ひまわり予想\n-- 多項式ハーシュ予想\n-- 強力な多項線形計画法\n-- 確率的ゲームの多項式時間可解性"
         },
         {
@@ -1441,28 +1450,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "私はしばらくこれを言ってきました：\n人間モデルは雰囲気コーディングに適しており、実際のコードを気にせず、何かをまとめる必要がある場合に最適です。\nopenai モデルは、コードを理解し、変更内容を正確に制御する必要がある本格的なエンジニアリングに適しています。"
-        },
-        {
-          "title": "gemini 4 neon is a phenomenal release\nand it's now just 1 point behind fable 5.2 on ECI and equal to astra 6.2 while costing only 3/8 of their per-token price -- of course google was relatively slow for a while but their pace over the last two months has been absolutely amazing",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYMhAmsbEAAD-0f.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2126579751523401991",
-          "domain": "x.com",
-          "published": "2026-11-28T16:31:37+09:00",
-          "published_label": "2026/11/28(土) 16:31",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "gemini 4 neon は驚異的なリリースです\nそして現在、ECI では fable 5.2 にわずか 1 ポイント差で、astra 6.2 と同等ですが、トークンあたりの価格はわずか 3/8 です -- もちろん、Google はしばらくの間比較的遅かったですが、過去 2 か月のペースは本当に驚くべきものでした"
         }
       ],
-      "elapsed": 1.1
+      "elapsed": 0.5
     },
     {
       "id": "x_testingcatalog",
@@ -1490,7 +1480,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "テストの時間です💪👀👀👀"
         },
         {
@@ -1759,7 +1749,7 @@
           "title_ja": "GOOGLE 🔥: 感謝祭のお祝いとして、反重力に関するジェミニの割り当てがすべてのユーザーに対してリセットされました。\nそれはタッチです 👀\nヴァルン・モハン (@_mohansolo)\n感謝祭に向けて、すべての Antigravity ユーザーの Gemini 割り当てをリセットします!\nユーザーの皆様に心より感謝申し上げます❤️\n私たちは急速に成長しており、皆様に素晴らしい経験をしていただけるよう、たゆまぬ努力を続けています。\n— https://x.com/_mohansolo/status/2125851902009311306"
         }
       ],
-      "elapsed": 3.6
+      "elapsed": 0.6
     }
   ]
 }
