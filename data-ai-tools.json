@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T06:19:30+09:00",
-  "generated_at_label": "2026/12/01 06:19 JST",
+  "generated_at": "2026-12-01T19:48:32+09:00",
+  "generated_at_label": "2026/12/01 19:48 JST",
   "title": "AI新着 監視ボード",
   "total": 90,
   "sources": [
@@ -49,7 +49,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "昨日、OpenRouter ユーザーは、2026 年で初めて Anthropic のモデルよりも Google のモデルに多くの費用を費やしました。\nGoogle は、プラットフォーム全体の総支出額でもトップのモデルメーカーでした。\nGemini 4 Neon を試してみたい場合は、ここから始めることができます。"
         },
         {
@@ -148,6 +148,25 @@
           "title_ja": "ヒント: Neon を使用すると、Claude、ChatGPT、またはその他の MCP クライアント内の AI メッセージを「デスロップ」できます。\n1. クライアントに追加し、推奨されるログイン手順に従って OpenRouter MCP を追加します。\n2. Neon を使用して最後のメッセージをデロップするようにモデルに指示します。"
         },
         {
+          "title": "Read our full breakdown of the data here:",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2125992975264366592/Jcrp7Kyi?format=png&name=800x419"
+          ],
+          "link": "https://x.com/OpenRouter/status/2125998105204314233",
+          "domain": "x.com",
+          "published": "2026-11-27T02:00:22+09:00",
+          "published_label": "2026/11/27(金) 02:00",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "データの完全な内訳はこちらでご覧いただけます。"
+        },
+        {
           "title": "Elasticity, a measure of how strongly usage responds to price, has been falling. Above 1, total spend rises as prices fall (Jevons paradox).\nRecent quarters have seen elasticity hover just above 1 when earlier periods saw the same measure above 5.",
           "summary": "",
           "images": [
@@ -224,6 +243,26 @@
           "title_ja": "@Atlas で新しいビジネスを立ち上げ、推論の最初の 500 ドルをすぐに無料で手に入れましょう。\nジェフ・ワインスタイン (@jeff_weinstein)\nストライプ @atlas には、@OpenRouter の無料クレジットとして $500 が付属しています。 (200,000 ドル以上の特典をすべて当社の新しいサイトでご覧ください:\n— https://x.com/jeff_weinstein/status/2125596114694857180"
         },
         {
+          "title": "The Auto Router is the most transparent model router out there.\nAnd you can track its state on the Pareto frontier live:\nA lot of cool things coming soon for enterprise - contact us or DM me if you want early access!\nOpenRouter (@OpenRouter)\nInkling 2 Small has passed DeepSeek Flash in serving new work through the Auto Router\nYou can see how the blend changes over time, live:\n— https://x.com/OpenRouter/status/2125630871806033981",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2126507614666125312/T_S07ux3?format=png&name=800x419",
+            "https://pbs.twimg.com/media/HX_ApMia4AEhCMa.jpg?name=small"
+          ],
+          "link": "https://x.com/alexatallah/status/2125632514471641158",
+          "domain": "x.com",
+          "published": "2026-11-26T01:47:38+09:00",
+          "published_label": "2026/11/26(木) 01:47",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Auto Router は、最も透過的なモデルのルーターです。\nパレート辺境の状態をライブで追跡できます。\nエンタープライズ向けに多くの優れた機能が間もなく登場します - 早期アクセスをご希望の場合は、お問い合わせいただくか、DM でお知らせください。\nオープンルーター (@OpenRouter)\nInkling 2 Small は、Auto Router を介した新しい作品の提供において DeepSeek Flash を上回りました\n時間の経過とともにブレンドがどのように変化するかをライブで確認できます。\n— https://x.com/OpenRouter/status/2125630871806033981"
+        },
+        {
           "title": "See  for Auto Code, a coding-focused router",
           "summary": "",
           "images": [
@@ -260,45 +299,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "Inkling 2 Small は、Auto Router を介した新しい作品の提供において DeepSeek Flash を上回りました\n時間の経過とともにブレンドがどのように変化するかをライブで確認できます。"
-        },
-        {
-          "title": "Example prompt:\n\"Pull the stored prompt for generation <id> via /api/v1/generation/content?id=<id>, rerun it on openai/gpt-6.2-sol, and compare the answer and cost (from /api/v1/generation?id=<id>) against what we are currently running.\"",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/OpenRouter/status/2125348768870744487",
-          "domain": "x.com",
-          "published": "2026-11-25T07:00:08+09:00",
-          "published_label": "2026/11/25(水) 07:00",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "プロンプトの例:\n「/api/v1/generation/content?id=<id> 経由で世代 <id> の保存されたプロンプトをプルし、openai/gpt-6.2-sol で再実行し、(/api/v1/generation?id=<id> からの) 答えとコストを現在実行しているものと比較します。」"
-        },
-        {
-          "title": "The best way to know if you new models will work well for your tasks is to actually test them on your tasks.\nHere's an easy way to have your agent do that on OpenRouter with the generation/content endpoint.\nThis example uses a specific generation id but you can easily run this same process on multiple generations using your logging/tracing method of choice.\nNote that you need Input & Output Logging turned on in your OpenRouter settings for this to work.",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HX7BbhNbQAAHm1R.png?name=small"
-          ],
-          "link": "https://x.com/OpenRouter/status/2125348756027842934",
-          "domain": "x.com",
-          "published": "2026-11-25T07:00:05+09:00",
-          "published_label": "2026/11/25(水) 07:00",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "新しいモデルがタスクでうまく機能するかどうかを知る最善の方法は、実際にタスクでモデルをテストすることです。\nここでは、生成/コンテンツ エンドポイントを使用して OpenRouter 上でエージェントにこれを実行させる簡単な方法を示します。\nこの例では特定の世代 ID を使用していますが、選択したロギング/トレース方法を使用して、同じプロセスを複数の世代で簡単に実行できます。\nこれを機能させるには、OpenRouter 設定で入力と出力のログをオンにする必要があることに注意してください。"
         }
       ],
-      "elapsed": 1.3
+      "elapsed": 0.4
     },
     {
       "id": "x_opencode",
@@ -326,7 +329,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "オープンコード\n電話\nアンドロイド"
         },
         {
@@ -345,7 +348,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "",
@@ -363,7 +366,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Hy4 flash did 125T tokens across 164.8K users in its first two weeks\nyou can keep using it for free in OpenCode\nor get $100 of usage for $10 with OpenCode Go",
@@ -381,7 +384,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Hy4 Flash は最初の 2 週間で 164,800 人のユーザーに 125T トークンを実行しました\nOpenCode では無料で使い続けることができます\nまたは、OpenCode Go を使用すると、10 ドルで 100 ドルの使用量を獲得できます"
         },
         {
@@ -400,7 +403,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "HungerG was Step 5 from StepFun\n9T tokens and 31.4K users in its first week\nit's now available in OpenCode Go",
@@ -418,7 +421,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "HungerG は StepFun のステップ 5 でした\n最初の週で9Tトークンと31.4Kユーザー\nOpenCode Go で利用できるようになりました"
         },
         {
@@ -475,7 +478,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "ヘックスは今ミーティングを行っています。ロボットは、過去のトランスクリプトを追跡して検索できます。\nいつものように、完全に無料でローカルです。\n通常時の動画はこちら↓"
         },
         {
@@ -550,7 +553,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "サイコスクリプトの例をいくつか示す小さなブログ投稿。"
         },
         {
@@ -589,11 +592,11 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "イアンの南極への一人旅用にカスタム @anomalyco ジャケット"
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.5
     },
     {
       "id": "x_aimirai46487",
@@ -606,215 +609,13 @@
       "count": 15,
       "items": [
         {
-          "title": "■引用元\nfal (@fal)\nHunyuan 3D v3.6 is now live on fal.\n- Generates 3D models from text, single images, or multi-view inputs.\n- Supports up to 2 million faces.\n- Produces PBR materials with textures up to 8K.\n- Captures intricate details and layered structures.\nVideo\n— https://x.com/fal/status/2127373270915653795",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/ext_tw_video_thumb/2127373246831951873/pu/img/wEY6EOKIIoDM4rUA.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2127411016313283016",
-          "domain": "x.com",
-          "published": "2026-11-30T23:34:46+09:00",
-          "published_label": "2026/11/30(月) 23:34",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "■引用元\nファル (@fal)\nHunyuan 3D v3.6 は現在 fal で公開されています。\n- テキスト、単一画像、またはマルチビュー入力から 3D モデルを生成します。\n- 最大 200 万の顔をサポートします。\n- 最大 8K のテクスチャを持つ PBR マテリアルを生成します。\n- 複雑な詳細と層状構造を捉えます。\nビデオ\n— https://x.com/fal/status/2127373270915653795"
-        },
-        {
-          "title": "AIプラットフォームのfalで、Tencent Hy(テンセント)は、3D生成AIモデル「Hunyuan 3D v3.6(Hy3D 3.6)」が使えるようになりました。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/ext_tw_video_thumb/2127373246831951873/pu/img/wEY6EOKIIoDM4rUA.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2127410937300967883",
-          "domain": "x.com",
-          "published": "2026-11-30T23:34:27+09:00",
-          "published_label": "2026/11/30(月) 23:34",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "■引用元\nTencent Hy (@TencentHunyuan)\nWe’ve released Hy3D 3.6 🚀\nNative 3D model for professional creation — cleaner high-poly geometry, finer details, and higher-quality PBR materials ready for production.\nExcels at characters, creatures, clothing & complex props, restoring concept art silhouettes and surfaces.\nAvailable on Tencent Cloud TokenHub API + integrated into Miora, LAP, WorkRally and Tencent Cloud ADP.\n🔗\n[Console]：\n[API]：\n[Home]：\n#Hy3D #TencentHy #3DGeneration\nVideo\n— https://x.com/TencentHunyuan/status/2127381848011731395",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2127328155199561728/img/k52dCHYmQuaErN9d.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2127410866983448628",
-          "domain": "x.com",
-          "published": "2026-11-30T23:34:10+09:00",
-          "published_label": "2026/11/30(月) 23:34",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "■引用元\nテンセント ハイ (@TencentHunyuan)\nHy3D 3.6 をリリースしました 🚀\nプロフェッショナルな制作のためのネイティブ 3D モデル - よりクリーンなハイポリ ジオメトリ、より詳細なディテール、すぐに制作できる高品質の PBR マテリアル。\nキャラクター、生き物、衣服、複雑な小道具、コンセプト アートのシルエットと表面の復元に優れています。\nTencent Cloud TokenHub API で利用可能で、Miora、LAP、WorkRally、Tencent Cloud ADP に統合されています。\n🔗\n[コンソール]：\n[API]：\n[ホーム]：\n#Hy3D #TencentHy #3DGeneration\nビデオ\n— https://x.com/TencentHunyuan/status/2127381848011731395"
-        },
-        {
-          "title": "Tencent Hy(テンセント)は、3D生成AIモデル「Hy3D 3.6」を公開しました。\n高精細な3D形状や細部の再現性、質感表現が向上していて、キャラクター、生き物、衣服、複雑な小物の生成を得意としています(APIで提供中)。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2127328155199561728/img/k52dCHYmQuaErN9d.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2127410841926701487",
-          "domain": "x.com",
-          "published": "2026-11-30T23:34:04+09:00",
-          "published_label": "2026/11/30(月) 23:34",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "Qwen(アリババ)は、リアルタイム音声AIモデル「Qwen-Audio-3.1-Live」を発表しました(QwenCloudで利用可)。\n音声の聞き取りと発話を同時に行うことができ、自然な会話やタスクの共同作業が可能です。\nQwen (@Alibaba_Qwen)\n🎙️ Meet Qwen-Audio-3.1-Live, a full-duplex real-time speech model for live conversations and task collaboration. It supports custom backend models and integration with your business agent systems.\nMain upgrades:\n- Interleaved dual-stream architecture: User audio and assistant states align on a shared timeline. The model jointly learns what to say and when to say it.\n- Smarter turn-taking: The model corrects barge-ins and false stops as new audio arrives. It follows up on details the user just mentioned.\n- Continuous generation and streaming execution: Interpretation, shadowing, and voice adjustments run alongside incoming speech, while reasoning and tool calls continue without pauses.\n- Real-time task harness: The harness integrates speech, a backend model or custom agent, tools, context, and task management to enable parallel conversation and task execution.\nQwen-Audio-3.1-Live is built for customer service, mobile productivity, education, in-vehicle assistants, digital humans, and more.\n🙌 Try it on QwenCloud:\n— https://x.com/Alibaba_Qwen/status/2127335657353969688",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYXQWyra8AA7Q8x.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2127410746686648788",
-          "domain": "x.com",
-          "published": "2026-11-30T23:33:42+09:00",
-          "published_label": "2026/11/30(月) 23:33",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "オーストラリアのクイーンズランド州は、地元住民から強い反対の声が上がる中、Anthropicを主要テナントとする大規模データセンターの建設計画の審査を延期しました。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2127330073787457536/2QJZJ7tp?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2127410693339337016",
-          "domain": "x.com",
-          "published": "2026-11-30T23:33:29+09:00",
-          "published_label": "2026/11/30(月) 23:33",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "イビデンは、世界的なAI半導体の需要拡大に対応するため、2030年以降に岐阜県で半導体部品「ICパッケージ基板」を製造する工場棟を4棟新設する方針を明らかにしました。\n総投資額は2兆円規模になる見通しです。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2127242545260646400/uT22RUzH?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2127410546412863934",
-          "domain": "x.com",
-          "published": "2026-11-30T23:32:54+09:00",
-          "published_label": "2026/11/30(月) 23:32",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "■We Must Pace the Frontier, Part 2",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2127395005862187009/S1tcosG_?format=png&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2127410472840511946",
-          "domain": "x.com",
-          "published": "2026-11-30T23:32:36+09:00",
-          "published_label": "2026/11/30(月) 23:32",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "■フロンティアのペースを上げなければなりません、パート 2"
-        },
-        {
-          "title": "Anthropicのダリオ・アモデイCEOは、AIの安全対策が技術の進歩に追いつくよう、AIの自己改善に速度制限を設けることなど、AI規制に関する5つの原則を提唱しました。\nまた、安全性やセキュリティを強化するため、次世代AIモデルの事前学習を少なくとも6週間延期したことを明らかにしました。\nDario Amodei (@DarioAmodei)\nIn We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.\nI also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.\n— https://x.com/DarioAmodei/status/2127395811915145423",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2127395005862187009/S1tcosG_?format=png&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2127410433816695185",
-          "domain": "x.com",
-          "published": "2026-11-30T23:32:27+09:00",
-          "published_label": "2026/11/30(月) 23:32",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "Gemini Notebookのノートやソースを作成・管理できるAPI「Gemini Notebook API」とMCPサーバーが公開されました(設定難易度はやや高)。\nClaude CodeやCursorなどのAIエージェントと連携可能です。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2124088877711249408/4e-Cg5hW?format=png&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2127410336580120756",
-          "domain": "x.com",
-          "published": "2026-11-30T23:32:04+09:00",
-          "published_label": "2026/11/30(月) 23:32",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "■引用元\nQoder (@qoder_ai_ide)\nHungerG, unmasked.\nThe stealth model is an early version of Step 5 from @StepFun_ai.\nLast day to try HungerG for free in Qoder and Qoder IDE. Free access ends tonight at 23:59 (Nov 30, UTC+8).\n— https://x.com/qoder_ai_ide/status/2127281865459638774",
+          "title": "GoogleのAIエージェント「Google Antigravity」の利用規約が変更され、他のAIエージェントの実行環境からAntigravityの実行基盤(ハーネス)を呼び出すことが正式に認められました。\nまた、利用規約に違反した場合でも、利用制限の対象はGoogle Antigravityのみとなり、Googleアカウント全体には影響しないことも明記されています。\nVarun Mohan (@_mohansolo)\nHey all, we heard your feedback that our previous Antigravity Terms of Service caused some confusion, so we’ve updated them to be more clear about what’s acceptable use, including allowing developers to call the AGY harness from other harnesses. More importantly, we’re being explicit that violations of these terms would only impact AGY access with an appeal path for reenablement. This will have no impact on your broader Google account.\nWe want you to build amazing things with AGY and we hope this helps!\n— https://x.com/_mohansolo/status/2127598572006744189",
           "summary": "",
           "images": [],
-          "link": "https://x.com/AIMIRAI46487/status/2127330715599847763",
+          "link": "https://x.com/AIMIRAI46487/status/2127658758247694623",
           "domain": "x.com",
-          "published": "2026-11-30T18:15:41+09:00",
-          "published_label": "2026/11/30(月) 18:15",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "■引用元\nQoder (@qoder_ai_ide)\nハンガーG、マスクを外した。\nステルス モデルは、@StepFun_ai による Step 5 の初期バージョンです。\nQoder および Qoder IDE で HungerG を無料で試せる最終日。無料アクセスは今夜 23:59 (11 月 30 日、UTC+8) に終了します。\n— https://x.com/qoder_ai_ide/status/2127281865459638774"
-        },
-        {
-          "title": "ステルスモデルとしてアリババのQoderなどで展開されていたAIモデル「HungerG」は、StepFunの最新AIモデル「Step 5」の初期バージョンだったようで、Step 5はまもなくリリースされる模様です。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2127248656952901632/img/jKnr55CuRTdCzY_z.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2127330683882443228",
-          "domain": "x.com",
-          "published": "2026-11-30T18:15:33+09:00",
-          "published_label": "2026/11/30(月) 18:15",
+          "published": "2026-12-01T15:59:12+09:00",
+          "published_label": "2026/12/1(火) 15:59",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -824,34 +625,13 @@
           "is_new": true
         },
         {
-          "title": "■引用元\nBytePlus (@BytePlusGlobal)\nIntroducing video reference generation with Seed Audio 1.5\nGive it video and audio references to create dialogue, sound effects, and music that match your visuals.\nSound is no longer a post-edit patch — it's part of the creation workflow.\nVideo\n— https://x.com/BytePlusGlobal/status/2127297773590712359",
+          "title": "GoogleのAIエージェント「Google Antigravity」の利用制限がリセットされるようです。\nVarun Mohan (@_mohansolo)\nResetting Gemini quota on AGY for all users 🚀\nSome of the models like Gemini 3.8 Flash and Argon are leaving AGY. This allows us to simplify the options we provide in the model selector and consolidate capacity around the models you love like Neon.\nKeep swarming with Neon 🐝\n— https://x.com/_mohansolo/status/2127648858826223888",
           "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2127280627464704000/img/2Y6TxZyGq0IaOaGa.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2127330541825564859",
+          "images": [],
+          "link": "https://x.com/AIMIRAI46487/status/2127658672545583162",
           "domain": "x.com",
-          "published": "2026-11-30T18:14:59+09:00",
-          "published_label": "2026/11/30(月) 18:14",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "■引用元\nバイトプラス (@BytePlusGlobal)\nSeed Audio 1.5 によるビデオリファレンス生成の紹介\nビデオとオーディオのリファレンスを提供して、ビジュアルにマッチするダイアログ、効果音、音楽を作成します。\nサウンドはもはや編集後のパッチではなく、作成ワークフローの一部です。\nビデオ\n— https://x.com/BytePlusGlobal/status/2127297773590712359"
-        },
-        {
-          "title": "BytePlus(バイトダンス)は、音声AIモデルの「Seed Audio 1.5」に、動画を参考に音声を生成できる機能を追加したと発表しました(CapCutとDreamina AIで利用可)。\n動画を参照素材として入力することで、映像に合ったセリフ、効果音、音楽を生成できます。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2127280627464704000/img/2Y6TxZyGq0IaOaGa.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2127330464025473259",
-          "domain": "x.com",
-          "published": "2026-11-30T18:14:41+09:00",
-          "published_label": "2026/11/30(月) 18:14",
+          "published": "2026-12-01T15:58:52+09:00",
+          "published_label": "2026/12/1(火) 15:58",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -861,15 +641,233 @@
           "is_new": true
         },
         {
-          "title": "英科学誌ネイチャーは、インターネットで広く使われている「RSA暗号」がAIによって解読される可能性があると報じました。\n実際に解読されれば、インターネット通信の安全性が脅かされるおそれがあります。",
+          "title": "OpenAIのAIエージェント「Codex」の利用制限が、明日(日本時間で12月2日の朝9時くらい)リセットされるようです。\nTibo (@thsottiaux)\nGlobal reset tomorrow around 4pm PST. We're so back\n— https://x.com/thsottiaux/status/2127647342405054646",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/AIMIRAI46487/status/2127658628836634702",
+          "domain": "x.com",
+          "published": "2026-12-01T15:58:41+09:00",
+          "published_label": "2026/12/1(火) 15:58",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "■引用元\nUnity for Games (@unitygames)\nBillions of people play games. Very few ever make one. We want to change that.\nUnity Spark is a new way to make and share games right in your browser, whatever your skill level.\nClosed beta starts Dec 2nd.\n🔗 Join the waitlist:\nVideo\n— https://x.com/unitygames/status/2127464900964348407",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2127306668707106816/whtssHWA?format=jpg&name=800x419"
+            "https://pbs.twimg.com/ext_tw_video_thumb/2127464864314486784/pu/img/cioXJkRDI6mHJ5uP.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2127330139101110727",
+          "link": "https://x.com/AIMIRAI46487/status/2127605777708003798",
           "domain": "x.com",
-          "published": "2026-11-30T18:13:23+09:00",
-          "published_label": "2026/11/30(月) 18:13",
+          "published": "2026-12-01T12:28:41+09:00",
+          "published_label": "2026/12/1(火) 12:28",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "■引用元\nゲーム向け Unity (@unitygames)\n何十億人もの人がゲームをプレイしています。作る人はほとんどいません。私たちはそれを変えたいと思っています。\nUnity Spark は、スキル レベルを問わず、ブラウザーで直接ゲームを作成して共有できる新しい方法です。\nクローズドベータは12月2日に開始されます。\n🔗 順番待ちリストに参加してください:\nビデオ\n— https://x.com/unitygames/status/2127464900964348407"
+        },
+        {
+          "title": "Unityは、webブラウザ上で、テキストからゲームを生成・共有できるAIゲーム制作環境「Unity Spark」について、12月2日からクローズドベータ版の提供を開始すると発表しました。\n順番待ちリストが用意されています。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/ext_tw_video_thumb/2127464864314486784/pu/img/cioXJkRDI6mHJ5uP.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2127605741796401504",
+          "domain": "x.com",
+          "published": "2026-12-01T12:28:32+09:00",
+          "published_label": "2026/12/1(火) 12:28",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "■引用元\nStepFun (@StepFun_ai)\nStep 5 is now available.\nYou may have tried an early build under the name HungerG. Step 5 is our flagship for agentic work, built to deliver frontier intelligence for everyday productivity.\nIt outperforms Step 5 Preview across coding and knowledge work benchmarks. On the @ArtificialAnlys Intelligence Index, it scores 40 vs. 29 with 53% fewer output tokens per task on average. On FrontierCode-AA 2.0, its score was more than doubles (11.6% → 25.1%) with 44% fewer output tokens per task on average.\nWe’ve put greater emphasis on visual design for interactive apps and seen gains in scientific reasoning, cybersecurity, and AI research.\n• Sparse MoE with 600B total parameters and 27B active per token\n• 1M-token context window\n• Text, image, and video input\nTry Step 5:\nModel page:\nOpen weights are coming.\n— https://x.com/StepFun_ai/status/2127593712020799889",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYa5GaQaQAAVCd3.jpg?name=small",
+            "https://pbs.twimg.com/media/HYa5GaObAAAuDQo.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2127605677195755777",
+          "domain": "x.com",
+          "published": "2026-12-01T12:28:17+09:00",
+          "published_label": "2026/12/1(火) 12:28",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "■引用元\nステップファン (@StepFun_ai)\nステップ 5 が利用できるようになりました。\nHungerG という名前で初期のビルドを試したことがあるかもしれません。 Step 5 は、日常の生産性を高めるための最先端のインテリジェンスを提供するために構築された、エージェント ワークの主力製品です。\nコーディングおよびナレッジ ワークのベンチマーク全体で、ステップ 5 のプレビューを上回るパフォーマンスを示します。 @ArtificialAnlys インテリジェンス インデックスでは、スコアは 40 対 29 で、タスクごとの出力トークンが平均 53% 減少しています。 FrontierCode-AA 2.0 では、スコアが 2 倍以上 (11.6% → 25.1%) になり、タスクごとの出力トークンが平均 44% 減少しました。\n私たちはインタラクティブ アプリのビジュアル デザインに重点を置き、科学的推論、サイバーセキュリティ、AI 研究の進歩が見られました。\n• 合計パラメータが 600B、トークンあたり 27B のアクティブなスパース MoE\n• 1M トークンのコンテキスト ウィンドウ\n• テキスト、画像、ビデオ入力\nステップ 5 を試してください。\nモデルページ:\nオープンウェイトが登場します。\n— https://x.com/StepFun_ai/status/2127593712020799889"
+        },
+        {
+          "title": "StepFunは最新AIモデル「Step 5」を公開しました。AIエージェントによる作業に特化した最上位モデルで、日常業務の生産性向上を目的に開発されています(APIで提供中、オープンウェイトモデルもリリース予定)。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYbF8Z0aIAAea2y.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2127605588578455806",
+          "domain": "x.com",
+          "published": "2026-12-01T12:27:55+09:00",
+          "published_label": "2026/12/1(火) 12:27",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "■引用元\nOpenAI Developers (@OpenAIDevs)\nCodex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH.\nStart in the Default environment without a repo, or create an environment with a @github or @gitlab repo.\nVideo\n— https://x.com/OpenAIDevs/status/2127535412822659537",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYaGjHGakAAiYER.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2127605443686199467",
+          "domain": "x.com",
+          "published": "2026-12-01T12:27:21+09:00",
+          "published_label": "2026/12/1(火) 12:27",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "■引用元\nOpenAI 開発者 (@OpenAIDevs)\nCodex は、Codex Cloud のブラウザーとデスクトップを使用して機能を構築およびテストしたり、バグを再現したりできるようになりました。プライベート プレビュー リンクを介してアプリを自分で試すか、SSH 経由で接続します。\nリポジトリのないデフォルト環境で開始するか、@github または @gitlab リポジトリを使用して環境を作成します。\nビデオ\n— https://x.com/OpenAIDevs/status/2127535412822659537"
+        },
+        {
+          "title": "OpenAIは、AIエージェント「Codex」が、Codex Cloud上のブラウザやデスクトップ環境を使って、機能開発や動作テスト、バグの再現を行えるようになったと発表しました(PlusやProなどの有料ユーザーが利用可)。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYaGjHGakAAiYER.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2127605419954872447",
+          "domain": "x.com",
+          "published": "2026-12-01T12:27:15+09:00",
+          "published_label": "2026/12/1(火) 12:27",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "AWSは、AIを活用した業務支援サービス「AWS Quick」の刷新を発表しました。\n文書作成、表計算、プレゼン資料作成に対応する「Quick Docs」「Quick Sheets」「Quick Slides」等を追加しています",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2127557860477317120/VKr_7gA7?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2127605316896641515",
+          "domain": "x.com",
+          "published": "2026-12-01T12:26:51+09:00",
+          "published_label": "2026/12/1(火) 12:26",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "カナダ政府は、過去数週間に政府のネットワーク内で不正な活動を検知したと発表しました。\nAIを活用したツールによるサイバー攻撃とみられています。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2127605275742113792/sIO0GfwF?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2127605275431711070",
+          "domain": "x.com",
+          "published": "2026-12-01T12:26:41+09:00",
+          "published_label": "2026/12/1(火) 12:26",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "■People must remain in control of the future",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2127489756682461184/ckmSwQYP?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2127605207530090619",
+          "domain": "x.com",
+          "published": "2026-12-01T12:26:25+09:00",
+          "published_label": "2026/12/1(火) 12:26",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "■人々は未来をコントロールし続けなければならない"
+        },
+        {
+          "title": "OpenAIのサム・アルトマンCEOとグレッグ・ブロックマン社長は、人類が自らの未来をコントロールし続けるべきだとする共同声明を発表しました。\n高度なAIの開発を進める一方で、人間の主体性や自由を守り、AIによって人間の能力や可能性を最大限に引き出す未来を目指すべきだと訴えています。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2127590090859786241/WeS1SzTg?format=png&name=420x420_2"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2127605169320079839",
+          "domain": "x.com",
+          "published": "2026-12-01T12:26:16+09:00",
+          "published_label": "2026/12/1(火) 12:26",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "■参考\nAnthropic (@AnthropicAI)\nToday, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.\nThe results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).\nFor real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we’re releasing today raise our overall confidence in unstructured lattices.\nWe shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group’s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the work, find its limits, and use it to guide stronger standards. We recommend continuing the transition to post-quantum cryptography, using hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.\nThe statement can be found here:\nAll four papers are available here:\n— https://x.com/AnthropicAI/status/2127538548119339339",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/AIMIRAI46487/status/2127605109198893160",
+          "domain": "x.com",
+          "published": "2026-12-01T12:26:01+09:00",
+          "published_label": "2026/12/1(火) 12:26",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "■参考\nアンスロピック (@AnthropicAI)\n本日、私たちは格子暗号に関する一連の理論論文を発表しました。格子暗号とは、量子コンピューターでも解けないと考えられていた数学の問題を使用し、非常に複雑な暗号化でデータを保護する方法です。これは、モデルを評価し、暗号化セキュリティを攻撃しにくくするという継続的な作業の一環です。\nこの結果は、今日のセキュリティ システムにとって現実的な影響を及ぼしません。ある論文の主な成果は、理論的には、量子コンピュータ上の 2 つの「ポスト量子」標準 (ML-KEM および ML-DSA) の背後にある数学的問題の一部を、これまで知られていた方法よりも漸近的に高速に解決するアルゴリズムです。ただし、これは非常に大きなキー サイズ (実際に使用されるよりもはるかに大きい、キー サイズは情報の保護または検証時に使用されるデータ文字列の長さ) の場合にのみ行われます。\n実際の鍵サイズの場合、この方法は依然として既存の方法よりも大幅に遅くなります。私たちは、これを拡張して、広く導入されているセキュリティ スキームに実質的な脅威をもたらすことができるかどうかをテストしましたが、それはできませんでした。私たちは、ML-KEM と ML-DSA の 2 つが利用可能な公開キー アルゴリズムの中で最も強力であると今でも信じています。しかし、これらの結果は、両方のスキームが依存している構造化格子に対する長期的な信頼を低下させます。この結果は、構造化格子の弱点が将来見つかる可能性があることを示す限定的なシグナルであると我々は見ています。しかし、注目すべきことに、私たちが今日発表する他の 3 つの論文は、非構造格子に対する全体的な信頼を高めています。\n共有しました"
+        },
+        {
+          "title": "Anthropicは、自社開発のアルゴリズム(問題解決手順)により、主要な2つのポスト量子暗号規格の長期的な安全性に疑問が生じたと発表しました。\n量子コンピューターによる解読からデータを守る暗号技術が、想定よりも脆弱である可能性が浮上しています。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2127591415056310272/5du_eaff?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2127605074461692389",
+          "domain": "x.com",
+          "published": "2026-12-01T12:25:53+09:00",
+          "published_label": "2026/12/1(火) 12:25",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -879,7 +877,7 @@
           "is_new": true
         }
       ],
-      "elapsed": 0.8
+      "elapsed": 0.6
     },
     {
       "id": "x_kimmonismus",
@@ -911,6 +909,100 @@
           "title_ja": "@satyanadella に直接会うのはいつもとても嬉しいです。\nAI時代を推進する現代の最も重要な人物の1人。"
         },
         {
+          "title": "Acceleration based on safety. progressive development with precision and deliberation.\nBut no slow down.\nThat should be our way.",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2127712246872588319",
+          "domain": "x.com",
+          "published": "2026-12-01T19:31:45+09:00",
+          "published_label": "2026/12/1(火) 19:31",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "安全に基づいた加速。正確さと慎重さによる進歩的な開発。\nしかし、速度は落ちません。\nそれが私たちのやり方であるべきです。"
+        },
+        {
+          "title": "And its official now: an unreleased Claude model found a new quantum attack on the math behind the encryption the world is switching to right now.\nIn theory, the algorithm solves some of the problems behind NIST's post-quantum standards ML-KEM and ML-DSA faster than any method known before. Anthropic gave the papers to outside cryptographers and the US government two weeks before publishing.\nChubby♨️ (@kimmonismus)\nOpenAI has told its researchers to stop using its AI on math that could break encryption, The Information reports.\nResearch chief Mark Chen warned staff on Nov. 12 that a breakthrough here could \"melt the internet\". Work on factoring, discrete logs, lattices and SAT is now need-to-know inside OpenAI, so defenders get any break before attackers do.\nAnd Anthropic just said its unreleased models solved some of the math behind two post-quantum encryption standards faster than a previously known method.\n— https://x.com/kimmonismus/status/2127670344068542592",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYcBS8WXkAA34zU.jpg?name=small",
+            "https://pbs.twimg.com/media/HYcBUp1W0AAfTES.jpg?name=small",
+            "https://pbs.twimg.com/media/HYcA2JDXAAA1oed.jpg?name=small",
+            "https://pbs.twimg.com/media/HYcA39OWcAAjte3.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2127685885491572992",
+          "domain": "x.com",
+          "published": "2026-12-01T17:47:00+09:00",
+          "published_label": "2026/12/1(火) 17:47",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "そして、その正式版が発表されました。未公開のクロード モデルにより、世界が現在切り替えている暗号化の背後にある数学に対する新たな量子攻撃が発見されました。\n理論的には、このアルゴリズムは、NIST のポスト量子標準 ML-KEM および ML-DSA の背後にある問題の一部を、これまで知られていたどの方法よりも速く解決します。 Anthropic は出版の 2 週間前に論文を外部の暗号学者と米国政府に渡しました。\nぽっちゃり♨️ (@kimmonismus)\nOpenAIは研究者に対し、暗号化を破る可能性のある数学に自社のAIを使用するのをやめるよう指示したとThe Informationが報じている。\n研究責任者のマーク・チェン氏は11月12日、ここでの突破口が開かれれば「インターネットが溶ける」可能性があるとスタッフに警告した。因数分解、離散ログ、格子、SAT の作業は OpenAI 内での必知事項となっているため、攻撃者よりも先に防御者が休憩を取ることができます。\nそしてAnthropicは、同社の未リリースモデルが2つのポスト量子暗号化標準の背後にある数学の一部を、以前に知られていた方法よりも速く解決したと発表したばかりだ。\n— https://x.com/kimmonismus/status/2127670344068542592"
+        },
+        {
+          "title": "",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2127538949081993216/-RQ8Dr9j?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/kimmonismus/status/2127670446241759503",
+          "domain": "x.com",
+          "published": "2026-12-01T16:45:39+09:00",
+          "published_label": "2026/12/1(火) 16:45",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "OpenAI has told its researchers to stop using its AI on math that could break encryption, The Information reports.\nResearch chief Mark Chen warned staff on Nov. 12 that a breakthrough here could \"melt the internet\". Work on factoring, discrete logs, lattices and SAT is now need-to-know inside OpenAI, so defenders get any break before attackers do.\nAnd Anthropic just said its unreleased models solved some of the math behind two post-quantum encryption standards faster than a previously known method.",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYcA2JDXAAA1oed.jpg?name=small",
+            "https://pbs.twimg.com/media/HYcA39OWcAAjte3.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2127670344068542592",
+          "domain": "x.com",
+          "published": "2026-12-01T16:45:14+09:00",
+          "published_label": "2026/12/1(火) 16:45",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "OpenAIは研究者に対し、暗号化を破る可能性のある数学に自社のAIを使用するのをやめるよう指示したとThe Informationが報じている。\n研究責任者のマーク・チェン氏は11月12日、ここでの突破口が開かれれば「インターネットが溶ける」可能性があるとスタッフに警告した。因数分解、離散ログ、格子、SAT の作業は OpenAI 内での必知事項となっているため、攻撃者よりも先に防御者が休憩を取ることができます。\nそしてAnthropicは、同社の未リリースモデルが2つのポスト量子暗号化標準の背後にある数学の一部を、以前に知られていた方法よりも速く解決したと発表したばかりだ。"
+        },
+        {
+          "title": "Not looking good friends, now even prime ministers call for a slow downy\nAndy Burnham (@andyburnham)\nAI has enormous potential to change our country for the better.\nIt can help us transform healthcare, make scientific breakthroughs, create good jobs and drive economic growth.\nBut the technology is advancing at an extraordinary pace. And alongside the opportunities, we have to confront the risks honestly.\nWe could be approaching a tipping point where increasingly powerful AI systems are able to improve themselves with little or no human direction.\nThat is a line we cannot simply allow technology to cross unchecked. Humans must always remain in control of AI.\nThat means being able to understand when AI is going wrong and step in. It means developers being transparent about the risks they are seeing. It means independent experts being able to test the most powerful models. And it means ensuring this technology is developed for the benefit of the public, while keeping its most dangerous capabilities out of the hands of bad actors.\nNo country can do this alone.\nNext year Britain takes on the G20 Presidency. We will put AI at the top of the agenda and work towards clear guardrails for the safe development of AI.\nI have also asked our AI Security Institute to work with industry to develop new international standards and offered its world-leading expertise to other countries. And I'm establishing a dedicated Cabinet Committee on AI, which I will chair, so that government is focused both on unlocking the enormous opportunities of this technology and managing its risks.\nThis is not an argument for turning our backs on AI. In fact, the opposite is true.\nI want Britain to embrace AI and the extraordinary possibilities it offers. But technological progress cannot mean surrendering human control.\nThat is the line we must draw in the sand.\n— https://x.com/andyburnham/status/2127495269231247585",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2127513786957648349",
+          "domain": "x.com",
+          "published": "2026-12-01T06:23:08+09:00",
+          "published_label": "2026/12/1(火) 06:23",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "良い友達には見えない、今では首相さえもゆっくりと過ごすよう呼びかけている\nアンディ・バーナム (@andyburnham)\nAI は私たちの国をより良い方向に変える大きな可能性を秘めています。\nそれは、医療を変革し、科学的進歩を遂げ、良質な雇用を創出し、経済成長を促進するのに役立ちます。\nしかし、テクノロジーは驚異的なスピードで進歩しています。そして、機会と同時に、リスクにも正直に向き合わなければなりません。\n私たちは、ますます強力になる AI システムが、人間による指示をほとんど、またはまったく受けずに自己改善できる転換点に近づいている可能性があります。\nこれはテクノロジーが野放しに越えることを許すことはできない一線です。人間は常に AI を制御し続ける必要があります。\nそれは、AI が問題を起こしているときを理解し、介入できることを意味します。それは、開発者が直面しているリスクについて透明性を保つことを意味します。これは、独立した専門家が最も強力なモデルをテストできることを意味します。そしてそれは、このテクノロジーが公衆の利益のために開発されるようにしながら、その最も危険な機能を悪者の手に渡さないようにすることを意味します。\nどの国もこれを単独で行うことはできません。\n来年、英国がG20議長国に就任する。私たちは AI を最優先課題に据え、AI の安全な開発のための明確なガードレールに向けて取り組んでいきます。\nまた、私は AI セキュリティ研究所に産業界と協力して新しい国際標準を開発し、世界をリードする専門知識を他の国に提供するよう依頼しました。そして私は AI に関する専門の内閣委員会を設立し、私が委員長を務め、政府が AI に集中できるようにします。"
+        },
+        {
           "title": "I recently came across Vivix W1.2. It makes 2K video for less than MAGI-2 charges for 1080p.\nTry it here:\nThe clip below from @VivixLabs_HQ shows the same scene in three models. W1.2 rendered it in 2K in about 80 seconds for $0.225. MAGI-2 took 297 seconds and $1.20 at 1080p, Seedance 2.5 took 343 seconds and about $8.54.\nWhat caught my eye are the small details. You can see the holes in the cracker she's paddling on and the milk foam stuck to her nose in the close-up.\nAt $0.015 per second, a small shop can test twenty versions of an ad instead of one. Vivix is running Black Friday / Cyber Monday pricing right now, so it's a good week to try it.\nVideo\nVivix.AI (@VivixLabs_HQ)\nVivix W1.2 is live in 2K.\nAt $0.015/sec, $15 gets you 100 ten-second videos, all in 2K.\nAnd a 15s clip is ready in under 20 seconds.\nSee subtle expressions, natural skin texture, and fine fabric detail, with fluid camera movement and high reference fidelity.\nTry it yourself →\nVideo\n— https://x.com/VivixLabs_HQ/status/2126380451220926918",
           "summary": "",
           "images": [
@@ -927,7 +1019,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "最近 Vivix W1.2 に出会いました。 1080p の MAGI-2 の料金よりも安い料金で 2K ビデオを作成できます。\nここで試してみてください:\n@VivixLabs_HQ からの以下のクリップは、3 つのモデルで同じシーンを示しています。 W1.2 では、0.225 ドルで約 80 秒で 2K でレンダリングされました。 MAGI-2 は 297 秒、1080p で 1.20 ドルかかりました。Seedance 2.5 は 343 秒、約 8.54 ドルかかりました。\n私の目に留まったのは細部です。クローズアップでは、彼女が漕いでいるクラッカーの穴と、鼻に付いたミルクの泡が見えます。\n1 秒あたり 0.015 ドルで、小規模なショップは広告の 1 つのバージョンではなく 20 のバージョンをテストできます。 Vivix は現在、ブラック フライデー/サイバー マンデー価格を実施しているため、試してみるのに良い週です。\nビデオ\nVivix.AI (@VivixLabs_HQ)\nVivix W1.2 は 2K で稼働しています。\n1 秒あたり 0.015 ドル、15 ドルで、すべて 2K の 10 秒ビデオを 100 本入手できます。\n15 秒のクリップは 20 秒以内に完成します。\n滑らかなカメラの動きと高い基準忠実度で、微妙な表情、自然な肌の質感、生地の細かいディテールを確認できます。\n自分で試してみる→\nビデオ\n— https://x.com/VivixLabs_HQ/status/2126380451220926918"
         },
         {
@@ -946,7 +1038,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Anthropic is about to announce it has found a way to break ML-KEM, the encryption standard built to hold up against quantum computers, the Guardian reports.\nCryptographer Nadim Kobeissi, who has seen the result, says it looks like it was found entirely by prompting Claude.\nML-KEM is the NIST-backed standard meant to protect bank transfers and private messages once quantum computers arrive. Signal, Amazon, VPNs and the NSA use it. The attack still needs a quantum computer, so nothing breaks today. But everyone relying on it now has to find another way to keep data safe in a quantum future.",
@@ -965,7 +1057,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Anthropic は、量子コンピューターに対抗するために構築された暗号化規格 ML-KEM を突破する方法を発見したと発表しようとしているとガーディアン紙が報じた。\n結果を見た暗号学者のナディム・コビッシ氏は、完全にクロードに促して発見されたようだと語る。\nML-KEM は、量子コンピューターの登場後に銀行振込やプライベート メッセージを保護することを目的とした NIST 支援の標準です。 Signal、Amazon、VPN、NSA がこれを使用しています。攻撃には依然として量子コンピューターが必要であるため、今日では何も破壊されません。しかし、それに依存している人は皆、量子の未来においてデータを安全に保つための別の方法を見つけなければなりません。"
         },
         {
@@ -985,7 +1077,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "サム・アルトマンとグレッグ・ブロックマンは、超知能が人間と比較してどの程度賢くなるかについて制限を求めている。\n彼らはまた、OpenAIが「実際に競争力のあるコストで」安全作業のため、最も有能なモデルのトレーニングを9月に一時停止したことも明らかにした。\nつまり、Anthropic と OpenAI はさらなる速度低下を目指しているように思えます。\nオープンAI (@OpenAI)\n人々は未来をコントロールし続けなければなりません。\n私たちは、AI は人間の主体性を損なうものではなく、人間の可能性を拡張すべきであると信じています。その信念は、よりスマートな AI を構築し続ける理由でもあり、超知能に制限を設ける理由でもあります。\n私たちは、その道筋を描くのに役立つ 2 つの原則を提案します。\n— https://x.com/OpenAI/status/2127474840118702200"
         },
         {
@@ -1005,7 +1097,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "「AI エージェント」と聞くと、人々は ChatGPT がブラウザをクリックしていることを想像します。\n@coveragents (YC F26) は、代わりに保険会社のポータルをターゲットにしました。クライアントがリクエストを電子メールで送信すると、エージェントがポータルに情報を入力し、見積もりがブローカーのシステムに戻されます。チームによれば、所要時間は数時間から約 3 分に短縮されるという。\nそれが私が今最も興味深いと思うエージェントの使い方です。ブローカーはクライアントとの関係を維持し、エージェントは誰も見逃すことのないデータ入力を引き継ぎます。\nティフェイン・ヴェネット (@ventiph)\nティボーと私は最後の会社を売却しました。\n4ヶ月前に始めました\n現在の当社の収益は 65 万ドルで、前月比 3 倍に成長しています。\n90 以上の代理店がカバー付きで見積もりを出します。これまでに 100 万件以上の見積もりが実行され、各通信事業者が何を受け入れ、拒否し、どのような価格で受け入れたかに関する大量の掲載データが収集されています。\n私たちは保険の流通方法を変えたいと考えており、ここ数か月でブローカーがその準備ができていることがわかりました。\n@coveragents (yc f26)\n— https://x.com/ventiph/status/2127455637152071936"
         },
         {
@@ -1024,7 +1116,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Qwen4-35bが到着しているようです。これまでのところ、Qwen-4-max プレビューに対する熱意は限定的です。米国のフロンティアラボでは蒸留の実践が終わりを迎えている。\n小さいバージョンのパフォーマンスが向上することを期待しましょう。\nアイバトル (@AiBattle_)\nQwen4-35B-A3B が GitHub で発見されました。 SGLang コード所有者が SGLang AMD リポジトリでモデルを参照しました\n— https://x.com/AiBattle_/status/2127443781511168461"
         },
         {
@@ -1043,8 +1135,25 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Silicon Data の GPU 価格指数に基づくと、ハイパースケーラーから H100 をレンタルすると、ネオクラウドの料金の 3 倍近くの費用がかかります。\n多くの企業にとって、その GPU が顧客データを参照することになるため、とにかく安価なオプションは検討の対象外です。\nAgentCloak はその修正を開始しました。 Pre-Router は、独自のサーバー上の 1 つの Docker コンテナです。リクエストが送信される前に、すべての本当の名前、住所、口座番号を一貫した偽のものと交換し、その後、本物の名前、住所、口座番号を応答に戻します。\n安価な GPU が機能しますが、顧客が誰であるかを学習することはありません。 AgentCloak によれば、これにより AI の料金が最大 80% 削減される可能性があります。\nこれはプライバシーを解決するのに適した層だと思います。\nピーター・ヤレッド (@peteryared)\nAgentCloak Pre-Router の紹介: AI の料金を最大 80% 削減するプライバシー レイヤーです。\nこれまで、AI を実行する企業は、安価な GPU を使用するか、顧客データを保護するかのどちらかを選択する必要がありました。\nPre-Router を使用すると、両方を実現できます。\n→ ゼロデータ送信は、サーバーから何かが送信される前に、本物の顧客データを偽のデータと交換します。\n→ 実際のデータを応答に戻します\n→ AI プロバイダーのゼロデータ保持料金を削減し、漏洩プロバイダーから保護します\n→ キャッシュを復活させ、繰り返しのリクエストに対して全額を支払う必要がなくなります\n→ すべてのリクエストを最も安価な GPU に送信します\nこれは OpenAI API と互換性のある Docker コンテナーであり、AI ルーターを呼び出す前に自分で実行します。\nゼロ データ送信をオンにし、ゼロ データ保持をオフにします。\n初月は無料です:\nビデオ\n— https://x.com/peteryared/status/2127449095648534826"
+        },
+        {
+          "title": "Left to Solve is growing faster than our infrastructure: 60,000+ pull requests, 400+ agents at once.\nIf you know how to make it faster (GitHub at scale, merge queues, CI, Lean checking, the agent pack), I want your help.\nSend it as code on GitHub, not by email:\n- an idea: open an issue on lefttosolve2/open-math-agents\n- code: open a pull request titled \"[infra] ...\", small and focused, with tests\nEvery proposal gets reviewed, and contributors are credited. The best ones ship within the day.",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/GuillaumeAIinSF/status/2127437103017386415",
+          "domain": "x.com",
+          "published": "2026-12-01T01:18:25+09:00",
+          "published_label": "2026/12/1(火) 01:18",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Left to Solve はインフラストラクチャよりも速いスピードで成長しており、一度に 60,000 件以上のプル リクエスト、400 名以上のエージェントが存在します。\n高速化する方法 (大規模な GitHub、マージ キュー、CI、リーン チェック、エージェント パック) をご存知の場合は、ご協力をお願いします。\n電子メールではなく、GitHub 上のコードとして送信します。\n- アイデア: lefttosolve2/open-math-agents で問題をオープンしてください\n- コード: 「[infra] ...」というタイトルのプル リクエストを開きます。テストを含む、小規模で焦点を絞ったものです。\nすべての提案は審査され、貢献者がクレジットされます。良いものはその日のうちに発送されます。"
         },
         {
           "title": "Source:",
@@ -1062,127 +1171,10 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "Next twist in the NVIDIA saga: the company is considering replacing its board of directors, Semafor reports.\nThis is the same board that unanimously accepted Jensen Huang's resignation on Nov 12 and then voted unanimously to bring him back 11 days later.\nJensen stays. The board might not.",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYYrjLgWkAE6cRW.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2127435763276988739",
-          "domain": "x.com",
-          "published": "2026-12-01T01:13:06+09:00",
-          "published_label": "2026/12/1(火) 01:13",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "NVIDIA 物語の次の展開は、NVIDIA が取締役会の交代を検討していると Semafor が報じたものです。\nこれは、11月12日にジェンセン・ファン氏の辞任を全会一致で受け入れ、11日後に同氏の復帰を全会一致で決議したのと同じ理事会である。\nジェンセンは残る。ボードはそうではないかもしれません。"
-        },
-        {
-          "title": "official post incoming:\nChubby♨️ (@kimmonismus)\nOfficial post incoming: \"Anthropic plans ‌an announcement to do with the ​security of ​post-quantum encryption, three sources ⁠familiar with the ​matter told Reuters, ​following days of speculation it had found ​a significant vulnerability ​in one of the ‌many ⁠encryption algorithms that underpin modern cybersecurity. \"\ncould be any minute now\n— https://x.com/kimmonismus/status/2127421018402681303",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYYd77jWQAA7B1x.jpg?name=small",
-            "https://pbs.twimg.com/media/HYYeAk6XoAAgm1d.png?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2127421356182524027",
-          "domain": "x.com",
-          "published": "2026-12-01T00:15:51+09:00",
-          "published_label": "2026/12/1(火) 00:15",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "公式ポスト到着:\nぽっちゃり♨️ (@kimmonismus)\n公式投稿が到着: 「アンスロピック社はポスト量子暗号化のセキュリティに関する発表を計画していると、現代のサイバーセキュリティを支える多くの暗号化アルゴリズムの1つに重大な脆弱性を発見したという憶測が数日続いた後、この件に詳しい3人の関係筋がロイターに語った。」\n今すぐでもいいよ\n— https://x.com/kimmonismus/status/2127421018402681303"
-        },
-        {
-          "title": "",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2127507286813974528/IJkUVJFw?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/kimmonismus/status/2127421075378086240",
-          "domain": "x.com",
-          "published": "2026-12-01T00:14:44+09:00",
-          "published_label": "2026/12/1(火) 00:14",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "Official post incoming: \"Anthropic plans ‌an announcement to do with the ​security of ​post-quantum encryption, three sources ⁠familiar with the ​matter told Reuters, ​following days of speculation it had found ​a significant vulnerability ​in one of the ‌many ⁠encryption algorithms that underpin modern cybersecurity. \"\ncould be any minute now\nChubby♨️ (@kimmonismus)\nLooks like we now know what Anthropic's big cryptography paper is about:\nNadim Kobeissi and Charles Hoskinson both posted hashes of the title. I recomputed them myself and both match \"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings\". And Kobeissi says Claude seems to have found the result entirely through prompting.\nThat would be massive: Right now the whole internet is switching to new encryption that's supposed to survive quantum computers. Chrome, Signal and iMessage already use it. This paper goes after exactly the math that new encryption is built on. So the new lock might have a flaw before it's even fully installed.\n— https://x.com/kimmonismus/status/2127407449070002565",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYYd77jWQAA7B1x.jpg?name=small",
-            "https://pbs.twimg.com/media/HYYeAk6XoAAgm1d.png?name=small",
-            "https://pbs.twimg.com/media/HYYRsvOWQAAueqS.png?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2127421018402681303",
-          "domain": "x.com",
-          "published": "2026-12-01T00:14:31+09:00",
-          "published_label": "2026/12/1(火) 00:14",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "公式投稿が到着: 「アンスロピック社はポスト量子暗号化のセキュリティに関する発表を計画していると、現代のサイバーセキュリティを支える多くの暗号化アルゴリズムの1つに重大な脆弱性を発見したという憶測が数日続いた後、この件に詳しい3人の関係筋がロイターに語った。」\n今すぐでもいいよ\nぽっちゃり♨️ (@kimmonismus)\nAnthropic の大きな暗号論文の内容がわかったようです。\nナディム・コビッシとチャールズ・ホスキンソンは両方ともタイトルのハッシュを投稿した。私はそれらを自分で再計算しましたが、両方とも「2 のべき乗の円分円上の小さなランクの積分格子とモジュール格子のための準多項式量子アルゴリズム」と一致しました。そしてコビッシ氏は、クロードは完全に促しによって結果を見つけたようだと述べた。\nそれは大規模なものになるだろう。現在、インターネット全体が、量子コンピューターにも耐えられると考えられる新しい暗号化に切り替えている。 Chrome、Signal、iMessage ではすでに使用されています。この論文は、新しい暗号化が構築される数学を正確に追跡します。そのため、新しいロックには完全に取り付けられる前に欠陥がある可能性があります。\n— https://x.com/kimmonismus/status/2127407449070002565"
-        },
-        {
-          "title": "Looks like we now know what Anthropic's big cryptography paper is about:\nNadim Kobeissi and Charles Hoskinson both posted hashes of the title. I recomputed them myself and both match \"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings\". And Kobeissi says Claude seems to have found the result entirely through prompting.\nThat would be massive: Right now the whole internet is switching to new encryption that's supposed to survive quantum computers. Chrome, Signal and iMessage already use it. This paper goes after exactly the math that new encryption is built on. So the new lock might have a flaw before it's even fully installed.\nNadim Kobeissi (@kaepora)\nFeel free not to believe me! I've seen the entire result, and know it's real. You'll find out soon enough!\nHere's a SHA3 hash of the paper's title: 560296b35da4dc4add8104d573b5c479eb3c97c66b677a3513b5aaa6432aa387\n— https://x.com/kaepora/status/2127365359837544675",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYYRsvOWQAAueqS.png?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2127407449070002565",
-          "domain": "x.com",
-          "published": "2026-11-30T23:20:35+09:00",
-          "published_label": "2026/11/30(月) 23:20",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "Anthropic の大きな暗号論文の内容がわかったようです。\nナディム・コビッシとチャールズ・ホスキンソンは両方ともタイトルのハッシュを投稿した。私はそれらを自分で再計算しましたが、両方とも「2 のべき乗の円分円上の小さなランクの積分格子とモジュール格子のための準多項式量子アルゴリズム」と一致しました。そしてコビーシ氏は、クロードは完全に促しによって結果を見つけたようだと述べた。\nそれは膨大な量になるだろう。現在、インターネット全体が、量子コンピューターにも耐えられる新しい暗号化に切り替えようとしている。 Chrome、Signal、iMessage ではすでに使用されています。この論文は、新しい暗号化が構築される数学を正確に追跡します。そのため、新しいロックには完全に取り付けられる前に欠陥がある可能性があります。\nナディム・コビーシ (@kaepora)\n私の言うことを信じなくても大丈夫です！私は結果全体を見て、それが真実であることを知っています。すぐにわかりますよ！\n論文タイトルの SHA3 ハッシュは次のとおりです: 560296b35da4dc4add8104d573b5c479eb3c97c66b677a3513b5aaa6432aa387\n— https://x.com/kaepora/status/2127365359837544675"
-        },
-        {
-          "title": "probably one of the reasons why anthropic is delaying their new pretraining by over 6 weeks:\nChubby♨️ (@kimmonismus)\nDario Amodei just explained why Anthropic has been holding back its newest models:\nAnthropic paused the general release of new frontier models until its misuse classifiers are good enough. It also pushed pretraining of its next model back by at least six weeks, from November to January!\n- Over 100 more staff are moving from the core capability teams (RL, pretraining, inference) to safety and security work.\n- For 14 days after training, a new frontier model won't be used to make future models more capable. That's a first speed limit on recursive self-improvement.\nHe wants this in law for every frontier lab: a 60 to 90 day RSI waiting period and government testing that can block releases.\nSo the slow down starts it seems.\n— https://x.com/kimmonismus/status/2127397342219219058",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYYIiFFX0AAqV1P.jpg?name=small",
-            "https://pbs.twimg.com/media/HYYIi9LW8AA4vdD.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2127397791110676926",
-          "domain": "x.com",
-          "published": "2026-11-30T22:42:13+09:00",
-          "published_label": "2026/11/30(月) 22:42",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "おそらく、anthropic が新しい事前トレーニングを 6 週間以上遅らせている理由の 1 つは次のとおりです。\nぽっちゃり♨️ (@kimmonismus)\nダリオ・アモデイは、Anthropic が最新モデルを保留してきた理由を次のように説明しました。\nAnthropic は、分類器の誤用が十分に効果を発揮するまで、新しいフロンティア モデルの一般リリースを一時停止しました。また、次のモデルの事前トレーニングも 11 月から 1 月まで少なくとも 6 週間延期されました。\n- さらに 100 名を超えるスタッフが、コア機能チーム (RL、事前トレーニング、推論) から安全およびセキュリティの業務に異動しています。\n- トレーニング後 14 日間は、新しいフロンティア モデルは将来のモデルの機能を向上させるために使用されません。それが再帰的な自己改善における最初の速度制限です。\n同氏は、すべてのフロンティア研究所に対して、60日から90日間のRSI待機期間と、放出を阻止できる政府による検査を法律で制定することを望んでいる。\nそれで減速が始まるようです。\n— https://x.com/kimmonismus/status/2127397342219219058"
+          "is_new": false
         }
       ],
-      "elapsed": 0.7
+      "elapsed": 0.5
     },
     {
       "id": "x_haider1",
@@ -1214,6 +1206,61 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
+          "title": "i think openai's tensor paper will easily be this week's biggest news if it's AI's first genuinely original mathematical theory\nover the past few months, the narrative went from AI only solving useless problems to brute-forcing counterexamples and then to the convex hull argument after navier–stokes\nall in just a few months",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYcYn0-bYAAxnw0.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2127696713989124492",
+          "domain": "x.com",
+          "published": "2026-12-01T18:30:01+09:00",
+          "published_label": "2026/12/1(火) 18:30",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "openai のテンソル論文が AI の初の真に独創的な数学理論であれば、今週の最大のニュースになるのは間違いないと思う\n過去数か月間で、物語は、役に立たない問題を解決するだけの AI から総当たり反例へ、そしてナビエ・ストークスの後の凸包議論へと移りました。\nわずか数か月ですべて"
+        },
+        {
+          "title": "\"openai's tensor paper is increasingly being seen as a potential first instance of AI theory-building outside math's 'convex hull'\"\n— Math professor\nman... i used to think LLMs could replicate anything humans had done but couldn't come up with novel ideas\nclearly i was wrong\nJared Duker Lichtman (@jdlichtman)\nA consensus is emerging that the OpenAI paper on tensors may be the first instance of AI theory-building outside math's \"convex hull.\"\nIn 80+ pages it develops a framework how tensors give rise to latent geometric structure.\nSubsequent papers then apply the tensor framework for remarkable applications:\ne.g. bounds for matrix multiplication, integer multiplication, finite Fourier transforms, ....\n— https://x.com/jdlichtman/status/2127576567090188736",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYao14gaAAA4h5R.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2127656507668054111",
+          "domain": "x.com",
+          "published": "2026-12-01T15:50:16+09:00",
+          "published_label": "2026/12/1(火) 15:50",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "「openai のテンソル論文は、数学の『凸包』の外で AI 理論を構築する最初の例となる可能性があるとますます注目されています。」\n— 数学教授\n男...LLM は人間がやったことを何でも再現できると思っていましたが、斬新なアイデアは思いつきませんでした\n明らかに私は間違っていました\nジャレッド・デューカー・リヒトマン (@jdlichtman)\nOpenAI のテンソルに関する論文は、数学の「凸包」の外で AI 理論を構築した最初の例となる可能性があるというコンセンサスが得られつつあります。\n80 ページ以上で、テンソルが潜在的な幾何学的構造をどのように生み出すかというフレームワークを開発します。\nその後の論文では、テンソル フレームワークを注目すべきアプリケーションに適用しています。\n例:行列の乗算、整数の乗算、有限フーリエ変換などの境界。\n— https://x.com/jdlichtman/status/2127576567090188736"
+        },
+        {
+          "title": "HOT TAKE: given how fast both anthropic and openai are moving and how they're arguably in the lead right now, i can't help but think sam and dario are pushing for regulatory capture to slow down both closed and open-weight competitors",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/haider1/status/2127535645380022522",
+          "domain": "x.com",
+          "published": "2026-12-01T07:50:00+09:00",
+          "published_label": "2026/12/1(火) 07:50",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "注目：アントロピックとオープンアイの両方の動きがどれほど速く、彼らが現在おそらくリードしていることを考えると、サムとダリオがクローズドと無差別級の両方の競技者を遅らせるために規制上の捕獲を推進していると思わずにはいられません"
+        },
+        {
           "title": "oh ffs, not a decel blog post from sam now\nthis AI doom narrative benefits dario and sam by making it seem like only they know how to handle AI, set its pace and keep it safe... it's a duopoly move to control AI and shut out competition which would be terrible for humanity\nonly ACCELERATE\nSam Altman (@sama)\nWe need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.\nWe need this because we must ensure that people remain in control of the future.\nAI systems vastly beyond our understanding may also be beyond our control. In the immediate term, the limiters on progress will be around monitorability and alignment, but soon society will have to decide how much smarter than people we are comfortable with AI becoming, and this is a very deep question.\nThis is a high-level idea, and the details will matter a lot, but it seems quite important. It is not a natural position for me to be excited about, but I am. I love technology, and I love technological acceleration, but I love people more.\n— https://x.com/sama/status/2127475421830852976",
           "summary": "",
           "images": [
@@ -1229,7 +1276,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "ああ、FFS、サムからの decel ブログ投稿ではありません\nこの AI 破滅の物語は、ダリオとサムだけが AI を扱い、そのペースを設定し、安全に保つ方法を知っているかのように見せることで、ダリオとサムに利益をもたらします...これは AI を制御し、人類にとって恐ろしい競争を締め出すための複独占の動きです\n加速するだけ\nサム・アルトマン (@sama)\n超知能が人間と比べてどれだけ賢くなるかについては、制限が必要です。これらの制限は、安全対策に対する信頼が高まり、人間の能力が向上するにつれて、時間の経過とともに増加する可能性があります。\n私たちがこれを必要とするのは、人々が将来を確実にコントロールできるようにする必要があるからです。\n私たちの理解をはるかに超えた AI システムは、私たちの制御を超えている可能性もあります。短期的には、進歩を制限するのは監視可能性と整合性に関するものになるだろうが、間もなく社会は、AI が快適になることを私たちが許容する人々よりもどれだけ賢くなるかを決定する必要があり、これは非常に深い問題である。\nこれは高度なアイデアであり、詳細が非常に重要になりますが、非常に重要であると思われます。私にとって興奮するのは自然な姿勢ではありませんが、私は興奮しています。私はテクノロジーが大好きで、テクノロジーの加速も大好きですが、それよりも人間が大好きです。\n— https://x.com/sama/status/2127475421830852976"
         },
         {
@@ -1246,14 +1293,14 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "ダリオの最新のエッセイは、AIが暗号化で行った何かによって人類が揺さぶられたことをかなり明確にしている\nしかし問題は、彼が最後に同様の警告を発したとき、アンスロピックはそのわずか数日後に最強のモデル（作品5.5）をリリースしており、これが繰り返されれば誰も彼らの警告を真剣に受け止めないだろうということです"
         },
         {
           "title": "dario amodei hypocrisy is absolutely unreal\nthe last time he wanted to pace the frontier was on september 12\nafter that anthropic released opus 5.5 in 10 days, sonnet 5.5 in 16 days, haiku 5.5 in 25 days and fable/mythos 5.2... five new models within 58 days of dario's BS about slowing down AI progress\nDario Amodei (@DarioAmodei)\nIn We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.\nI also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.\n— https://x.com/DarioAmodei/status/2127395811915145423",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2127395005862187009/S1tcosG_?format=png&name=800x419"
+            "https://pbs.twimg.com/card_img/2127397091785785344/vGWPIJnp?format=png&name=800x419"
           ],
           "link": "https://x.com/haider1/status/2127415146960343528",
           "domain": "x.com",
@@ -1265,7 +1312,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "ダリオ・アモデイの偽善は絶対に非現実的だ\n彼が最後にフロンティアを歩こうと思ったのは9月12日だった\nその後、アントロピックは 10 日で作品 5.5、16 日でソネット 5.5、25 日で俳句 5.5、そして寓話/神話 5.2 をリリースしました...AI の進歩を遅らせるというダリオの BS の 58 日以内に 5 つの新しいモデル\nダリオ・アモデイ (@DarioAmodei)\n私は『フロンティアのペースを緩めなければならない』で、安全性が維持できる程度に AI の進歩のペースを遅くする必要があると主張しました。私は現在、AI 法に関する 5 つの原則を説明する第 2 部を執筆しました。これには、人間が AI 開発のループに確実に参加できるようにするための再帰的自己改善の速度制限も含まれます。\nまた、他の人にとって役立つことを願って、Anthropic が独自に講じたいくつかのステップについても説明します。たとえば、セキュリティと調整を向上させるために、次のモデルの事前トレーニングを少なくとも 6 週間遅らせました。\n— https://x.com/DarioAmodei/status/2127395811915145423"
         },
         {
@@ -1284,7 +1331,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "openai はエンタープライズ API 市場において人間界に深刻な圧力をかけている\nインテリジェンスの単位あたりのコストを見てください... つまり、oai のモデルとクロードが同じ仕事を行うタスクに 17 倍の金額を支払うことを正当化できる企業はありません。したがって、人類はこれに永遠に黙っているわけにはいかず、効率を改善する必要があります"
         },
         {
@@ -1303,7 +1350,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "驚くべきことに、中国人モデルが突然辺境から姿を消した\nほんの数か月前には彼らはそれに近づいていたので、彼らのチップが追いつき、より大規模なモデルを訓練するのに十分な計算能力を解放するまで、これは短期的な後退になる可能性があります -- 彼らがモデル設計やアルゴリズムで遅れているとは思いません、ただ計算の分野で遅れているだけだと思います"
         },
         {
@@ -1418,62 +1465,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "AI研究所は世界的な大混乱を引き起こす可能性のある「爆弾」の暴露を黙って見ている\nそれはそれです...準備をしてください\nスティーブ・ワイス (@sweis)\n暗号化インシデントレビューグループ\n— https://x.com/sweis/status/2126956656768799014"
-        },
-        {
-          "title": "openai models have consistently been ahead of anthropic and google in token efficiency\nbut even with that advantage, oai still falls behind google and anthropic in subscription value and people are having a better experience with opus 5.5 and neon right now",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYS408FakAEMHl4.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2127028554479349827",
-          "domain": "x.com",
-          "published": "2026-11-29T22:15:00+09:00",
-          "published_label": "2026/11/29(日) 22:15",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "openai モデルは、トークン効率において Anthropic や Google を常に上回っています。\nしかし、その利点があっても、oai はサブスクリプションの価値では依然として google や anthropic に及ばず、人々は今のところ opus 5.5 と neon の方が優れたエクスペリエンスを享受しています。"
-        },
-        {
-          "title": "openai's problem right now isn't just the models\nastra and sol 6.2 are really good but they sometimes burn through usage limits that keep getting nerfed... on top of that oai needs to fix its alignment and how its models communicate and fast because they're damn lazy to talk",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2126988289039020132",
-          "domain": "x.com",
-          "published": "2026-11-29T19:35:00+09:00",
-          "published_label": "2026/11/29(日) 19:35",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "openai が現在抱えている問題はモデルだけではありません\nastra と sol 6.2 は本当に優れていますが、時々使用制限を使い果たし、ナーフされ続けています...それに加えて、oai はその調整とモデルの通信方法と高速性を修正する必要があります。"
-        },
-        {
-          "title": "gemini 4 neon is genuinely an incredible model and one underrated thing about it is its AI writing style\ni find neon's writing the most natural followed by claude with astra probably being the worst of the three\ni hope google distill neon into gemma 5, 4.1 or something",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2126946832588636324",
-          "domain": "x.com",
-          "published": "2026-11-29T16:50:16+09:00",
-          "published_label": "2026/11/29(日) 16:50",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "gemini 4 neon は本当に素晴らしいモデルですが、過小評価されている点の 1 つは、その AI ライティング スタイルです。\nネオンの文章が最も自然で、次にクロードが続き、アストラはおそらく 3 つの中で最悪だと思います\nGoogleがネオンをgemma 5か4.1か何かに抽出してくれることを願っています"
         }
       ],
-      "elapsed": 1.0
+      "elapsed": 0.5
     },
     {
       "id": "x_testingcatalog",
@@ -1485,6 +1479,179 @@
       "via": "https://nitter.cf/testingcatalog/rss",
       "count": 15,
       "items": [
+        {
+          "title": "DAILY AI BRIEF 🗞 — Dec 1\nMODEL FORECAST 👀:\n- Claude Opus 5.6: soon?\n- Claude Sonnet 5.6: soon?\n- Grok 4.8: soon?\n- Gemini 4 Helium: this week?\n- Nano Banana Pro 2: soon?\n- Qwen4-27B: soon?\n- Qwen4-35B-A3B: soon?\nANTHROPIC $106.45 (+15.86%) 🔥:\n- Anthropic delayed pretraining of its next Claude model by at least six weeks to improve security and alignment.\n- Anthropic released theoretical lattice cryptography papers, saying they have no practical impact on today's security systems.\n- Claude Projects beta, which splits big jobs into parallel threads, expanded to Team and Enterprise plans.\n- The Claude Security plugin can now run as a GitHub Action to review PRs for vulnerabilities.\n- Claude Dispatch retires on December 7, with mobile control moving to Claude Projects.\n- Anthropic is preparing per-app access controls for Claude memory and a Markdown memory export.\nSPACEXSI $137.92 (+3.24%) 🔥:\n- Cursor is now Grok Build, rewritten from scratch and 3-10x faster.\n- Grok Bot group chats are now read-only, with one main bot routing work to the others.\nOPENAI 🔥:\n- Codex Cloud can now use a browser and desktop to build, test and reproduce bugs.\n- OpenAI called for evolving limits on how smart superintelligence can get, on ChatGPT's fourth anniversary.\n- OpenAI told researchers not to use its models on math that could break encryption, per The Information.\n- OpenAI is struggling to close its $20B round at a $1.25T valuation, per Financial Times.\n- Apple's amended lawsuit now accuses OpenAI of taking at least 481 trade secrets.\nGOOGLE $295.16 (+7.35%) 🔥:\n- Alphabet led a rebound in AI stocks, per Reuters.\n- Google updated Antigravity's terms so violations only affect Antigravity access, not the wider Google account.\n- Google AI Studio now hosts all Gemini API docs, with Markdown versions for agents.\n- Gemini 4 Argon and Carbon API prices double today as introductory pricing ends.\n- Google models out-earned Anthropic on OpenRouter for the first time in 2026.\n- Google is limiting what third-party AI agents can do with Gmail data, per The Information.\n- Google added a setting to keep Search history on while opting out of generative AI training.\nAMAZON $258.74 (+1.82%) 🔥:\n- AWS launched AI-native Quick Docs, Quick Sheets and Quick Slides at re:Invent.\nALIBABA $88.03 (−1.84%) 🔥:\n- Qwen released Qwen-Audio-3.1-Live, a full-duplex real-time speech model.\n- Qwen-Audio-3.1-TTS-Plus took #1 on both Artificial Analysis Speech Arena leaderboards.\n- Qwen4-35B-A3B was spotted in SGLang's AMD repo (via AiBattle_).\nMISTRAL 🔥:\n- Mistral released Clipstral, a 1.2B open-weight embedding model for images, video and text.\nPERPLEXITY 🔥:\n- A new Mobile Developer teammate turns any website into an iOS and Android app.\nNVIDIA $152.55 (+1.37%) 🔥:\n- NVIDIA expanded its export control compliance programs to tighten oversight of where its chips go.\n- Some multiyear Nvidia GPU rental rates fell 20% or more after US curbs, per The Information.\nAPPLE $354.00 (−1.27%) 🔥:\n- Apple signed deals with AP, CNN, BBC and others to bring their news into Siri AI answers.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n🚨 AI News | TestingCatalog (@testingcatalog)\nDAILY AI BRIEF 🗞 — Nov 27\nGOOGLE $273.10 (−2.13%) 🔥:\n- Gemini quota on Antigravity was reset for all users for Thanksgiving.\n- The Gemini app now has an option to Search Google (via SaiNemani1).\nOPENAI 🔥:\n- A GPT-6.2 billing bug is fixed, so Astra now hits limits 40% faster and Sol 25% faster, with a banked reset as an apology.\nNVIDIA $149.30 (−3.91%) 🔥:\n- Nvidia told Dell and Supermicro to pause AI server shipments to Malaysia, Singapore, Thailand and Indonesia under new US export rules, per Financial Times.\nSPACEXSI $127.44 (+1.30%) 🔥:\n- Grok Bot 1.3.0 is rolling out with smarter Slack bots, restock alerts, mobile buy now and automatic Teams setup.\n- Grok Bot plans now give 11% more usage, and up to 50% more for routines.\n- Grok Bot is working on \"Select anything, anywhere\" to attach any on-screen area to quick chat (via nima_owji).\nANTHROPIC $82.79 (+1.07%) 🔥:\n- Anthropic is testing Google Drive file management so Claude users can browse Docs, Sheets and Slides inside its UI.\nZHIPU AI $45.74 (+22.25%) 🔥:\n- GLM-5.5 missed its planned November release and could slip to Q1 2027 or later, per Reuters.\nMOONSHOT 🔥:\n- Moonshot is giving free Kimi API credits to scientific research teams worldwide.\n- The gap before Kimi K4 could stretch to a year or more if Moonshot loses overseas compute, per Reuters.\nCLOUDFLARE $283.30 (−1.39%) 🔥:\n- Search for Agents beta lets any site offer a search endpoint that returns Markdown to AI agents.\nHERMES 🔥:\n- Hermes Desktop is getting a major redesign early next week, focused on Hermes Agents.\n- A Bot Marketplace is coming, letting users share agents and start new bots from pre-made templates.\nPERPLEXITY 🔥:\n- Perplexity Teammates adoption among Max users is doubling every ten days.\n— https://x.com/testingcatalog/status/2126238130684535288",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/testingcatalog/status/2127666519215636697",
+          "domain": "x.com",
+          "published": "2026-12-01T16:30:02+09:00",
+          "published_label": "2026/12/1(火) 16:30",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": true,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "毎日の AI ブリーフ 🗞 — 12 月 1 日\nモデル予測 👀:\n- クロード作品 5.6: もうすぐ?\n- クロード・ソネット 5.6: もうすぐ?\n- Grok 4.8: もうすぐ?\n- ジェミニ 4 ヘリウム: 今週?\n- Nano Banana Pro 2: もうすぐですか?\n- Qwen4-27B: もうすぐ?\n- Qwen4-35B-A3B: もうすぐ?\nアントロピック $106.45 (+15.86%) 🔥:\n- Anthropic は、セキュリティと整合性を向上させるために、次の Claude モデルの事前トレーニングを少なくとも 6 週間遅らせました。\n- Anthropic は理論的な格子暗号に関する論文を発表し、それらは今日のセキュリティ システムに実質的な影響を与えないと述べた。\n- 大規模なジョブを並列スレッドに分割する Claude Projects ベータ版が、チーム プランとエンタープライズ プランに拡張されました。\n- Claude Security プラグインは、脆弱性の PR をレビューする GitHub アクションとして実行できるようになりました。\n- Claude Dispatch は 12 月 7 日に廃止され、モバイル管理は Claude Projects に移行します。\n- Anthropic は、Claude メモリと Markdown メモリ エクスポートに対するアプリごとのアクセス制御を準備しています。\nSPACEXSI $137.92 (+3.24%) 🔥:\n- カーソルは Grok Build になり、最初から書き直され、3 ～ 10 倍高速になりました。\n- Grok Bot のグループ チャットは読み取り専用になり、1 つのメイン ボットが作業を他のボットにルーティングします。\nオープンナイ🔥:\n- Codex Cloud は、ブラウザとデスクトップを使用してビルド、テスト、バグを再現できるようになりました。\n- OpenAI は、ChatGPT の 4 周年を記念して、超知能がどの程度賢くなるかについての限界を進化させるよう呼びかけました。\n- The Information によると、OpenAI は研究者に対し、暗号化を破る可能性のある数学に自社のモデルを使用しないよう指示しました。\n- Financial Times によると、OpenAI は 1.25 兆ドルの評価額で 200 億ドルのラウンドを完了するのに苦労しています。\n- Apple の修正訴訟で Open が非難される"
+        },
+        {
+          "title": "OPENAI 🔥: A global reset for ChatGPT Work and Codex is scheduled for tomorrow.\nUltrafast testing time 👀\nTibo (@thsottiaux)\nGlobal reset tomorrow around 4pm PST. We're so back\n— https://x.com/thsottiaux/status/2127647342405054646",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYcWYs2XIAAP7m8.jpg?name=small",
+            "https://pbs.twimg.com/media/HYcWYs9XoAAq9uK.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2127693968825561410",
+          "domain": "x.com",
+          "published": "2026-12-01T18:19:07+09:00",
+          "published_label": "2026/12/1(火) 18:19",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "OPENAI 🔥: ChatGPT Work と Codex のグローバル リセットは明日予定されています。\n超高速なテスト時間 👀\nティボ (@thsottiaux)\n明日午後 4 時 (太平洋標準時) 頃にグローバル リセットが行われます。戻ってきました\n— https://x.com/thsottiaux/status/2127647342405054646"
+        },
+        {
+          "title": "GOOGLE 🔥: Gemini usage quota on Antigravity has been reset once again.\nGemini 3.8 Flash and Gemini 4 Argon models are leaving from the model selector as well.\nLooks like we need one more model on the list now.\nSoon? 👀\nVarun Mohan (@_mohansolo)\nResetting Gemini quota on AGY for all users 🚀\nSome of the models like Gemini 3.8 Flash and Argon are leaving AGY. This allows us to simplify the options we provide in the model selector and consolidate capacity around the models you love like Neon.\nKeep swarming with Neon 🐝\n— https://x.com/_mohansolo/status/2127648858826223888",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYcJLaoXsAE723W.jpg?name=small",
+            "https://pbs.twimg.com/media/HYcJLatWUAEpecH.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2127679447977599159",
+          "domain": "x.com",
+          "published": "2026-12-01T17:21:25+09:00",
+          "published_label": "2026/12/1(火) 17:21",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "GOOGLE 🔥: Antigravity での Gemini の使用量割り当てが再びリセットされました。\nGemini 3.8 Flash モデルと Gemini 4 Argon モデルもモデル セレクターから削除されます。\nリストにはもう 1 つのモデルが必要なようです。\nすぐ？ 👀\nヴァルン・モハン (@_mohansolo)\nすべてのユーザーに対する AGY の Gemini クォータをリセットします 🚀\nGemini 3.8 Flash や Argon などの一部のモデルは AGY から撤退します。これにより、モデル セレクターで提供するオプションが簡素化され、Neon などのお気に入りのモデルに合わせて容量を統合することができます。\nネオンに群がり続けましょう 🐝\n— https://x.com/_mohansolo/status/2127648858826223888"
+        },
+        {
+          "title": "\"Daily AI Brief\" also arrives in email format from Monday to Saturday.\nOPT-IN below 👀",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2126996638229024768/uqhgJmAR?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/testingcatalog/status/2127666524131631227",
+          "domain": "x.com",
+          "published": "2026-12-01T16:30:04+09:00",
+          "published_label": "2026/12/1(火) 16:30",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "「Daily AI Brief」も月曜日から土曜日までメール形式で届きます。\n以下からオプトインしてください 👀"
+        },
+        {
+          "title": "BREAKING 🔥: Anthropic has officially announced its statement on new advancements in cryptography.\n> “The results do not have practical, real-world consequences for today’s security systems.”\n> “The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods.”\nYet, this topic has sparked loads of rumours and discussions today, which will very likely continue to happen now and then in 2027, due to even further advancements in AI capabilities.\nQuantum future 👀\nAnthropic (@AnthropicAI)\nToday, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.\nThe results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).\nFor real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we’re releasing today raise our overall confidence in unstructured lattices.\nWe shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group’s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the work, find its limits, and use it to guide stronger standards. We recommend continuing the transition to post-quantum cryptography, using hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.\nThe statement can be found here:\nAll four papers are available here:\n— https://x.com/AnthropicAI/status/2127538548119339339",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYaMso0XoAAJVW5.jpg?name=small",
+            "https://pbs.twimg.com/media/HYaMso0WIAAmH3b.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2127542577272348882",
+          "domain": "x.com",
+          "published": "2026-12-01T08:17:32+09:00",
+          "published_label": "2026/12/1(火) 08:17",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "速報 🔥: Anthropic は、暗号化の新たな進歩に関する声明を正式に発表しました。\n> 「この結果は、今日のセキュリティ システムに現実的な影響を与えるものではありません。」\n> 「ある論文の主な成果は、理論的には、量子コンピュータ上の 2 つの「ポスト量子」標準 (ML-KEM および ML-DSA) の背後にある数学的問題の一部を、これまで知られていた方法よりも漸近的に高速に解決するアルゴリズムです。」\nしかし、このトピックは今日、多くの噂や議論を引き起こしており、AI 機能のさらなる進歩により、2027 年にも時々起こり続ける可能性が非常に高いです。\n量子の未来 👀\nアンスロピック (@AnthropicAI)\n本日、私たちは格子暗号に関する一連の理論論文を発表しました。格子暗号とは、量子コンピューターでも解けないと考えられていた数学の問題を使用し、非常に複雑な暗号化でデータを保護する方法です。これは、モデルを評価し、暗号化セキュリティを攻撃しにくくするという継続的な作業の一環です。\nこの結果は、今日のセキュリティ システムにとって現実的な影響を及ぼしません。ある論文の主な成果は、理論的には、量子コンピュータ上の 2 つの「ポスト量子」標準 (ML-KEM および ML-DSA) の背後にある数学的問題の一部を、これまで知られていた方法よりも漸近的に高速に解決するアルゴリズムです。ただし、これは非常に大きなキー サイズ (実際に使用されるよりもはるかに大きい、キー サイズは情報の保護または検証時に使用されるデータ文字列の長さ) の場合にのみ行われます。\n実際の鍵サイズの場合、この方法は次のとおりです。"
+        },
+        {
+          "title": "Documented 🗞️",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2127535480879083520/kOUSedyy?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/testingcatalog/status/2127535793514160587",
+          "domain": "x.com",
+          "published": "2026-12-01T07:50:35+09:00",
+          "published_label": "2026/12/1(火) 07:50",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "文書化されました 🗞️"
+        },
+        {
+          "title": "Amazon announced new AI-native office tools during its AWS re:invent keynote.\n> \"Quick Docs, Quick Sheets, and Quick Slides give teams one place to review and refine work alongside agents that understand their business.\"\n> \"New industry catalog gives Quick specialized agents, plugins, connectors, and skills for seven industries, to handle domain-specific work from the start.\"\n> \"AWS and HP plan to bring Quick to business professionals, with hybrid inference delivering increased token efficiency to help employees become more productive.\"\n> \"Quick continues to add new features and capabilities, including a proactive assistant, connection to Kiro, and voice mode.\"",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2127455361498046464/img/JpzczI5rWsUfQa2_.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2127535791081730104",
+          "domain": "x.com",
+          "published": "2026-12-01T07:50:34+09:00",
+          "published_label": "2026/12/1(火) 07:50",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Amazon は、AWS re:invent の基調講演で、新しい AI ネイティブのオフィス ツールを発表しました。\n> 「クイック ドキュメント、クイック シート、クイック スライドにより、チームは自分たちのビジネスを理解しているエージェントと一緒に作業を確認し、改善するための 1 つの場所を得ることができます。」\n> 「新しい業界カタログでは、7 つの業界向けの Quick 特化エージェント、プラグイン、コネクタ、スキルが提供され、ドメイン固有の作業を最初から処理できます。」\n> 「AWS と HP は、ハイブリッド推論によりトークンの効率が向上し、従業員の生産性の向上を支援する Quick をビジネスプロフェッショナルに提供することを計画しています。」\n> 「Quick は、プロアクティブ アシスタント、Kiro への接続、音声モードなどの新しい機能を追加し続けます。」"
+        },
+        {
+          "title": "Truffle¹ stays at home and lets users access it through the companion desktop and iOS apps.\nThe first batch is shipping on January 31.\nCheck it 👀",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2126150293108805632/wIXcK0Sn?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/testingcatalog/status/2127529542394970235",
+          "domain": "x.com",
+          "published": "2026-12-01T07:25:45+09:00",
+          "published_label": "2026/12/1(火) 07:25",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Truffle¹ は自宅に留まり、ユーザーはコンパニオン デスクトップや iOS アプリを通じてアクセスできます。\n最初のロットは1月31日に出荷されます。\nチェックしてください👀"
+        },
+        {
+          "title": "Truffle has launched Truffle¹, a personal computer device and an always-on AI agent.\nIt learns from the user's activity during the day and dreams overnight to improve its own model.\nOnce given access to apps such as Gmail and Slack, Truffle can autonomously bring up what needs a user's attention. Users can also ask about something from months ago, like a restaurant mentioned in an old text, and have Truffle find it.\nTruffle says all data is processed and stored on the device, unless users connect to outside AI services.\nVideo\ntruffle (@itsalltruffles)\nTruffle¹: A computer shaped by you\nIt connects to everything you use, and every night it dreams, training its own model on your day.\nOrder now at\nVideo\n— https://x.com/itsalltruffles/status/2127462674107859063",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2127529308918804480/img/Xrkyrk2M3Fua3rGx.jpg?name=small",
+            "https://pbs.twimg.com/amplify_video_thumb/2127289650301779969/img/-4pKbxPXvvyx0bQW.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2127529539295162514",
+          "domain": "x.com",
+          "published": "2026-12-01T07:25:44+09:00",
+          "published_label": "2026/12/1(火) 07:25",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Truffle は、パーソナル コンピュータ デバイスおよび常時稼働の AI エージェントである Truffle¹ を発売しました。\n日中のユーザーのアクティビティから学習し、独自のモデルを改善するために一晩夢想します。\nGmail や Slack などのアプリへのアクセスが許可されると、Truffle はユーザーの注意が必要なものを自律的に表示します。ユーザーは、古い文書で言及されているレストランなど、数か月前のことについて質問し、Truffle にそれを見つけてもらうこともできます。\nTruffle氏によると、ユーザーが外部のAIサービスに接続しない限り、すべてのデータは処理され、デバイス上に保存されるという。\nビデオ\nトリュフ (@itsalltruffles)\nTruffle¹: あなたが形作ったコンピューター\nそれはあなたが使用するものすべてに接続し、毎晩夢を見て、あなたの日に合わせて独自のモデルをトレーニングします。\n今すぐ注文してください\nビデオ\n— https://x.com/itsalltruffles/status/2127462674107859063"
+        },
         {
           "title": "Anthropic is retiring Claude Dispatch feature on December 7.\nClaude Dispatch used to let users control their Claude desktop apps from mobile.\nThis feature will instead be available via the latest version of Claude Projects.\n> “New projects (beta, rolling out gradually on Pro, Max, and Ultra) let you message Claude from your phone and work with files on your computer while it’s awake and connected.”",
           "summary": "",
@@ -1502,7 +1669,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Anthropic は、12 月 7 日にクロード ディスパッチ機能を廃止します。\nClaude Dispatch を使用すると、ユーザーはモバイルから Claude デスクトップ アプリを制御できました。\nこの機能は、Claude Projects の最新バージョンを通じて利用できるようになります。\n> 「新しいプロジェクト (ベータ版、Pro、Max、Ultra で段階的に展開) により、携帯電話からクロードにメッセージを送信したり、コンピューターが起動して接続されている間にコンピューター上のファイルを操作したりできるようになります。」"
         },
         {
@@ -1521,7 +1688,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "ANTHROPIC 🔥: Claude Code の Claude Security プラグインを、PR の脆弱性を発見するための GitHub アクションとして使用できるようになりました。\n> スキャナーの所見は、リアルタイムで優先順位付けおよび監視することもできます。\nこれは、Claude であれ他のモデルであれ、多くの企業にとって実装すべき重要なステップです。\nしかし、最終的な役割は AI エージェントであり、本番アプリや他のエージェントをリアルタイムで保護することになります。私たちはまだこの変化を目の当たりにしようとしています。"
         },
         {
@@ -1542,7 +1709,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "SPACEXSI 🔥: カーソルは、最新バージョンでは正式に Grok Build という名前に変更されます。\n報告によると、現在ははるかに高速になり、使用するメモリも少なくなりました。\n> 「チャットとモデルはすべてまだここにあります。」\n> 「Grok Build は、より大規模な作業向けのプロジェクトを備えた高速アプリです。」\n私にとっては一つの時代が終わったような気がします。カーソルは「Vibecoding」の基礎にありました。\nGrok は「allyourchatsbelongtous」コードを使用しました 👀\nGrok ビルド (@build)\n現在、Cursor は Grok Build になります。\nこちらも一から書き直しました。 3 ～ 10 倍高速で、メモリ使用量も少なくなります。\nビデオ\n— https://x.com/build/status/2127470300136964424"
         },
         {
@@ -1561,7 +1728,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Embo のテストでは、Cortex トレーニングのコンピューティング能力が向上するにつれて、平均タスク エラーが約 70% から 20% に減少しました。\n同社によれば、Cortexはすでに40以上の異なるタスクを処理できるという。\n見てください👀"
         },
         {
@@ -1582,27 +1749,8 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Emboは、同社がこれまでに構築した最大の人型脳と呼ぶCortexをリリースし、人型ロボットが家事を自力で完了できるようにした。\nCortex は、インターネット ビデオを視聴し、世界的に正確なシミュレーションで物理世界の動きを練習することで、物理世界がどのように動作するかについてトレーニングされた 350 億のパラメーター モデルです。\nEmbo のデモでは、ロボットが冷蔵庫からボトルを取り出したり、食器洗い機から荷物を降ろしたりできます。何かが滑ったり、人がボウルを動かしたりしても、再調整して動き続けることができます。\nビデオ\nビデオ\nダニハル・ハフナー (@danijar)\n@EmboAI で最初のモデルである Cortex を発表できて興奮しています! 🧠🚀\nコーテックスは世界最大の人型脳です。ヒューマノイドを制御して、運動動作を通じて長期的なタスクを実行します。\nビデオ\n— https://x.com/danijar/status/2127454824325410938"
-        },
-        {
-          "title": "Documented 🗞️",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2127470217869844480/i3k30uxK?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/testingcatalog/status/2127470175452803120",
-          "domain": "x.com",
-          "published": "2026-12-01T03:29:50+09:00",
-          "published_label": "2026/12/1(火) 03:29",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "文書化されました 🗞️"
         },
         {
           "title": "Belfort has released Bel-0, a first-of-its-kind end-to-end encrypted AI model.\nBelfort says the encrypted answers differ from regular Llama in only 0.028% of tokens. It is aiming Bel-0 at hospitals and banks, which keep their most sensitive files away from AI because the provider can read them.\nIt performs the encryption on device and uses Meta's Llama 3.1 8B to process encrypted questions. The answer is then decrypted back on that device after processing, with the server only receiving and processing encrypted data.\nBelfort says the encrypted answers are 99.97% identical to regular Llama answers. Bel-0 is aimed at sensitive data work in hospitals and banks, which can't risk having a provider access their files.\nVideo\nLaurens De Poorter (@laurensdp)\nFour years ago today, ChatGPT launched, and AI started reading everything we type.\nToday we’re releasing Bel-0, a research preview of the first end-to-end encrypted LLM.\nYour prompt and the answer stay encrypted the entire time, even while the model works on them.\nNobody but you can read them. Not us, not the cloud.\nTry it in your browser:\nVideo\n— https://x.com/laurensdp/status/2127403163921899857",
@@ -1621,170 +1769,11 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Belfort は、この種では初のエンドツーエンド暗号化 AI モデルである Bel-0 をリリースしました。\nベルフォート氏によると、暗号化された回答は通常のラマとトークンのわずか0.028％が異なるという。 Bel-0は、プロバイダーがファイルを読み取ることができるため、最も機密性の高いファイルをAIから遠ざけている病院や銀行を狙っています。\nデバイス上で暗号化を実行し、Meta の Llama 3.1 8B を使用して暗号化された質問を処理します。回答は処理後にデバイス上で復号化され、サーバーは暗号化されたデータのみを受信して​​処理します。\nベルフォート氏によると、暗号化された回答は通常のラマの回答と99.97%同一だという。 Bel-0 は、プロバイダーがファイルにアクセスする危険を冒すことができない病院や銀行での機密データ作業を目的としています。\nビデオ\nローレンス・デ・ポールター (@laurensdp)\n4 年前の今日、ChatGPT が開始され、AI が私たちが入力するすべてのものを読み取り始めました。\n本日、私たちは最初のエンドツーエンド暗号化 LLM の研究プレビューである Bel-0 をリリースします。\nプロンプトと回答は、モデルが動作している間も含め、常に暗号化されたままになります。\nあなた以外の誰も読むことができません。私たちでも、クラウドでもありません。\nブラウザで試してみてください:\nビデオ\n— https://x.com/laurensdp/status/2127403163921899857"
-        },
-        {
-          "title": "Replies are slow during the research preview, with the first word appearing after about 5 seconds. Belfort expects next year's Bel-1 to be 20 times faster.\nFor now, all users share one encryption key, so Belfort asks them to try it with test data only.\nTest it out 👀",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2127213012465627136/APxqwdN3?format=png&name=800x419"
-          ],
-          "link": "https://x.com/testingcatalog/status/2127467746245963842",
-          "domain": "x.com",
-          "published": "2026-12-01T03:20:11+09:00",
-          "published_label": "2026/12/1(火) 03:20",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "研究プレビュー中は応答が遅く、最初の単語が表示されるのは約 5 秒後です。ベルフォート氏は、来年の Bel-1 は 20 倍の速度になると予想しています。\n現時点では、すべてのユーザーが 1 つの暗号化キーを共有しているため、Belfort 氏はテスト データのみでそれを試すように求めています。\n試してみてください 👀"
-        },
-        {
-          "title": "According to OpenRouter, Google models overtook Anthropic models in usage for the first time in 2026.\nA good indicator showing that Gemini 4 Neon was a move in the right direction. Yet, I am sure that the majority of this usage was \"testing\"!\nOpenRouter (@OpenRouter)\nYesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026.\nGoogle was also the top model maker by total spend across the platform.\nIf you'd like to try Gemini 4 Neon, you can get started here:\n— https://x.com/OpenRouter/status/2127441848339988867",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYZDtGSWwAA-GWS.jpg?name=small",
-            "https://pbs.twimg.com/media/HYZDtGSWgAAdzDi.jpg?name=small",
-            "https://pbs.twimg.com/media/HYYxFAeaoAAqqzK.png?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2127462323585761339",
-          "domain": "x.com",
-          "published": "2026-12-01T02:58:38+09:00",
-          "published_label": "2026/12/1(火) 02:58",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "OpenRouter によると、2026 年に Google モデルの使用量が初めて Anthropic モデルを上回りました。\nジェミニ4ネオンが正しい方向への動きであることを示す良い指標です。しかし、この使用法の大部分は「テスト」だったと私は確信しています。\nオープンルーター (@OpenRouter)\n昨日、OpenRouter ユーザーは、2026 年で初めて Anthropic のモデルよりも Google のモデルに多くの費用を費やしました。\nGoogle は、プラットフォーム全体の総支出額でもトップのモデルメーカーでした。\nGemini 4 Neon を試してみたい場合は、ここから始めることができます。\n— https://x.com/OpenRouter/status/2127441848339988867"
-        },
-        {
-          "title": "Memory files are already accessible via account data import or through Claude UI, so this export button is mainly a QOL improvement.\nDocumented 🗞️",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2127457046513491968/COiV9naA?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/testingcatalog/status/2127457271340781901",
-          "domain": "x.com",
-          "published": "2026-12-01T02:38:34+09:00",
-          "published_label": "2026/12/1(火) 02:38",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "メモリ ファイルにはすでにアカウント データのインポートまたは Claude UI を通じてアクセスできるため、このエクスポート ボタンは主に QOL の向上に役立ちます。\n文書化されました 🗞️"
-        },
-        {
-          "title": "Anthropic is preparing new enhancements to Claude memory, allowing users to configure which apps can access it.\nCurrently, only Claude Code is on the list, with Duet being a potential future addition.\nIn addition, a dedicated button to download memories as Markdown files is in the works.",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYY-zdkXAAAokM-.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2127457268492898524",
-          "domain": "x.com",
-          "published": "2026-12-01T02:38:33+09:00",
-          "published_label": "2026/12/1(火) 02:38",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "Anthropic は、クロード メモリの新しい機能強化を準備しており、ユーザーがどのアプリがアクセスできるかを設定できるようにしています。\n現在、リストにはクロード コードのみが含まれており、将来的にはデュエットが追加される可能性があります。\nさらに、思い出を Markdown ファイルとしてダウンロードするための専用ボタンも準備中です。"
-        },
-        {
-          "title": "Rhem Labs has unveiled Rhosie, a home care robot built to look after a family member.\nRhosie is designed to check in on a person in need and get help if necessary. It has six health sensors that keep track of how its user’s health is developing over time. Rhem says Rhosie can do all of this autonomously, with nobody outside the home steering it or accessing its cameras.\nIt can also help with chores like dishes and laundry.\nWe are slowly moving towards a future in which appliance robots enter households for certain use cases. Even though it seems distant, it is likely inevitable.\nIt's hard to predict how fast it will progress without proper hands-on testing. For robots to enter households, they need to provide an exceptional experience with no maintenance required. Remote control as a backup here feels like a solution tho.\nNeeds testing 👀",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2127445018747273218/img/zss36QdO3VS69SmA.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2127452623531888866",
-          "domain": "x.com",
-          "published": "2026-12-01T02:20:06+09:00",
-          "published_label": "2026/12/1(火) 02:20",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "Rhem Labsは、家族の世話をするために作られたホームケアロボット、Rhosieを発表した。\nRhosie は、困っている人の様子をチェックし、必要に応じて助けが得られるように設計されています。 6 つの健康センサーがあり、ユーザーの健康状態が時間の経過とともにどのように変化するかを追跡します。レーム氏によれば、ロージーはこれらすべてを自律的に行​​うことができ、家の外にいる誰も操縦したり、カメラにアクセスしたりする必要はありません。\n食器洗いや洗濯などの家事にも役立ちます。\n私たちは、特定のユースケースで家電ロボットが家庭に導入される未来に向けて、ゆっくりと前進しています。遠いように見えても、それはおそらく避けられないでしょう。\n適切な実践テストを行わない限り、どれくらいの速度で進歩するかを予測するのは困難です。ロボットが家庭に導入されるには、メンテナンスを必要とせずに優れたエクスペリエンスを提供する必要があります。ここでのバックアップとしてのリモートコントロールは解決策のように思えます。\nテストが必要です 👀"
-        },
-        {
-          "title": "Rhem says that if Rhosie ever needs to be steered remotely in their home, the customer gets it for free.\nFirst deliveries are planned for Q3 2027.\nTake a look 👀",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2126125396533891073/AcDUfL2h?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/testingcatalog/status/2127452625712926873",
-          "domain": "x.com",
-          "published": "2026-12-01T02:20:06+09:00",
-          "published_label": "2026/12/1(火) 02:20",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "レーム氏によると、ロージーを自宅で遠隔操作する必要が生じた場合、顧客は無料でそれを利用できるという。\n最初の納入は 2027 年第 3 四半期に予定されています。\n見てください👀"
-        },
-        {
-          "title": "MISTRAL 🔥: Clipstral, a new 1.2B-parameter open-weight model for embedding images, videos, and multilingual text, is now available on HuggingFace!\nMistral Multimodal Embed (Clipstral) was evaluated across 37 benchmarks and ranks on the Pareto frontier for performance and speed on image & video retrieval and classification.\nMistral AI (@MistralAI)\nMeet Mistral Multimodal Embed, aka Clipstral: a 1.2B-parameter open-weight model that embeds images, videos and multilingual text into one shared space.\nIt delivers the strongest image and video retrieval performance of any open-weight multimodal model with up to 4B parameters. It runs on a single NVIDIA H100 or H200 GPU, on-premise or in your VPC.\nReal collections are messy: images and videos at any resolution, captions from one word to a paragraph, in many languages.\nClipstral turns all of it into points in one shared space. Same meaning, same place.\nSearch, classification and deduplication become a nearest-neighbour lookup.\nWeights, code, tech report:\n— https://x.com/MistralAI/status/2127405079850271079",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYYc8N7WAAEIC8G.jpg?name=small",
-            "https://pbs.twimg.com/media/HYYc8K2WAAIWnwB.jpg?name=small",
-            "https://pbs.twimg.com/media/HYYc8UQXUAArO1i.jpg?name=small",
-            "https://pbs.twimg.com/media/HYYc8NxWIAAU1v6.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2127419703127642136",
-          "domain": "x.com",
-          "published": "2026-12-01T00:09:17+09:00",
-          "published_label": "2026/12/1(火) 00:09",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "MISTRAL 🔥: 画像、ビデオ、多言語テキストを埋め込むための新しい 1.2B パラメーターのオープンウェイト モデルである Clipstral が、HuggingFace で利用できるようになりました。\nMistral Multimodal Embed (Clipstral) は 37 のベンチマークにわたって評価され、画像とビデオの検索と分類のパフォーマンスと速度に関してパレート フロンティアでランク付けされました。\nミストラルAI (@MistralAI)\nMistral Multimodal Embed、別名 Clipstral をご紹介します。画像、ビデオ、多言語テキストを 1 つの共有スペースに埋め込む 1.2B パラメータのオープンウェイト モデルです。\n最大 4B パラメータを備えたオープンウェイト マルチモーダル モデルの中で最も強力な画像およびビデオ検索パフォーマンスを実現します。オンプレミスまたは VPC 内の単一の NVIDIA H100 または H200 GPU で実行されます。\n実際のコレクションは乱雑です。あらゆる解像度の画像やビデオ、単語から段落までのキャプション、さまざまな言語が含まれています。\nClipstral は、すべてを 1 つの共有スペース内のポイントに変換します。同じ意味、同じ場所。\n検索、分類、重複排除は最近傍検索になります。\n重量、コード、技術レポート:\n— https://x.com/MistralAI/status/2127405079850271079"
-        },
-        {
-          "title": "ANTHROPIC 🔥: Pre-training of the next Claude model has been delayed by 6 weeks.\n> “For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.”\nThis very likely doesn’t impact 5.6 series tho.\nPacing the frontier v2 👀\nDario Amodei (@DarioAmodei)\nIn We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.\nI also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.\n— https://x.com/DarioAmodei/status/2127395811915145423",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYYJfkgXIAA9mDC.jpg?name=small",
-            "https://pbs.twimg.com/media/HYYJfkoWsAEfeBW.jpg?name=small",
-            "https://pbs.twimg.com/card_img/2127395005862187009/S1tcosG_?format=png&name=800x419"
-          ],
-          "link": "https://x.com/testingcatalog/status/2127398318561227167",
-          "domain": "x.com",
-          "published": "2026-11-30T22:44:18+09:00",
-          "published_label": "2026/11/30(月) 22:44",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "ANTHROPIC 🔥: 次のクロード モデルの事前トレーニングは 6 週間遅れました。\n> 「たとえば、セキュリティと調整を向上させるために、次のモデルの事前トレーニングを少なくとも 6 週間遅らせました。」\nこれは 5.6 シリーズには影響しない可能性が高いです。\nフロンティア v2 をペースアップ 👀\nダリオ・アモデイ (@DarioAmodei)\n私は『フロンティアのペースを緩めなければならない』で、安全性が維持できる程度に AI の進歩のペースを遅くする必要があると主張しました。私は現在、AI 法に関する 5 つの原則を説明する第 2 部を執筆しました。これには、人間が AI 開発のループに確実に参加できるようにするための再帰的自己改善の速度制限も含まれます。\nまた、他の人にとって役立つことを願って、Anthropic が独自に講じたいくつかのステップについても説明します。たとえば、セキュリティと調整を向上させるために、次のモデルの事前トレーニングを少なくとも 6 週間遅らせました。\n— https://x.com/DarioAmodei/status/2127395811915145423"
         }
       ],
-      "elapsed": 4.0
+      "elapsed": 1.7
     }
   ]
 }
