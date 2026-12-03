@@ -156,6 +156,22 @@
     {
       "id": "ecnp_08",
       "type": "google_news",
+      "name": "NE株式会社",
+      "query": "\"NE株式会社\"",
+      "must_match": [
+        "NE株式会社",
+        "NE Korea",
+        "441A"
+      ],
+      "limit": 5,
+      "enabled": true,
+      "exclude_match": [
+        "Tangerine"
+      ]
+    },
+    {
+      "id": "ecnp_09",
+      "type": "google_news",
       "name": "株式会社E-Grant",
       "query": "\"E-Grant\"",
       "must_match": [
@@ -223,22 +239,6 @@
         "売上",
         "販促",
         "プロモーション"
-      ]
-    },
-    {
-      "id": "ecnp_09",
-      "type": "google_news",
-      "name": "NE株式会社",
-      "query": "\"NE株式会社\"",
-      "must_match": [
-        "NE株式会社",
-        "NE Korea",
-        "441A"
-      ],
-      "limit": 5,
-      "enabled": true,
-      "exclude_match": [
-        "Tangerine"
       ]
     },
     {
@@ -406,10 +406,10 @@
     {
       "id": "ecnp_109",
       "type": "google_news",
-      "name": "株式会社クレッシェンドラボ",
-      "query": "\"クレッシェンドラボ\"",
+      "name": "株式会社ripples",
+      "query": "\"ripples\"",
       "must_match": [
-        "クレッシェンドラボ"
+        "ripples"
       ],
       "limit": 5,
       "enabled": true
@@ -428,6 +428,17 @@
     {
       "id": "ecnp_110",
       "type": "google_news",
+      "name": "株式会社クレッシェンドラボ",
+      "query": "\"クレッシェンドラボ\"",
+      "must_match": [
+        "クレッシェンドラボ"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_111",
+      "type": "google_news",
       "name": "AnyMind Japan株式会社",
       "query": "\"AnyMind Japan\"",
       "must_match": [
@@ -438,7 +449,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_111",
+      "id": "ecnp_112",
       "type": "google_news",
       "name": "auコマース＆ライフ株式会社",
       "query": "\"auコマース＆ライフ\"",
@@ -449,7 +460,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_112",
+      "id": "ecnp_113",
       "type": "google_news",
       "name": "studio15株式会社",
       "query": "\"studio15\"",
@@ -460,7 +471,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_113",
+      "id": "ecnp_114",
       "type": "google_news",
       "name": "エボラニ株式会社",
       "query": "\"エボラニ\"",
@@ -471,7 +482,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_114",
+      "id": "ecnp_115",
       "type": "google_news",
       "name": "スマートシェア株式会社",
       "query": "\"スマートシェア\"",
@@ -528,7 +539,7 @@
       ]
     },
     {
-      "id": "ecnp_115",
+      "id": "ecnp_116",
       "type": "google_news",
       "name": "ソーシャルワイヤー株式会社",
       "query": "\"ソーシャルワイヤー\"",
@@ -539,7 +550,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_116",
+      "id": "ecnp_117",
       "type": "google_news",
       "name": "株式会社COIM",
       "query": "\"COIM\"",
@@ -621,7 +632,7 @@
       ]
     },
     {
-      "id": "ecnp_117",
+      "id": "ecnp_118",
       "type": "google_news",
       "name": "株式会社Mico",
       "query": "\"Mico\" EC",
@@ -678,23 +689,12 @@
       ]
     },
     {
-      "id": "ecnp_118",
+      "id": "ecnp_119",
       "type": "google_news",
       "name": "株式会社WACUL",
       "query": "\"WACUL\"",
       "must_match": [
         "WACUL"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_119",
-      "type": "google_news",
-      "name": "株式会社Xmaker",
-      "query": "\"Xmaker\"",
-      "must_match": [
-        "Xmaker"
       ],
       "limit": 5,
       "enabled": true
@@ -774,6 +774,17 @@
     {
       "id": "ecnp_120",
       "type": "google_news",
+      "name": "株式会社Xmaker",
+      "query": "\"Xmaker\"",
+      "must_match": [
+        "Xmaker"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_121",
+      "type": "google_news",
       "name": "株式会社ec",
       "query": "\"株式会社ec\"",
       "must_match": [
@@ -843,7 +854,7 @@
       ]
     },
     {
-      "id": "ecnp_121",
+      "id": "ecnp_122",
       "type": "google_news",
       "name": "株式会社アパレルウェブ",
       "query": "\"アパレルウェブ\"",
@@ -854,7 +865,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_122",
+      "id": "ecnp_123",
       "type": "google_news",
       "name": "株式会社ウェブライフ",
       "query": "\"ウェブライフ\"",
@@ -865,7 +876,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_123",
+      "id": "ecnp_124",
       "type": "google_news",
       "name": "株式会社キャッチボール",
       "query": "\"株式会社キャッチボール\"",
@@ -876,7 +887,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_124",
+      "id": "ecnp_125",
       "type": "google_news",
       "name": "株式会社ジェネラルトレーディング",
       "query": "\"ジェネラルトレーディング\"",
@@ -887,7 +898,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_125",
+      "id": "ecnp_126",
       "type": "google_news",
       "name": "株式会社ニッセンLINX",
       "query": "\"ニッセンLINX\"",
@@ -898,7 +909,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_126",
+      "id": "ecnp_127",
       "type": "google_news",
       "name": "株式会社ファン・マーケティング",
       "query": "\"ファン・マーケティング\" 株式会社",
@@ -911,7 +922,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_127",
+      "id": "ecnp_128",
       "type": "google_news",
       "name": "株式会社メルカート",
       "query": "\"メルカート\" EC",
@@ -983,23 +994,12 @@
       ]
     },
     {
-      "id": "ecnp_128",
+      "id": "ecnp_129",
       "type": "google_news",
       "name": "株式会社リスマ",
       "query": "\"リスマ\"",
       "must_match": [
         "リスマ"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_129",
-      "type": "google_news",
-      "name": "株式会社中小企業のチカラ",
-      "query": "\"中小企業のチカラ\"",
-      "must_match": [
-        "中小企業のチカラ"
       ],
       "limit": 5,
       "enabled": true
@@ -1070,6 +1070,17 @@
     {
       "id": "ecnp_130",
       "type": "google_news",
+      "name": "株式会社中小企業のチカラ",
+      "query": "\"中小企業のチカラ\"",
+      "must_match": [
+        "中小企業のチカラ"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_131",
+      "type": "google_news",
       "name": "株式会社売れる越境EC社",
       "query": "\"売れる越境EC社\"",
       "must_match": [
@@ -1079,7 +1090,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_131",
+      "id": "ecnp_132",
       "type": "google_news",
       "name": "株式会社識学",
       "query": "\"識学\"",
@@ -1090,7 +1101,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_132",
+      "id": "ecnp_133",
       "type": "google_news",
       "name": "角川流通倉庫株式会社",
       "query": "\"角川流通倉庫\"",
@@ -1101,7 +1112,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_133",
+      "id": "ecnp_134",
       "type": "google_news",
       "name": "Gastroduce Japan株式会社",
       "query": "\"Gastroduce\"",
@@ -1112,7 +1123,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_134",
+      "id": "ecnp_135",
       "type": "google_news",
       "name": "売れるAIマーケティング社株式会社",
       "query": "\"売れるAIマーケティング社\"",
@@ -1123,23 +1134,12 @@
       "enabled": true
     },
     {
-      "id": "ecnp_135",
+      "id": "ecnp_136",
       "type": "google_news",
       "name": "株式会社hide&seek",
       "query": "\"hide&seek\"",
       "must_match": [
         "hide&seek"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_136",
-      "type": "google_news",
-      "name": "株式会社ripples",
-      "query": "\"ripples\"",
-      "must_match": [
-        "ripples"
       ],
       "limit": 5,
       "enabled": true
@@ -1857,6 +1857,17 @@
     {
       "id": "ecnp_172",
       "type": "google_news",
+      "name": "Crevo株式会社",
+      "query": "\"Crevo\"",
+      "must_match": [
+        "Crevo"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_173",
+      "type": "google_news",
       "name": "JAPANAI株式会社",
       "query": "\"JAPANAI\" AI",
       "must_match": [
@@ -1874,7 +1885,7 @@
       ]
     },
     {
-      "id": "ecnp_173",
+      "id": "ecnp_174",
       "type": "google_news",
       "name": "Limelight株式会社",
       "query": "\"Limelight\" EC",
@@ -1931,7 +1942,7 @@
       ]
     },
     {
-      "id": "ecnp_174",
+      "id": "ecnp_175",
       "type": "google_news",
       "name": "SBペイメントサービス株式会社",
       "query": "\"SBペイメントサービス\"",
@@ -1942,7 +1953,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_175",
+      "id": "ecnp_176",
       "type": "google_news",
       "name": "VALX株式会社",
       "query": "\"VALX\"",
@@ -1953,7 +1964,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_176",
+      "id": "ecnp_177",
       "type": "google_news",
       "name": "successfee株式会社",
       "query": "\"successfee\"",
@@ -1964,7 +1975,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_177",
+      "id": "ecnp_178",
       "type": "google_news",
       "name": "アイランド株式会社",
       "query": "\"アイランド\"",
@@ -1975,7 +1986,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_178",
+      "id": "ecnp_179",
       "type": "google_news",
       "name": "アジアンブリッジ株式会社",
       "query": "\"アジアンブリッジ\"",
@@ -1997,17 +2008,6 @@
           "origin": "site"
         }
       ]
-    },
-    {
-      "id": "ecnp_179",
-      "type": "google_news",
-      "name": "オリナス株式会社",
-      "query": "\"オリナス\"",
-      "must_match": [
-        "オリナス"
-      ],
-      "limit": 5,
-      "enabled": true
     },
     {
       "id": "ecnp_18",
@@ -2069,6 +2069,17 @@
     {
       "id": "ecnp_180",
       "type": "google_news",
+      "name": "オリナス株式会社",
+      "query": "\"オリナス\"",
+      "must_match": [
+        "オリナス"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_181",
+      "type": "google_news",
       "name": "キーコーヒー株式会社",
       "query": "\"キーコーヒー\"",
       "must_match": [
@@ -2078,7 +2089,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_181",
+      "id": "ecnp_182",
       "type": "google_news",
       "name": "ジャグー株式会社",
       "query": "\"ジャグー\"",
@@ -2089,7 +2100,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_182",
+      "id": "ecnp_183",
       "type": "google_news",
       "name": "ストアレコード株式会社",
       "query": "\"ストアレコード\"",
@@ -2100,7 +2111,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_183",
+      "id": "ecnp_184",
       "type": "google_news",
       "name": "ディーエムソリューションズ株式会社",
       "query": "\"ディーエムソリューションズ\"",
@@ -2111,7 +2122,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_184",
+      "id": "ecnp_185",
       "type": "google_news",
       "name": "デジタルアスリート株式会社",
       "query": "\"デジタルアスリート\"",
@@ -2122,7 +2133,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_185",
+      "id": "ecnp_186",
       "type": "google_news",
       "name": "ナイル株式会社",
       "query": "\"ナイル\"",
@@ -2133,7 +2144,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_186",
+      "id": "ecnp_187",
       "type": "google_news",
       "name": "フュージョン株式会社",
       "query": "\"フュージョン\"",
@@ -2162,7 +2173,7 @@
       ]
     },
     {
-      "id": "ecnp_187",
+      "id": "ecnp_188",
       "type": "google_news",
       "name": "ペタビット株式会社",
       "query": "\"ペタビット\"",
@@ -2173,7 +2184,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_188",
+      "id": "ecnp_189",
       "type": "google_news",
       "name": "メグリ株式会社",
       "query": "\"メグリ\"",
@@ -2184,7 +2195,64 @@
       "enabled": true
     },
     {
-      "id": "ecnp_189",
+      "id": "ecnp_19",
+      "type": "google_news",
+      "name": "株式会社アルド",
+      "query": "\"アルド\" EC",
+      "must_match": [
+        "アルド"
+      ],
+      "limit": 5,
+      "enabled": true,
+      "context_match": [
+        "EC",
+        "コマーズ",
+        "通販",
+        "ネットショップ",
+        "ネット通販",
+        "ショッピング",
+        "楽天",
+        "Amazon",
+        "アマゾン",
+        "ヤフー",
+        "Yahoo",
+        "Qoo10",
+        "ショップ",
+        "出店",
+        "越境",
+        "D2C",
+        "決済",
+        "物流",
+        "倉庫",
+        "在庫",
+        "受注",
+        "CRM",
+        "SaaS",
+        "マーケティング",
+        "広告",
+        "SNS",
+        "カスタマー",
+        "ブランド",
+        "購買",
+        "小売",
+        "リテール",
+        "店舗",
+        "商品",
+        "販売",
+        "顧客",
+        "ネット販売",
+        "オンライン",
+        "メーカー",
+        "フルフィルメント",
+        "受託",
+        "不正アクセス",
+        "サイバー",
+        "情報漏えい",
+        "個人情報"
+      ]
+    },
+    {
+      "id": "ecnp_190",
       "type": "google_news",
       "name": "ユミルリンク株式会社",
       "query": "\"ユミルリンク\"",
@@ -2195,18 +2263,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_19",
-      "type": "google_news",
-      "name": "株式会社ロジレス",
-      "query": "\"ロジレス\"",
-      "must_match": [
-        "ロジレス"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_190",
+      "id": "ecnp_191",
       "type": "google_news",
       "name": "朝日放送グループホールディングス株式会社",
       "query": "\"朝日放送グループホールディングス\"",
@@ -2217,7 +2274,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_191",
+      "id": "ecnp_192",
       "type": "google_news",
       "name": "株式会社12",
       "query": "\"株式会社12\"",
@@ -2274,7 +2331,7 @@
       ]
     },
     {
-      "id": "ecnp_192",
+      "id": "ecnp_193",
       "type": "google_news",
       "name": "株式会社AirSol",
       "query": "\"AirSol\"",
@@ -2291,7 +2348,7 @@
       ]
     },
     {
-      "id": "ecnp_193",
+      "id": "ecnp_194",
       "type": "google_news",
       "name": "株式会社Boldies",
       "query": "\"Boldies\"",
@@ -2302,7 +2359,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_194",
+      "id": "ecnp_195",
       "type": "google_news",
       "name": "株式会社Cellest",
       "query": "\"Cellest\"",
@@ -2313,7 +2370,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_195",
+      "id": "ecnp_196",
       "type": "google_news",
       "name": "株式会社Domuz",
       "query": "\"Domuz\"",
@@ -2324,7 +2381,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_196",
+      "id": "ecnp_197",
       "type": "google_news",
       "name": "株式会社ECXグループ",
       "query": "\"ECXグループ\"",
@@ -2335,7 +2392,18 @@
       "enabled": true
     },
     {
-      "id": "ecnp_197",
+      "id": "ecnp_198",
+      "type": "google_news",
+      "name": "株式会社Lumii",
+      "query": "\"Lumii\"",
+      "must_match": [
+        "Lumii"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_199",
       "type": "google_news",
       "name": "株式会社MADS",
       "query": "\"MADS\"",
@@ -2346,7 +2414,18 @@
       "enabled": true
     },
     {
-      "id": "ecnp_198",
+      "id": "ecnp_20",
+      "type": "google_news",
+      "name": "株式会社ロジレス",
+      "query": "\"ロジレス\"",
+      "must_match": [
+        "ロジレス"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_200",
       "type": "google_news",
       "name": "株式会社MONJU",
       "query": "\"MONJU\"",
@@ -2357,7 +2436,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_199",
+      "id": "ecnp_201",
       "type": "google_news",
       "name": "株式会社PRIZMA",
       "query": "\"PRIZMA\"",
@@ -2368,64 +2447,18 @@
       "enabled": true
     },
     {
-      "id": "ecnp_20",
+      "id": "ecnp_202",
       "type": "google_news",
-      "name": "株式会社mtc.",
-      "query": "\"mtc\" EC",
+      "name": "株式会社TikSeek",
+      "query": "\"TikSeek\"",
       "must_match": [
-        "mtc"
+        "TikSeek"
       ],
       "limit": 5,
-      "enabled": true,
-      "context_match": [
-        "EC",
-        "コマーズ",
-        "通販",
-        "ネットショップ",
-        "ネット通販",
-        "ショッピング",
-        "楽天",
-        "Amazon",
-        "アマゾン",
-        "ヤフー",
-        "Yahoo",
-        "Qoo10",
-        "ショップ",
-        "出店",
-        "越境",
-        "D2C",
-        "決済",
-        "物流",
-        "倉庫",
-        "在庫",
-        "受注",
-        "CRM",
-        "SaaS",
-        "マーケティング",
-        "広告",
-        "SNS",
-        "カスタマー",
-        "ブランド",
-        "購買",
-        "小売",
-        "リテール",
-        "店舗",
-        "商品",
-        "販売",
-        "顧客",
-        "ネット販売",
-        "オンライン",
-        "メーカー",
-        "フルフィルメント",
-        "受託",
-        "不正アクセス",
-        "サイバー",
-        "情報漏えい",
-        "個人情報"
-      ]
+      "enabled": true
     },
     {
-      "id": "ecnp_200",
+      "id": "ecnp_203",
       "type": "google_news",
       "name": "株式会社TimeTechnologies",
       "query": "\"TimeTechnologies\"",
@@ -2436,7 +2469,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_201",
+      "id": "ecnp_204",
       "type": "google_news",
       "name": "株式会社UFAS",
       "query": "\"UFAS\"",
@@ -2447,7 +2480,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_202",
+      "id": "ecnp_205",
       "type": "google_news",
       "name": "株式会社UNCOVER TRUTH",
       "query": "\"UNCOVER TRUTH\"",
@@ -2459,7 +2492,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_203",
+      "id": "ecnp_206",
       "type": "google_news",
       "name": "株式会社WacWorks",
       "query": "\"WacWorks\"",
@@ -2476,7 +2509,7 @@
       ]
     },
     {
-      "id": "ecnp_204",
+      "id": "ecnp_207",
       "type": "google_news",
       "name": "株式会社digdig",
       "query": "\"digdig\"",
@@ -2487,7 +2520,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_205",
+      "id": "ecnp_208",
       "type": "google_news",
       "name": "株式会社ecbeing",
       "query": "\"ecbeing\"",
@@ -2498,7 +2531,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_206",
+      "id": "ecnp_209",
       "type": "google_news",
       "name": "株式会社on",
       "query": "\"株式会社on\" EC",
@@ -2561,7 +2594,64 @@
       ]
     },
     {
-      "id": "ecnp_207",
+      "id": "ecnp_21",
+      "type": "google_news",
+      "name": "株式会社mtc.",
+      "query": "\"mtc\" EC",
+      "must_match": [
+        "mtc"
+      ],
+      "limit": 5,
+      "enabled": true,
+      "context_match": [
+        "EC",
+        "コマーズ",
+        "通販",
+        "ネットショップ",
+        "ネット通販",
+        "ショッピング",
+        "楽天",
+        "Amazon",
+        "アマゾン",
+        "ヤフー",
+        "Yahoo",
+        "Qoo10",
+        "ショップ",
+        "出店",
+        "越境",
+        "D2C",
+        "決済",
+        "物流",
+        "倉庫",
+        "在庫",
+        "受注",
+        "CRM",
+        "SaaS",
+        "マーケティング",
+        "広告",
+        "SNS",
+        "カスタマー",
+        "ブランド",
+        "購買",
+        "小売",
+        "リテール",
+        "店舗",
+        "商品",
+        "販売",
+        "顧客",
+        "ネット販売",
+        "オンライン",
+        "メーカー",
+        "フルフィルメント",
+        "受託",
+        "不正アクセス",
+        "サイバー",
+        "情報漏えい",
+        "個人情報"
+      ]
+    },
+    {
+      "id": "ecnp_210",
       "type": "google_news",
       "name": "株式会社アイズ",
       "query": "\"株式会社アイズ\"",
@@ -2618,7 +2708,7 @@
       ]
     },
     {
-      "id": "ecnp_208",
+      "id": "ecnp_211",
       "type": "google_news",
       "name": "株式会社インタースペース",
       "query": "\"インタースペース\"",
@@ -2629,7 +2719,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_209",
+      "id": "ecnp_212",
       "type": "google_news",
       "name": "株式会社ウキヨ",
       "query": "\"ウキヨ\"",
@@ -2640,64 +2730,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_21",
-      "type": "google_news",
-      "name": "株式会社アルド",
-      "query": "\"アルド\" EC",
-      "must_match": [
-        "アルド"
-      ],
-      "limit": 5,
-      "enabled": true,
-      "context_match": [
-        "EC",
-        "コマーズ",
-        "通販",
-        "ネットショップ",
-        "ネット通販",
-        "ショッピング",
-        "楽天",
-        "Amazon",
-        "アマゾン",
-        "ヤフー",
-        "Yahoo",
-        "Qoo10",
-        "ショップ",
-        "出店",
-        "越境",
-        "D2C",
-        "決済",
-        "物流",
-        "倉庫",
-        "在庫",
-        "受注",
-        "CRM",
-        "SaaS",
-        "マーケティング",
-        "広告",
-        "SNS",
-        "カスタマー",
-        "ブランド",
-        "購買",
-        "小売",
-        "リテール",
-        "店舗",
-        "商品",
-        "販売",
-        "顧客",
-        "ネット販売",
-        "オンライン",
-        "メーカー",
-        "フルフィルメント",
-        "受託",
-        "不正アクセス",
-        "サイバー",
-        "情報漏えい",
-        "個人情報"
-      ]
-    },
-    {
-      "id": "ecnp_210",
+      "id": "ecnp_213",
       "type": "google_news",
       "name": "株式会社エビリー",
       "query": "\"エビリー\"",
@@ -2708,7 +2741,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_211",
+      "id": "ecnp_214",
       "type": "google_news",
       "name": "株式会社エフ・コード",
       "query": "\"エフ・コード\"",
@@ -2720,7 +2753,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_212",
+      "id": "ecnp_215",
       "type": "google_news",
       "name": "株式会社エートゥジェイ",
       "query": "\"エートゥジェイ\"",
@@ -2731,7 +2764,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_213",
+      "id": "ecnp_216",
       "type": "google_news",
       "name": "株式会社オカラテクノロジズ",
       "query": "\"オカラテクノロジズ\"",
@@ -2742,7 +2775,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_214",
+      "id": "ecnp_217",
       "type": "google_news",
       "name": "株式会社カシミラ",
       "query": "\"カシミラ\"",
@@ -2753,7 +2786,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_215",
+      "id": "ecnp_218",
       "type": "google_news",
       "name": "株式会社ギブリー",
       "query": "\"ギブリー\"",
@@ -2764,45 +2797,12 @@
       "enabled": true
     },
     {
-      "id": "ecnp_216",
+      "id": "ecnp_219",
       "type": "google_news",
       "name": "株式会社ギャプライズ",
       "query": "\"ギャプライズ\"",
       "must_match": [
         "ギャプライズ"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_217",
-      "type": "google_news",
-      "name": "株式会社クロス・マーケティング",
-      "query": "\"クロス・マーケティング\"",
-      "must_match": [
-        "クロス・マーケティング"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_218",
-      "type": "google_news",
-      "name": "株式会社コマースファクトリー",
-      "query": "\"コマースファクトリー\"",
-      "must_match": [
-        "コマースファクトリー"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_219",
-      "type": "google_news",
-      "name": "株式会社シナブル",
-      "query": "\"シナブル\"",
-      "must_match": [
-        "シナブル"
       ],
       "limit": 5,
       "enabled": true
@@ -2821,6 +2821,39 @@
     {
       "id": "ecnp_220",
       "type": "google_news",
+      "name": "株式会社クロス・マーケティング",
+      "query": "\"クロス・マーケティング\"",
+      "must_match": [
+        "クロス・マーケティング"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_221",
+      "type": "google_news",
+      "name": "株式会社コマースファクトリー",
+      "query": "\"コマースファクトリー\"",
+      "must_match": [
+        "コマースファクトリー"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_222",
+      "type": "google_news",
+      "name": "株式会社シナブル",
+      "query": "\"シナブル\"",
+      "must_match": [
+        "シナブル"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_223",
+      "type": "google_news",
       "name": "株式会社データライズジャパン",
       "query": "\"データライズジャパン\"",
       "must_match": [
@@ -2830,7 +2863,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_221",
+      "id": "ecnp_224",
       "type": "google_news",
       "name": "株式会社ナハト",
       "query": "\"ナハト\" 株式会社",
@@ -2841,7 +2874,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_222",
+      "id": "ecnp_225",
       "type": "google_news",
       "name": "株式会社ネットプロテクションズ",
       "query": "\"ネットプロテクションズ\"",
@@ -2852,7 +2885,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_223",
+      "id": "ecnp_226",
       "type": "google_news",
       "name": "株式会社バニッシュ・スタンダード",
       "query": "\"バニッシュ・スタンダード\"",
@@ -2863,7 +2896,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_224",
+      "id": "ecnp_227",
       "type": "google_news",
       "name": "株式会社ビービット",
       "query": "\"ビービット\"",
@@ -2874,7 +2907,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_225",
+      "id": "ecnp_228",
       "type": "google_news",
       "name": "株式会社ピクルス",
       "query": "\"株式会社ピクルス\"",
@@ -2893,45 +2926,12 @@
       ]
     },
     {
-      "id": "ecnp_226",
+      "id": "ecnp_229",
       "type": "google_news",
       "name": "株式会社フリークアウト",
       "query": "\"フリークアウト\"",
       "must_match": [
         "フリークアウト"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_227",
-      "type": "google_news",
-      "name": "株式会社プレイド",
-      "query": "\"プレイド\"",
-      "must_match": [
-        "プレイド"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_228",
-      "type": "google_news",
-      "name": "株式会社ベルシステム24",
-      "query": "\"ベルシステム24\"",
-      "must_match": [
-        "ベルシステム24"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_229",
-      "type": "google_news",
-      "name": "株式会社ベンチマークジャパン",
-      "query": "\"ベンチマークジャパン\"",
-      "must_match": [
-        "ベンチマークジャパン"
       ],
       "limit": 5,
       "enabled": true
@@ -2950,6 +2950,39 @@
     {
       "id": "ecnp_230",
       "type": "google_news",
+      "name": "株式会社プレイド",
+      "query": "\"プレイド\"",
+      "must_match": [
+        "プレイド"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_231",
+      "type": "google_news",
+      "name": "株式会社ベルシステム24",
+      "query": "\"ベルシステム24\"",
+      "must_match": [
+        "ベルシステム24"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_232",
+      "type": "google_news",
+      "name": "株式会社ベンチマークジャパン",
+      "query": "\"ベンチマークジャパン\"",
+      "must_match": [
+        "ベンチマークジャパン"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_233",
+      "type": "google_news",
       "name": "株式会社マテリアルデジタル",
       "query": "\"マテリアルデジタル\"",
       "must_match": [
@@ -2959,7 +2992,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_231",
+      "id": "ecnp_234",
       "type": "google_news",
       "name": "株式会社メイキップ",
       "query": "\"メイキップ\"",
@@ -2970,7 +3003,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_232",
+      "id": "ecnp_235",
       "type": "google_news",
       "name": "株式会社モールハック",
       "query": "\"モールハック\"",
@@ -2981,7 +3014,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_233",
+      "id": "ecnp_236",
       "type": "google_news",
       "name": "株式会社ユニソンプラネット",
       "query": "\"ユニソンプラネット\"",
@@ -2992,7 +3025,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_234",
+      "id": "ecnp_237",
       "type": "google_news",
       "name": "株式会社ユニメディア",
       "query": "\"ユニメディア\"",
@@ -3003,7 +3036,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_235",
+      "id": "ecnp_238",
       "type": "google_news",
       "name": "株式会社ライフドリンクカンパニー",
       "query": "\"ライフドリンクカンパニー\"",
@@ -3014,7 +3047,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_236",
+      "id": "ecnp_239",
       "type": "google_news",
       "name": "株式会社ラクスライトクラウド",
       "query": "\"ラクスライトクラウド\"",
@@ -3025,7 +3058,25 @@
       "enabled": true
     },
     {
-      "id": "ecnp_237",
+      "id": "ecnp_24",
+      "type": "google_news",
+      "name": "株式会社エフカフェ",
+      "query": "\"エフカフェ\"",
+      "must_match": [
+        "エフカフェ"
+      ],
+      "limit": 5,
+      "enabled": true,
+      "extra_feeds": [
+        {
+          "url": "https://prtimes.jp/companyrdf.php?company_id=21177",
+          "origin": "prtimes",
+          "label": "PR TIMES"
+        }
+      ]
+    },
+    {
+      "id": "ecnp_240",
       "type": "google_news",
       "name": "株式会社ワンディーティー",
       "query": "\"ワンディーティー\"",
@@ -3036,7 +3087,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_238",
+      "id": "ecnp_241",
       "type": "google_news",
       "name": "株式会社久",
       "query": "\"株式会社久\" EC",
@@ -3100,7 +3151,7 @@
       ]
     },
     {
-      "id": "ecnp_239",
+      "id": "ecnp_242",
       "type": "google_news",
       "name": "株式会社伝統デザイン工房",
       "query": "\"伝統デザイン工房\"",
@@ -3111,25 +3162,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_24",
-      "type": "google_news",
-      "name": "株式会社エフカフェ",
-      "query": "\"エフカフェ\"",
-      "must_match": [
-        "エフカフェ"
-      ],
-      "limit": 5,
-      "enabled": true,
-      "extra_feeds": [
-        {
-          "url": "https://prtimes.jp/companyrdf.php?company_id=21177",
-          "origin": "prtimes",
-          "label": "PR TIMES"
-        }
-      ]
-    },
-    {
-      "id": "ecnp_240",
+      "id": "ecnp_243",
       "type": "google_news",
       "name": "楽天グループ株式会社",
       "query": "\"楽天グループ\"",
@@ -3140,7 +3173,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_241",
+      "id": "ecnp_244",
       "type": "google_news",
       "name": "武内製薬株式会社",
       "query": "\"武内製薬\"",
@@ -3151,7 +3184,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_242",
+      "id": "ecnp_245",
       "type": "google_news",
       "name": "薬事法広告研究所（DCアーキテクト株式会社）",
       "query": "\"薬事法広告研究所\"",
@@ -3162,7 +3195,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_243",
+      "id": "ecnp_246",
       "type": "google_news",
       "name": "IRISデータラボ株式会社",
       "query": "\"IRISデータラボ\"",
@@ -3173,7 +3206,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_244",
+      "id": "ecnp_247",
       "type": "google_news",
       "name": "Kaaay株式会社",
       "query": "\"Kaaay\"",
@@ -3184,7 +3217,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_245",
+      "id": "ecnp_248",
       "type": "google_news",
       "name": "株式会社コマースメディア",
       "query": "\"コマースメディア\"",
@@ -3195,45 +3228,12 @@
       "enabled": true
     },
     {
-      "id": "ecnp_246",
+      "id": "ecnp_249",
       "type": "google_news",
       "name": "株式会社Bloomstrategia",
       "query": "\"Bloomstrategia\"",
       "must_match": [
         "Bloomstrategia"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_247",
-      "type": "google_news",
-      "name": "17LIVE株式会社",
-      "query": "\"17LIVE\"",
-      "must_match": [
-        "17LIVE"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_248",
-      "type": "google_news",
-      "name": "AI CROSS株式会社",
-      "query": "\"AI CROSS\"",
-      "must_match": [
-        "AI CROSS"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_249",
-      "type": "google_news",
-      "name": "AnyMind Group株式会社",
-      "query": "\"AnyMind Group\"",
-      "must_match": [
-        "AnyMind Group"
       ],
       "limit": 5,
       "enabled": true
@@ -3252,6 +3252,39 @@
     {
       "id": "ecnp_250",
       "type": "google_news",
+      "name": "17LIVE株式会社",
+      "query": "\"17LIVE\"",
+      "must_match": [
+        "17LIVE"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_251",
+      "type": "google_news",
+      "name": "AI CROSS株式会社",
+      "query": "\"AI CROSS\"",
+      "must_match": [
+        "AI CROSS"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_252",
+      "type": "google_news",
+      "name": "AnyMind Group株式会社",
+      "query": "\"AnyMind Group\"",
+      "must_match": [
+        "AnyMind Group"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_253",
+      "type": "google_news",
       "name": "Braze株式会社",
       "query": "\"Braze\"",
       "must_match": [
@@ -3261,7 +3294,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_251",
+      "id": "ecnp_254",
       "type": "google_news",
       "name": "CommerceXホールディングス株式会社",
       "query": "\"CommerceXホールディングス\"",
@@ -3272,18 +3305,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_252",
-      "type": "google_news",
-      "name": "Crevo株式会社",
-      "query": "\"Crevo\"",
-      "must_match": [
-        "Crevo"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_253",
+      "id": "ecnp_255",
       "type": "google_news",
       "name": "Dr.AISEO株式会社",
       "query": "\"Dr.AISEO\"",
@@ -3294,7 +3316,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_254",
+      "id": "ecnp_256",
       "type": "google_news",
       "name": "Flywheel Digital Japan株式会社",
       "query": "\"Flywheel Digital Japan\"",
@@ -3305,7 +3327,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_255",
+      "id": "ecnp_257",
       "type": "google_news",
       "name": "Joy Logistics株式会社",
       "query": "\"Joy Logistics\"",
@@ -3316,7 +3338,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_256",
+      "id": "ecnp_258",
       "type": "google_news",
       "name": "KDDI株式会社",
       "query": "\"KDDI\"",
@@ -3327,7 +3349,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_257",
+      "id": "ecnp_259",
       "type": "google_news",
       "name": "M&Aロイヤルアドバイザリー株式会社",
       "query": "\"M&Aロイヤルアドバイザリー\"",
@@ -3338,7 +3360,26 @@
       "enabled": true
     },
     {
-      "id": "ecnp_258",
+      "id": "ecnp_26",
+      "type": "google_news",
+      "name": "SHOPLINE Japan株式会社",
+      "query": "\"SHOPLINE Japan\"",
+      "must_match": [
+        "SHOPLINE Japan",
+        "SHOPLINEJapan"
+      ],
+      "limit": 5,
+      "enabled": true,
+      "extra_feeds": [
+        {
+          "url": "https://prtimes.jp/companyrdf.php?company_id=141754",
+          "origin": "prtimes",
+          "label": "PR TIMES"
+        }
+      ]
+    },
+    {
+      "id": "ecnp_260",
       "type": "google_news",
       "name": "M-Force株式会社",
       "query": "\"M-Force\"",
@@ -3349,7 +3390,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_259",
+      "id": "ecnp_261",
       "type": "google_news",
       "name": "Micoworks株式会社",
       "query": "\"Micoworks\"",
@@ -3373,18 +3414,7 @@
       ]
     },
     {
-      "id": "ecnp_26",
-      "type": "google_news",
-      "name": "ジェイフロンティア株式会社",
-      "query": "\"ジェイフロンティア\"",
-      "must_match": [
-        "ジェイフロンティア"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_260",
+      "id": "ecnp_262",
       "type": "google_news",
       "name": "Momentum株式会社",
       "query": "\"Momentum\" EC",
@@ -3441,7 +3471,7 @@
       ]
     },
     {
-      "id": "ecnp_261",
+      "id": "ecnp_263",
       "type": "google_news",
       "name": "REHATCH株式会社",
       "query": "\"REHATCH\"",
@@ -3452,7 +3482,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_262",
+      "id": "ecnp_264",
       "type": "google_news",
       "name": "Tangerine株式会社",
       "query": "\"Tangerine\" EC",
@@ -3509,7 +3539,7 @@
       ]
     },
     {
-      "id": "ecnp_263",
+      "id": "ecnp_265",
       "type": "google_news",
       "name": "Team-EC株式会社",
       "query": "\"Team-EC\"",
@@ -3520,7 +3550,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_264",
+      "id": "ecnp_266",
       "type": "google_news",
       "name": "ZETA株式会社",
       "query": "\"ZETA\"",
@@ -3531,7 +3561,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_265",
+      "id": "ecnp_267",
       "type": "google_news",
       "name": "inc.合同会社",
       "query": "\"株式会社inc.\"",
@@ -3589,7 +3619,7 @@
       ]
     },
     {
-      "id": "ecnp_266",
+      "id": "ecnp_268",
       "type": "google_news",
       "name": "manyC株式会社",
       "query": "\"manyC\"",
@@ -3606,7 +3636,7 @@
       ]
     },
     {
-      "id": "ecnp_267",
+      "id": "ecnp_269",
       "type": "google_news",
       "name": "アカマイ・テクノロジーズ合同会社",
       "query": "\"アカマイ・テクノロジーズ\"",
@@ -3617,7 +3647,18 @@
       "enabled": true
     },
     {
-      "id": "ecnp_268",
+      "id": "ecnp_27",
+      "type": "google_news",
+      "name": "ジェイフロンティア株式会社",
+      "query": "\"ジェイフロンティア\"",
+      "must_match": [
+        "ジェイフロンティア"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_270",
       "type": "google_news",
       "name": "エンパタウン株式会社",
       "query": "\"エンパタウン\"",
@@ -3628,7 +3669,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_269",
+      "id": "ecnp_271",
       "type": "google_news",
       "name": "エンパワーショップ株式会社",
       "query": "\"エンパワーショップ\"",
@@ -3645,18 +3686,7 @@
       ]
     },
     {
-      "id": "ecnp_27",
-      "type": "google_news",
-      "name": "トゥルーコンサルティング株式会社",
-      "query": "\"トゥルーコンサルティング\"",
-      "must_match": [
-        "トゥルーコンサルティング"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_270",
+      "id": "ecnp_272",
       "type": "google_news",
       "name": "キッズ・ラボラトリー株式会社",
       "query": "\"キッズ・ラボラトリー\"",
@@ -3673,7 +3703,7 @@
       ]
     },
     {
-      "id": "ecnp_271",
+      "id": "ecnp_273",
       "type": "google_news",
       "name": "コマースデザイン株式会社",
       "query": "\"コマースデザイン\"",
@@ -3684,7 +3714,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_272",
+      "id": "ecnp_274",
       "type": "google_news",
       "name": "サムライト株式会社",
       "query": "\"サムライト\"",
@@ -3695,7 +3725,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_273",
+      "id": "ecnp_275",
       "type": "google_news",
       "name": "セキミキ・グループ株式会社",
       "query": "\"セキミキ・グループ\"",
@@ -3706,7 +3736,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_274",
+      "id": "ecnp_276",
       "type": "google_news",
       "name": "セラースプライト",
       "query": "\"セラースプライト\"",
@@ -3719,7 +3749,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_275",
+      "id": "ecnp_277",
       "type": "google_news",
       "name": "センド株式会社",
       "query": "\"株式会社センド\"",
@@ -3783,7 +3813,7 @@
       ]
     },
     {
-      "id": "ecnp_276",
+      "id": "ecnp_278",
       "type": "google_news",
       "name": "テモナ株式会社",
       "query": "\"テモナ\"",
@@ -3794,7 +3824,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_277",
+      "id": "ecnp_279",
       "type": "google_news",
       "name": "ネットショップパートナーズ株式会社",
       "query": "\"ネットショップパートナーズ\"",
@@ -3805,7 +3835,18 @@
       "enabled": true
     },
     {
-      "id": "ecnp_278",
+      "id": "ecnp_28",
+      "type": "google_news",
+      "name": "トゥルーコンサルティング株式会社",
+      "query": "\"トゥルーコンサルティング\"",
+      "must_match": [
+        "トゥルーコンサルティング"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_280",
       "type": "google_news",
       "name": "ノウンズ株式会社",
       "query": "\"ノウンズ\"",
@@ -3816,7 +3857,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_279",
+      "id": "ecnp_281",
       "type": "google_news",
       "name": "バクリ株式会社",
       "query": "\"バクリ\"",
@@ -3827,26 +3868,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_28",
-      "type": "google_news",
-      "name": "SHOPLINE Japan株式会社",
-      "query": "\"SHOPLINE Japan\"",
-      "must_match": [
-        "SHOPLINE Japan",
-        "SHOPLINEJapan"
-      ],
-      "limit": 5,
-      "enabled": true,
-      "extra_feeds": [
-        {
-          "url": "https://prtimes.jp/companyrdf.php?company_id=141754",
-          "origin": "prtimes",
-          "label": "PR TIMES"
-        }
-      ]
-    },
-    {
-      "id": "ecnp_280",
+      "id": "ecnp_282",
       "type": "google_news",
       "name": "ビジネスサーチテクノロジ株式会社",
       "query": "\"ビジネスサーチテクノロジ\"",
@@ -3857,7 +3879,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_281",
+      "id": "ecnp_283",
       "type": "google_news",
       "name": "ブランディングテクノロジー株式会社",
       "query": "\"ブランディングテクノロジー\"",
@@ -3868,7 +3890,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_282",
+      "id": "ecnp_284",
       "type": "google_news",
       "name": "メディアリンク株式会社",
       "query": "\"メディアリンク\" 株式会社",
@@ -3925,7 +3947,7 @@
       ]
     },
     {
-      "id": "ecnp_283",
+      "id": "ecnp_285",
       "type": "google_news",
       "name": "一般社団法人ECスキル認定協会",
       "query": "\"ECスキル認定協会\"",
@@ -3936,7 +3958,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_284",
+      "id": "ecnp_286",
       "type": "google_news",
       "name": "三井物産株式会社",
       "query": "\"三井物産\"",
@@ -3947,7 +3969,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_285",
+      "id": "ecnp_287",
       "type": "google_news",
       "name": "株式会社Bizgem",
       "query": "\"Bizgem\"",
@@ -3958,7 +3980,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_286",
+      "id": "ecnp_288",
       "type": "google_news",
       "name": "株式会社CINC Capital",
       "query": "\"CINC Capital\"",
@@ -3970,7 +3992,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_287",
+      "id": "ecnp_289",
       "type": "google_news",
       "name": "株式会社CS",
       "query": "\"株式会社CS\"",
@@ -4027,7 +4049,79 @@
       ]
     },
     {
-      "id": "ecnp_288",
+      "id": "ecnp_29",
+      "type": "google_news",
+      "name": "株式会社ネイビーグループ",
+      "query": "\"ネイビーグループ\"",
+      "must_match": [
+        "ネイビーグループ"
+      ],
+      "limit": 5,
+      "enabled": true,
+      "context_match": [
+        "EC",
+        "コマーズ",
+        "通販",
+        "ネットショップ",
+        "ネット通販",
+        "ショッピング",
+        "楽天",
+        "Amazon",
+        "アマゾン",
+        "ヤフー",
+        "Yahoo",
+        "ショップ",
+        "出店",
+        "越境",
+        "D2C",
+        "商品",
+        "販売",
+        "物流",
+        "倉庫",
+        "在庫",
+        "受注",
+        "決済",
+        "カスタマー",
+        "CRM",
+        "セミナー",
+        "ウェビナー",
+        "登壇",
+        "株式会社",
+        "子会社",
+        "買収",
+        "提携",
+        "決算",
+        "上場",
+        "資金調達",
+        "リリース",
+        "導入",
+        "支援",
+        "構築",
+        "運用",
+        "SaaS",
+        "マーケティング",
+        "広告",
+        "代表",
+        "社長",
+        "事例",
+        "サービス",
+        "事業",
+        "SNS",
+        "ブランド",
+        "メーカー",
+        "メディア",
+        "統合",
+        "ツール",
+        "システム",
+        "業務",
+        "顧客",
+        "売上",
+        "販促",
+        "プロモーション"
+      ]
+    },
+    {
+      "id": "ecnp_290",
       "type": "google_news",
       "name": "株式会社Channel",
       "query": "\"株式会社Channel\"",
@@ -4084,7 +4178,7 @@
       ]
     },
     {
-      "id": "ecnp_289",
+      "id": "ecnp_291",
       "type": "google_news",
       "name": "株式会社CyberACE",
       "query": "\"CyberACE\"",
@@ -4095,18 +4189,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_29",
-      "type": "google_news",
-      "name": "eBay Japan合同会社",
-      "query": "\"eBay Japan\"",
-      "must_match": [
-        "eBay Japan"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_290",
+      "id": "ecnp_292",
       "type": "google_news",
       "name": "株式会社DEECH",
       "query": "\"DEECH\"",
@@ -4117,7 +4200,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_291",
+      "id": "ecnp_293",
       "type": "google_news",
       "name": "株式会社DGフィナンシャルテクノロジー",
       "query": "\"DGフィナンシャルテクノロジー\"",
@@ -4128,7 +4211,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_292",
+      "id": "ecnp_294",
       "type": "google_news",
       "name": "株式会社DMM",
       "query": "\"DMM\" EC",
@@ -4185,7 +4268,7 @@
       ]
     },
     {
-      "id": "ecnp_293",
+      "id": "ecnp_295",
       "type": "google_news",
       "name": "株式会社Digital",
       "query": "\"株式会社Digital\"",
@@ -4242,7 +4325,7 @@
       ]
     },
     {
-      "id": "ecnp_294",
+      "id": "ecnp_296",
       "type": "google_news",
       "name": "株式会社ECMSジャパン",
       "query": "\"ECMSジャパン\"",
@@ -4253,7 +4336,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_295",
+      "id": "ecnp_297",
       "type": "google_news",
       "name": "株式会社EmpaC",
       "query": "\"EmpaC\"",
@@ -4264,7 +4347,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_296",
+      "id": "ecnp_298",
       "type": "google_news",
       "name": "株式会社Hajimari",
       "query": "\"Hajimari\"",
@@ -4275,7 +4358,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_297",
+      "id": "ecnp_299",
       "type": "google_news",
       "name": "株式会社INFLUENCER",
       "query": "\"INFLUENCER\" 株式会社",
@@ -4332,7 +4415,18 @@
       ]
     },
     {
-      "id": "ecnp_298",
+      "id": "ecnp_30",
+      "type": "google_news",
+      "name": "eBay Japan合同会社",
+      "query": "\"eBay Japan\"",
+      "must_match": [
+        "eBay Japan"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_300",
       "type": "google_news",
       "name": "株式会社JAPANSOLUTIONS",
       "query": "\"JAPAN SOLUTIONS\"",
@@ -4357,7 +4451,7 @@
       ]
     },
     {
-      "id": "ecnp_299",
+      "id": "ecnp_301",
       "type": "google_news",
       "name": "株式会社LeanGo",
       "query": "\"LeanGo\"",
@@ -4368,75 +4462,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_30",
-      "type": "google_news",
-      "name": "株式会社LeaguE",
-      "query": "\"株式会社LeaguE\"",
-      "must_match": [
-        "LeaguE"
-      ],
-      "limit": 5,
-      "enabled": true,
-      "context_match": [
-        "EC",
-        "コマーズ",
-        "通販",
-        "ネットショップ",
-        "ネット通販",
-        "ショッピング",
-        "楽天",
-        "Amazon",
-        "アマゾン",
-        "ヤフー",
-        "Yahoo",
-        "Qoo10",
-        "ショップ",
-        "出店",
-        "越境",
-        "D2C",
-        "決済",
-        "物流",
-        "倉庫",
-        "在庫",
-        "受注",
-        "CRM",
-        "SaaS",
-        "マーケティング",
-        "広告",
-        "SNS",
-        "カスタマー",
-        "ブランド",
-        "購買",
-        "小売",
-        "リテール",
-        "店舗",
-        "商品",
-        "販売",
-        "顧客",
-        "ネット販売",
-        "オンライン",
-        "メーカー",
-        "フルフィルメント",
-        "受託",
-        "不正アクセス",
-        "サイバー",
-        "情報漏えい",
-        "個人情報"
-      ]
-    },
-    {
-      "id": "ecnp_300",
-      "type": "google_news",
-      "name": "株式会社Lumii",
-      "query": "\"Lumii\"",
-      "must_match": [
-        "Lumii"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_301",
+      "id": "ecnp_302",
       "type": "google_news",
       "name": "株式会社Minto",
       "query": "\"Minto\" 株式会社",
@@ -4493,7 +4519,7 @@
       ]
     },
     {
-      "id": "ecnp_302",
+      "id": "ecnp_303",
       "type": "google_news",
       "name": "株式会社Morght",
       "query": "\"Morght\"",
@@ -4504,7 +4530,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_303",
+      "id": "ecnp_304",
       "type": "google_news",
       "name": "株式会社RECORE",
       "query": "\"RECORE\"",
@@ -4515,7 +4541,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_304",
+      "id": "ecnp_305",
       "type": "google_news",
       "name": "株式会社ReviCo",
       "query": "\"ReviCo\"",
@@ -4526,7 +4552,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_305",
+      "id": "ecnp_306",
       "type": "google_news",
       "name": "株式会社S-CORE",
       "query": "\"S-CORE\"",
@@ -4537,7 +4563,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_306",
+      "id": "ecnp_307",
       "type": "google_news",
       "name": "株式会社SEAM",
       "query": "\"株式会社SEAM\"",
@@ -4595,7 +4621,7 @@
       ]
     },
     {
-      "id": "ecnp_307",
+      "id": "ecnp_308",
       "type": "google_news",
       "name": "株式会社シンカ（ShinkaAI）",
       "query": "\"株式会社シンカ\"",
@@ -4613,7 +4639,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_308",
+      "id": "ecnp_309",
       "type": "google_news",
       "name": "株式会社Storeeel",
       "query": "\"Storeeel\"",
@@ -4624,7 +4650,64 @@
       "enabled": true
     },
     {
-      "id": "ecnp_309",
+      "id": "ecnp_31",
+      "type": "google_news",
+      "name": "株式会社LeaguE",
+      "query": "\"株式会社LeaguE\"",
+      "must_match": [
+        "LeaguE"
+      ],
+      "limit": 5,
+      "enabled": true,
+      "context_match": [
+        "EC",
+        "コマーズ",
+        "通販",
+        "ネットショップ",
+        "ネット通販",
+        "ショッピング",
+        "楽天",
+        "Amazon",
+        "アマゾン",
+        "ヤフー",
+        "Yahoo",
+        "Qoo10",
+        "ショップ",
+        "出店",
+        "越境",
+        "D2C",
+        "決済",
+        "物流",
+        "倉庫",
+        "在庫",
+        "受注",
+        "CRM",
+        "SaaS",
+        "マーケティング",
+        "広告",
+        "SNS",
+        "カスタマー",
+        "ブランド",
+        "購買",
+        "小売",
+        "リテール",
+        "店舗",
+        "商品",
+        "販売",
+        "顧客",
+        "ネット販売",
+        "オンライン",
+        "メーカー",
+        "フルフィルメント",
+        "受託",
+        "不正アクセス",
+        "サイバー",
+        "情報漏えい",
+        "個人情報"
+      ]
+    },
+    {
+      "id": "ecnp_310",
       "type": "google_news",
       "name": "株式会社TSUTA-WORLD",
       "query": "\"TSUTA-WORLD\"",
@@ -4632,28 +4715,6 @@
         "TSUTA-WORLD",
         "TSUTA WORLD",
         "ツタワールド"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_31",
-      "type": "google_news",
-      "name": "株式会社オープンロジ",
-      "query": "\"オープンロジ\"",
-      "must_match": [
-        "オープンロジ"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_310",
-      "type": "google_news",
-      "name": "株式会社TikSeek",
-      "query": "\"TikSeek\"",
-      "must_match": [
-        "TikSeek"
       ],
       "limit": 5,
       "enabled": true
@@ -5000,74 +5061,13 @@
     {
       "id": "ecnp_32",
       "type": "google_news",
-      "name": "株式会社ネイビーグループ",
-      "query": "\"ネイビーグループ\"",
+      "name": "株式会社オープンロジ",
+      "query": "\"オープンロジ\"",
       "must_match": [
-        "ネイビーグループ"
+        "オープンロジ"
       ],
       "limit": 5,
-      "enabled": true,
-      "context_match": [
-        "EC",
-        "コマーズ",
-        "通販",
-        "ネットショップ",
-        "ネット通販",
-        "ショッピング",
-        "楽天",
-        "Amazon",
-        "アマゾン",
-        "ヤフー",
-        "Yahoo",
-        "ショップ",
-        "出店",
-        "越境",
-        "D2C",
-        "商品",
-        "販売",
-        "物流",
-        "倉庫",
-        "在庫",
-        "受注",
-        "決済",
-        "カスタマー",
-        "CRM",
-        "セミナー",
-        "ウェビナー",
-        "登壇",
-        "株式会社",
-        "子会社",
-        "買収",
-        "提携",
-        "決算",
-        "上場",
-        "資金調達",
-        "リリース",
-        "導入",
-        "支援",
-        "構築",
-        "運用",
-        "SaaS",
-        "マーケティング",
-        "広告",
-        "代表",
-        "社長",
-        "事例",
-        "サービス",
-        "事業",
-        "SNS",
-        "ブランド",
-        "メーカー",
-        "メディア",
-        "統合",
-        "ツール",
-        "システム",
-        "業務",
-        "顧客",
-        "売上",
-        "販促",
-        "プロモーション"
-      ]
+      "enabled": true
     },
     {
       "id": "ecnp_320",
@@ -5828,6 +5828,17 @@
     {
       "id": "ecnp_38",
       "type": "google_news",
+      "name": "株式会社フラッグシップオーケストラ",
+      "query": "\"フラッグシップオーケストラ\"",
+      "must_match": [
+        "フラッグシップオーケストラ"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_39",
+      "type": "google_news",
       "name": "株式会社PLAN-B",
       "query": "\"PLAN-B\"",
       "must_match": [
@@ -5837,7 +5848,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_39",
+      "id": "ecnp_40",
       "type": "google_news",
       "name": "株式会社Picaro（Picaro.AI）",
       "query": "\"Picaro\"",
@@ -5849,7 +5860,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_40",
+      "id": "ecnp_41",
       "type": "google_news",
       "name": "株式会社インターカラー",
       "query": "\"インターカラー\"",
@@ -5860,18 +5871,18 @@
       "enabled": true
     },
     {
-      "id": "ecnp_41",
+      "id": "ecnp_42",
       "type": "google_news",
-      "name": "株式会社フラッグシップオーケストラ",
-      "query": "\"フラッグシップオーケストラ\"",
+      "name": "LISUTO株式会社",
+      "query": "\"LISUTO\"",
       "must_match": [
-        "フラッグシップオーケストラ"
+        "LISUTO"
       ],
       "limit": 5,
       "enabled": true
     },
     {
-      "id": "ecnp_42",
+      "id": "ecnp_43",
       "type": "google_news",
       "name": "株式会社LTV-X",
       "query": "\"LTV-X\"",
@@ -5882,7 +5893,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_43",
+      "id": "ecnp_44",
       "type": "google_news",
       "name": "株式会社天喜ジャパン",
       "query": "\"天喜ジャパン\"",
@@ -5893,7 +5904,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_44",
+      "id": "ecnp_45",
       "type": "google_news",
       "name": "株式会社narrative",
       "query": "\"narrative\"",
@@ -5907,17 +5918,6 @@
         "narrative×",
         "narrative x",
         "narrativeを"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_45",
-      "type": "google_news",
-      "name": "LISUTO株式会社",
-      "query": "\"LISUTO\"",
-      "must_match": [
-        "LISUTO"
       ],
       "limit": 5,
       "enabled": true
@@ -5991,6 +5991,28 @@
     {
       "id": "ecnp_52",
       "type": "google_news",
+      "name": "パロニム株式会社",
+      "query": "\"パロニム\"",
+      "must_match": [
+        "パロニム"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_53",
+      "type": "google_news",
+      "name": "日本ECサービス株式会社",
+      "query": "\"日本ECサービス\"",
+      "must_match": [
+        "日本ECサービス"
+      ],
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "ecnp_54",
+      "type": "google_news",
       "name": "株式会社 ALL WEB CONSULTING",
       "query": "\"ALL WEB CONSULTING\"",
       "must_match": [
@@ -6000,7 +6022,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_53",
+      "id": "ecnp_55",
       "type": "google_news",
       "name": "株式会社visumo",
       "query": "\"visumo\"",
@@ -6011,7 +6033,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_54",
+      "id": "ecnp_56",
       "type": "google_news",
       "name": "株式会社フューチャーショップ",
       "query": "\"フューチャーショップ\"",
@@ -6022,7 +6044,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_55",
+      "id": "ecnp_57",
       "type": "google_news",
       "name": "株式会社ロックウェーブ",
       "query": "\"ロックウェーブ\"",
@@ -6079,7 +6101,7 @@
       ]
     },
     {
-      "id": "ecnp_56",
+      "id": "ecnp_58",
       "type": "google_news",
       "name": "株式会社Vooster",
       "query": "\"Vooster\"",
@@ -6090,7 +6112,7 @@
       "enabled": true
     },
     {
-      "id": "ecnp_57",
+      "id": "ecnp_59",
       "type": "google_news",
       "name": "GIVE&GIVE株式会社",
       "query": "\"GIVE&GIVE\" EC",
@@ -6147,34 +6169,12 @@
       ]
     },
     {
-      "id": "ecnp_58",
+      "id": "ecnp_60",
       "type": "google_news",
       "name": "アグザルファ株式会社",
       "query": "\"アグザルファ\"",
       "must_match": [
         "アグザルファ"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_59",
-      "type": "google_news",
-      "name": "パロニム株式会社",
-      "query": "\"パロニム\"",
-      "must_match": [
-        "パロニム"
-      ],
-      "limit": 5,
-      "enabled": true
-    },
-    {
-      "id": "ecnp_60",
-      "type": "google_news",
-      "name": "日本ECサービス株式会社",
-      "query": "\"日本ECサービス\"",
-      "must_match": [
-        "日本ECサービス"
       ],
       "limit": 5,
       "enabled": true
