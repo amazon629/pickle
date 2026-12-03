@@ -1,0 +1,95 @@
+{
+  "settings": {
+    "title": "ポイ活・お得情報11垢 X監視ボード",
+    "nav_label": "💰 ポイ活・お得",
+    "items_per_source": 15,
+    "translate": true,
+    "translate_max_per_run": 120,
+    "nitter_base": "https://nitter.cf",
+    "nitter_mirrors": [
+      "https://nitter.cf",
+      "https://nitter.privacyredirect.com",
+      "https://xcancel.com"
+    ],
+    "tolerate_errors": true
+  },
+  "sources": [
+    {
+      "id": "x_ourmoneybook",
+      "type": "x",
+      "name": "マネーの犬🐕",
+      "handle": "ourmoneybook",
+      "enabled": true
+    },
+    {
+      "id": "x_koeda_dpoint",
+      "type": "x",
+      "name": "小枝🐿お得情報",
+      "handle": "koeda_dpoint",
+      "enabled": true
+    },
+    {
+      "id": "x_yuusan_homelove",
+      "type": "x",
+      "name": "ゆーさん@スマホ",
+      "handle": "yuusan_HomeLove",
+      "enabled": true
+    },
+    {
+      "id": "x_shinpoi_otoku",
+      "type": "x",
+      "name": "しんぽい@お得",
+      "handle": "Shinpoi_OTOKU",
+      "enabled": true
+    },
+    {
+      "id": "x_chukendr",
+      "type": "x",
+      "name": "忠犬Dr@ポイ活",
+      "handle": "chukenDr",
+      "enabled": true
+    },
+    {
+      "id": "x_showchan82",
+      "type": "x",
+      "name": "しょうこちゃん",
+      "handle": "showchan82",
+      "enabled": true
+    },
+    {
+      "id": "x_paykopayka",
+      "type": "x",
+      "name": "ペイこ｜ポイ活",
+      "handle": "paykopayka",
+      "enabled": true
+    },
+    {
+      "id": "x_paynomi",
+      "type": "x",
+      "name": "ペイの実",
+      "handle": "paynomi",
+      "enabled": true
+    },
+    {
+      "id": "x_mild7000",
+      "type": "x",
+      "name": "マイルド／お得×投資",
+      "handle": "mild7000",
+      "enabled": true
+    },
+    {
+      "id": "x_haiji_doctor",
+      "type": "x",
+      "name": "ハイジ博士@ポイ活",
+      "handle": "haiji_doctor",
+      "enabled": true
+    },
+    {
+      "id": "x_onimaruch",
+      "type": "x",
+      "name": "おにまるちゃんねる",
+      "handle": "onimaruch",
+      "enabled": true
+    }
+  ]
+}
