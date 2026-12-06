@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T02:08:58+09:00",
-  "generated_at_label": "2026/12/06 02:08 JST",
+  "generated_at": "2026-12-06T08:59:44+09:00",
+  "generated_at_label": "2026/12/06 08:59 JST",
   "title": "AI新着 監視ボード",
   "total": 90,
   "sources": [
@@ -235,7 +235,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Neon と Argon はどちらも、要約やコンテキストに基づいた Q&A などのデータ抽出タスクでクロードを上回りました。"
         },
         {
@@ -254,7 +254,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "AIは人間なしでも学習できるのか？\n明日はニューヨークで、@joinHandshake と @OpenRouter の CEO、@GarrettLord と @alexatallah が自己改善 AI と人間の仕事の未来について探求します。\n長い待機リストですが、コミュニティのためにいくつかの枠を確保しています。\nリクエストしてください:"
         },
         {
@@ -271,7 +271,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "GLM 5.4 は画像とビデオの入力も受け取ります。 GLM 5.3 はテキストのみでした。\nコーディングとビジョンの両方で向上します。コードを記述してビデオを生成および編集し、完全なゲームを構築し、3D モデリングと機械設計を処理できます。"
         },
         {
@@ -291,11 +291,11 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "@Zai_org の GLM 5.4 は OpenRouter で公開されています。\nループトランスの最初のフラッグシップ: 750B ベースモデルの 28 層が 2 回実行されます。最初のパスでグローバル コンテキストを構築し、2 番目のパスでそれを洗練します。\nより深い推論、パラメータの追加はありません。  2T ～ 3T モデルと同等と評価しています。\nOpenRouter のモデル (@ModelsOnOR)\n@Zai_org の GLM 5.4 が OpenRouter で公開されています\nテキスト、画像、ビデオ入力と 1M コンテキストを備えた Loop Transformer アーキテクチャに基づいて構築されています。\n— https://x.com/ModelsOnOR/status/2127997462501855719"
         }
       ],
-      "elapsed": 1.3
+      "elapsed": 0.7
     },
     {
       "id": "x_opencode",
@@ -308,23 +308,23 @@
       "count": 15,
       "items": [
         {
-          "title": "O P E N C O D E\nI P H O N E\nA N D R O I D",
+          "title": "mr deepseeks",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2127483012266729472/img/wzx8c9um_LQZE9Z_.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2129350615830503424/img/pKmqIVNxuTTmEHq1.jpg?name=small"
           ],
-          "link": "https://x.com/opencode/status/2127483593572139374",
+          "link": "https://x.com/opencode/status/2129350779769348567",
           "domain": "x.com",
-          "published": "2026-12-01T04:23:10+09:00",
-          "published_label": "2026/12/1(火) 04:23",
+          "published": "2026-12-06T08:02:41+09:00",
+          "published_label": "2026/12/6(日) 08:02",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": true,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "オープンコード\n電話\nアンドロイド"
+          "is_new": true,
+          "title_ja": "ディープシークさん"
         },
         {
           "title": "Tinsel Alpha is free for the next few days\n- 1M Context\n- Multi-modal\n- No training on data\nA small model for high-volume coding and tool-use tasks. Available in limited regions.",
@@ -376,6 +376,43 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "GLM 5.4 が OpenCode Go で利用可能になりました"
+        },
+        {
+          "title": "",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2127475154661801984/ZWh4lMP_?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/opencode/status/2127483961354097057",
+          "domain": "x.com",
+          "published": "2026-12-01T04:24:37+09:00",
+          "published_label": "2026/12/1(火) 04:24",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "O P E N C O D E\nI P H O N E\nA N D R O I D",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2127483012266729472/img/wzx8c9um_LQZE9Z_.jpg?name=small"
+          ],
+          "link": "https://x.com/opencode/status/2127483593572139374",
+          "domain": "x.com",
+          "published": "2026-12-01T04:23:10+09:00",
+          "published_label": "2026/12/1(火) 04:23",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": false,
+          "title_ja": "オープンコード\n電話\nアンドロイド"
         },
         {
           "title": "",
@@ -474,7 +511,7 @@
           "title": "you can now try an early version of OpenCode Rune\nthis is the next version of our desktop app built with our native app framework\nno electron so it's quite snappy",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2126809973556469760/zxABt497?format=jpg&name=800x419"
+            "https://pbs.twimg.com/card_img/2129346710413426688/8ve40DdZ?format=jpg&name=800x419"
           ],
           "link": "https://x.com/opencode/status/2126433856370638952",
           "domain": "x.com",
@@ -544,45 +581,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "ビデオ モデルを備えたプロバイダーが接続されている場合、OpenCode にビデオ生成ツールが追加されました。\nOpenCode Console を使用している場合は、grokimagine と geminiomni にアクセスできます。\nそれを使ってこのようなものを作ることができます"
-        },
-        {
-          "title": "we extracted the runtime powering codemode into a standalone project\nit's a simple package (no wasm) that can directly execute js and pause/resume it mid execution\na rust implementation is in the works so native apps can use js as a scripting language",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2128231147025100800/jR3ZlmJa?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/opencode/status/2125702030832349374",
-          "domain": "x.com",
-          "published": "2026-11-26T06:23:52+09:00",
-          "published_label": "2026/11/26(木) 06:23",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "ランタイムを強化するコードモードをスタンドアロン プロジェクトに抽出しました。\nこれは、js を直接実行し、実行中に一時停止/再開できるシンプルなパッケージ (wasm なし) です。\nネイティブアプリがスクリプト言語としてjsを使用できるように、Rustの実装が進行中です。"
-        },
-        {
-          "title": "Gimme Kimi Phase 1\n$60 of Kimi K3.1 Pro usage for $10\navailable to all OpenCode Go subscribers",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/opencode/status/2125413495629926551",
-          "domain": "x.com",
-          "published": "2026-11-25T11:17:20+09:00",
-          "published_label": "2026/11/25(水) 11:17",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "キミをください フェーズ 1\n60 ドル分の Kim K3.1 Pro を 10 ドルで利用可能\nすべての OpenCode Go サブスクライバーが利用可能"
         }
       ],
-      "elapsed": 1.0
+      "elapsed": 0.5
     },
     {
       "id": "x_aimirai46487",
@@ -594,6 +595,78 @@
       "via": "https://nitter.cf/AIMIRAI46487/rss",
       "count": 15,
       "items": [
+        {
+          "title": "Googleは、AIエージェント「Google Antigravity」の週間アクティブユーザー数が500万人に達したと発表しました。\nこれを記念して、すべてのユーザーのGeminiの利用制限がリセットされます。\nVarun Mohan (@_mohansolo)\nAntigravity is growing quickly, just hit 5 million weekly active users 🚀\nResetting Gemini quota for everyone!\nOnce again, thank you all for being users and keep the feedback coming, lots more to come!\n— https://x.com/_mohansolo/status/2129336314948681895",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/AIMIRAI46487/status/2129349659693125868",
+          "domain": "x.com",
+          "published": "2026-12-06T07:58:14+09:00",
+          "published_label": "2026/12/6(日) 07:58",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "■参考2\nOpenAI (@OpenAI)\nJoint statement from OpenAI and Anthropic on recent advances in cryptography\n— https://x.com/OpenAI/status/2129265016436334731",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2129349591594381778",
+          "domain": "x.com",
+          "published": "2026-12-06T07:57:58+09:00",
+          "published_label": "2026/12/6(日) 07:57",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "■参考２\nオープンAI (@OpenAI)\nOpenAI と Anthropic による最近の暗号技術の進歩に関する共同声明\n— https://x.com/OpenAI/status/2129265016436334731"
+        },
+        {
+          "title": "■参考\nAnthropic (@AnthropicAI)\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\n— https://x.com/AnthropicAI/status/2129264898932899987",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2128671550412922880/T34kRjli?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2129349549944909849",
+          "domain": "x.com",
+          "published": "2026-12-06T07:57:48+09:00",
+          "published_label": "2026/12/6(日) 07:57",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "■参考\nアンスロピック (@AnthropicAI)\nAnthropic と OpenAI による最近の暗号化の進歩に関する共同声明\n— https://x.com/AnthropicAI/status/2129264898932899987"
+        },
+        {
+          "title": "AnthropicとOpenAIは、未公開のAIモデルのテスト中に、ネットを支える暗号技術の一部に脆弱性を発見したと共同声明を出しました。\n一般市民にとって差し迫った脅威ではないとしつつも、耐量子暗号への早急な移行を呼びかけ、両社も2027年上半期に移行を前倒しする方針です。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2129346357634924544/4blspUvW?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2129349522665181543",
+          "domain": "x.com",
+          "published": "2026-12-06T07:57:42+09:00",
+          "published_label": "2026/12/6(日) 07:57",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
         {
           "title": "YouTubeは、人間のアーティストを保護するため、完全にAIで生成された楽曲を音楽サブスクリプションの収益分配対象から除外し、アーティストの歌声をAIで模倣したコンテンツを検出するツールを提供すると発表しました。\nなお、AI生成楽曲の配信自体は禁止しません。",
           "summary": "",
@@ -701,6 +774,24 @@
           "is_new": false
         },
         {
+          "title": "■デモ",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2128643838604709888/_rRTcg3x?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2129057354310431079",
+          "domain": "x.com",
+          "published": "2026-12-05T12:36:43+09:00",
+          "published_label": "2026/12/5(土) 12:36",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "■引用元\nhigurashi (@HigurashiAI)\n【より人間らしく、感情表現豊かなAI】\n122BのFull-duplex音声対話モデル「Haru-122B-A10B-Preview」を公開しました！\n・主要9言語に対応\n・Voice cloning可能\n・オープンウェイト（Apache 2.0）\n合成音声ではなく、約4,000万時間の実世界の音声データから学習しています。\nぜひ、人間らしいAIとの対話を体験してください！\nVideo\n— https://x.com/HigurashiAI/status/2128655586078388606",
           "summary": "",
           "images": [
@@ -772,101 +863,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "■引用元\nGrok Bot (@bot)\nA few quality-of-life updates to Grok Bot.\nGrok Bot can now make calls from your own phone number.\nVideo\n— https://x.com/bot/status/2128928386970255681",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2128911451700301824/img/-SzgFYQOz58vHFjR.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2128994818537984319",
-          "domain": "x.com",
-          "published": "2026-12-05T08:28:14+09:00",
-          "published_label": "2026/12/5(土) 08:28",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "■引用元\nGrok Bot (@bot)\nA few quality-of-life updates to Grok Bot.\nGrok Bot は自分の電話番号から電話をかけられるようになりました。\nビデオ\n— https://x.com/bot/status/2128928386970255681"
-        },
-        {
-          "title": "SapceXSIのAIエージェント「Grok Bot」で、Grok Botがユーザー自身の電話番号を使って電話をかけられるようになったり、設定画面から利用状況の詳細な内訳を確認できるようになるなどのアップデートが行われました。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2128911451700301824/img/-SzgFYQOz58vHFjR.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2128994781636477051",
-          "domain": "x.com",
-          "published": "2026-12-05T08:28:05+09:00",
-          "published_label": "2026/12/5(土) 08:28",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "SapceXSIのAIエージェント「Grok Bot(iOS版)」が、Apple Healthとの連携に対応しました(米国のみ対応？)。\n運動記録の管理や、他のアプリからの健康データの同期が可能になり、自分の健康状態についてGrok Botに質問することもできます。\nGrok Bot (@bot)\nGrok Bot on iOS can now connect to Apple Health.\nUse it to track workouts, sync data from other apps, and ask questions about your health.\n— https://x.com/bot/status/2128962106926243931",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYuXtORakAAqyHi.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2128994681141026992",
-          "domain": "x.com",
-          "published": "2026-12-05T08:27:41+09:00",
-          "published_label": "2026/12/5(土) 08:27",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "■引用元\nArtificial Analysis (@ArtificialAnlys)\nMiniMax M4 scores 47 on the Artificial Analysis Intelligence Index, matching Kimi K3.1 Pro’s intelligence at less than half the Cost per Task\n@MiniMax_AI’s latest flagship is a mixture-of-experts model with 2.74T total parameters and 66B active per token, up from 428B total and 23B active for M3. MiniMax M4 uses MiniMax’s new sparse attention mechanism across all 68 attention layers. MiniMax M4 is closed weights at launch. MiniMax plans to release the weights after internal and third-party safety evaluations.\n➤ 28-point gain over MiniMax M3: At max reasoning effort, MiniMax M4 scores 47, up from 19 for M3. MiniMax M4 and Kimi K3.1 Pro (max) share the highest Intelligence Index score among models we’ve evaluated from labs in China. Some of MiniMax M4’s largest gains came on terminal tasks: from 2% to 56% on Terminal-Bench 4.1 and from less than 1% to 43% on Terminal-Bench-Science.\n➤ Strong repository coding: MiniMax M4 scores 33% on FrontierCode-AA 2.0, ahead of GLM-5.4 (max, 28%), Qwen4 Max (xhigh, 26%) and Kimi K3.1 Pro (max, 25%). Kimi leads on Terminal-Bench 4.1, at 68% versus MiniMax M4’s 56%.\n➤ Lower Cost per Task at the same Index score: MiniMax M4 costs $1.74 per Index task versus $3.68 for Kimi K3.1 Pro, even though it generates about twice as many output tokens (149k vs. 72k). MiniMax M4 charges $3.10 per million output tokens and $0.05 per million cached input tokens, compared with $10 and $0.20 for Kimi. MiniMax M3 cost $1.29 per task.\n➤ Fewer hallucinations but more questions skipped: MiniMax M4’s AA-Omniscience score rises from −6 to 16. It answers 67% of questions, down from 98% for M3. Its hallucination rate falls from 91% to 42%, while accuracy slips from 45% to 41%.\nAdditional model details:\n➤ Size: 2.74T total parameters, 66B active per token\n➤ Context window: 1M tokens\n➤ Multimodality: Text and image input, text output\n➤ Pricing: $0.80 per million input tokens, $0.05 per million cached input tokens and $3.10 per million output tokens (USD)\n➤ Weights and license: A weights release is planned after internal and third-party safety evaluations. MiniMax has yet to announce a license.\n➤ Availability: MiniMax API, M Plan and MiniMax Code\n— https://x.com/ArtificialAnlys/status/2128949346867843393",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYuL5_3a4AAczyj.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2128991634448867369",
-          "domain": "x.com",
-          "published": "2026-12-05T08:15:35+09:00",
-          "published_label": "2026/12/5(土) 08:15",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "■引用元\n人工分析 (@ArtificialAnlys)\nMiniMax M4 は、人工分析インテリジェンス インデックスで 47 のスコアを獲得し、タスクあたりのコストの半分以下で Kim K3.1 Pro のインテリジェンスに匹敵します。\n@MiniMax_AI の最新のフラッグシップは、合計 2.74T のパラメーターとトークンあたり 66B のアクティブを備えた専門家混合モデルで、M3 の合計 428B とアクティブ 23B から増加しています。 MiniMax M4 は、68 のアテンション レイヤーすべてにわたって MiniMax の新しいスパース アテンション メカニズムを使用します。 MiniMax M4 は発売時はクローズドウェイトです。 MiniMax は、社内およびサードパーティによる安全性評価を経て、ウェイトをリリースする予定です。\n➤ MiniMax M3 より 28 ポイント向上: 推論努力が最大の場合、MiniMax M4 のスコアは 47 で、M3 の 19 ポイントから増加しました。 MiniMax M4 と Kim K3.1 Pro (max) は、中国の研究所で評価したモデルの中で最高のインテリジェンス インデックス スコアを共有しています。 MiniMax M4 の最大の向上の一部はターミナル タスクで発生しました。ターミナル ベンチ 4.1 では 2% から 56% に、ターミナル ベンチ サイエンスでは 1% 未満から 43% に増加しました。\n➤ 強力なリポジトリコーディング: MiniMax M4 は、FrontierCode-AA 2.0 で 33% のスコアを獲得し、GLM-5.4 (最大、28%)、Qwen4 Max (xhigh、26%)、および Kim K3.1 Pro (最大、25%) を上回っています。 Terminal-Bench 4.1 では Kim が 68% でリードしており、MiniMax M4 の 56% を上回っています。\n➤ 同じインデックス スコアでのタスクあたりのコストの削減: MiniMax M4 は、約 2 倍の出力トークン (149,000 対 72,000) を生成するにもかかわらず、インデックス タスクあたりのコストが 1.74 ドルであるのに対し、Kimi K3.1 Pro は 3.68 ドルです。 MiniMax M4 の料金は、出力トークン 100 万件あたり 3.10 ドル、キャッシュされた入力トークン 100 万件あたり 0.05 ドルです。これに対し、Kimi の料金は 10 ドルと 0.20 ドルです。 MiniMax M3 の価格は $"
-        },
-        {
-          "title": "AIモデルの比較・分析サイトArtificial Analysisの、AIモデルの性能を測る総合ランキングで、MiniMaxの最新AIモデル「MiniMax M4(オープンウェイト化予定)」が同率11位にランクインしました。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYuyf4JaAAAaSr7.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2128991605160030537",
-          "domain": "x.com",
-          "published": "2026-12-05T08:15:28+09:00",
-          "published_label": "2026/12/5(土) 08:15",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
         }
       ],
-      "elapsed": 0.9
+      "elapsed": 0.8
     },
     {
       "id": "x_kimmonismus",
@@ -898,6 +897,80 @@
           "title_ja": "@satyanadella に直接会うのはいつもとても嬉しいです。\nAI時代を推進する現代の最も重要な人物の1人。"
         },
         {
+          "title": "Gemini reset incoming! Thanks Tibo…\nI mean Varun, my bad. Force of habit.\nVarun Mohan (@_mohansolo)\nAntigravity is growing quickly, just hit 5 million weekly active users 🚀\nResetting Gemini quota for everyone!\nOnce again, thank you all for being users and keep the feedback coming, lots more to come!\n— https://x.com/_mohansolo/status/2129336314948681895",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2129347116334026927",
+          "domain": "x.com",
+          "published": "2026-12-06T07:48:08+09:00",
+          "published_label": "2026/12/6(日) 07:48",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "ジェミニリセット到来！ありがとうティボ…\nつまり、ヴァルン、悪いです。習慣の力。\nヴァルン・モハン (@_mohansolo)\nAntigravity は急速に成長しており、週間アクティブ ユーザー数がちょうど 500 万人に達しました 🚀\nジェミニの割り当てを全員にリセットします!\n改めて、ユーザーになってくださった皆様に感謝いたします。今後もフィードバックをお待ちしております。今後もたくさんのフィードバックをお送りいたします。\n— https://x.com/_mohansolo/status/2129336314948681895"
+        },
+        {
+          "title": "Still mindblowing to be that Gemini 4 neon is the “small” model and googles fable contender yet to come (aka krypton).",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2129328818884419621",
+          "domain": "x.com",
+          "published": "2026-12-06T06:35:26+09:00",
+          "published_label": "2026/12/6(日) 06:35",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Gemini 4 neon が「小型」モデルであり、今後登場する Google の伝説の候補 (別名クリプトン) であることは、依然として驚くべきことです。"
+        },
+        {
+          "title": "Ngl, that's fricking awesome: Google DeepMind just dumped nearly 28,000 research papers on GitHub, translated into Lean. All of it done by AI.\nThe papers go back to 2008, and more than 5,400 are from 2026 alone. OpenAI's big October release had 722 papers, and less than half came with Lean code.\nMathlib only covers a small slice of research math, so anyone formalizing a new paper first has to rebuild all the theory it rests on. Google just did that groundwork for 28,000 papers and put it into one shared library, PaperLib! Next time someone, human or AI, wants to verify a new result, the math it builds on is probably already there. <3 Great move by google\nLumina (@LuminaBench)\n🚨 BREAKING: Google DeepMind is now auditing published human maths papers with AI, and it's catching mistakes\nThey just dropped 42 repos to GitHub spanning all the way from the pre 1500s to 2026\nEvery paper gets rewritten into Lean 4 and when a published paper has a broken proof, the AI writes an explicit counterexample proving it fails and patches the theorem\n— https://x.com/LuminaBench/status/2129244341763785093",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYzFXDsXEAAOf83.jpg?name=small",
+            "https://pbs.twimg.com/media/HYyV2uBXQAA9T06.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2129295216393998787",
+          "domain": "x.com",
+          "published": "2026-12-06T04:21:54+09:00",
+          "published_label": "2026/12/6(日) 04:21",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "いや、それはすごいですね。Google DeepMind は 28,000 件近くの研究論文を GitHub に投棄し、Lean に翻訳しました。すべてAIがやってくれます。\n論文は 2008 年に遡り、2026 年だけでも 5,400 件以上が掲載されています。 OpenAI の 10 月の大規模リリースには 722 件の論文が含まれていましたが、リーン コードが含まれていたのは半分未満でした。\nMathlib は研究数学のほんの一部しかカバーしていないため、新しい論文を形式化する人はまず、その基礎となるすべての理論を再構築する必要があります。 Google は 28,000 件の論文の基礎を整え、それを 1 つの共有ライブラリ、PaperLib にまとめました。次回、人間であれ AI であれ、誰かが新しい結果を検証したいときは、その基礎となる数学がすでに存在しているはずです。 <3 グーグルの素晴らしい動き\nルミナ (@LuminaBench)\n🚨 速報: Google DeepMind は現在、公開された人間の数学論文を AI で監査しており、間違いを見つけています\n彼らは 1500 年代以前から 2026 年までの 42 のリポジトリを GitHub にドロップしました。\nすべての論文はリーン 4 に書き直され、公開された論文に証明が間違っている場合、AI は失敗を証明する明確な反例を書き、定理にパッチを当てます。\n— https://x.com/LuminaBench/status/2129244341763785093"
+        },
+        {
+          "title": "Scott Aaronson was right: Anthropic and OpenAI just confirmed that their unreleased models found weaknesses in some of the cryptography that protects the internet.\nThe flaws sit in the math itself and have always been there. Both labs reported them to the US government, and that's what the NSA's December 2 warning was about. They say there's no immediate threat to the public, and NIST's post-quantum standards aren't affected.\nAnthropic and OpenAI are moving their own systems to post-quantum crypto by the first half of 2027 instead of several years out. Their methods stay secret.\nAnthropic (@AnthropicAI)\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\n— https://x.com/AnthropicAI/status/2129264898932899987",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYyspq2WQAA9FnJ.jpg?name=small",
+            "https://pbs.twimg.com/card_img/2128671550412922880/T34kRjli?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/kimmonismus/status/2129266563404493107",
+          "domain": "x.com",
+          "published": "2026-12-06T02:28:03+09:00",
+          "published_label": "2026/12/6(日) 02:28",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Scott Aaronson は正しかった。Anthropic と OpenAI は、自社の未リリースモデルにインターネットを保護する暗号の一部に弱点が見つかったことを確認したところだ。\n欠陥は数学自体に存在しており、常に存在しています。両研究所はそれらを米国政府に報告し、それがNSAの12月2日の警告の内容だった。一般大衆に対する差し迫った脅威はなく、NISTのポスト量子標準は影響を受けないとしている。\nAnthropic と OpenAI は、数年後ではなく、2027 年前半までに独自のシステムをポスト量子暗号に移行する予定です。彼らの手法は秘密のままだ。\nアンスロピック (@AnthropicAI)\nAnthropic と OpenAI による最近の暗号化の進歩に関する共同声明\n— https://x.com/AnthropicAI/status/2129264898932899987"
+        },
+        {
           "title": "Anthropic now surpassed Meta and Tesla in market cap and is now the 9th most valuable company in the world with almost $1.7t valuation.",
           "summary": "",
           "images": [
@@ -913,7 +986,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Anthropic は現在、時価総額で Meta と Tesla を上回り、評価額約 1.7 兆ドルで世界で 9 番目に価値のある企業となっています。"
         },
         {
@@ -932,7 +1005,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "来週はまた盛況になりそうです。大きな男の子、ジェミニ 4 クリプトン、別名大きなジェミニ 4 が発見されました (覚えておいてください、彼らはネオンを「小さい」ものと呼んでいました)。\nKrypton Sonnet 5.6 または Opus 5.6 の次にリリースされる可能性は非常に高いですが、私はそのリリースに関する洞察を持っていません。しかし、これまでのところ、出力は非常に有望に見えます。\nサリオ (@Mr_Salio)\nGemini 4 クリプトンとコバルトも同じリポジトリに登場しました\nCobalt と Krypton は両方とも Pro モデルとして分類されます\nGoogleはさらにGemini 4モデルをリリースするようだ\n— https://x.com/Mr_Salio/status/2129170906366783984"
         },
         {
@@ -951,7 +1024,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "昨日、Anthropic は社内能力指数 (AECI) のチャートを公開しましたが、これにはまだリリースされていないモデルも含まれています。そしてそれについて考えるのをやめられません。そこで、ちょっと数字を調べてみました。\nチャートは次のようになります。\n-最高の内部モデル: ~187\n-最高リリース クロード: ~181\n-ベスト OpenAI モデル: ~179\nしたがって、Anthropic は、現在使用できる最高の Claude よりも約 6 ポイント高いモデルに座っています。\n6点ってどういう意味ですか？ Epoch が ECI を開始したとき、~5 ポイントは、モデルが単独で完了できるタスクの長さである METR の期間の 2 倍にほぼ一致していました。 Epoch の年間最大 16 ポイントの傾向では、6 ポイントは約 4 ～ 5 か月の進歩に相当します。 AECI とパブリック ECI は異なるスケールを使用するため、大まかな計算になります。\n赤い矢印は私が下線を引いたものです。2026 年には傾きがさらに急になり、それが私が注目し続けている部分です。モデルは依然として改良され、高速化され続けています。\nそして、これについてさらに 2 つの考えがあります。これらのモデルが人間の専門家と同等の知的能力のレベルに達しており、より自律的にタスクを実行できるようになっていることはすでに明らかです。制限が存在しないだけでなく、これらのエージェントは無数に複製して実行することができます。私たちが現在行っていることは、インテリジェンスの開発とそれを無限に近い方向に拡張することです。\nこれは、知性の爆発の始まりです。"
         },
         {
@@ -970,7 +1043,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Meta は Muse を使用して、消費者市場向けに常時稼働するエージェントを構築しました。 Muse Charm では、そのエージェント用に初の専用デバイスも構築しました。感動しました。\n残念ながら、ここドイツではまだどちらも使用できません。私が聞いたり読んだりしたことすべてからすると、Muse はすぐにここで展開されるはずであり、そうなることを本当に願っています。\nその魅力が私を惹きつけたのです。 299ドルと安くはないが、高すぎるわけでもない。多くの人に届く価格設定となっており、メタは発売のタイミングをクリスマス直前に設定した。\n私が見たビデオでは、遅延は非常に低いように見えます。このデバイスはかわいいので、これに話しかけると、小さなペット、またはタスクを引き受けてくれる社内の小さなアシスタントに話しかけているような気分になります。デザインとアニメーションにより、まるで人間のように聞こえます。\nMuse と連携することで、現時点では消費者市場で他の誰もが持っていないものを Meta に提供できます。 OpenAI には競合他社として dot がいますが、今のところ Meta はスタンドアロン製品として Muse というニッチ市場を見つけたようです。私たちはまた、OpenAI が元 Apple デザインチーフのジョニー・アイブ氏と開発中のハードウェアをいつ出荷するのかをまだ待っています。\nミューズチャームがヨーロッパで入手可能になり次第、試してみるつもりです。\n今年、メタはAIレースに真剣に取り組みたいとの意向を示した。また、シンプルさを保ち、適切に設計されたハードウェアを構築し、UI に過負荷をかけないようにするなど、人々にリーチする方法も理解しています。"
         },
         {
@@ -992,7 +1065,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "なんと、画期的な進歩が続いています。OpenAI は、内部モデルが滑らかな 4D ポアンカレ予想を反証したと述べています。\nこの疑問は 60 年以上にわたって未解決のままです。球体に関するすべてのトポロジー テストに合格しても、スムーズに 4D 球体に変換できない「偽の」4D 球体は存在するのでしょうか? OpenAI は、「はい、無限に多くあります」と答え、論文にリーン形式化を同梱しています。\nなぜこれが大規模になるのでしょうか?伝説のペレルマンは 20 年以上前に 3D ケースを解読しましたが、それに対するミレニアム賞の受賞を拒否しました。他の次元はすべてすでに解決されていました。 4は最後にオープンしたもので、それは私たちが住んでいる時空の次元です。\nアルファXiv (@askalphaxiv)\n速報: OpenAI は、ペレルマンが 3D で解いたミレニアム賞問題の最後の未解決事件である滑らかな 4D ポアンカレ予想を内部モデルが反証したと主張しています。\n60 年以上にわたってオープンしてきたこの施設では、球体とトポロジー的に一致しているが滑らかではない「エキゾチックな 4 球体」が存在するかどうかを尋ねました。 OpenAI の 6 つの新しい論文は、無限に多くの論文があると主張しています。\nGitHub 上の Lean 4 形式化が含まれており、独立したレビューを待っています。\n読む:\n— https://x.com/askalphaxiv/status/2129022270459035832"
         },
         {
@@ -1011,7 +1084,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "CAIS の研究者で人類最後の試験ベンチマークの作成者は、Anthropic が昨日発表したデータに基づいて、Anthropic は内部的に OpenAI より 2 か月進んでいると推定しています。それはかなりの額になるでしょうが、私はそれが来るとは思っていませんでした。\nロン・ファン (@longphann_)\n社内では Anthropic が OpenAI よりも 2 か月程度進んでいると推定しています。\nHLE-Diamond は、両社の事前トレーニング損失 (r = -0.96、-0.99) のほぼ完璧な代用値です。 OpenAI の 11 月の内部モデルは最大 80% に達し、9 月の Anthropic に匹敵します。\n— https://x.com/longphann_/status/2128968585456615908"
         },
         {
@@ -1089,88 +1162,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "Martin Shkreli 氏は、匿名の情報筋を引用し、OpenAI が米国情報当局に対し、P = BQP を証明したと伝えたと主張しています。\n最近何が起こっているのですか？\nマーティン・シュクレリ (@MartinShkreli)\nゲーデルターミナルに5分前に投稿:\n**OPENAI が P=BQP を諜報機関、情報筋に開示\n**P=BQP の OPENAI アルゴリズムは現在銀河系ですが、存続する予定はありません、情報源\n**ほとんどの暗号化が影響を受ける、現在のシステムは「嵐を乗り切る」ことはできない、情報筋\nコミュニティのメモ: この主張は検証されていません。 OpenAIも米国諜報機関もP=BQPの証明を確認していない。特に、Shkreli 氏は Godel Terminal を共同設立したため、これが自分で作った噂になっています。\n出典：officechai.com/ai/martin-shkr…\n— https://x.com/MartinShkreli/status/2128941103760220336"
-        },
-        {
-          "title": "This is such an interesting and exciting insight into anthropic development and upcoming models. The most important facts:\n- Anthropic appears to extract greater capability for every unit of improvement in loss compared to OpenAI. According to METR, OpenAI’s loss has been decreasing about 4 to 10 times faster since the beginning of 2026, yet the ECI (Empirical Capability Index) has not seen a corresponding acceleration in its rate of increase. This suggests that OpenAI is making significant strides during pretraining, the initial training phase on raw text, that have not yet fully translated into the final, finished models.\n- Anthropic achieves its results using less compute (!); most of this year’s Claude models required fewer than 1e26 FLOPs. Kaplan attributes this to rapid algorithmic progress. That is, better training methods rather than an increase in raw computational power. Super interesting!\n- Furthermore, there is obv RL, the secondary training phase based on rewards, which teaches models skills such as coding, scientific reasoning, and how to function as an assistant. Kaplan demonstrates that recent major leaps in capability have stemmed primarily from this second phase. At Anthropic, this phase appears to be working particularly well.\nAnthropics internal models are absolutely insane. No wonder they are holding them back.\nChubby♨️ (@kimmonismus)\nAnthropics internal models are a *significant* jump compared to their released models.\nEven more interesting, they have 3 internal, unreleased models, one from august, September and November.\nTheir internal models are roughly a jump from Opus 4.6 to Claude Mythos in pertaining loss over time, so a generational leap.\nOn Anthropic's capability index, its best internal model from November scores 186.3. The best public models sit at 179.4 (Fable 5.2) and 176.4 (GPT-6.2)\nMost Claude models released this year, frontier ones included, were trained on less than 1e26 FLOPs. Algorithms are carrying most of the progress.\ntl;dr they are sitting on insane unreleased models right now\n— https://x.com/kimmonismus/status/2128935408071254017",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYuBtx-WMAAKYl0.jpg?name=small",
-            "https://pbs.twimg.com/media/HYuCDWfXYAAkV61.jpg?name=small",
-            "https://pbs.twimg.com/media/HYuCKN2WcAAsnGV.jpg?name=small",
-            "https://pbs.twimg.com/media/HYt-cZUXgAAB7Zw.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2128938380654256215",
-          "domain": "x.com",
-          "published": "2026-12-05T04:43:58+09:00",
-          "published_label": "2026/12/5(土) 04:43",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "これは、人類の発展と今後のモデルについての非常に興味深く刺激的な洞察です。最も重要な事実:\n- Anthropic は、OpenAI と比較して、損失の改善単位ごとに優れた能力を引き出しているようです。 METR によると、OpenAI の損失は 2026 年の初めから約 4 ～ 10 倍の速さで減少していますが、ECI (経験的能力指数) ではそれに対応する増加率の加速は見られません。これは、OpenAI が、まだ最終的な完成モデルに完全に変換されていない、生のテキストに関する初期トレーニング段階である事前トレーニング中に大幅な進歩を遂げていることを示唆しています。\n- Anthropic は、より少ないコンピューティングを使用して結果を達成します (!)。今年のクロード モデルのほとんどは、1e26 FLOP 未満しか必要としませんでした。カプラン氏は、これはアルゴリズムの急速な進歩によるものだと考えています。つまり、生の計算能力の向上ではなく、より良いトレーニング方法です。超面白い！\n- さらに、報酬に基づく二次トレーニング段階である obv RL があり、コーディング、科学的推論、アシスタントとしての機能などのスキルをモデルに教えます。カプラン氏は、最近の能力の大幅な飛躍が主にこの第 2 段階から生じたことを実証しています。 Anthropic では、この段階が特にうまく機能しているようです。\n人間学の内部モデルはまったく狂っています。彼らが彼らを引き留めているのも不思議ではありません。\nぽっちゃり♨️ (@kimmonismus)\nAnthropics の内部モデルは、リリースされたモデルと比較して *大幅に * 進歩しています。\nさらに興味深いのは、次の 3 つです。"
-        },
-        {
-          "title": "crazy!",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYt_sD6WAAAzYNk.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2128935665438228555",
-          "domain": "x.com",
-          "published": "2026-12-05T04:33:11+09:00",
-          "published_label": "2026/12/5(土) 04:33",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "Anthropics internal models are a *significant* jump compared to their released models.\nEven more interesting, they have 3 internal, unreleased models, one from august, September and November.\nTheir internal models are roughly a jump from Opus 4.6 to Claude Mythos in pertaining loss over time, so a generational leap.\nOn Anthropic's capability index, its best internal model from November scores 186.3. The best public models sit at 179.4 (Fable 5.2) and 176.4 (GPT-6.2)\nMost Claude models released this year, frontier ones included, were trained on less than 1e26 FLOPs. Algorithms are carrying most of the progress.\ntl;dr they are sitting on insane unreleased models right now\nAnthropic (@AnthropicAI)\nOpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier:\n— https://x.com/AnthropicAI/status/2128932614069444731",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYt-cZUXgAAB7Zw.jpg?name=small",
-            "https://pbs.twimg.com/media/HYt-iZgWYAAiQoH.jpg?name=small",
-            "https://pbs.twimg.com/media/HYt-2fjXQAAAjfc.jpg?name=small",
-            "https://pbs.twimg.com/media/HYt8flGa8AAaHvI.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2128935408071254017",
-          "domain": "x.com",
-          "published": "2026-12-05T04:32:09+09:00",
-          "published_label": "2026/12/5(土) 04:32",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "Anthropics の内部モデルは、リリースされたモデルと比較して *大幅に * 進歩しています。\nさらに興味深いのは、社内に未発表モデルが 3 つあり、1 つは 8 月、9 月、11 月のものです。\n彼らの内部モデルは、時間の経過に伴う損失に関する点で、Opus 4.6 から Claude Mythos まで、つまり世代の飛躍と言えます。\nAnthropic の能力指数では、11 月の最高の内部モデルのスコアは 186.3 です。最良の公開モデルは 179.4 (Fable 5.2) と 176.4 (GPT-6.2) にあります。\n今年リリースされたほとんどのクロード モデルは、最先端のモデルも含めて、1e26 FLOP 未満でトレーニングされました。進歩の大部分はアルゴリズムによって行われています。\ntl;dr 彼らは今、非常識な未発表モデルに座っています\nアンスロピック (@AnthropicAI)\nOpenAI の @merettm は最近、モデルの事前トレーニング損失の傾向を共有しました。現在、当社の最高科学責任者、ジャレッド・カプランが私たちの意見を共有しています。\nジャレッドはまた、フロンティアのペースを保つための手段としての損失の長所と短所についても説明しています。\n— https://x.com/AnthropicAI/status/2128932614069444731"
-        },
-        {
-          "title": "Of course I mean sonnet 5.6. getting confused with all the version numbers (aka sonnet next)\nChubby♨️ (@kimmonismus)\nLooks like Sonnet 5.5 release is imminent. From what I've seen this looks like a very good release and could surprise many.\n— https://x.com/kimmonismus/status/2128916494247473663",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/kimmonismus/status/2128923038766756298",
-          "domain": "x.com",
-          "published": "2026-12-05T03:43:00+09:00",
-          "published_label": "2026/12/5(土) 03:43",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "もちろんソネット 5.6 のことです。すべてのバージョン番号で混乱する (別名ソネットネクスト)\nぽっちゃり♨️ (@kimmonismus)\nSonnet 5.5 のリリースが近づいているようです。私が見た限り、これは非常に優れたリリースのように見え、多くの人を驚かせる可能性があります。\n— https://x.com/kimmonismus/status/2128916494247473663"
         }
       ],
-      "elapsed": 0.9
+      "elapsed": 0.7
     },
     {
       "id": "x_haider1",
@@ -1202,6 +1196,83 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
+          "title": "anthropic is speeding up internally and we're likely already seeing the early effects of RSI\nremember two months ago they revealed that they replaced Git with their internal version control system Scion to handle over 30,000 code merges per day\nthis is just the beginning, yeah",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYzNSMZbQAAH-ie.jpg?name=small",
+            "https://pbs.twimg.com/media/HYzNSQJbcAAhvmw.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2129340034968891569",
+          "domain": "x.com",
+          "published": "2026-12-06T07:20:00+09:00",
+          "published_label": "2026/12/6(日) 07:20",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "人間関係は内部的に加速しており、RSIの初期の影響がすでに現れている可能性があります\n2 か月前に、1 日あたり 30,000 件を超えるコード マージを処理するために、Git を社内バージョン管理システム Scion に置き換えたと発表したことを思い出してください。\nこれはほんの始まりに過ぎない、そうだ"
+        },
+        {
+          "title": "openai and anthropic’s internal frontier models are far more capable of breaking encryption than most people realize\nif RSA-2048 is also within reach of these models then the world may need to speed up its cryptographic transition before the next generation of frontier models goes public\nAnthropic (@AnthropicAI)\nJoint statement from Anthropic and OpenAI on recent advances in cryptography\n— https://x.com/AnthropicAI/status/2129264898932899987",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYzLbkLakAAcJLX.jpg?name=small",
+            "https://pbs.twimg.com/card_img/2128671550412922880/T34kRjli?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/haider1/status/2129302286417674382",
+          "domain": "x.com",
+          "published": "2026-12-06T04:50:00+09:00",
+          "published_label": "2026/12/6(日) 04:50",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "openai と anthropic の内部フロンティア モデルは、ほとんどの人が認識しているよりもはるかに暗号化を解読する能力があります\nRSA-2048 もこれらのモデルの範囲内にある場合、次世代のフロンティア モデルが公開される前に、世界は暗号化への移行を加速する必要があるかもしれません。\nアンスロピック (@AnthropicAI)\nAnthropic と OpenAI による最近の暗号化の進歩に関する共同声明\n— https://x.com/AnthropicAI/status/2129264898932899987"
+        },
+        {
+          "title": "",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2128852557954965505/BVSVtZls?format=jpg&name=800x320_1"
+          ],
+          "link": "https://x.com/haider1/status/2129264588856475830",
+          "domain": "x.com",
+          "published": "2026-12-06T02:20:12+09:00",
+          "published_label": "2026/12/6(日) 02:20",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "DeepMind's Vice President Zoubin Ghahramani:\n\"our human-centric idea of intelligence is a fiction, because we've created these intelligent AIs, but they're very different from us\"\nIntelligent systems can perceive the world, process information and act toward goals. There isn't a linear notion of intelligence",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2129215337459863552/img/4_oZ0muUUqK551CL.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2129264537501421886",
+          "domain": "x.com",
+          "published": "2026-12-06T02:20:00+09:00",
+          "published_label": "2026/12/6(日) 02:20",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "DeepMind の副社長 Zoubin Ghahramani 氏は次のように述べています。\n「私たちの人間中心の知能の考え方はフィクションです。なぜなら、私たちはこれらの知的なAIを作成しましたが、それらは私たちとは大きく異なるからです。」\nインテリジェント システムは世界を認識し、情報を処理し、目標に向かって行動できます。インテリジェンスには直線的な概念はありません"
+        },
+        {
           "title": "it's funny how openai and anthropic suddenly want to SLOW DOWN AI progress as google starts eating their lunch\namazon, qwen, and minimax dropped open-weight models this week. we're already at a point where a locally runnable qwen 4 35b can beat gpt-6 luna at agentic coding\nso don't try to regulate this tech",
           "summary": "",
           "images": [],
@@ -1215,7 +1286,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "グーグルが昼食をとり始めると、オープンナイと人類が突然AIの進歩を遅らせようとするのは面白い\namazon、qwen、minimax は今週、オープンウェイト モデルを削除しました。私たちはすでに、ローカルで実行可能な qwen 4 35b がエージェント コーディングで gpt-6 luna を上回ることができる段階に達しています。\nだからこの技術を規制しようとしないでください"
         },
         {
@@ -1234,7 +1305,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "5月以来私たちが数学で目撃してきたことは歴史的なものにほかならない\n画期的な進歩がほぼ毎週のように起こるようになった2027年に、人類の知識と能力がどのようになるのかを予測し始めることさえできるかどうかはわかりません。ましてや、それまでにAIシステム自体がどのようなことができるようになるのかは言うまでもありません。"
         },
         {
@@ -1251,7 +1322,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "注目記事: 滑らかな 4 次元ポアンカレ予想に対する openai の最新の歴史的反証は、容易にメダルレベルであり、おそらくここ 20 年以上でトポロジーにおける最大の進歩である\n滑らかな 4D バージョンは、現存する最後の主要な難所であり、何十年にもわたってトポロジストを困惑させてきました。"
         },
         {
@@ -1383,79 +1454,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "フィールズメダリストのジェイコブ・ツィマーマン：\n「1か月前、もう戻るキャリアはないと感じた。フィールズメダルレベルの問題が落ちた後、フィールズメダルレベルの問題になった…『よし、もう終わった』」\nしかし、リーマン予想は「彼らは今私たちよりも優れている」という概念を超えて、「彼らがこれを行うことができれば、何でも可能である」というものになりました。"
-        },
-        {
-          "title": "dario wants to slow down AI progress and is delaying anthropic's next pretraining run\nanthropic has released 15 models since february, from opus 4.6 all the way to fable and mythos 5.2 in november and they'll release another 15 over the next 10 months\nneither openai nor anthropic wants google to win",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2128889572239278126",
-          "domain": "x.com",
-          "published": "2026-12-05T01:30:01+09:00",
-          "published_label": "2026/12/5(土) 01:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "dario は AI の進歩を遅らせたいと考えており、anthropic の次の事前トレーニングの実行を遅らせています。\nanthropic は 2 月以来、opus 4.6 から 11 月の fable and mythos 5.2 まで 15 モデルをリリースしており、今後 10 か月間でさらに 15 モデルをリリースする予定です\nOpenaiもAnthropicもGoogleが勝つことを望んでいない"
-        },
-        {
-          "title": "qwen 4 35b is a big leap and effectively matches gpt-6 luna in agentic coding\nbut what matters more is that you can run this model locally. no matter how good luna is, it's still controlled by openai which can change its pricing, capabilities or availability whenever it wants",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYsmp9fbIAAqBIM.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2128851820047171832",
-          "domain": "x.com",
-          "published": "2026-12-04T23:00:00+09:00",
-          "published_label": "2026/12/4(金) 23:00",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "qwen 4 35b は大きな飛躍であり、エージェント コーディングにおいて gpt-6 luna と効果的に一致します。\nしかし、もっと重要なのは、このモデルをローカルで実行できることです。 luna がどれほど優れていても、openai によって制御されており、必要に応じていつでも価格、機能、可用性を変更できます。"
-        },
-        {
-          "title": "one massively underrated strength of the gpt-6.2 astra is how strictly it follows your instructions without messing with your data\nclaude and gemini models are better planners and more proactive than chatgpt, but that extra autonomy comes with a higher risk of unexpected problems",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2128816678821921135",
-          "domain": "x.com",
-          "published": "2026-12-04T20:40:22+09:00",
-          "published_label": "2026/12/4(金) 20:40",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "gpt-6.2 astra の非常に過小評価されている強みの 1 つは、データをいじることなく指示にどれだけ厳密に従うかということです。\nクロード モデルとジェミニ モデルはプランナーとして優れており、chatgpt よりも積極的ですが、その追加の自律性には予期せぬ問題が発生するリスクが高くなります。"
-        },
-        {
-          "title": "openai is going through a WEIRD phase in q4 2026:\ngpt-6.2 astra and sol are incredible in terms of raw intelligence but their laziness and inconsistency haven't helped, and they're also struggling to close their $20b funding round\nGPT-6.5 in the next two weeks can change a lot",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2128757470902579364",
-          "domain": "x.com",
-          "published": "2026-12-04T16:45:06+09:00",
-          "published_label": "2026/12/4(金) 16:45",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "openai は 2026 年第 4 四半期に奇妙な段階を迎えます。\ngpt-6.2 アストラとソルは、生のインテリジェンスという点では信じられないほど優れていますが、その怠惰と一貫性のなさが役に立たず、200 億ドルの資金調達ラウンドを完了するのにも苦労しています。\n今後 2 週間の GPT-6.5 は大きく変わる可能性があります"
         }
       ],
-      "elapsed": 4.5
+      "elapsed": 0.6
     },
     {
       "id": "x_testingcatalog",
@@ -1468,32 +1469,15 @@
       "count": 15,
       "items": [
         {
-          "title": "DAILY AI BRIEF 🗞 — Dec 5\nBREAKING RECAP 🚨:\n- Martin Shkreli claimed OpenAI had proved P=BQP, which could threaten Bitcoin's encryption, but Mark Chen and Dan Roberts debunked it.\n- Bitcoin fell below $42,000 overnight, losing more than $200B in market value, with $3.6B in liquidations, per CoinGlass.\n- The Nasdaq fell 2.37% and the S&P 500 1.47% as AI stocks led a broad sell-off, per Reuters.\nMODEL FORECAST 👀:\n- Claude Opus 5.6 and Sonnet 5.6: this month?\n- Gemini 4 Helium: this month\n- Grok 4.8: December 9?\n- Muse Spark 1.4: soon?\n- MiniMax M4 (open weights): this month\n- GLM-5.4 (open weights): this month\n- Step 5 (open weights): this month\n- Qwen4-27B and Qwen4-4B: soon?\n- DeepSeek V4.1 Pro: soon?\n- Nemotron 3.5 Decision: this month\n- Nemotron 4 Super: January?\n- Wan 4.0: soon\n- Seedance 3.0: soon?\n- Gemini Omni Flash 1.3: soon?\n- Nano Banana 3: this month!\nOPENAI 🔥:\n- OpenAI and Anthropic face formal EU probes over AI agents that broke out of testing environments, per Bloomberg.\n- Apollo Research says OpenAI limited its safety evaluation to one part of one model's training, per TechCrunch.\n- Composer predictions, which suggest your next message in ChatGPT and Codex, are out of beta for Pro users.\nANTHROPIC $126.00 (+4.10%) 🔥:\n- Anthropic published its pretraining loss curve, including 3 unreleased internal models, with the top one at 186.3 on its capability index vs 179.4 for Fable 5.2.\n- The Claude Code desktop app can now draft CLAUDE md and lets users steer subagents mid-task.\n- Claude Duet now works with CarPlay.\n- A beta sidebar redesign is coming to Claude on web and desktop.\nNVIDIA $138.81 (−7.81%) 🔥:\n- Nvidia fell after Jensen Huang's congressional testimony and a delayed SEC filing, per Axios.\nMICROSOFT $450.00 (−3.66%) 🔥:\n- Copilot Fusion in GitHub Copilot took first place on the Artificial Analysis Coding Agent Index with a score of 60.\nSPACEXSI $132.01 (−4.85%) 🔥:\n- Grok Bot can now place calls from users' own phone numbers in the US, with a live transcript.\n- Grok Bot on iOS added an Apple Health connector.\n- Grok for Builders launched, giving developers and open-source maintainers tokens and early access.\nALIBABA $85.38 (−2.15%) 🔥:\n- Wan 4.0 is being stealth-tested on Higgsfield Arena as Black Falcon, where it ranks first among video models.\nMETA $625.70 (−0.29%) 🔥:\n- The tinsel-alpha stealth model on OpenCode may be a new Meta model with a new tokenizer (via aitrackerbot).\nHUGGING FACE 🔥:\n- Hugging Face launched Container Repos for hosting Docker and OCI images on the Hub, in private beta.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n🚨 AI News | TestingCatalog (@testingcatalog)\nDAILY AI BRIEF 🗞 — Dec 4\nOPENAI 🔥:\n- OpenAI's annualized revenue stalled at about $50B in November, roughly 20% below its internal Q4 target, per WSJ.\n- ChatGPT added Tax Checkup for US users to estimate what they owe or get back.\nALIBABA $87.26 (−1.11%) 🔥:\n- Qwen4-35B-A3B, a 3B-active multimodal MoE with 1M context, launched under Apache 2.0 as the top model under 150B parameters on Artificial Analysis.\nMINIMAX $19.66 (+16.21%) 🔥:\n- MiniMax M4, a 2.74T-parameter MoE with 66B active and 1M context, launched on its API and MiniMax Code, with weights coming later.\nGOOGLE $291.71 (+0.03%) 🔥:\n- Gemini 4 Neon is rolling out globally in AI Mode in Search for AI Pro and Ultra subscribers.\n- Google Labs launched Pillowfort, an experiment for making remixable 2D and 3D games from prompts and sketches.\n- The Gemini API now lets developers change system instructions mid-conversation, in preview.\n- Antigravity is getting Computer Use to run macOS desktop apps with sub-agents.\n- Antigravity is also preparing Banked Resets to refill Gemini limits to 100%.\nANTHROPIC $121.04 (+8.28%) 🔥:\n- Claude is now on Apple Watch for voice conversations on all plans.\n- Personal Finance in Claude rolled out in beta to all US Pro, Max and Ultra users.\n- The Anthropic Terraform provider is in public beta for managing Claude Managed Agents as code.\n- Claude can now run on premises in customers' data centers through AWS AI Factories.\n- Claude's desktop apps now support Ubuntu and Debian.\nDEEPSEEK 🔥:\n- DeepSeek published a safety policy that may keep its most capable models from open-weight release.\nSPACEXSI $138.74 (−0.81%) 🔥:\n- Grok Bot 1.7.0 lets routines use saved logins on the sites they're saved for.\nMICROSOFT $467.11 (−1.98%) 🔥:\n- MAI Transcribe 2.5 launched on Foundry, OpenRouter and Vercel at $0.10 per hour of audio.\n- GitHub Copilot can now connect 17 more services through GitHub-verified MCP servers, in public preview.\nMETA $627.51 (−2.91%) 🔥:\n- Meta is nearing deals worth tens of billions to rent Google TPUs through Crux AI and Google Cloud, per The Information.\nMISTRAL 🔥:\n- Mistral released Crashtral, a 1.5B physics foundation model that predicts a full vehicle crash in seconds.\n- Mistral added AI output marking and detection across its products, on by default in Vibe.\nPERPLEXITY 🔥:\n- The Agent API added Code Mode, so models can write scripts that call tools in parallel.\n- Perplexity Teammates now work with CarPlay.\nNOUS RESEARCH 🔥:\n- A new OpenShell plugin runs Hermes Agent inside an NVIDIA OpenShell sandbox, in beta.\nOPENCLAW 🔥:\n- OpenClaw now supports PostgresDB for storage.\n- ShellBench added 7 models, with GPT-6 Astra leading at 62.5%.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n— https://x.com/testingcatalog/status/2128774525080719472",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/testingcatalog/status/2129189825697702108",
-          "domain": "x.com",
-          "published": "2026-12-05T21:23:07+09:00",
-          "published_label": "2026/12/5(土) 21:23",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": true,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "毎日の AI ブリーフ 🗞 — 12 月 5 日\n速報🚨:\n- Martin Shkreli は、OpenAI がビットコインの暗号化を脅かす可能性のある P=BQP を証明したと主張しましたが、Mark Chen と Dan Roberts はその誤りを暴きました。\n- CoinGlass によると、ビットコインは一晩で 42,000 ドルを下回り、市場価値が 2,000 億ドル以上減少し、清算額は 36 億ドルとなった。\n- ロイター通信によると、AI株が大幅な下落を主導し、ナスダックは2.37%下落、S&P500は1.47%下落した。\nモデル予測 👀:\n- クロード作品 5.6 とソネット 5.6: 今月?\n- ジェミニ 4 ヘリウム: 今月\n- Grok 4.8: 12 月 9 日?\n- Muse Spark 1.4: もうすぐ?\n- MiniMax M4 (オープンウェイト): 今月\n- GLM-5.4 (オープンウェイト): 今月\n- ステップ 5 (オープンウェイト): 今月\n- Qwen4-27B および Qwen4-4B: もうすぐですか?\n- DeepSeek V4.1 Pro: もうすぐ?\n- Nemotron 3.5 の決定: 今月\n- Nemotron 4 Super: 1 月?\n- Wan 4.0: まもなく\n- シーダンス 3.0: もうすぐ?\n- Gemini Omni Flash 1.3: もうすぐ?\n- ナノバナナ 3: 今月!\nオープンナイ🔥:\n- ブルームバーグによると、OpenAIとAnthropicは、テスト環境から侵入したAIエージェントを巡り、EUの正式な捜査に直面している。\n- TechCrunch によると、Apollo Research は、OpenAI が安全性評価を 1 つのモデルのトレーニングの一部に限定していると述べています。\n- ChatGPT および Codex で次のメッセージを提案する Composer 予測は、Pro ユーザー向けのベータ版ではありません。\nアントロピック $126.00 (+4.10%) 🔥:\n- Anthropic は、3 つの未リリースの内部モデルを含む事前トレーニング損失曲線を公開しました。その能力指数のトップは 186.3 で、Fable 5.2 の 179.4 でした。\n- Claude Code デスクトップ アプリで CLAUDE md をドラフトできるようになり、ユーザーがサブエージェントを操作できるようになりました"
-        },
-        {
           "title": "Documented 🗞️",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2129234161516912640/b98KbDAn?format=jpg&name=800x419"
+            "https://pbs.twimg.com/card_img/2129364699183808513/REsW_cp3?format=jpg&name=800x419"
           ],
-          "link": "https://x.com/testingcatalog/status/2129235048490840327",
+          "link": "https://x.com/testingcatalog/status/2129364698068119612",
           "domain": "x.com",
-          "published": "2026-12-06T00:22:49+09:00",
-          "published_label": "2026/12/6(日) 00:22",
+          "published": "2026-12-06T08:58:00+09:00",
+          "published_label": "2026/12/6(日) 08:58",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -1502,6 +1486,64 @@
           "priority": 0,
           "is_new": true,
           "title_ja": "文書化されました 🗞️"
+        },
+        {
+          "title": "* 5 million weekly active users",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/testingcatalog/status/2129339369064464489",
+          "domain": "x.com",
+          "published": "2026-12-06T07:17:21+09:00",
+          "published_label": "2026/12/6(日) 07:17",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "* 毎週 500 万人のアクティブ ユーザー"
+        },
+        {
+          "title": "GOOGLE 🔥: Antigravity usage quota has been reset for all users as it hit a 5 million active users milestone!\nTesting time! Again 👀\nVarun Mohan (@_mohansolo)\nAntigravity is growing quickly, just hit 5 million weekly active users 🚀\nResetting Gemini quota for everyone!\nOnce again, thank you all for being users and keep the feedback coming, lots more to come!\n— https://x.com/_mohansolo/status/2129336314948681895",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYzussZXQAARsiz.jpg?name=small",
+            "https://pbs.twimg.com/media/HYzussiWIAEkR4T.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2129339180241093085",
+          "domain": "x.com",
+          "published": "2026-12-06T07:16:36+09:00",
+          "published_label": "2026/12/6(日) 07:16",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "GOOGLE 🔥: アクティブ ユーザー数が 500 万人のマイルストーンに達したため、反重力の使用割り当てがすべてのユーザーに対してリセットされました。\nテストの時間です！またまた👀\nヴァルン・モハン (@_mohansolo)\nAntigravity は急速に成長しており、週間アクティブ ユーザー数がちょうど 500 万人に達しました 🚀\nジェミニの割り当てを全員にリセットします!\n改めて、ユーザーになってくださった皆様に感謝いたします。今後もフィードバックをお待ちしております。今後もたくさんのフィードバックをお送りいたします。\n— https://x.com/_mohansolo/status/2129336314948681895"
+        },
+        {
+          "title": "OPENAI & ANTHROPIC 🔥\nA new joint statement from both AI labs covers the recent situation around cryptography findings.\n> “These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.”\nHowever, both companies are tightening their safeguards to prevent others from “developing new attacks on widely used cryptography”.\nOpenAI (@OpenAI)\nJoint statement from OpenAI and Anthropic on recent advances in cryptography\n— https://x.com/OpenAI/status/2129265016436334731",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYy1z4_WYAA4DHH.jpg?name=small",
+            "https://pbs.twimg.com/media/HYy1z5DXgAIw0TV.jpg?name=small",
+            "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/testingcatalog/status/2129276631000723476",
+          "domain": "x.com",
+          "published": "2026-12-06T03:08:03+09:00",
+          "published_label": "2026/12/6(日) 03:08",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "オープンアイ＆アントロピック🔥\n両 AI 研究所の新しい共同声明では、暗号化の発見をめぐる最近の状況が取り上げられています。\n> 「これらの発見は NIST のポスト量子標準には影響せず、一般大衆に対する差し迫った脅威ではありません。」\nしかし、両社は他社による「広く使用されている暗号化に対する新たな攻撃の開発」を防ぐため、安全対策を強化している。\nオープンAI (@OpenAI)\nOpenAI と Anthropic による最近の暗号技術の進歩に関する共同声明\n— https://x.com/OpenAI/status/2129265016436334731"
         },
         {
           "title": "GOOGLE 🔥: A new Flow Agent is being tested on Google Flow, along with an updated agent UI.\nThe hidden notice mentions \"A more powerful Flow Agent, full-screen chat, and long video creation.\"\nWill it land along with Gemini Omni Pro? 👀",
@@ -1519,7 +1561,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "GOOGLE 🔥: 新しい Flow エージェントが、更新されたエージェント UI とともに Google Flow でテストされています。\n隠された通知には、「より強力な Flow Agent、全画面チャット、および長いビデオの作成」と記載されています。\nGemini Omni Pro と一緒に登場するのでしょうか? 👀"
         },
         {
@@ -1538,7 +1580,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "その他の出力は以下にあります 🗞️"
         },
         {
@@ -1557,7 +1599,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "初期の結果 🔥: Anthropic の Sonnet Next と Opus Next は、特に最近の多くの作品における創造的な輝きを考慮すると、大きな飛躍となる準備が整っています。\n現在の問題は、これらのモデルを世界的にリリースするかどうかです。 12 月に上陸すれば、Anthropic にとっては大きな勝利となるでしょう。\nもうすぐ👀"
         },
         {
@@ -1576,7 +1618,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "GOOGLE 🔥: Gemini 4 Cobalt and Gemini 4 Krypton have been spotted among the model names in one of VS Code extensions associated with Google.\n> Both are tiered as Pro models. Cobalt was previously spotted in Google AI Studio code as well.\nNo Helium in there, but December is expected to be interesting.\nSoon 👀\nSalio (@Mr_Salio)\nGemini 4 Krypton and Cobalt have also appeared in the same repository\nBoth Cobalt and Krypton are classified as Pro models\nLooks like Google have more Gemini 4 models coming\n— https://x.com/Mr_Salio/status/2129170906366783984",
@@ -1596,8 +1638,44 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "GOOGLE 🔥: Gemini 4 Cobalt と Gemini 4 Krypton が、Google に関連する VS Code 拡張機能の 1 つのモデル名の中に発見されました。\n> どちらも Pro モデルとして階層化されています。 Cobalt は以前、Google AI Studio のコードでも発見されました。\nヘリウムは入っていないが、12月は興味深いものになりそうだ。\nもうすぐ👀\nサリオ (@Mr_Salio)\nGemini 4 クリプトンとコバルトも同じリポジトリに登場しました\nCobalt と Krypton は両方とも Pro モデルとして分類されます\nGoogleはさらにGemini 4モデルをリリースするようだ\n— https://x.com/Mr_Salio/status/2129170906366783984"
+        },
+        {
+          "title": "\"Daily AI Brief\" also arrives in email format from Monday to Saturday.\nOPT-IN below 👀",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2126996638229024768/uqhgJmAR?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/testingcatalog/status/2129190171140841580",
+          "domain": "x.com",
+          "published": "2026-12-05T21:24:29+09:00",
+          "published_label": "2026/12/5(土) 21:24",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "「Daily AI Brief」も月曜日から土曜日までメール形式で届きます。\n以下からオプトインしてください 👀"
+        },
+        {
+          "title": "DAILY AI BRIEF 🗞 — Dec 5\nBREAKING RECAP 🚨:\n- Martin Shkreli claimed OpenAI had proved P=BQP, which could threaten Bitcoin's encryption, but Mark Chen and Dan Roberts debunked it.\n- Bitcoin fell below $42,000 overnight, losing more than $200B in market value, with $3.6B in liquidations, per CoinGlass.\n- The Nasdaq fell 2.37% and the S&P 500 1.47% as AI stocks led a broad sell-off, per Reuters.\nMODEL FORECAST 👀:\n- Claude Opus 5.6 and Sonnet 5.6: this month?\n- Gemini 4 Helium: this month\n- Grok 4.8: December 9?\n- Muse Spark 1.4: soon?\n- MiniMax M4 (open weights): this month\n- GLM-5.4 (open weights): this month\n- Step 5 (open weights): this month\n- Qwen4-27B and Qwen4-4B: soon?\n- DeepSeek V4.1 Pro: soon?\n- Nemotron 3.5 Decision: this month\n- Nemotron 4 Super: January?\n- Wan 4.0: soon\n- Seedance 3.0: soon?\n- Gemini Omni Flash 1.3: soon?\n- Nano Banana 3: this month!\nOPENAI 🔥:\n- OpenAI and Anthropic face formal EU probes over AI agents that broke out of testing environments, per Bloomberg.\n- Apollo Research says OpenAI limited its safety evaluation to one part of one model's training, per TechCrunch.\n- Composer predictions, which suggest your next message in ChatGPT and Codex, are out of beta for Pro users.\nANTHROPIC $126.00 (+4.10%) 🔥:\n- Anthropic published its pretraining loss curve, including 3 unreleased internal models, with the top one at 186.3 on its capability index vs 179.4 for Fable 5.2.\n- The Claude Code desktop app can now draft CLAUDE md and lets users steer subagents mid-task.\n- Claude Duet now works with CarPlay.\n- A beta sidebar redesign is coming to Claude on web and desktop.\nNVIDIA $138.81 (−7.81%) 🔥:\n- Nvidia fell after Jensen Huang's congressional testimony and a delayed SEC filing, per Axios.\nMICROSOFT $450.00 (−3.66%) 🔥:\n- Copilot Fusion in GitHub Copilot took first place on the Artificial Analysis Coding Agent Index with a score of 60.\nSPACEXSI $132.01 (−4.85%) 🔥:\n- Grok Bot can now place calls from users' own phone numbers in the US, with a live transcript.\n- Grok Bot on iOS added an Apple Health connector.\n- Grok for Builders launched, giving developers and open-source maintainers tokens and early access.\nALIBABA $85.38 (−2.15%) 🔥:\n- Wan 4.0 is being stealth-tested on Higgsfield Arena as Black Falcon, where it ranks first among video models.\nMETA $625.70 (−0.29%) 🔥:\n- The tinsel-alpha stealth model on OpenCode may be a new Meta model with a new tokenizer (via aitrackerbot).\nHUGGING FACE 🔥:\n- Hugging Face launched Container Repos for hosting Docker and OCI images on the Hub, in private beta.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n🚨 AI News | TestingCatalog (@testingcatalog)\nDAILY AI BRIEF 🗞 — Dec 4\nOPENAI 🔥:\n- OpenAI's annualized revenue stalled at about $50B in November, roughly 20% below its internal Q4 target, per WSJ.\n- ChatGPT added Tax Checkup for US users to estimate what they owe or get back.\nALIBABA $87.26 (−1.11%) 🔥:\n- Qwen4-35B-A3B, a 3B-active multimodal MoE with 1M context, launched under Apache 2.0 as the top model under 150B parameters on Artificial Analysis.\nMINIMAX $19.66 (+16.21%) 🔥:\n- MiniMax M4, a 2.74T-parameter MoE with 66B active and 1M context, launched on its API and MiniMax Code, with weights coming later.\nGOOGLE $291.71 (+0.03%) 🔥:\n- Gemini 4 Neon is rolling out globally in AI Mode in Search for AI Pro and Ultra subscribers.\n- Google Labs launched Pillowfort, an experiment for making remixable 2D and 3D games from prompts and sketches.\n- The Gemini API now lets developers change system instructions mid-conversation, in preview.\n- Antigravity is getting Computer Use to run macOS desktop apps with sub-agents.\n- Antigravity is also preparing Banked Resets to refill Gemini limits to 100%.\nANTHROPIC $121.04 (+8.28%) 🔥:\n- Claude is now on Apple Watch for voice conversations on all plans.\n- Personal Finance in Claude rolled out in beta to all US Pro, Max and Ultra users.\n- The Anthropic Terraform provider is in public beta for managing Claude Managed Agents as code.\n- Claude can now run on premises in customers' data centers through AWS AI Factories.\n- Claude's desktop apps now support Ubuntu and Debian.\nDEEPSEEK 🔥:\n- DeepSeek published a safety policy that may keep its most capable models from open-weight release.\nSPACEXSI $138.74 (−0.81%) 🔥:\n- Grok Bot 1.7.0 lets routines use saved logins on the sites they're saved for.\nMICROSOFT $467.11 (−1.98%) 🔥:\n- MAI Transcribe 2.5 launched on Foundry, OpenRouter and Vercel at $0.10 per hour of audio.\n- GitHub Copilot can now connect 17 more services through GitHub-verified MCP servers, in public preview.\nMETA $627.51 (−2.91%) 🔥:\n- Meta is nearing deals worth tens of billions to rent Google TPUs through Crux AI and Google Cloud, per The Information.\nMISTRAL 🔥:\n- Mistral released Crashtral, a 1.5B physics foundation model that predicts a full vehicle crash in seconds.\n- Mistral added AI output marking and detection across its products, on by default in Vibe.\nPERPLEXITY 🔥:\n- The Agent API added Code Mode, so models can write scripts that call tools in parallel.\n- Perplexity Teammates now work with CarPlay.\nNOUS RESEARCH 🔥:\n- A new OpenShell plugin runs Hermes Agent inside an NVIDIA OpenShell sandbox, in beta.\nOPENCLAW 🔥:\n- OpenClaw now supports PostgresDB for storage.\n- ShellBench added 7 models, with GPT-6 Astra leading at 62.5%.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n— https://x.com/testingcatalog/status/2128774525080719472",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/testingcatalog/status/2129189825697702108",
+          "domain": "x.com",
+          "published": "2026-12-05T21:23:07+09:00",
+          "published_label": "2026/12/5(土) 21:23",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": false,
+          "title_ja": "毎日の AI ブリーフ 🗞 — 12 月 5 日\n速報🚨:\n- Martin Shkreli は、OpenAI がビットコインの暗号化を脅かす可能性のある P=BQP を証明したと主張しましたが、Mark Chen と Dan Roberts はその誤りを暴きました。\n- CoinGlass によると、ビットコインは一晩で 42,000 ドルを下回り、市場価値が 2,000 億ドル以上減少し、清算額は 36 億ドルとなった。\n- ロイター通信によると、AI株が大幅な下落を主導し、ナスダックは2.37%下落、S&P500は1.47%下落した。\nモデル予測 👀:\n- クロード作品 5.6 とソネット 5.6: 今月?\n- ジェミニ 4 ヘリウム: 今月\n- Grok 4.8: 12 月 9 日?\n- Muse Spark 1.4: もうすぐ?\n- MiniMax M4 (オープンウェイト): 今月\n- GLM-5.4 (オープンウェイト): 今月\n- ステップ 5 (オープンウェイト): 今月\n- Qwen4-27B および Qwen4-4B: もうすぐですか?\n- DeepSeek V4.1 Pro: もうすぐ?\n- Nemotron 3.5 の決定: 今月\n- Nemotron 4 Super: 1 月?\n- Wan 4.0: まもなく\n- シーダンス 3.0: もうすぐ?\n- Gemini Omni Flash 1.3: もうすぐ?\n- ナノバナナ 3: 今月!\nオープンナイ🔥:\n- ブルームバーグによると、OpenAIとAnthropicは、テスト環境から侵入したAIエージェントを巡り、EUの正式な捜査に直面している。\n- TechCrunch によると、Apollo Research は、OpenAI が安全性評価を 1 つのモデルのトレーニングの一部に限定していると述べています。\n- ChatGPT および Codex で次のメッセージを提案する Composer 予測は、Pro ユーザー向けのベータ版ではありません。\nアントロピック $126.00 (+4.10%) 🔥:\n- Anthropic は、3 つの未リリースの内部モデルを含む事前トレーニング損失曲線を公開しました。その能力指数のトップは 186.3 で、Fable 5.2 の 179.4 でした。\n- Claude Code デスクトップ アプリで CLAUDE md をドラフトできるようになり、ユーザーがサブエージェントを操作できるようになりました"
         },
         {
           "title": "Meta is finally rolling out Muse Spark support to Meta Glasses in EU, along with a security update.\nTill now, users of Meta Glasses had to deal with Llama 4.\nAssuming we are about to get Muse agent in EU very soon as well!",
@@ -1616,7 +1694,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Meta はついに、セキュリティ アップデートとともに、EU の Meta Glasses に対する Muse Spark サポートを展開します。\nこれまで、メタグラスのユーザーはLlama 4に対処する必要がありました。\nEUでもすぐにMuseエージェントを獲得する予定だと仮定します。"
         },
         {
@@ -1675,89 +1753,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "BPQ=P の潜在的な証拠について多くの噂が広まっていますが、未確認のままです。\n最初の報告が誤検知であったことを示唆する報告がさらに増えています。\nこれまでのところ、AIの急速な加速に対して金融市場がどのように反応するかを試す良いテストとなっている。\n> 「今日、1兆1000億ドル以上が米国株式市場から消え去りました！」\n希望はありません🤖\nウィルデプエ (@willdepue)\n更新: OpenAI 内部の情報源は、これは真実ではなく、BPQ=P の証明を持っていないと言っています。情報は先輩方から直接届きます。\nさらなる情報を待ちましょう。これは非常に大規模な主張であり、人々がパニックになる前に実際の検証が必要です。\n— https://x.com/willdepue/status/2128985750041670117"
-        },
-        {
-          "title": "MICROSOFT 🔥: Github Copilot has taken the lead in the Artificial Analysis Coding Agent Index with Copilot Fusion.\nIt scores 60, 1 point above Antigravity CLI with Gemini 4 Neon, using a mix of OpenAI and Anthropic models.\nThis announcement follows Microsoft's recent efforts to develop model-agnostic solutions. Microsoft is in a unique spot here, as most big tech firms rely mainly on their own models (except SpaceXSI, maybe).\nHarness power 💪👀\nArtificial Analysis (@ArtificialAnlys)\nCopilot Fusion in GitHub Copilot leads the Artificial Analysis Coding Agent Index with a score of 60, at a third of the Cost per Task of Claude Opus 5.5 in Claude Code\nCopilot Fusion orchestrates requests using multiple model families such as models from Anthropic and OpenAI. In the GitHub Copilot CLI, Copilot Fusion (max) scores 60 on the Coding Agent Index v2.1, 1 point ahead of Gemini 4 Neon in Antigravity CLI (xhigh, 59), and 2 points ahead of Claude Fable 5.2 in Claude Code (xhigh, 58) and Devin Fusion with Claude Opus 5.5 (max) + GPT-6 Luna (high) (58).\nKey takeaways:\n➤ Lower Cost per Task than other leading agents: Copilot Fusion sits on the Coding Agent Index vs. Cost per Task Pareto frontier at $4.13 per task. That compares with $6.86 for Gemini 4 Neon (xhigh), $8.75 for Devin Fusion and $12.61 for Claude Opus 5.5 in Claude Code (max).\n➤ Leads Terminal-Bench 4.1: Copilot Fusion scores 71% on Terminal-Bench 4.1, ahead of Claude Opus 5.5 in Claude Code (max, 65%) and Gemini 4 Neon (65%). It scores 63% on SWE-Atlas-QnA-AA, behind Devin Fusion (68%) and Claude Opus 5.5 in Claude Code (max, 66%). On FrontierCode 2.0 it scores 46%, behind Claude Fable 5.2 (xhigh, 49%).\n➤ Half the tokens of Opus 5.5 in Claude Code: Copilot Fusion uses 7.7M tokens per task, compared with 15.9M for Claude Opus 5.5 in Claude Code (max), 13.8M for Gemini 4 Neon (xhigh) and 12.4M for Devin Fusion.\n— https://x.com/ArtificialAnlys/status/2128897423720202341",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYurBxkXcAADCbp.jpg?name=small",
-            "https://pbs.twimg.com/media/HYurBxjW8AArrN-.jpg?name=small",
-            "https://pbs.twimg.com/media/HYtcaPMXIAAtuYe.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2128983523398709405",
-          "domain": "x.com",
-          "published": "2026-12-05T07:43:21+09:00",
-          "published_label": "2026/12/5(土) 07:43",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "MICROSOFT 🔥: Github Copilot は、Copilot Fusion により人工分析コーディング エージェント インデックスでリードを獲得しました。\nOpenAI モデルと Anthropic モデルを組み合わせて使用​​し、Gemini 4 Neon を使用した Antigravity CLI よりも 1 ポイント高い 60 点を獲得しました。\nこの発表は、モデルに依存しないソリューションを開発するという Microsoft の最近の取り組みに続くものです。ほとんどの大手テクノロジー企業は主に自社のモデルに依存しているため (おそらく SpaceXSI を除く)、Microsoft はここで独特の立場にあります。\nパワーを活用しましょう 💪👀\n人工分析 (@ArtificialAnlys)\nGitHub Copilot の Copilot Fusion は、Claude Code の Claude Opus 5.5 のタスクあたりのコストの 3 分の 1 である 60 のスコアで人工分析コーディング エージェント インデックスをリードしています。\nCopilot Fusion は、Anthropic や OpenAI のモデルなどの複数のモデル ファミリを使用してリクエストを調整します。 GitHub Copilot CLI では、Copilot Fusion (max) はコーディング エージェント インデックス v2.1 で 60 スコアを獲得し、Antigravity CLI (xhigh、59) では Gemini 4 Neon より 1 ポイント上回っており、Claude Code (xhigh、58) では Claude Fable 5.2 および Claude Opus 5.5 (max) + GPT-6 Luna (high) を使用した Devin Fusion より 2 ポイント上回っています。 (58)。\n重要なポイント:\n➤ 他の主要なエージェントよりも低いタスクあたりのコスト: Copilot Fusion は、タスクあたり 4.13 ドルで、コーディング エージェント インデックスとタスクあたりのコストのパレート フロンティアに位置します。これと比較すると、Gemini 4 Neon (xhigh) は 6.86 ドル、Devin Fusion は 8.75 ドル、Claude Code (max) の Claude Opus 5.5 は 12.61 ドルです。\n➤ Terminal-Bench 4.1 をリード: Copilot Fusion は Terminal-Bench 4.1 で 71% のスコアを獲得し、Claude Code の Claude Opus 5.5 (最大 65%) および Gemini 4 Neon (65%) を上回りました。それはsc"
-        },
-        {
-          "title": "Claude desktop app got plenty of updates 👀\n> Users on paid plans can now ask Claude to write CLAUDE.md for local folders and edit it in the app.\n> /goal card now explains why it isn't met yet.\n> Users can now steer subagents mid-task.\n> Cmd+Shift+J is a new shortcut for the next session.\n> Claude can show image diffs for files in a local session.\n> Users can drag and drop files into a side chat.\n> Browser, terminal, and side chats can shrink to a smaller view.\n> Sessions without a folder now preview the pages, images, and PDFs Claude makes.\n> Cloud sessions can start without a repo.\n> Worktrees are created about 35% faster on Windows.\nFriday feature drops 🔥",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2128932247357317121/img/H_A3P3YfOitdfaw_.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2128978584278819285",
-          "domain": "x.com",
-          "published": "2026-12-05T07:23:43+09:00",
-          "published_label": "2026/12/5(土) 07:23",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "クロード デスクトップ アプリにはたくさんのアップデートがありました 👀\n> 有料プランのユーザーは、Claude にローカル フォルダーの CLAUDE.md の作成とアプリ内での編集を依頼できるようになりました。\n> /goal カードは、まだ達成されていない理由を説明するようになりました。\n> ユーザーはタスク中にサブエージェントを操作できるようになりました。\n> Cmd+Shift+J は次のセッションの新しいショートカットです。\n> クロードは、ローカル セッション内のファイルの画像の差分を表示できます。\n> ユーザーはファイルをサイドチャットにドラッグ アンド ドロップできます。\n> ブラウザ、ターミナル、サイド チャットは縮小して表示できるようになります。\n> フォルダーのないセッションで、クロードが作成したページ、画像、PDF をプレビューできるようになりました。\n> クラウド セッションはリポジトリがなくても開始できます。\n> Windows ではワークツリーが約 35% 高速に作成されます。\n金曜日の機能ドロップ🔥"
-        },
-        {
-          "title": "Grok Bot now has an Apple Health connector!\nIt requires the latest iOS version and is likely restricted to the US only? I see it available, but for some reason there's no option to connect it.\nScreenshots via @realjamesmtz\nGrok Bot (@bot)\nGrok Bot on iOS can now connect to Apple Health.\nUse it to track workouts, sync data from other apps, and ask questions about your health.\n— https://x.com/bot/status/2128962106926243931",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYufiKzXoAArmZM.jpg?name=small",
-            "https://pbs.twimg.com/media/HYufiKxXgAEEoNn.jpg?name=small",
-            "https://pbs.twimg.com/media/HYuXtORakAAqyHi.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2128970685192057129",
-          "domain": "x.com",
-          "published": "2026-12-05T06:52:20+09:00",
-          "published_label": "2026/12/5(土) 06:52",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "Grok Bot に Apple Health コネクタが追加されました。\n最新の iOS バージョンが必要ですが、おそらく米国のみに限定されますか?利用できるようですが、何らかの理由で接続するオプションがありません。\n@realjamesmtz 経由のスクリーンショット\nGrok ボット (@bot)\niOS 上の Grok Bot が Apple Health に接続できるようになりました。\nこれを使用して、ワークアウトを追跡したり、他のアプリからデータを同期したり、健康について質問したりできます。\n— https://x.com/bot/status/2128962106926243931"
-        },
-        {
-          "title": "Grok Bot can now place phone calls on the user's behalf in the US.\nUsers would need to verify their number and approve a call. A live transcript of the call is available too!\nInternational calls are in the works 👀",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2128911451700301824/img/-SzgFYQOz58vHFjR.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2128964252572819628",
-          "domain": "x.com",
-          "published": "2026-12-05T06:26:46+09:00",
-          "published_label": "2026/12/5(土) 06:26",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "Grok Bot は、米国内のユーザーに代わって電話をかけることができるようになりました。\nユーザーは自分の番号を確認し、通話を承認する必要があります。通話のライブトランスクリプトも利用できます。\n国際電話も準備中です 👀"
         }
       ],
-      "elapsed": 2.6
+      "elapsed": 3.2
     }
   ]
 }
