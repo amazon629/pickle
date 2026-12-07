@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T08:18:12+09:00",
-  "generated_at_label": "2026/12/07 08:18 JST",
+  "generated_at": "2026-12-07T16:56:38+09:00",
+  "generated_at_label": "2026/12/07 16:56 JST",
   "title": "SmartNews 認定代理店 ニュース監視",
-  "total": 240,
+  "total": 241,
   "sources": [
     {
       "id": "snp_01",
@@ -60,7 +60,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "CARTA ZEROがChatGPT広告のConversions API導入支援を開始、データ欠損を低減し広告効果を最適化",
@@ -107,22 +107,6 @@
       "via": "https://news.google.com/rss/search?q=%22Hakuhodo%20DY%20ONE%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 5,
       "items": [
-        {
-          "title": "Hakuhodo DY ONEがアジア向けChatGPT 広告の運用体制を強化",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE11bHFhanN0a0VTU0JaT29BbFJHdk40bl9pR2xTNkx6V0trZ3pBemtSbnZqWTIydVRPbkxsVUJEcllweDIzZkE?oc=5",
-          "domain": "news.dellows.jp",
-          "published": "2026-12-05T21:42:47+09:00",
-          "published_label": "2026/12/5(土) 21:42",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
         {
           "title": "Hakuhodo DY ONEがAI対応の統合マーケコミュニケーション設計・実装専門チーム「HAIX」立ち上げ（Web担当者Forum）",
           "summary": "",
@@ -186,9 +170,25 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "博報堂とHakuhodo DY ONE、「Data Enrichment on Shopify」を提供開始",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBQXoxWXFUNWp4V1BzeWVuUWYzd3h6a1llOUZaNWlfTlZFb0hWUWpOMW1UdWs3VWVTUllHZ3lEVUJXcmtCOHhCZkx1QjczNllVdDk4VDJnbTctYzlVRVk1Y0hJaVRBZDNEaUtHdQ?oc=5",
+          "domain": "nikkei.com",
+          "published": "2026-11-16T17:00:00+09:00",
+          "published_label": "2026/11/16(月) 17:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.4
     },
     {
       "id": "snp_03",
@@ -201,6 +201,38 @@
       "count": 5,
       "items": [
         {
+          "title": "サイバーエージェント－続落 Ｃｙｇａｍｅｓが運営する複数のゲームで緊急メンテナンス実施を発表",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95Y0JxTXR1WEVXczJrMllUekRXQXdVQmRzMHhYVXdQSW1fX2d1SVhpdFpDclF5M01COENFNnpFcW1JS2dOVjZwWVV4VXUxVHg1MWFBTEo1RU9XZw?oc=5",
+          "domain": "moomoo.com",
+          "published": "2026-12-07T14:43:00+09:00",
+          "published_label": "2026/12/7(月) 14:43",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "サイバーエージェントのニトロプラス買収・MAPPA出資とABEMA合弁史",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwMjhGT2lvNVRUalJaNGthbDlQMXY3Q0czd2xBR0JKYy1mMFRvX1I4QXR4c0JLWUhsdnlkUk5QdXltNUExSS1iU1VxeEZzRURhTDNubjdOUFoxQ0FkQjg4QkVaZk5rMTB1Tk1JWUZWdzN1UU5oUUJoTm9lMVNPdGs?oc=5",
+          "domain": "ma.raxus.inc",
+          "published": "2026-12-06T09:00:00+09:00",
+          "published_label": "2026/12/6(日) 09:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "サイバーエージェント[4751]：自己株券買付状況報告書（法２４条の６第１項に基づくもの） (有価証券報告書) ：日経会社情報DIGITAL",
           "summary": "",
           "images": [],
@@ -208,38 +240,6 @@
           "domain": "nikkei.com",
           "published": "2026-12-04T23:51:15+09:00",
           "published_label": "2026/12/4(金) 23:51",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "(株)サイバーエージェント【4751】：株価・株式情報（夜間PTS含む）",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TbGxFWEpLWEhyMXZ2M0NMdFhrbVhwY0FSMml1ZVMtZGpFQzYtU09mY29CcDdMYnVwdVY2Ujc0d3dOZUVTNk5weVRvejRJRmxob0E?oc=5",
-          "domain": "finance.yahoo.co.jp",
-          "published": "2026-12-04T17:00:00+09:00",
-          "published_label": "2026/12/4(金) 17:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "(株)サイバーエージェント【4751】：掲示板",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jNUZZVHN2ZDNjajN2ZkY5REtEZWlGMmpIOHJxWngwcDRjYkRUaW1wbWk0WEt1TThGck54dGJMcEhfelRhZzFFamdGOHpoUlVEVW12ZDNpUWJSUQ?oc=5",
-          "domain": "finance.yahoo.co.jp",
-          "published": "2026-12-04T17:00:00+09:00",
-          "published_label": "2026/12/4(金) 17:00",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
@@ -281,7 +281,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.1
     },
     {
       "id": "snp_04",
@@ -293,6 +293,22 @@
       "via": "https://news.google.com/rss/search?q=%22%E9%9B%BB%E9%80%9A%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 5,
       "items": [
+        {
+          "title": "AI時代のマーケティング支援会社、その価値と勝算 電通デジタル 杉浦副社長が描く次の10年",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoTTFYNlFLX200SGJJWGNtaDVqYXMtY3kteFZpOFBoemF2Qi10dy1ITmkyaVE2RjdJdmt3b0h5RFVKX3VUSkRJYWgyRmhzMEZVeFZXcHI2Zkpqdw?oc=5",
+          "domain": "agenda-note.com",
+          "published": "2026-12-06T18:43:06+09:00",
+          "published_label": "2026/12/6(日) 18:43",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
         {
           "title": "電通と電通デジタルがマーケティング特化AIエージェント群「AI For Growth Marketing Agents」を拡充 (Web担当者Forum)",
           "summary": "",
@@ -349,22 +365,6 @@
           "domain": "mainichi.jp",
           "published": "2026-12-03T05:10:03+09:00",
           "published_label": "2026/12/3(木) 05:10",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "電通デジタル、「Microsoft 広告 Partner Awards 2026」において「Omnichannel Performance Partner of the Year」を受賞",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NMGhfRlRQSWNtRUZGeVd4ZXB0dEM1Y2NXTGFvdzAxdDZrUktXMmdMRU8wazNKTC03NFVudVZIaERfRlhoTUgybEFMYnFZUF8ySW9ONA?oc=5",
-          "domain": "news.nicovideo.jp",
-          "published": "2026-12-02T23:21:22+09:00",
-          "published_label": "2026/12/2(水) 23:21",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
@@ -467,7 +467,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.3
     },
     {
       "id": "snp_06",
@@ -479,7 +479,7 @@
       "via": "https://news.google.com/rss/search?q=%22WEBGRAM%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_07",
@@ -536,7 +536,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.7
+      "elapsed": 0.4
     },
     {
       "id": "snp_09",
@@ -548,7 +548,7 @@
       "via": "https://news.google.com/rss/search?q=%22BlueVision%20Interactive%20Limited%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_10",
@@ -609,7 +609,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.3
     },
     {
       "id": "snp_11",
@@ -638,7 +638,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.3
     },
     {
       "id": "snp_12",
@@ -731,7 +731,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_13",
@@ -743,7 +743,7 @@
       "via": "https://news.google.com/rss/search?q=%22%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BENAKAI%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_14",
@@ -836,7 +836,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.9
+      "elapsed": 2.1
     },
     {
       "id": "snp_15",
@@ -970,7 +970,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_18",
@@ -996,7 +996,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "セプテーニ・ホールディングス（4293）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
@@ -1018,7 +1018,7 @@
           "title": "セプテーニ・ホールディングス[4293]：株式会社シェアードリサーチによるアナリストレポート公開のお知らせ 2026年12月4日(適時開示) ：日経会社情報DIGITAL",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMGo1VG5LR1BwcG5UcVlOUDhkM1IxTlByMW9MNjl6WnZGTXpBdWloMXZUV3JLd2pKVFc5T2VfNFhZQjJrSUdPUnYyQ2hGNW5xUW5LYzFDRjYtb1M2MVhlaHpYZVFleUQyc3BPcUpjZkpsUHRYWmxUck81V1B2ODhkZDFTTVVaMEhUX2dER0VTNHhNX0hmY2tKY0thOGowWXNRRmVFY0RGbWNzWXVLZ2swTHJDU1diOXBqMmhxVi1GUlB1WUZmNmticFpia1k?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TeTRweE5xbFdTaWo4LS12X24xR1l5aUlwX2tlamh2SUFQLVZwNXQ2anhIdzl5ZXBvUTlDeUpsS1lqaFVFNTRDYlRfVXZlc3BvU3E4cDNlVzZmYmRUQWEtRzhqTXFXaG5pSFE?oc=5",
           "domain": "nikkei.com",
           "published": "2026-12-04T17:00:00+09:00",
           "published_label": "2026/12/4(金) 17:00",
@@ -1028,7 +1028,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
           "title": "ネット・広告大手3社の事業入替比較 DeNA・セプテーニ・クラシルの売却と取得",
@@ -1063,7 +1063,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.6
     },
     {
       "id": "snp_19",
@@ -1156,7 +1156,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.3
     },
     {
       "id": "snp_20",
@@ -1186,8 +1186,8 @@
           "images": [],
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RaFZMbm1NOXdFczZ1Y25xRi1TSWs5a09kSUg4Ri1TT0U3YUlpRkdmenpsRGZHLWxmTW9ZelgxemxXYVlaZnNzYlIyNzhKTlFxMFc5enAxRFI3d3c0emRzV1BBTmUwQTNZVUNTbWxWelhqUQ?oc=5",
           "domain": "news.infoseek.co.jp",
-          "published": "2026-12-03T19:10:00+09:00",
-          "published_label": "2026/12/3(木) 19:10",
+          "published": "2026-12-06T07:10:00+09:00",
+          "published_label": "2026/12/6(日) 07:10",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
@@ -1261,7 +1261,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.4
     },
     {
       "id": "snp_22",
@@ -1431,7 +1431,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_24",
@@ -1443,7 +1443,7 @@
       "via": "https://news.google.com/rss/search?q=%22Anymo%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_25",
@@ -1500,7 +1500,7 @@
       "via": "https://news.google.com/rss/search?q=%22%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEKento%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_27",
@@ -1541,7 +1541,7 @@
       "via": "https://news.google.com/rss/search?q=%22%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BELIT%E2%80%99S%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.5
+      "elapsed": 0.3
     },
     {
       "id": "snp_29",
@@ -1582,7 +1582,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.1
+      "elapsed": 0.0
     },
     {
       "id": "snp_31",
@@ -1700,22 +1700,6 @@
       "count": 5,
       "items": [
         {
-          "title": "TVerとドコモ、データ・ワンがデータ連携合意 広告と購買行動を横断分析へ",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nakstanQ3a0FfcFVFbG40eVBEMVRjSjFSSjgwbVU4UVhGOEh0dlN0X2owMWFLQ1kwT3dnTi11ajV4dnBwMUlmdGFsa0t6U21GQnJyUERtZFZZYnp1WW5raTkydkJ2QlBp?oc=5",
-          "domain": "news.dellows.jp",
-          "published": "2026-12-05T22:27:29+09:00",
-          "published_label": "2026/12/5(土) 22:27",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
           "title": "データ・ワン、カインズとデータ連携を開始 購買データ基盤をホームセンター業態に拡大",
           "summary": "",
           "images": [],
@@ -1778,9 +1762,25 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "データ・ワン、TVer・NTTドコモとデータ連携で共創 広告視聴から来店・購買まで横断分析へ",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96WmNuSV9QTUF4eGR3cjhkb2xDRWVLU0wzb21mT25jbVJ1YThwVHE3QnVsSU8wS2xkVzRLX1laZVZWeGlCNWtELThBSVg2N01OejdkUkhyMGNQM0k?oc=5",
+          "domain": "news.infoseek.co.jp",
+          "published": "2026-10-28T16:00:00+09:00",
+          "published_label": "2026/10/28(水) 16:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.4
     },
     {
       "id": "snp_34",
@@ -1804,6 +1804,38 @@
       "via": "https://news.google.com/rss/search?q=%22%E3%83%94%E3%82%A2%E3%83%A9%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 5,
       "items": [
+        {
+          "title": "ピアラ、広告の炎上リスクをＡＩで事前診断、子会社が「アドスキャン」提供開始",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZRkpXUGx4akhJNHliS2RYX3N4dnRpZWxRVU5aVUk3R1ZfUDU5c08xdUNJZ0EtQTlOQmlYU01VaDEwVW9mMG11ZmxLaThFUUN4VVg1cg?oc=5",
+          "domain": "kabu-ir.com",
+          "published": "2026-12-07T14:44:31+09:00",
+          "published_label": "2026/12/7(月) 14:44",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "ピアラ[7044]：企業の「広告炎上ゼロ」実現へ オニオン、広告クリエイティブの炎上リスクを 公開前にAIで診断する「アドスキャン」の提供を開始 2026年12月7日(適時開示) ：日経会社情報DIGITAL",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CMy1CWGdnWlEyUjlIVTBQc3M0WnZZV1ZhT080NV9GSDNrU0paNkRWUHIzaGVINnNNRlJQSl9xZTZwamdRYkpJcFJUNXJVTnZ5TFdoM2pXdjVYMUhFLWtjNTg3WWFKR1ZXYWc?oc=5",
+          "domain": "nikkei.com",
+          "published": "2026-12-07T11:00:00+09:00",
+          "published_label": "2026/12/7(月) 11:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
         {
           "title": "ピアラ、12月16日（水）無料オンラインセミナー「TVer広告って、実際どれだけ売上に効いてる？」店頭売上データで見る",
           "summary": "",
@@ -1851,41 +1883,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "シルビー・ピアラ：プロフィール・作品情報・最新ニュース",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1kWGs2cnBYT0pwVTdYUmZkUHZBX0hXTkJBSUMtZk1xUEJVdVRjVkYybHZ4bW1lQWpFWXdnakc1dGJWT2tKUGc?oc=5",
-          "domain": "eiga.com",
-          "published": "2026-12-01T12:08:52+09:00",
-          "published_label": "2026/12/1(火) 12:08",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "ピアラ[7044]：営業外収益の計上（見込み）に関するお知らせ 2026年11月26日(適時開示) ：日経会社情報DIGITAL",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LSGlVTWctU1lSeExkSGk0d0Rza2tOWWRFeklvOEhHZnR3WEIyNFVnelRjdFpTQ0JfQlNmNkUzYlc3QlFmRTRzcGF6OVc2ZVI1aWx4WDFnMUdTeDh2TEJCQmk5S19nQVU3TVE?oc=5",
-          "domain": "nikkei.com",
-          "published": "2026-11-26T17:00:00+09:00",
-          "published_label": "2026/11/26(木) 17:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.1
     },
     {
       "id": "snp_36",
@@ -1897,7 +1897,7 @@
       "via": "https://news.google.com/rss/search?q=%22%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%A0%E3%83%BC%E3%83%96%E3%83%A1%E3%83%B3%E3%83%88%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_37",
@@ -1923,7 +1923,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "ADKマーケティング・ソリューションズ、「ゲーム総合調査レポート2026」を発表 毎日ゲームをする10-20代の57.4%がゲーム選びにAIを活用 | ニュース | IT×エンタメの最前線を届ける",
@@ -1990,7 +1990,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.4
     },
     {
       "id": "snp_38",
@@ -2188,7 +2188,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.4
     },
     {
       "id": "snp_41",
@@ -2281,7 +2281,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.4
     },
     {
       "id": "snp_42",
@@ -2370,13 +2370,13 @@
           "is_new": false
         },
         {
-          "title": "トランスコスモス、世界のAI検索市場を牽引するAIマーケティングプラットフォーム「Profound」を国内先行導入",
+          "title": "清水建設、サイファーマとトランスコスモスのサービスによりサイバーリスク管理を高度化",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWS1JCbERDREhzbHd0bzVYSVFpTlFpdEdOVjB5V01LWl92NWpXYkE2c2dTNlZYem5EdE1UTC1jNFZjM1BHbnJSaURpX3gtQlVsalJoRG5CNjBkT01aWXVFcEo0cHV5bE1UVFhJ?oc=5",
-          "domain": "jiji.com",
-          "published": "2026-11-29T15:10:00+09:00",
-          "published_label": "2026/11/29(日) 15:10",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VeEQ2cW11QXNQU3hWMEo1S29ZLW1TaG14ZjV3ZWJhR01xdlB6Q0xZalVQZnI0WlpqamJwNDc2YldaU3YtZFphUG90N1RLZVlEaTBJamNwcWl5U2RmUWxHb2RXbklOeFo4dF9qRC1n?oc=5",
+          "domain": "cyfirma.com",
+          "published": "2026-11-27T14:22:06+09:00",
+          "published_label": "2026/11/27(金) 14:22",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
@@ -2386,7 +2386,7 @@
           "is_new": true
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.1
     },
     {
       "id": "snp_44",
@@ -2398,7 +2398,7 @@
       "via": "https://news.google.com/rss/search?q=%22%E5%90%88%E5%90%8C%E4%BC%9A%E7%A4%BE%E6%9C%AA%E8%B8%8F%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.2
+      "elapsed": 0.3
     },
     {
       "id": "snp_45",
@@ -2560,7 +2560,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.5
     },
     {
       "id": "snp_49",
@@ -2584,7 +2584,7 @@
       "via": "https://news.google.com/rss/search?q=%22%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEN8%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_51",
@@ -2677,7 +2677,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_52",
@@ -2782,7 +2782,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.0
     },
     {
       "id": "snp_54",
@@ -2806,7 +2806,7 @@
       "via": "https://news.google.com/rss/search?q=%22%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEmilkyway%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_56",
@@ -2899,7 +2899,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.7
+      "elapsed": 1.9
     },
     {
       "id": "snp_57",
@@ -2960,7 +2960,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.3
     },
     {
       "id": "snp_58",
@@ -2997,6 +2997,22 @@
       "count": 5,
       "items": [
         {
+          "title": "株式会社デジタルアイデンティティ、生成AIが投資信託・証券の質問にどう答えるかを調査した「投資信託・証券 生成AI回答の傾向レポート」を公開。回答の93.1%でAIが外部サイトを参照",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCTzhnMDIzYVVYVlhvbzFIR3Q2OEZzUzVnb0dld2ZwVWU5d281YkhWRFhoS0VfWFNjMUpzTWJDODFTWWpKWWZhSnRSVUR4amxidUFmSW1yY2ZvS0tydTFkQjRRTTlETm5xelE?oc=5",
+          "domain": "prtimes.jp",
+          "published": "2026-12-07T09:00:01+09:00",
+          "published_label": "2026/12/7(月) 09:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "株式会社デジタルアイデンティティ、生成AIがクレジットカードの質問にどう答えるかを調査した「クレジットカード 生成AI回答の傾向レポート」を公開。回答の99.0%でAIが外部サイトを参照",
           "summary": "",
           "images": [],
@@ -3013,20 +3029,20 @@
           "is_new": false
         },
         {
-          "title": "株式会社デジタルアイデンティティ、AIネイティブなマーケティングの実現に向け、AIオーケストレーション型ワークスペース「Forte.Workspace」の提供を開始",
+          "title": "株式会社デジタルアイデンティティ、AIネイティブなマーケティングの実現に向け、AIオーケストレーション型ワークスペース",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nWkY0YVM5Ui1YX3NTdmZqbGN0eHlkTWlCRlI4eWRna1VOcl9fczEtNlA0UWpGX0hSRjVUSDdYNjN5TGlWeXFhcHpjbUNTNUtRbXZlTHU5ZVFEd0phUTFEcGpTWlg2SE4yOHpKR3hESmdxQQ?oc=5",
-          "domain": "news.infoseek.co.jp",
-          "published": "2026-11-30T21:10:02+09:00",
-          "published_label": "2026/11/30(月) 21:10",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3OGp5MXAyNjVuaEc2d3RXY2xtdE80MFEyRmtvZUFicXIwdVRmSmlmSlRNUWRYd1g3X3U1cVJOOG9mU2lqb1VYSlZPU3dQQzRHQmY5NjBmU1M2ZHFmLVJPbmRzWkRMQQ?oc=5",
+          "domain": "news.nicovideo.jp",
+          "published": "2026-11-30T11:15:30+09:00",
+          "published_label": "2026/11/30(月) 11:15",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
           "title": "株式会社デジタルアイデンティティ、AI人材の育成に向け独自のEラーニングを開発し、全社員が受講完了。自社導入の知見をもとに企業のAI人材育成の支援を開始",
@@ -3059,25 +3075,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "株式会社デジタルアイデンティティ、LLMO分析ツール「Forté.AI LLMO Analytics」を提供開始",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LNDhFbnhwckdYakkwYmtCRlQzQlE4V0VxYm15ZzhBU1NwNFdLQVFoakFMNnZuQUR3bExpNW14TXRmbTBldmUtNzgtSjNqS0JmTnBXc1dTTkg2SXBVcUE3cFAwYjVPMmVzUGc?oc=5",
-          "domain": "prtimes.jp",
-          "published": "2026-06-04T16:00:00+09:00",
-          "published_label": "2026/6/4(木) 16:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
         }
       ],
-      "elapsed": 0.1
+      "elapsed": 0.0
     },
     {
       "id": "snp_61",
@@ -3089,22 +3089,6 @@
       "via": "https://news.google.com/rss/search?q=%22%E3%83%95%E3%82%A3%E3%83%BC%E3%83%89%E3%83%95%E3%82%A9%E3%83%BC%E3%82%B9%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 5,
       "items": [
-        {
-          "title": "フィードフォースグループ（ＦフォースＧ）【7068】の週間株価（週足）｜時系列データ｜株探（かぶたん）",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwc1VCRm03ZDZWQmNwSDkyUU5oa0Y4SEJndk9aZDRBM0lkaVVJSGoxXzBTZWVkVmdsN05fT3dja3BhZUMzcDNIZ3VBeU9Eelg1NmFIdzh3OUdacHRWOHhCcm5uQ25zWGRNMmc?oc=5",
-          "domain": "kabutan.jp",
-          "published": "2026-12-02T10:43:00+09:00",
-          "published_label": "2026/12/2(水) 10:43",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
         {
           "title": "フィードフォースグループ[7068]：臨時報告書 新株予約権の発行 (有価証券報告書) ：日経会社情報DIGITAL",
           "summary": "",
@@ -3168,9 +3152,25 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "フィードフォースグループ[7068]：2027年5月期Q1決算説明資料（事業計画及び成長可能性に関する事項） 2026年9月29日(適時開示) ：日経会社情報DIGITAL",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LY29rcXRXNFVDbGlidkllbEVJVDFYa2lUWDlRSG1rWFg4dnFXek9ubnFRQ1J2NmJHYllpU2ozNmk4dWY4ZGZEZWc2TmhNYXlTUW45eDRuRUZ1NjJnc0VWaG5yc3BjaDIxZVE?oc=5",
+          "domain": "nikkei.com",
+          "published": "2026-09-29T16:00:00+09:00",
+          "published_label": "2026/9/29(火) 16:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.4
     },
     {
       "id": "snp_62",
@@ -3231,7 +3231,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.4
     },
     {
       "id": "snp_63",
@@ -3258,22 +3258,6 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "新時代の営業を提案するEmooove、株式会社ワンスターへの導入事例を公開。LinkedInとCxOレター（手紙営業）で、接触が難しかった各業界のデジタルマーケティング決裁者とのアポイントを獲得",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45SWhZMk8tQlJCUHN3ODN1VHYyOWlwQjVIX1BsckhMUDg1VHdyNnN1YkVhdWZHakdSMHUyQXJ6STRQbWpycHVWU2xhVUZ4UXQ0SjFtZmpBTGJucGFTUTdrNFc3bmo4RUhzU2c?oc=5",
-          "domain": "prtimes.jp",
-          "published": "2026-10-16T16:00:00+09:00",
-          "published_label": "2026/10/16(金) 16:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
         },
         {
           "title": "株式会社ワンスター、Meta日本法人「Meta Agency First Awards 2025」にて 「Best Solution Award - AI部門」を単独受賞！",
@@ -3322,9 +3306,25 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "【新サービス】株式会社ワンスターが、EC購入フォームを“個社最適”するサービス「Form Tailor（フォームテーラー）」をローンチ",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BaFRBc2hQc3ZHQ1JtR0ZpNUM5d0lHLTJtTHJ5VTJvV3B6bGNUYUk4aHozS3RIXzRRcG5WOGFSeF9RS3lrWDJ1ME5jcTdLYV9EeTBMSGFBMEEzbV9IbzJaX0Zwa1N6OFdzWlE?oc=5",
+          "domain": "prtimes.jp",
+          "published": "2020-06-09T16:00:00+09:00",
+          "published_label": "2020/6/9(火) 16:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
-      "elapsed": 0.1
+      "elapsed": 0.0
     },
     {
       "id": "snp_64",
@@ -3446,7 +3446,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.3
     },
     {
       "id": "snp_66",
@@ -3470,7 +3470,7 @@
       "via": "https://news.google.com/rss/search?q=%22%E3%82%AA%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%88%E3%83%AC%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%22%20OR%20%22%E3%82%AA%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%BB%E3%83%88%E3%83%AC%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%BB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_68",
@@ -3563,7 +3563,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.3
     },
     {
       "id": "snp_69",
@@ -3624,7 +3624,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_70",
@@ -3758,7 +3758,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.1
+      "elapsed": 0.0
     },
     {
       "id": "snp_73",
@@ -3815,7 +3815,7 @@
       "via": "https://news.google.com/rss/search?q=%22Tasteee%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_75",
@@ -3908,7 +3908,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.1
+      "elapsed": 0.0
     },
     {
       "id": "snp_76",
@@ -3920,7 +3920,7 @@
       "via": "https://news.google.com/rss/search?q=%22%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEshiroiro%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_77",
@@ -4013,7 +4013,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.1
+      "elapsed": 0.0
     },
     {
       "id": "snp_78",
@@ -4106,7 +4106,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.5
     },
     {
       "id": "snp_79",
@@ -4193,7 +4193,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "「食べログ ラーメン 百名店 2026」を発表 | 株式会社カカクコムのプレスリリース",
@@ -4203,22 +4203,6 @@
           "domain": "prtimes.jp",
           "published": "2026-12-01T14:00:07+09:00",
           "published_label": "2026/12/1(火) 14:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "株式会社デジタルガレージとKDDI株式会社が株式会社カカクコム＜2371＞株式の変更報告書を提出",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSmhEODduel90SktWM21aeW1JaUswR0VURGxFQU9GNENFTUR1S1lOWm5sMzJvNWdldENxeXJOMEFxMkJNUDVWbXk3QUxNVXg3WkFyc0lHSVBDOUY0Z2g2Y0JFa1FMZWhzWjUzZWF1T2pZNnRzc3BIY0VaN2hOdktueVRZY2HSAYoBQVVfeXFMUFJQYkVlTlNGVnBLXzMtRzlhaFFOLXJFdjBYTF9TUHYxRE5YVHdDYTVVUjYyMVNwVnZDQkFuaFd5TFVDVnZtS1RHU1YtYmRFdVg4VThlVFA2NFI3TFRBLWdza1VaNjVubTRzZGQwaGlFRVFJdWZwT1JpWWlNRVVCdDFzRFRsNUpvOG5n?oc=5",
-          "domain": "topics.smt.docomo.ne.jp",
-          "published": "2026-11-30T16:00:00+09:00",
-          "published_label": "2026/11/30(月) 16:00",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
@@ -4258,6 +4242,22 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "カカクコムTOB価格、3,701円に小幅上積みで期間延長 KDDIの対抗水準を下回る設定を維持",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mSU1aZHVQeHYtM09lZDcya2laYzFKS3lLNnJYeXNKQXdfMVpkd0dEdW5VckNnWkhzZ2dOVDc1dnNXS2g0eXNIZHdUdDBWOHV4eEVMbkRid2NKQzRwWjF5a3kzQ1RFdjlPV1E?oc=5",
+          "domain": "media-innovation.jp",
+          "published": "2026-11-27T09:15:02+09:00",
+          "published_label": "2026/11/27(金) 09:15",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
       "elapsed": 0.7
@@ -4379,7 +4379,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "ＳＢＩホールディングス[8473]：株式会社セレスとの資本業務提携契約の締結に関するお知らせ 2026年11月12日(適時開示) ：日経会社情報DIGITAL",
@@ -4446,7 +4446,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.0
     },
     {
       "id": "snp_83",
@@ -4539,7 +4539,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.7
     },
     {
       "id": "snp_84",
@@ -4551,7 +4551,7 @@
       "via": "https://news.google.com/rss/search?q=%22%E3%83%8F%E3%83%8B%E3%83%BC%E3%83%93%E3%83%BC%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_85",
@@ -4580,7 +4580,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "snp_86",
@@ -4778,7 +4778,7 @@
       "via": "https://news.google.com/rss/search?q=%22%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AF%E3%83%B3%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.4
+      "elapsed": 0.3
     },
     {
       "id": "snp_89",
@@ -4868,10 +4868,10 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         }
       ],
-      "elapsed": 0.8
+      "elapsed": 0.5
     },
     {
       "id": "snp_90",
@@ -4881,7 +4881,7 @@
       "status": "ok",
       "error": null,
       "via": "https://news.google.com/rss/search?q=%22%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%A9%E3%83%95%22&hl=ja&gl=JP&ceid=JP:ja",
-      "count": 1,
+      "count": 2,
       "items": [
         {
           "title": "メンズグルーミングブランド「DROPGROOMING」から髪にツヤを与え、スエードの香りが広がるオイルインヘアウォーターが登場！ | 株式会社ラフのプレスリリース",
@@ -4898,6 +4898,22 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "セレッソ大阪×株式会社ラフリエ コラボキャンペーンのご案内",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xUjNlU1pHa0ZRWTBJZWJzQmc0YnZTd0dUdjlzblhXRFRSekk5cDcxYjUxY0k1bW1pbVZBQ2xrWjI3eGlGa3paeG1RbmphN0g4Y3Ywdm5nRQ?oc=5",
+          "domain": "cerezo.jp",
+          "published": "2020-06-16T16:00:00+09:00",
+          "published_label": "2020/6/16(火) 16:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
       "elapsed": 0.4
@@ -4993,7 +5009,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.6
+      "elapsed": 1.1
     }
   ]
 }
