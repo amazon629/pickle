@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T05:20:34+09:00",
-  "generated_at_label": "2026/12/09 05:20 JST",
+  "generated_at": "2026-12-09T14:39:15+09:00",
+  "generated_at_label": "2026/12/09 14:39 JST",
   "title": "AI新着 監視ボード",
   "total": 90,
   "sources": [
@@ -49,18 +49,38 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Gemini 4 Neon は、11 月 23 日の週に OpenRouter でコーディングするためのトップ モデルでした。\nデータ: AI の現状レポートから抜粋した、プラットフォームでの有償支出:\n最上位モデルへのシェアの低下が示すように、コーディングもモデルの多様化が進んでいます。"
         },
         {
-          "title": "2) The surge in tokens was primarily due to true agentic work, which began around December of last year, becoming a daily reality.\nAgentic API keys on OpenRouter now use 8.3x as many tokens per week as humans, and the gap is widening by the day.",
+          "title": "Inference is eating everything.\nThere are a ton of insights in our new State of AI report that we haven't published before, but we feel a responsibility to show the world how AI models and providers are competing in the market.\nSome of my favorite charts:\nOpenRouter (@OpenRouter)\nOur State of AI report is live - the story of 2026 told through 3.1 quadrillion tokens.\nRead it in full:\n1) The Jevons story held as token usage exploded alongside spend while price per token fell 84%, though cracks appeared in recent months.\n— https://x.com/OpenRouter/status/2130331829920207278",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HZB1hpBbUAACh-y.jpg?name=small"
+            "https://pbs.twimg.com/media/HZCC8gaaUAAwHrf.jpg?name=small",
+            "https://pbs.twimg.com/media/HZB1gidbMAAo7sh.png?name=small"
           ],
-          "link": "https://x.com/OpenRouter/status/2130331848123482588",
+          "link": "https://x.com/alexatallah/status/2130348521761255611",
           "domain": "x.com",
-          "published": "2026-12-09T01:01:06+09:00",
+          "published": "2026-12-09T02:07:22+09:00",
+          "published_label": "2026/12/9(水) 02:07",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "推論はすべてを食べることです。\n新しい AI の現状レポートには、これまで公開していなかった洞察が大量に含まれていますが、私たちは AI モデルとプロバイダーが市場でどのように競争しているかを世界に示す責任を感じています。\n私のお気に入りのチャートのいくつか:\nオープンルーター (@OpenRouter)\n私たちの AI の現状レポートが公開されました - 3.1 京のトークンを通して語られる 2026 年の物語です。\n全文をお読みください:\n1) トークンの使用量が支出とともに爆発的に増加し、トークンあたりの価格が 84% 下落したため、ジェボンズの物語は維持されましたが、ここ数カ月で亀裂が生じました。\n— https://x.com/OpenRouter/status/2130331829920207278"
+        },
+        {
+          "title": "We hope you find the full report useful. You can read it now (or point your agent at the link so it can digest the data for you).",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZB1mEda4AAlA-R.jpg?name=small"
+          ],
+          "link": "https://x.com/OpenRouter/status/2130331922496991450",
+          "domain": "x.com",
+          "published": "2026-12-09T01:01:24+09:00",
           "published_label": "2026/12/9(水) 01:01",
           "badge": "X",
           "badge_class": "badge-x",
@@ -69,7 +89,24 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "2) トークンの急増は主に、昨年の 12 月頃に始まり、日常的な現実となった真のエージェント業務によるものです。\nOpenRouter のエージェント API キーは現在、人間の 8.3 倍のトークンを 1 週間に使用しており、その差は日に日に拡大しています。"
+          "title_ja": "レポート全文がお役に立てば幸いです。今すぐ読むことができます (または、エージェントにリンクを指示して、データをダイジェストしてもらいます)。"
+        },
+        {
+          "title": "4) As agents devoured more tokens, cached prompt tokens are now the vast majority of total tokens used.\nThe inference layer responded by rapidly improving cache hit rates which contributed to the decline in cost per token.",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/OpenRouter/status/2130331905841299912",
+          "domain": "x.com",
+          "published": "2026-12-09T01:01:20+09:00",
+          "published_label": "2026/12/9(水) 01:01",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "4) エージェントがより多くのトークンを消費するため、キャッシュされたプロンプト トークンが使用される総トークンの大部分を占めるようになりました。\n推論層は、キャッシュ ヒット率を急速に向上させることで対応し、トークンあたりのコストの低下に貢献しました。"
         },
         {
           "title": "Our State of AI report is live - the story of 2026 told through 3.1 quadrillion tokens.\nRead it in full:\n1) The Jevons story held as token usage exploded alongside spend while price per token fell 84%, though cracks appeared in recent months.",
@@ -87,7 +124,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "当社の「AIの現状」レポートが公開されました。3.1垓個のトークンを通じて語られる2026年のストーリーです。\n全文はこちらでお読みいただけます。\n1）ジェヴォンズの法則は、トークンの使用量が支出とともに急増し、トークン1個あたりの価格が84%下落したにもかかわらず、ここ数か月で綻びが見られるようになったというものです。"
         },
         {
@@ -108,6 +145,25 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "今年、OpenRouter 上の全トークンのオープンウェイト モデルは約 30% から 76% に増加しました。\nそれで何が変わったのでしょうか？ OpenRouter の @PeterJ_Walker と @huggingface の @IreneSolaiman が、太平洋時間の 12 月 10 日午前 9 時からライブ配信を行い、トップのベンチマーク モデルが最も使用されることがめったにない理由や、モデルのロイヤルティが失われつつあるのかなど、今年見てきたことについてチャットします。\n場所を保存してください:"
+        },
+        {
+          "title": "You can try Gemini Decision 1 in a playground here:\nAsfi (@AsfiShaheen)\nGoogle’s Jev (Gemini Decision) is DAMN good on video analysis. Filtering good from shit or pointing out the error. Impeccable.\nAnd of course $0 for output tokens. Negligible input. Google might just eat it all up.\n— https://x.com/AsfiShaheen/status/2129590909163491361",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HY49gb3bkAAqplo.jpg?name=small"
+          ],
+          "link": "https://x.com/alexatallah/status/2129707311480570020",
+          "domain": "x.com",
+          "published": "2026-12-07T07:39:25+09:00",
+          "published_label": "2026/12/7(月) 07:39",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "ここのプレイグラウンドで Gemini Decision 1 を試すことができます。\nアスフィ (@AsfiShaheen)\nGoogle の Jev (Gemini Decision) はビデオ分析に非常に優れています。良いものとクソを選別したり、間違いを指摘したりする。申し分のない。\nそしてもちろん、出力トークンの場合は $0 です。無視できる入力。 Google がすべてを食い尽くしてしまうかもしれない。\n— https://x.com/AsfiShaheen/status/2129590909163491361"
         },
         {
           "title": "Our approach to post-quantum cryptography:\nOur website and our API use hybrid X25519MLKEM768 key exchange when your TLS 1.3 client offers it, with classical fallback. BYOK keys and other stored secrets already use 256-bit symmetric encryption. We're not recommending API key rotation because of this advisory.",
@@ -148,6 +204,44 @@
           "title_ja": "🥷 新しいステルス モデル: ステルス/ティンセル アルファ\n大量のコーディングやツールを使用するタスク向けの小規模モデル。\n- 無料で使用できます\n- 1M トークンコンテキスト\n- 集中的なコード編集、ツール呼び出し、ドキュメントからの重要な詳細の取得のために構築\nよく実行するタスクで試して、どうだったか教えてください 👇"
         },
         {
+          "title": "openrourer has processed approximately 6.7% of neon traffic\nSundar Pichai (@sundarpichai)\nSeeing amazing momentum since launching Gemini 4 Neon two weeks ago. Neon crossed 100T cumulative tokens on our APIs, 50% faster than any of our prior models, and @Antigravity daily active users are now up over 60%+ and growing!\nSince launching Gemini 4, Google AI Ultra paid subs have more than doubled and Gemini app usage is at all time highs. So glad so many of you are enjoying these models, thanks for the feedback, still more to come;)\n— https://x.com/sundarpichai/status/2129009868380279120",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HYvL3E1WsAAOsGR.jpg?name=small"
+          ],
+          "link": "https://x.com/pingToven/status/2129019399189549551",
+          "domain": "x.com",
+          "published": "2026-12-05T10:05:54+09:00",
+          "published_label": "2026/12/5(土) 10:05",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "openrouler はネオン トラフィックの約 6.7% を処理しました\nサンダー・ピチャイ (@sundarpichai)\n2 週間前に Gemini 4 Neon を発売して以来、驚くべき勢いが見られます。 Neon は API 上で累積トークン 100T を超え、以前のモデルよりも 50% 速くなり、@Antigravity のデイリー アクティブ ユーザー数は現在 60% 以上増加し、増加しています。\nGemini 4 の発売以来、Google AI Ultra の有料会員数は 2 倍以上に増加し、Gemini アプリの使用率は過去最高を記録しています。多くの人がこれらのモデルを楽しんでくれてとてもうれしいです。フィードバックに感謝します。今後もさらに追加予定です;)\n— https://x.com/sundarpichai/status/2129009868380279120"
+        },
+        {
+          "title": "Read more from @bfl_ai:\nBlack Forest Labs (@bfl_ai)\nIntroducing FLUX 3.1 Image. The fastest frontier image model in the world.\nModels should feel like responsive tools. Now you can generate and edit images in 3 seconds.\nNear-real-time speed, with better quality than Nano Banana 2.1.\nExcels at using multiple references with consistency, and precise, pixel-perfect edits.\nLicense the weights and customize to your data, IP, products, or visual style.\nLink to try it free in the thread.\nVideo\n— https://x.com/bfl_ai/status/2128552176729694556",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2128551512561590272/img/ClBiRelfONnDptBX.jpg?name=small"
+          ],
+          "link": "https://x.com/OpenRouter/status/2128973853980545210",
+          "domain": "x.com",
+          "published": "2026-12-05T07:04:55+09:00",
+          "published_label": "2026/12/5(土) 07:04",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "@bfl_ai の詳細を読む:\nBlack Forest Labs (@bfl_ai)\nFLUX 3.1 イメージの紹介。世界最速のフロンティアイメージモデル。\nモデルは応答性の高いツールのように感じられるべきです。 3 秒で画像の生成と編集ができるようになりました。\nNano Banana 2.1 よりも高品質で、ほぼリアルタイムの速度。\n複数の参照を一貫して使用し、ピクセル単位で正確に編集することに優れています。\n重みのライセンスを取得し、データ、IP、製品、またはビジュアル スタイルに合わせてカスタマイズします。\nスレッド内に無料で試すためのリンクがあります。\nビデオ\n— https://x.com/bfl_ai/status/2128552176729694556"
+        },
+        {
           "title": "Launch pricing per image at 1K: $0.0075 fast, $0.015 quality, with input images included. 25% off from December 17 to 31, then $0.015 and $0.03.\nSee more:",
           "summary": "",
           "images": [
@@ -186,117 +280,26 @@
           "title_ja": "@bfl_ai からの FLUX 3.1 イメージが OpenRouter で公開されており、12 月 17 日まで 50% オフです\n非常に高速なテキストから画像への変換に加え、1K から 4K までの最大 10 枚の参照画像からの編集と合成が可能です。品質パラメータを使用してモードを選択します。高速の場合は低、品質の場合は高です。"
         },
         {
-          "title": "Amazon Ergo has had the best first 3 days of any American open-weight model launched in 2026.\nChart: paid tokens only over first 7 days.\nIf you included all open-weight models, Ergo would come in 5th behind 3 DeepSeek launches and GLM 5.3 Flash.\nTry it:",
+          "title": "Incredible growth from Amazon Ergo!\nThe floor price on OpenRouter has also dropped 10% since launch (blended avg, including cache hits)\nOpenRouter (@OpenRouter)\nAmazon Ergo has had the best first 3 days of any American open-weight model launched in 2026.\nChart: paid tokens only over first 7 days.\nIf you included all open-weight models, Ergo would come in 5th behind 3 DeepSeek launches and GLM 5.3 Flash.\nTry it:\n— https://x.com/OpenRouter/status/2128844311580303532",
           "summary": "",
           "images": [
             "https://pbs.twimg.com/media/HYssnoUbEAAQ8Sl.png?name=small"
           ],
-          "link": "https://x.com/OpenRouter/status/2128844311580303532",
+          "link": "https://x.com/alexatallah/status/2128857062805578195",
           "domain": "x.com",
-          "published": "2026-12-04T22:30:10+09:00",
-          "published_label": "2026/12/4(金) 22:30",
+          "published": "2026-12-04T23:20:50+09:00",
+          "published_label": "2026/12/4(金) 23:20",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "Amazon Ergo は、2026 年に発売されたアメリカのオープンウェイト モデルの中で最初の 3 日間が最高でした。\nチャート: 最初の 7 日間のみトークンが支払われました。\nすべてのオープンウェイト モデルを含めると、Ergo は DeepSeek の 3 台の発売と GLM 5.3 Flash に次ぐ 5 位になります。\n試してみてください:"
-        },
-        {
-          "title": "Mercor builds the data frontier labs use to test and improve their models. That means experimenting quickly and finding the right model for each task.\n“The single biggest thing that OpenRouter has changed for Mercor is accelerating our pace of experimentation.”",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/OpenRouter/status/2128562851547934737",
-          "domain": "x.com",
-          "published": "2026-12-04T03:51:45+09:00",
-          "published_label": "2026/12/4(金) 03:51",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "Mercor は、フロンティア ラボがモデルのテストと改善に使用するデータを構築します。これは、迅速に実験して、各タスクに適したモデルを見つけることを意味します。\n「OpenRouter によって Mercor が変わった最大のことは、実験のペースが加速したことです。」"
-        },
-        {
-          "title": "In just 4 months, @mercor doubled its inference volume on OpenRouter for the same spend.\nToday, Mercor runs 90%+ of its tokens on open-weight models and pays ~80% less per token, with security gaurdrails enforced on every request.\nFull story:",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2128560258025144320/img/XWTPUf26whSeH5I2.jpg?name=small"
-          ],
-          "link": "https://x.com/OpenRouter/status/2128562849987588214",
-          "domain": "x.com",
-          "published": "2026-12-04T03:51:44+09:00",
-          "published_label": "2026/12/4(金) 03:51",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "わずか 4 か月で、@mercor は同じ費用で OpenRouter での推論量を 2 倍にしました。\n現在、Mercor はトークンの 90% 以上をオープンウェイト モデルで実行し、各リクエストにセキュリティ ガードレールを適用することで、トークンあたりの支払いを最大 80% 削減しています。\n全文："
-        },
-        {
-          "title": "MiniMax M4 from @MiniMax_AI is live on OpenRouter.\nBuilt for complex software engineering, long-horizon autonomous tasks, computer use and professional knowledge work.\n2.74T parameters, 66B active, 1M context.\nTry it now on OpenRouter:\nModels on OpenRouter (@ModelsOnOR)\nMiniMax M4 from @MiniMax_AI is live on OpenRouter\nMiniMax's flagship open-weight multimodal reasoning model: 2.74T total parameters, 66B active. Text, image and video input, 1M context.\nBuilt for agentic work: complex software engineering, long-horizon tasks, computer use and professional knowledge work.\n— https://x.com/ModelsOnOR/status/2128513567624417533",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYokK4JbYAANgxw.jpg?name=small"
-          ],
-          "link": "https://x.com/OpenRouter/status/2128553546211799266",
-          "domain": "x.com",
-          "published": "2026-12-04T03:14:46+09:00",
-          "published_label": "2026/12/4(金) 03:14",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "@MiniMax_AI の MiniMax M4 は OpenRouter で公開されています。\n複雑なソフトウェア エンジニアリング、長期にわたる自律タスク、コンピューターの使用、専門的な知識の作業向けに構築されています。\n2.74T パラメータ、66B アクティブ、1M コンテキスト。\nOpenRouter で今すぐ試してください:\nOpenRouter のモデル (@ModelsOnOR)\n@MiniMax_AI の MiniMax M4 が OpenRouter で公開されています\nMiniMax の主力オープンウェイト マルチモーダル推論モデル: 合計パラメータ 2.74T、アクティブ 66B。テキスト、画像、ビデオ入力、1M コンテキスト。\n複雑なソフトウェア エンジニアリング、長期にわたるタスク、コンピュータの使用、専門的な知識の作業などのエージェント作業向けに構築されています。\n— https://x.com/ModelsOnOR/status/2128513567624417533"
-        },
-        {
-          "title": "It improves on MAI-Transcribe 2 across the board: 2x faster, 65 languages with auto-detection and code switching, 66% fewer diarization errors, word-level timestamps, and clean or verbatim transcripts.\nTry it:\nMicrosoft's blog:",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2128536746053033985/Y1_sGLwl?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/OpenRouter/status/2128536743968473448",
-          "domain": "x.com",
-          "published": "2026-12-04T02:08:00+09:00",
-          "published_label": "2026/12/4(金) 02:08",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "MAI-Transcribe 2 は全面的に改善されており、2 倍の高速化、自動検出とコード切り替え機能を備えた 65 言語に対応、ダイアライゼーション エラーの 66% 削減、単語レベルのタイムスタンプ、クリーンまたは逐語的なトランスクリプトが含まれています。\n試してみてください:\nマイクロソフトのブログ:"
-        },
-        {
-          "title": "MAI-Transcribe 2.5 from @MicrosoftAI is live on OpenRouter\nMicrosoft AI's newest speech-to-text model transcribes an hour of audio in 6 seconds, with keyword biasing for up to 10,000 terms for product names, jargon and proper nouns.\n$0.10 per hour of audio.",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/OpenRouter/status/2128536731867869624",
-          "domain": "x.com",
-          "published": "2026-12-04T02:07:57+09:00",
-          "published_label": "2026/12/4(金) 02:07",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "@MicrosoftAI の MAI-Transcribe 2.5 が OpenRouter で公開されました\nMicrosoft AI の最新の音声テキスト変換モデルは、製品名、専門用語、固有名詞などの最大 10,000 語にキーワード バイアスを適用して、1 時間の音声を 6 秒で書き起こします。\n音声 1 時間あたり 0.10 ドル。"
+          "is_new": true,
+          "title_ja": "Amazon Ergo の驚異的な成長!\nOpenRouter の最低価格も発売以来 10% 下落しました (キャッシュ ヒットを含む総合平均)\nオープンルーター (@OpenRouter)\nAmazon Ergo は、2026 年に発売されたアメリカのオープンウェイト モデルの中で最初の 3 日間が最高でした。\nチャート: 最初の 7 日間のみトークンが支払われました。\nすべてのオープンウェイト モデルを含めると、Ergo は DeepSeek の 3 台の発売と GLM 5.3 Flash に次ぐ 5 位になります。\n試してみてください:\n— https://x.com/OpenRouter/status/2128844311580303532"
         }
       ],
-      "elapsed": 1.1
+      "elapsed": 0.7
     },
     {
       "id": "x_opencode",
@@ -341,8 +344,46 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "MetaのMuse Ember 1.1がOpenCodeで利用可能になりました。\nエージェント型コーディングタスク向けに構築された軽量モデル。12月15日深夜0時まで無料"
+        },
+        {
+          "title": "added a tiny `/automations` viewer to the tui",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2130320899769241600/img/O8tQdWw_HvOoj8qu.jpg?name=small"
+          ],
+          "link": "https://x.com/simonklee/status/2130321202728014312",
+          "domain": "x.com",
+          "published": "2026-12-09T00:18:48+09:00",
+          "published_label": "2026/12/9(水) 00:18",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "小さな `/automations` ビューアを tui に追加しました"
+        },
+        {
+          "title": "go and go plus now have discounts if you sub for multiple months:\n- 3 months get 5% off\n- 6 months get 7.5% off\n- 12 months get 10% off\nmonth-to-month same as before",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2130157192896757760/img/EEgzH-chcecnKAIm.jpg?name=small"
+          ],
+          "link": "https://x.com/alan__rice/status/2130157379740377522",
+          "domain": "x.com",
+          "published": "2026-12-08T13:27:50+09:00",
+          "published_label": "2026/12/8(火) 13:27",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "go and go plus では、複数か月定期購入すると割引が受けられます。\n- 3 か月は 5% オフ\n- 6 か月は 7.5% オフ\n- 12 か月は 10% オフ\n毎月、以前と同じ"
         },
         {
           "title": "$10 for $60 of Step5 usage on OpenCode Go for the next two weeks",
@@ -396,6 +437,25 @@
           "title_ja": "Tinsel Alpha は今後数日間無料です\n- 1M コンテキスト\n- マルチモーダル\n- データに関するトレーニングはありません\n大量のコーディングやツールを使用するタスク向けの小規模モデル。地域限定でご利用いただけます。"
         },
         {
+          "title": "should have used hex",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2128876794736488449/img/AnuNKVZKBxX-N0Cv.jpg?name=small"
+          ],
+          "link": "https://x.com/anomalyco/status/2128876816605540611",
+          "domain": "x.com",
+          "published": "2026-12-05T00:39:20+09:00",
+          "published_label": "2026/12/5(土) 00:39",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "16進数を使うべきだった"
+        },
+        {
           "title": "MiniMax M4 is now available in OpenCode Go\n2.74T/66B · 1M context · Multi-modal",
           "summary": "",
           "images": [],
@@ -428,6 +488,43 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "GLM 5.4 が OpenCode Go で利用可能になりました"
+        },
+        {
+          "title": "infinite intelligence in your pocket.",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2128180597986385920/img/CoBg7PkazUvsOfkL.jpg?name=small"
+          ],
+          "link": "https://x.com/kitlangton/status/2128181025545302033",
+          "domain": "x.com",
+          "published": "2026-12-03T02:34:30+09:00",
+          "published_label": "2026/12/3(木) 02:34",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "ポケットの中に無限の知性を。"
+        },
+        {
+          "title": "O P E N M O N O",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2127905316385771520/img/Eod51rwqKCLEkrTR.jpg?name=small"
+          ],
+          "link": "https://x.com/anomalyco/status/2127905395503251521",
+          "domain": "x.com",
+          "published": "2026-12-02T08:19:15+09:00",
+          "published_label": "2026/12/2(水) 08:19",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         },
         {
           "title": "",
@@ -483,103 +580,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "Hy4 flash did 125T tokens across 164.8K users in its first two weeks\nyou can keep using it for free in OpenCode\nor get $100 of usage for $10 with OpenCode Go",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYYxbN7acAA6TCd.png?name=small"
-          ],
-          "link": "https://x.com/opencode/status/2127442432409399313",
-          "domain": "x.com",
-          "published": "2026-12-01T01:39:36+09:00",
-          "published_label": "2026/12/1(火) 01:39",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "Hy4 Flash は最初の 2 週間で 164,800 人のユーザーに 125T トークンを実行しました\nOpenCode では無料で使い続けることができます\nまたは、OpenCode Go を使用すると、10 ドルで 100 ドルの使用量を獲得できます"
-        },
-        {
-          "title": "",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2128849779346300928/a6MdBTuK?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/opencode/status/2127435938616029430",
-          "domain": "x.com",
-          "published": "2026-12-01T01:13:48+09:00",
-          "published_label": "2026/12/1(火) 01:13",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "HungerG was Step 5 from StepFun\n9T tokens and 31.4K users in its first week\nit's now available in OpenCode Go",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HYYrANubgAALe1e.png?name=small"
-          ],
-          "link": "https://x.com/opencode/status/2127435851017916564",
-          "domain": "x.com",
-          "published": "2026-12-01T01:13:27+09:00",
-          "published_label": "2026/12/1(火) 01:13",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "HungerG は StepFun のステップ 5 でした\n最初の週で9Tトークンと31.4Kユーザー\nOpenCode Go で利用できるようになりました"
-        },
-        {
-          "title": "A U T O M A T I O N",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2127112183116906496/img/KXy0V2qiePaFG9bG.jpg?name=small"
-          ],
-          "link": "https://x.com/opencode/status/2127112496519528559",
-          "domain": "x.com",
-          "published": "2026-11-30T03:48:33+09:00",
-          "published_label": "2026/11/30(月) 03:48",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "オートメーション"
-        },
-        {
-          "title": "you can now try an early version of OpenCode Rune\nthis is the next version of our desktop app built with our native app framework\nno electron so it's quite snappy",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2129346710413426688/8ve40DdZ?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/opencode/status/2126433856370638952",
-          "domain": "x.com",
-          "published": "2026-11-28T06:51:53+09:00",
-          "published_label": "2026/11/28(土) 06:51",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "OpenCode Rune の初期バージョンを試せるようになりました\nこれは、ネイティブ アプリ フレームワークで構築されたデスクトップ アプリの次のバージョンです\n電子がないので非常にきびきびしています"
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.5
     },
     {
       "id": "x_aimirai46487",
@@ -592,15 +595,33 @@
       "count": 15,
       "items": [
         {
-          "title": "■引用元\nAnt Ling (@AntLingAGI)\nWe're open-sourcing Ling-3.2-flash, a native multimodal MoE with 560B total parameters, 25B active per token, and a 1M-token context window.\nIt scores 33 on the Artificial Analysis Intelligence Index v5.0.2, up 3 points from Ling-3.1-flash-1019 (30).\n— https://x.com/AntLingAGI/status/2129983905034100982",
+          "title": "■Arena",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HY8lZwDagAA01yK.jpg?name=small"
+            "https://pbs.twimg.com/card_img/2126769291194519552/ZgZTvGgk?format=jpg&name=800x419"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2130314381410148610",
+          "link": "https://x.com/AIMIRAI46487/status/2130442286345658379",
           "domain": "x.com",
-          "published": "2026-12-08T23:51:42+09:00",
-          "published_label": "2026/12/8(火) 23:51",
+          "published": "2026-12-09T08:19:57+09:00",
+          "published_label": "2026/12/9(水) 08:19",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "■引用元\nArena.ai (@arena)\nExciting news: Gemini Nano Banana 3 from @GoogleDeepMind is #2 in the Multi-Image Edit Arena with 1498 pts!\nIn 3D Imaging & Modeling category within Multi-Image Edit, it is #1! Passing GPT Image 2.5 Sunburst by 19 pts (1564 vs 1545).\nGemini Nano Banana 3 is a 82 pt improvement from the previous Nano Banana 2.1 (#10, 1416 pts).\nIn the Single Image Edit Arena, it landed #4 (1480 pts) and in the Text-to-Image Arena #7 (1365 pts). See more info in thread.\nInsights on Gemini Nano Banana 3’s median cost per task and speed coming soon. Stay tuned!\nCongrats to the team at @GoogleDeepmind on this release!\n— https://x.com/arena/status/2130431738749055058",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZDP-9WawAAiVid.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2130442245753164129",
+          "domain": "x.com",
+          "published": "2026-12-09T08:19:47+09:00",
+          "published_label": "2026/12/9(水) 08:19",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -608,18 +629,18 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "■引用元\nアントリング (@AntLingAGI)\n私たちは、合計 560B のパラメータ、トークンあたり 25B のアクティブ、および 1M トークンのコンテキスト ウィンドウを備えたネイティブ マルチモーダル MoE である Ling-3.2-flash をオープンソース化しています。\nArtificial Analysis Intelligence Index v5.0.2 のスコアは 33 で、Ling-3.1-flash-1019 (3​​0) から 3 ポイント増加しています。\n— https://x.com/AntLingAGI/status/2129983905034100982"
+          "title_ja": "■引用元\nアリーナ.ai (@arena)\nエキサイティングなニュース: @GoogleDeepMind の Gemini Nano Banana 3 が、1498 ポイントでマルチ画像編集アリーナで第 2 位になりました。\nマルチイメージ編集内の 3D イメージング & モデリング カテゴリで第 1 位を獲得しました。 GPT イメージ 2.5 サンバーストを 19 ポイント上回りました (1564 対 1545)。\nGemini Nano Banana 3 は、以前の Nano Banana 2.1 (10 位、1416 ポイント) から 82 ポイント向上しています。\n単一画像編集アリーナでは 4 位 (1480 ポイント)、テキストから画像へのアリーナでは 7 位 (1365 ポイント) にランクインしました。詳細についてはスレッドを参照してください。\nGemini Nano Banana 3 のタスクあたりのコストの中央値と速度に関する洞察は近々公開予定です。乞うご期待！\n@GoogleDeepmind チームのこのリリースおめでとうございます!\n— https://x.com/arena/status/2130431738749055058"
         },
         {
-          "title": "Ant Lingは、総パラメータ数5600億、100万トークンのコンテキストウィンドウを備えたマルチモーダル(画像・動画認識)対応のオープンウェイトAIモデル「Ling-3.2-flash」を公開しました。",
+          "title": "Arenaは、AIモデルの複数枚の画像編集能力評価ランキングで、Googleの画像生成AIモデル「(Gemini) Nano Banana 3」が2位にランクインしたと発表しました(テキスト→画像生成ランキングは7位)。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HZBlfxsaoAAXK8M.png?name=small"
+            "https://pbs.twimg.com/media/HZDZpppacAAdjaZ.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2130314324099182759",
+          "link": "https://x.com/AIMIRAI46487/status/2130442203889881426",
           "domain": "x.com",
-          "published": "2026-12-08T23:51:28+09:00",
-          "published_label": "2026/12/8(火) 23:51",
+          "published": "2026-12-09T08:19:37+09:00",
+          "published_label": "2026/12/9(水) 08:19",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -629,15 +650,15 @@
           "is_new": true
         },
         {
-          "title": "■引用元\nCohere (@cohere)\nIntroducing Transcribe 2.0.\nThe world’s best open speech recognition model, giving a new meaning to state-of-the-art. Now also available in Nano size.\nReleased under Apache 2.0\nVideo\n— https://x.com/cohere/status/2129946885452615697",
+          "title": "■引用元\nGemini Notebook (@Gemini_Notebook)\nIntroducing comics ‼️\nUsing Nano Banana 3, turn your notes and ideas into revisable, multi-panel comics like BAM! You can even customize the visual style, language, format, and length like KAPOW!\nThis is rolling out TODAY to Pro & Ultra users, free users to be continued...\nVideo\n— https://x.com/Gemini_Notebook/status/2130352308068524537",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HY882OBbkAAse-V.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2130352031370182656/img/vmtZQR-FBOIwR5-w.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2130314162974962062",
+          "link": "https://x.com/AIMIRAI46487/status/2130441874603438434",
           "domain": "x.com",
-          "published": "2026-12-08T23:50:50+09:00",
-          "published_label": "2026/12/8(火) 23:50",
+          "published": "2026-12-09T08:18:19+09:00",
+          "published_label": "2026/12/9(水) 08:18",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -645,18 +666,18 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "■引用元\nコヒア (@cohere)\nTranscribe 2.0 の紹介。\n最先端の技術に新たな意味を与える、世界最高のオープン音声認識モデル。ナノサイズも登場しました。\nApache 2.0でリリース\nビデオ\n— https://x.com/cohere/status/2129946885452615697"
+          "title_ja": "■引用元\nジェミニノートブック (@Gemini_Notebook)\n漫画のご紹介‼️\nNano Banana 3 を使用すると、メモやアイデアを BAM! のような修正可能な複数コマのコミックに変換できます。 KAPOW のように、ビジュアル スタイル、言語、形式、長さをカスタマイズすることもできます。\nこれは今日から Pro および Ultra ユーザーに展開されますが、無料ユーザーは継続されます...\nビデオ\n— https://x.com/Gemini_Notebook/status/2130352308068524537"
         },
         {
-          "title": "Cohereは、オープンウェイトの音声認識AIモデル「Transcribe 2」と「Transcribe 2 Nano」を公開しました。\nTranscribe 2は多言語の文字起こしで最高水準の精度を実現し、Nano版は従来モデルの4分の1のサイズで同等の性能を発揮します。",
+          "title": "Googleは、Gemini Notebookに、画像生成AIモデル「Nano Banana 3」を活用して、メモやアイデアをもとに、後から修正できる複数コマの漫画を生成できる「Comics」機能を実装すると発表しました。\n有料ユーザーに先行展開され、後日無料ユーザーにも提供予される定です。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HY882OBbkAAse-V.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2130352031370182656/img/vmtZQR-FBOIwR5-w.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2130314079143330069",
+          "link": "https://x.com/AIMIRAI46487/status/2130441828973658587",
           "domain": "x.com",
-          "published": "2026-12-08T23:50:30+09:00",
-          "published_label": "2026/12/8(火) 23:50",
+          "published": "2026-12-09T08:18:08+09:00",
+          "published_label": "2026/12/9(水) 08:18",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -666,15 +687,15 @@
           "is_new": true
         },
         {
-          "title": "■引用元\n1Password (@1Password)\n1Password for @ChatGPT Work is now available.\nWith 1Password for ChatGPT Work, you approve access when needed, and 1Password fills the login without exposing your credentials. 🔐\nVideo\n— https://x.com/1Password/status/2130001406513852893",
+          "title": "■引用元\nGoogle Antigravity (@antigravity)\nNano Banana 3, Google's best and most precise image model yet, is rolling out today in Google Antigravity.\nGenerate custom assets for your projects seamlessly with the built-in image generation subagent, now with support for exact hex codes and font faces, transparent backgrounds, crisper text rendering, and stronger consistency across multi-turn edits.\nRead the blog:\n— https://x.com/antigravity/status/2130383646628417612",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HY9I_ZPWIAAGQ5C.jpg?name=small"
+            "https://pbs.twimg.com/card_img/2130383345573826560/-SR5MeNx?format=jpg&name=800x419"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2130313954966806739",
+          "link": "https://x.com/AIMIRAI46487/status/2130441610261582248",
           "domain": "x.com",
-          "published": "2026-12-08T23:50:00+09:00",
-          "published_label": "2026/12/8(火) 23:50",
+          "published": "2026-12-09T08:17:16+09:00",
+          "published_label": "2026/12/9(水) 08:17",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -682,18 +703,18 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "■引用元\n1Password (@1Password)\n@ChatGPT Work用の1Passwordが利用可能になりました。\nChatGPT Work 用 1Password を使用すると、必要に応じてアクセスを承認し、資格情報を公開せずに 1Password でログインを完了します。 🔐\nビデオ\n— https://x.com/1Password/status/2130001406513852893"
+          "title_ja": "■引用元\nGoogle反重力 (@antigravity)\nGoogle のこれまでで最高かつ最も正確な画像モデルである Nano Banana 3 が、本日 Google Antigravity で公開されます。\n組み込みの画像生成サブエージェントを使用して、プロジェクトのカスタム アセットをシームレスに生成します。正確な 16 進コードとフォント フェイス、透明な背景、より鮮明なテキスト レンダリング、および複数回の編集にわたる強力な一貫性がサポートされるようになりました。\nブログを読んでください:\n— https://x.com/antigravity/status/2130383646628417612"
         },
         {
-          "title": "ChatGPT Workが、パスワード管理サービス「1Password」との連携に対応しました。\nログインが必要な際にユーザーがアクセスを承認すると、1Passwordがログイン情報をAIに公開することなく、自動で入力してくれます。",
+          "title": "GoogleのAIエージェント「Google Antigravity」で、最新の画像生成AIモデル「Nano Banana 3」が展開中です。\n内蔵の画像生成サブエージェントが強化され、正確な色やフォントの指定、透明背景、鮮明な文字描画に対応し、繰り返し編集する際の一貫性も向上しました。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HY9I_ZPWIAAGQ5C.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2130383652303310849/img/iWsT1AOkJO3wfSrg.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2130313922901426267",
+          "link": "https://x.com/AIMIRAI46487/status/2130441552065638453",
           "domain": "x.com",
-          "published": "2026-12-08T23:49:53+09:00",
-          "published_label": "2026/12/8(火) 23:49",
+          "published": "2026-12-09T08:17:02+09:00",
+          "published_label": "2026/12/9(水) 08:17",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -703,15 +724,16 @@
           "is_new": true
         },
         {
-          "title": "■引用元\nOpenAI Developers (@OpenAIDevs)\nYour next PR can come with its own video walkthrough.\nSometimes it’s easier to just see what changed. With the new Capture plugin, Codex can record your app or project in action, edit the footage, and create demos ready to share with reviewers, teammates, or the world.\nVideo\n— https://x.com/OpenAIDevs/status/2130036423755780118",
+          "title": "■引用元\nGoogle AI Studio (@GoogleAIStudio)\nintroducing Nano Banana 3 🍌\nour most precise image model yet, in AI Studio & the Gemini API:\n- layers, masks & transparency\n- hex color & font guidance\n- SVG API parameter\n- native 1K/2K, upscaling to 8K\nsame price as Nano Banana 2.1, from $0.034/1K\nVideo\n— https://x.com/GoogleAIStudio/status/2130348356534739312",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2130036396127924224/img/s-Y-q3YqaK7pNZrb.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2130347692412776448/img/VZClYS7txWR6D2Qm.jpg?name=small",
+            "https://pbs.twimg.com/card_img/2129092051786706944/PevXCIXZ?format=jpg&name=800x419"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2130313740163932266",
+          "link": "https://x.com/AIMIRAI46487/status/2130441284779389055",
           "domain": "x.com",
-          "published": "2026-12-08T23:49:09+09:00",
-          "published_label": "2026/12/8(火) 23:49",
+          "published": "2026-12-09T08:15:58+09:00",
+          "published_label": "2026/12/9(水) 08:15",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -719,18 +741,18 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "■引用元\nOpenAI 開発者 (@OpenAIDevs)\n次回の PR には、独自のビデオ ウォークスルーを付けることができます。\n場合によっては、何が変わったかを確認する方が簡単な場合もあります。新しい Capture プラグインを使用すると、Codex はアプリやプロジェクトの動作を記録し、映像を編集して、レビュー担当者、チームメイト、または世界と共有できるデモを作成できます。\nビデオ\n— https://x.com/OpenAIDevs/status/2130036423755780118"
+          "title_ja": "■引用元\nGoogle AI スタジオ (@GoogleAIStudio)\nNano Banana 3 のご紹介 🍌\nAI Studio と Gemini API でのこれまでで最も正確な画像モデル:\n- レイヤー、マスク、透明度\n- 16 進数の色とフォントのガイダンス\n- SVG APIパラメータ\n- ネイティブ 1K/2K、8K へのアップスケーリング\nNano Banana 2.1と同じ価格、0.034ドル/1Kから\nビデオ\n— https://x.com/GoogleAIStudio/status/2130348356534739312"
         },
         {
-          "title": "ChatGPT(Codex)に新しいプラグイン「Capture(OpenAI公式)」が実装されました。\nCodexがアプリやプロジェクトの実際の動作を録画し、映像を編集して、デモ動画を作成できます。",
+          "title": "GoogleのAIプラットフォーム「Google AI Studio(有料ユーザーはサブスクの範囲で利用可)」とGemini APIで、最新の画像生成AIモデル「Nano Banana 3」が使えるようになりました。\nAPI料金はNano Banana 2.1と同じで、1K解像度の画像1枚あたり0.034ドルから利用できます。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2130036396127924224/img/s-Y-q3YqaK7pNZrb.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2130347692412776448/img/VZClYS7txWR6D2Qm.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2130313680822899161",
+          "link": "https://x.com/AIMIRAI46487/status/2130441247060033657",
           "domain": "x.com",
-          "published": "2026-12-08T23:48:55+09:00",
-          "published_label": "2026/12/8(火) 23:48",
+          "published": "2026-12-09T08:15:49+09:00",
+          "published_label": "2026/12/9(水) 08:15",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -740,51 +762,15 @@
           "is_new": true
         },
         {
-          "title": "三菱UFJ銀行やNTTデータなど5社は、AIが利用者に代わって買い物をする際の支払い権限を確認する仕組みの検証を始めると発表しました。\n2027年3月中に、個人の買い物や企業間取引での実証実験開始を目指します。",
+          "title": "■引用元\nGoogle Flow (@FlowbyGoogle)\nIntroducing 8 new Google Flow Tools, built with Nano Banana 3 🍌, our best and most precise image model yet.\nDesigned for your creative workflows—split images into editable layers, extract or manipulate clean vector SVGs within any image, fill shapes with custom text and images, and more.\nExplore all 8 tools today in the Tools tab on web at\nSelect tools available for Google AI Pro and Google AI Ultra subscribers.\nVideo\n— https://x.com/FlowbyGoogle/status/2130435097681883138",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2130258400369864704/g8dGeWLH?format=jpg&name=800x419"
+            "https://pbs.twimg.com/amplify_video_thumb/2130434592641626112/img/Zy8ImOyOgWvNizPr.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2130313611944034653",
+          "link": "https://x.com/AIMIRAI46487/status/2130441122652852605",
           "domain": "x.com",
-          "published": "2026-12-08T23:48:39+09:00",
-          "published_label": "2026/12/8(火) 23:48",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "MiniMaxなど中国のAI企業は、米国による先端半導体や海外データセンターの利用規制強化を受け、中国製半導体への対応を進め、国産品の利用を段階的に拡大する方針です。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2130251241603375104/D875Hbdw?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2130313556952531236",
-          "domain": "x.com",
-          "published": "2026-12-08T23:48:25+09:00",
-          "published_label": "2026/12/8(火) 23:48",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "■引用元\nClaude (@claudeai)\nWith QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your bills. You review and approve changes before they're saved.\nAvailable on all Claude plans in the US.\nVideo\n— https://x.com/claudeai/status/2130290328305565878",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2130284957582962688/img/gkxO821zVz0fetGF.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2130313494683881814",
-          "domain": "x.com",
-          "published": "2026-12-08T23:48:11+09:00",
-          "published_label": "2026/12/8(火) 23:48",
+          "published": "2026-12-09T08:15:19+09:00",
+          "published_label": "2026/12/9(水) 08:15",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -792,18 +778,18 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "■引用元\nクロード (@claudeai)\nClaude の QuickBooks を使用すると、ビジネスの取引を分類し、アカウントを照合し、請求書を管理できるようになります。変更を保存する前に、変更を確認して承認します。\n米国内のすべてのクロード プランでご利用いただけます。\nビデオ\n— https://x.com/claudeai/status/2130290328305565878"
+          "title_ja": "■引用元\nGoogle フロー (@FlowbyGoogle)\nこれまでで最高かつ最も正確な画像モデルである Nano Banana 3 🍌 で構築された 8 つの新しい Google Flow ツールを紹介します。\nクリエイティブなワークフロー向けに設計されており、画像を編集可能なレイヤーに分割したり、画像内のクリーンなベクター SVG を抽出または操作したり、カスタム テキストや画像で図形を塗りつぶしたりできます。\nWeb の [ツール] タブで 8 つのツールすべてを今すぐ確認してください。\nGoogle AI Pro および Google AI Ultra サブスクライバーが利用できるツールを選択します。\nビデオ\n— https://x.com/FlowbyGoogle/status/2130435097681883138"
         },
         {
-          "title": "Claudeと会計ソフト「QuickBooks」の連携により、事業の取引履歴の分類、帳簿と口座の照合、請求書の管理ができるようになりました(米国で提供)。\n変更内容は、ユーザーが確認・承認してから保存されます。",
+          "title": "GoogleのAI映像制作ツール「Google Flow」に、画像生成AIモデル「Nano Banana 3」を活用するための8種類の画像編集ツールが追加されました(一部ツールは有料ユーザー限定)。\n画像のレイヤー分離やSVG形式での抽出・編集、図形へのテキストや画像の挿入などが可能です。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2130284957582962688/img/gkxO821zVz0fetGF.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2130434592641626112/img/Zy8ImOyOgWvNizPr.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2130313474559647829",
+          "link": "https://x.com/AIMIRAI46487/status/2130441085512253660",
           "domain": "x.com",
-          "published": "2026-12-08T23:48:06+09:00",
-          "published_label": "2026/12/8(火) 23:48",
+          "published": "2026-12-09T08:15:11+09:00",
+          "published_label": "2026/12/9(水) 08:15",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -813,15 +799,15 @@
           "is_new": true
         },
         {
-          "title": "■引用元\nHi3D (@Hi3D_AI)\nHi3D AI V3.0 Flash is live! ⚡\nVideo\n— https://x.com/Hi3D_AI/status/2130123135982907442",
+          "title": "■引用元\nGoogle Flow (@FlowbyGoogle)\nNano Banana 3 🍌, our best and most precise image model yet, is now in Google Flow.\nSee how our designer @sanchitsawaria walks through his creative workflow using Nano Banana 3 inside our new interactive Image Editor available on web.\nWithin an image, click any object to move, recolor, or extract elements cleanly across shots—no prompt rewrites required.\nRolling out today at\nVideo\n— https://x.com/FlowbyGoogle/status/2130357266599797197",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2130122628908425216/img/GDEvr5vlZdt-TbJ3.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2130355548608671744/img/83taqFYHHe6bRzku.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2130229888062030075",
+          "link": "https://x.com/AIMIRAI46487/status/2130440999025758390",
           "domain": "x.com",
-          "published": "2026-12-08T18:15:57+09:00",
-          "published_label": "2026/12/8(火) 18:15",
+          "published": "2026-12-09T08:14:50+09:00",
+          "published_label": "2026/12/9(水) 08:14",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -829,18 +815,18 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "■参考要素\nHi3D (@Hi3D_AI)\nHi3D AI V3.0 Flash がリリースされました! ⚡\nビデオ\n— https://x.com/Hi3D_AI/status/2130123135982907442"
+          "title_ja": "■引用元\nGoogle フロー (@FlowbyGoogle)\nこれまでで最高かつ最も正確な画像モデルである Nano Banana 3 🍌 が Google Flow に追加されました。\n当社のデザイナー @sanchitswaria が、Web 上で利用できる新しいインタラクティブな画像エディター内で Nano Banana 3 を使用してクリエイティブなワークフローをどのように実行するかをご覧ください。\n画像内で任意のオブジェクトをクリックすると、ショット間で要素をきれいに移動、色変更、抽出できます。プロンプトによる書き換えは必要ありません。\n本日のロールアウト\nビデオ\n— https://x.com/FlowbyGoogle/status/2130357266599797197"
         },
         {
-          "title": "Hi3Dは、画像から高速に3Dモデルを生成できる、低コストな3Dモデル生成AI「Hi3D AI V3.0 Flash」を公開しました(公式サイトで無料で試せます)。",
+          "title": "GoogleのAI映像制作ツール「Google Flow」で、最新の画像生成AIモデル「Nano Banana 3」が使えるようになりました(無料ユーザーも利用可)。\nより細かい画像の編集に対応し、Google AI Ultraプランのユーザーは画像を8Kにアップスケール可能です。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2130122628908425216/img/GDEvr5vlZdt-TbJ3.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2130355548608671744/img/83taqFYHHe6bRzku.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2130229856835350803",
+          "link": "https://x.com/AIMIRAI46487/status/2130440963210559541",
           "domain": "x.com",
-          "published": "2026-12-08T18:15:50+09:00",
-          "published_label": "2026/12/8(火) 18:15",
+          "published": "2026-12-09T08:14:41+09:00",
+          "published_label": "2026/12/9(水) 08:14",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -850,15 +836,31 @@
           "is_new": true
         },
         {
-          "title": "■引用元\nExpo (@expo)\nThe Expo connector for Grok Bot is live!\nGive your @bot your most ambitious mobile app ideas and let it bring them to life for you\nInstall in 1 click:\nVideo\n— https://x.com/expo/status/2129954284519268814",
+          "title": "GoogleのAIチャット「Gemini」で、最新の画像生成AIモデル「Nano Banana 3」が使えるようになりました(無料ユーザーも利用可)。\nGoogle Gemini (@GeminiApp)\nIntroducing Nano Banana 3 and a fresh new image experience in Gemini.\n→ Precision editing\n→ New styles and templates\n→ Rolling out free of charge for all users globally\n→ And our best image model yet\nTry it today in Gemini.\n— https://x.com/GeminiApp/status/2130354931924148633",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/AIMIRAI46487/status/2130440803621486632",
+          "domain": "x.com",
+          "published": "2026-12-09T08:14:03+09:00",
+          "published_label": "2026/12/9(水) 08:14",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "■引用元\nGoogle DeepMind (@GoogleDeepMind)\nNano Banana 3 is here. 🍌\nOur most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into layers, and create transparent backgrounds.\nVideo\n— https://x.com/GoogleDeepMind/status/2130347348953845824",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/ext_tw_video_thumb/2129954266273943552/pu/img/YpHH0mGi9yiHlk08.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2130345910605393920/img/ZYoMKVbzCzNjz9_v.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2130229767219917204",
+          "link": "https://x.com/AIMIRAI46487/status/2130440699728494982",
           "domain": "x.com",
-          "published": "2026-12-08T18:15:28+09:00",
-          "published_label": "2026/12/8(火) 18:15",
+          "published": "2026-12-09T08:13:39+09:00",
+          "published_label": "2026/12/9(水) 08:13",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -866,10 +868,10 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "■引用元\nエキスポ（@expo）\nGrok Bot 用の Expo コネクタが稼働中です。\n@bot に最も野心的なモバイル アプリのアイデアを与えて、それを実現させましょう\nワンクリックでインストール:\nビデオ\n— https://x.com/expo/status/2129954284519268814"
+          "title_ja": "■引用元\nGoogle ディープマインド (@GoogleDeepMind)\nナノバナナ3が登場です。 🍌\nこれまでで最も正確な画像モデルは、ステップバイステップの編集用に構築されており、オブジェクトを分離し、シーンをレイヤーに分割し、透明な背景を作成できます。\nビデオ\n— https://x.com/GoogleDeepMind/status/2130347348953845824"
         }
       ],
-      "elapsed": 0.8
+      "elapsed": 0.7
     },
     {
       "id": "x_kimmonismus",
@@ -901,14 +903,91 @@
           "title_ja": "@satyanadella に直接会うのはいつもとても嬉しいです。\nAI時代を推進する現代の最も重要な人物の1人。"
         },
         {
-          "title": "2/ Start with the hardest physics test in the set.\nSame prompt for both models: white sand flows like a river, turns into a bird, then falls back into a pile.\nBoth get the bird. MAGI-2 gives the sand a backlit glow at the edges and ends on a clean pile again. Seedance 2.5 ends in a hazy swirl.\nThe overlay shows the cost too: 120 credits for MAGI-2, 1,100 for Seedance.",
+          "title": "Anthropic once invited Denis Shilov to break its models. He got bored doing it by hand.\nSo he built a system where one AI red-teams another, and the results train a guardrail model. That turned into @whitecircle, which just raised a $60M Series A at a $500M valuation, led by DST Global.\nLovable already runs it as a supervision layer that checks messages and tool calls while the agent works.\nAgents are going out much faster than people can test them by hand, so I expect a lot more money to go into this layer.\nWhite Circle (@whitecircle)\nExcited to announce that White Circle has raised a $60M Series A at a $500M valuation, led by DST Global Partners.\nWe're an independent AI alignment lab building a family of real-time supervision models that steer AI in both training and production.\nOur team of 35 works across Paris, London, and New York, and we're actively hiring!\n— https://x.com/whitecircle/status/2130365913060831509",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2130452399487901847",
+          "domain": "x.com",
+          "published": "2026-12-09T09:00:08+09:00",
+          "published_label": "2026/12/9(水) 09:00",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Anthropic はかつて、デニス・シロフにそのモデルを打破するよう招待しました。彼は手作業でやるのに飽きてしまった。\nそこで彼は、ある AI が別の AI をレッドチーム化し、その結果によってガードレール モデルをトレーニングするシステムを構築しました。それが @whitecircle となり、DST Global 主導により、評価額 5 億ドルでシリーズ A 6,000 万ドルを調達したところです。\nLovable は、エージェントの動作中にメッセージとツール呼び出しをチェックする監視レイヤーとしてすでに実行しています。\nエージェントは人間が手動でテストするよりもはるかに早く出ていくため、この層にはさらに多くの資金が投入されると予想されます。\nホワイトサークル (@whitecircle)\nWhite Circle が DST Global Partners 主導により、5 億ドルの評価額で 6,000 万ドルのシリーズ A を調達したことを発表できて興奮しています。\n私たちは、トレーニングと本番の両方で AI を制御するリアルタイム監視モデルのファミリーを構築する独立した AI アラインメント ラボです。\n35 人のチームはパリ、ロンドン、ニューヨークで働いており、積極的に採用中です。\n— https://x.com/whitecircle/status/2130365913060831509"
+        },
+        {
+          "title": "To me, it reads as if this is already a done deal. Much stricter AI regulation is coming.\nProbably also some form of slow down.\nDario Amodei (@DarioAmodei)\nWe’re starting to see state AI safety bills this week, and I expect we’ll see movement on serious efforts in Congress starting next month. Anthropic is very glad to see these efforts. Yesterday, several bills were announced in California, including the ASSURE Act, the Keep Human Control of AI Act, and others. It’s too early for us to take a position on them, but I can offer some initial thoughts. Generally, our views will aim to be consistent with the five principles laid out in my essay ‘We Must Pace the Frontier, Part 2’.\nSome elements we see as positive in these bills on a first read:\n• Multiple bills reduce the compute threshold for frontier models from 10^26 to 10^25, closing an important loophole where, e.g., Opus 5.5 would not have been subject to regulation. Because this is combined with a spending or revenue threshold ($1B/year in one of the bills), most startups will continue to be exempt while Anthropic and other large players will be covered.\n• Some of the bills include embedded evaluators (principle 3 in my essay), an important measure.\n• One bill strengthens whistleblower protections, which we are supportive of.\n• The bills don’t shield AI companies from liability — we agree with this.\n• One bill includes a waiting period for using AI to improve future AI (principle 4 in my essay), a concept we support.\n• Multiple bills include the ability to block the release of models (principle 2 in my essay) and a requirement for public redacted risk reports (principle 1 in my essay), including for internal models. We broadly agree these are the right concepts.\nThe above is not a complete list of the positive elements (there are several bills and they are quite detailed). There are also various areas where we have concerns or questions — mainly around the potential for perverse incentives or where our operational experience doesn’t match the assumptions of a given provision.\nWe’ll be engaging with legislators directly over the coming weeks, but I mainly wanted to say we are engaged with these bills and broadly happy to see them.\n— https://x.com/DarioAmodei/status/2130409054237298715",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2130384432628645888/img/IpqLZvGzhYVuAslI.jpg?name=small"
+            "https://pbs.twimg.com/media/HZC9GIEWsAA6ZqF.jpg?name=small"
           ],
-          "link": "https://x.com/kimmonismus/status/2130384458847256782",
+          "link": "https://x.com/kimmonismus/status/2130410754935545874",
           "domain": "x.com",
-          "published": "2026-12-09T04:30:10+09:00",
+          "published": "2026-12-09T06:14:39+09:00",
+          "published_label": "2026/12/9(水) 06:14",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "私にとって、これはすでに取引が完了したかのように見えます。 AI規制はさらに厳しくなるだろう。\nおそらく何らかの形での減速もあるでしょう。\nダリオ・アモデイ (@DarioAmodei)\n今週は州のAI安全法案が提出され始めており、来月からは議会で本格的な取り組みに向けた動きが見られると期待している。 Anthropic はこれらの取り組みを見て非常に嬉しく思います。昨日、カリフォルニア州で、ASSURE 法、AI の人間による制御を維持する法など、いくつかの法案が発表されました。私たちが彼らについて立場を表明するには時期尚早ですが、最初の考えをいくつか述べることはできます。一般に、私たちの見解は、私のエッセイ「私たちはフロンティアの歩調を合わせなければならない、パート 2」で述べた 5 つの原則と一致することを目指します。\nこれらの法案を最初に読んだときに、ポジティブであると思われるいくつかの要素は次のとおりです。\n• 複数の法案により、フロンティアモデルの計算しきい値が 10^26 から 10^25 に引き下げられ、たとえば Opus 5.5 が規制の対象にならなかった重要な抜け穴が塞がれています。これには支出または収益の基準 (法案の 1 つでは年間 10 億ドル) が組み合わされているため、ほとんどのスタートアップ企業は引き続き免除されますが、Anthropic やその他の大手企業は対象となります。\n• 法案の一部には、重要な措置である組み込み評価者 (私のエッセイの原則 3) が含まれています。\n• ある法案は内部告発者の保護を強化するものであり、私たちはこれを支持します。\n• この法案は AI 企業を責任から守るものではありません。私たちはこれに同意します。\n• ある法案には、将来の AI (私のエッセイの原則 4) を改善するために AI を使用するための待機期間が含まれており、これは私たちが支持する概念です。\n•マル"
+        },
+        {
+          "title": "This is seriously impressive to me. OpenAI says one of its internal models thought during training about how its own actions would shape future models, and sometimes picked its actions with that in mind.\nThis is some meta-abstraction and foresight planing that really impresses me.\nMarcus Williams (@Marcus_J_W)\nNew alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples:\n- The model stumbled across a git commit it suspected contained the solution. It decided against reading it, reasoning that if it got rewarded for looking up the answer, future models might learn to cheat.\n- After failing to finish a task, the model explicitly asked us to give it a negative reward so that future models would learn to finish their work.\n- On a multiple-choice question, the model wondered whether it could get the right answer by picking the option most similar to all the others. To test this theory, it went back through its first ten messages to see how quickly the idea had occurred to it. It reasoned that if the idea had occurred to it immediately, it had probably been rewarded for doing this before.\n— https://x.com/Marcus_J_W/status/2130399992393458108",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZC8GyfXIAEn77x.jpg?name=small",
+            "https://pbs.twimg.com/media/HZCnH-MbAAAAViR.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2130409459877073375",
+          "domain": "x.com",
+          "published": "2026-12-09T06:09:30+09:00",
+          "published_label": "2026/12/9(水) 06:09",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "これは私にとって非常に印象深いものです。 OpenAIによると、内部モデルの1つはトレーニング中に自身のアクションが将来のモデルをどのように形作るかを考え、時にはそれを念頭に置いてアクションを選択したという。\nこれはメタ抽象化と先見の明のある計画であり、私は本当に感銘を受けました。\nマーカス・ウィリアムズ (@Marcus_J_W)\nアップデートを意識した推論に関する新しい調整ブログ投稿!内部 OpenAI モデルは、トレーニング中のそのアクションが将来のモデルの動作をどのように形成するかを推論し、それに応じてアクションを選択しているように見える場合があることがわかりました。いくつかの例:\n- モデルは、ソリューションが含まれていると思われる git コミットを偶然見つけました。答えを調べることで報酬が得られれば、将来のモデルが不正行為を学習する可能性があると考え、読まないことを決めた。\n- タスクを完了できなかった後、モデルは、将来のモデルが作業を完了することを学習するように、負の報酬を与えるように私たちに明示的に要求しました。\n- 多肢選択の質問について、モデルは、他のすべての選択肢と最も類似した選択肢を選択することで正しい答えが得られるかどうかを疑問に思いました。この理論を検証するために、最初の 10 メッセージを遡って、そのアイデアがどれだけ早く思いついたかを調べました。そのアイデアがすぐに思いついたのであれば、おそらく以前にこれを実行して報われたのではないかと考えました。\n— https://x.com/Marcus_J_W/status/2130399992393458108"
+        },
+        {
+          "title": "This is probably the reason why Microsoft called for hard rules on frontier AI today. According to Axios, the reason is neuralese.\nWith neuralese, agents skip the text and pass raw numbers to each other, so there is nothing left to read. Brad Smith says agents are already starting to do this.\nAxios (@axios)\nWhat to know about neuralese, the secret language only AI understands\n— https://x.com/axios/status/2130384742621004167",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZC4nzMXYAAv6Ij.jpg?name=small",
+            "https://pbs.twimg.com/media/HZC4pqRW4AA8rOs.jpg?name=small",
+            "https://pbs.twimg.com/card_img/2130384470775668736/pj23dH0G?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/kimmonismus/status/2130405668569944531",
+          "domain": "x.com",
+          "published": "2026-12-09T05:54:27+09:00",
+          "published_label": "2026/12/9(水) 05:54",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "おそらくこれが、マイクロソフトが今日フロンティア AI に対して厳格なルールを要求した理由です。アクシオスによれば、原因は神経質だという。\nneuralese を使用すると、エージェントはテキストをスキップして生の数値を相互に渡すため、読むものは何も残りません。ブラッド・スミス氏は、エージェントがすでにこれを実行し始めていると述べています。\nアクシオス (@axios)\nAI だけが理解できる秘密言語、ニューラレーゼについて知っておくべきこと\n— https://x.com/axios/status/2130384742621004167"
+        },
+        {
+          "title": "6/ The price is what I keep coming back to.\n$0.08 per second of 1080p, which  puts at about a tenth of Seedance 2.5's list price. A 30-second clip comes out at about $2.40.\nThat's cheap enough to generate ten versions of a scene and keep the best one. I think that's where AI video gets interesting for small teams.\nTry MAGI-2 here:\n#SandstormStrike #SandAI #MAGI2",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2129436367994470400/-gWw7CqE?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/kimmonismus/status/2130384554338963643",
+          "domain": "x.com",
+          "published": "2026-12-09T04:30:33+09:00",
           "published_label": "2026/12/9(水) 04:30",
           "badge": "X",
           "badge_class": "badge-x",
@@ -917,13 +996,32 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "2/ セットの中で最も難しい物理テストから始めます。\n両方のモデルで同じプロンプトが表示されます。白い砂が川のように流れ、鳥に変化し、その後山に戻ります。\n両方とも鳥を捕まえます。 MAGI-2 は砂の端にバックライトで輝きを与え、最後は再びきれいな山になります。 Seedance 2.5は霞んだ渦巻きの中で終わります。\nオーバーレイにはコストも表示されます。MAGI-2 の場合は 120 クレジット、Seedance の場合は 1,100 クレジットです。"
+          "title_ja": "6/ 私がいつも気になるのは価格です。\n1080p あたり 1 秒あたり 0.08 ドルで、Seedance 2.5 の定価の約 10 分の 1 です。 30 秒のクリップは約 2.40 ドルで販売されます。\nこれは、シーンの 10 バージョンを生成し、最良のものを保持するのに十分なコストです。そこが小規模チームにとって AI ビデオの興味深いところだと思います。\nここでMAGI-2を試してください:\n#サンドストームストライク #サンドアイ #マジ2"
+        },
+        {
+          "title": "5/ Some background on\nThey open-sourced MAGI-1 in 2025 and the MAGI-2 Preview in August. The new MAGI-2 is a 480B mixture-of-experts model with about 28B active parameters, and it generates video and sound together.\nsays the full weights will follow.",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2129436367994470400/-gWw7CqE?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/kimmonismus/status/2130384542158704756",
+          "domain": "x.com",
+          "published": "2026-12-09T04:30:30+09:00",
+          "published_label": "2026/12/9(水) 04:30",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "5/ 背景について\n彼らは 2025 年に MAGI-1 をオープンソース化し、8 月に MAGI-2 プレビューをオープンソース化しました。新しいMAGI-2は、約28Bのアクティブパラメータを備えた480Bのエキスパート混合モデルで、ビデオとサウンドを一緒に生成します。\n全重量が後に続くと言います。"
         },
         {
           "title": "1/ A 480B video model now ranks above ByteDance's Seedance 2.5.\nMAGI-2 from @magiai_hq ( currently sits #1 on Artificial Analysis' I2V-Silent leaderboard, which compares image-to-video clips without audio. It generates up to 30 seconds of 1080p with sound in one pass.\nI went through  side-by-side tests against Seedance. Here's what stood out 🧵",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2128125902240284673/2KcIlcYP?format=jpg&name=800x419"
+            "https://pbs.twimg.com/card_img/2129436367994470400/-gWw7CqE?format=jpg&name=800x419"
           ],
           "link": "https://x.com/kimmonismus/status/2130384418728804386",
           "domain": "x.com",
@@ -935,7 +1033,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "1/ 480B ビデオ モデルは現在、ByteDance の Seedance 2.5 よりも上位にランクされています。\n@magiai_hq の MAGI-2 (現在、音声なしで画像とビデオ クリップを比較する Artificial Analysis の I2V-Silent リーダーボードで 1 位にあります。1 回のパスで音声付きの 1080p を最大 30 秒生成します。\n私はシーダンスとのサイドバイサイドテストを受けました。目立ったのはこちら🧵"
         },
         {
@@ -955,8 +1053,42 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "気分が変わっていくのを本当に感じることができます。政府の規制を求める声が各方面から高まっている。そして、モデルの機能は科学的な面でもさらに制限され続けています。\n私が期待していた結果ではありませんでした。"
+        },
+        {
+          "title": "It started with sensible safeguards like no illegal activity, and now core problems in number theory like factoring composite numbers is now prohibited. What are they even thinking?",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/TimSweeneyEpic/status/2130363719695954383",
+          "domain": "x.com",
+          "published": "2026-12-09T03:07:45+09:00",
+          "published_label": "2026/12/9(水) 03:07",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "違法行為の禁止などの賢明な保護措置から始まり、現在では合成数の素因数分解などの数論の中核となる問題が禁止されています。彼らは一体何を考えているのでしょうか？"
+        },
+        {
+          "title": "So much happening today",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2130359063020249249",
+          "domain": "x.com",
+          "published": "2026-12-09T02:49:15+09:00",
+          "published_label": "2026/12/9(水) 02:49",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "今日はたくさんのことが起こります"
         },
         {
           "title": "Also research",
@@ -974,7 +1106,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "研究もする"
         },
         {
@@ -994,7 +1126,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "クロードの最新情報: 「本日より、当社の使用ポリシーは、広く使用されている暗号を破るための新規または改良された方法を開発するためにクロードを使用すること、またはそのセキュリティが依存する数学的問題を解決するためにクロードを使用することを禁止します。」\n彼らは内部的にははるかに深刻な進歩を遂げていると思います\nサム・マッキャンドリッシュ (@Sam_McCandlish)\nFable 5.2、Opus 5.5、Mythos 5.2 のサイバーセキュリティ保護措置を拡張し、使用ポリシーを更新します。私たちは、世界のデジタル インフラストラクチャが依存する暗号を破る方法を開発するためにクロードが利用されるのを阻止することを目指しています。\nAI の数学と暗号化の能力は急速に向上しており、私たちの安全対策もそれに歩調を合わせる必要があります。私たちの目標は、ますます強力な AI を防御側の手に渡しながら、クロードが悪用されないようにすることです。\n新しい保護措置により、ポリシーに違反しない暗号化と数学の研究の一部がブロックされることが予想されます。私たちは偽陽性率を下げるために懸命に取り組んでいます。問題を見つけたら、クロード コードの /フィードバック を使用して報告してください。これは、さらなる改善に役立ちます。\nこれらの変更は、暗号化コードのバグの監査、古い暗号スイートの置き換え、アプリへの暗号化の追加などの防御作業を制限することを目的としたものではありません。\nクロードはサイバー防御において重要な役割を果たしています。数千の組織が当社の最先端モデルを使用して脆弱性を見つけて修正しています。私は、守備側が攻撃側に対して長期的に優位に立つことが不可欠であると考えており、今後も継続して更新し、強化していきます。"
         },
         {
@@ -1014,21 +1146,19 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Ramp の 20 人目の従業員であり、OpenAI の Noam Brown チームの研究者は、会社を設立したばかりです。\n@conceptdotdev です。a16z が率いる 1,800 万ドルのシードを持って今日ステルスから出てきました。 TK Kong は後に Ramp Labs を設立しました。 Phil Chen は、Google DeepMind で Gemini 1.5 Flash と Nano Banana の推論を主導しました。\n同社の製品である Operator は、新入社員と同じように入社できる AI エージェントです。独自の電子メールとアカウント、職務内容、30/60/90 日の計画を取得し、時間の経過とともに会社がどのように機能するかを学習します。\nRamp 自身の共同創設者がエンジェルとして投資したことは、多くのことを物語っています。\nアクセスをリクエストする\nTKコング（@tkkong）\n初の企業提携エージェントである Operator を構築するために、a16z が主導して 1,800 万ドルを調達しました。\n私は Ramp の 20 人目の従業員として Ramp Labs を設立しました。私は、Ramp がどのようにフロンティアツールを採用し、その速度を 100 倍に高めたかを直接見ました。\n私の共同創設者 Phil は OpenAI の Noam Brown のチームに所属し、継続学習とマルチエージェント RL に取り組んでいました。\nAI の普及ギャップは拡大しており、インテリジェンスはもはやボトルネックではありません。\nエージェントはタスクに関しては得意ですが、仕事に関しては苦手です。彼らは会社の目標や今週何が重要なのかを知らないので、指示を待つのです。\nオペレーターは、仕事のために雇うエージェントです。新入社員と同じように入社し、最初の 1 か月間は仕事の説明と目標を設定します。会社にとって何が重要かを学習し、尋ねられることなくビジネスに影響を与えます。\nこれは、企業が実際にどのように機能するかを理解し、同僚としてコミュニケーションできるようにトレーニングしたモデルである Opera-1 を利用しています。\n企業における AI の未来は、"
         },
         {
-          "title": "2/ I asked for a coffee tin I could drop onto any background.\nThe older render baked in a checkerboard.\nNano Banana 3 sits cleanly on both dark and light backdrops with no fake checkerboard, and the marble shot gets the shadow under the tin right.",
+          "title": "13/ The lighthouse came from Gemini's built-in oil painting preset. (Worth noting: built-in presets worked cleanly, while custom reusable styles still had rough edges importing references in my pre-launch test.)\nI'd use Nano Banana 3 to explore styles or revise part of a scene, then check the actual export before handing it off.\nSo yeah, pretty amazing release! Well done, Google!",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HZCFNANasAAd_dE.jpg?name=small",
-            "https://pbs.twimg.com/media/HZCFNtiboAEGs75.jpg?name=small",
-            "https://pbs.twimg.com/media/HZCFN9Ea4AAifSk.jpg?name=small"
+            "https://pbs.twimg.com/media/HZCFgG1a4AAGwhW.jpg?name=small"
           ],
-          "link": "https://x.com/kimmonismus/status/2130349102605176833",
+          "link": "https://x.com/kimmonismus/status/2130349416678883742",
           "domain": "x.com",
-          "published": "2026-12-09T02:09:40+09:00",
-          "published_label": "2026/12/9(水) 02:09",
+          "published": "2026-12-09T02:10:55+09:00",
+          "published_label": "2026/12/9(水) 02:10",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -1036,147 +1166,10 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "2/ 私は、どんな背景にも置けるコーヒー缶を求めました。\nチェッカーボードでベイクされた古いレンダリング。\nNano Banana 3 は、偽の市松模様がなく、暗い背景と明るい背景の両方にきれいに収まり、大理石のショットでは、缶の下の影を正しく捉えています。"
-        },
-        {
-          "title": "1/ Can you change the time on an AI-generated watch without losing the light through the glass?\nI was given early access to test Google's Nano Banana 3. Thanks @GoogleDeepMind for the invite.\nI ran eleven tests, from mirrored text inside a tailor's shop to rebuilding a comic as a felt set. Nano Banana 3 is more than \"just an image model\". It's great at editing, rendering, and obviously image creation. All the tests in this thread 🧵:\n#GooglePartner",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZCFLeeaUAAKsng.jpg?name=small",
-            "https://pbs.twimg.com/media/HZCFL0EaIAAMx80.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2130349067033301424",
-          "domain": "x.com",
-          "published": "2026-12-09T02:09:32+09:00",
-          "published_label": "2026/12/9(水) 02:09",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "1/ ガラス越しの光を失わずに、AI が生成した時計の時刻を変更できますか?\nGoogle の Nano Banana 3 をテストするための早期アクセスが与えられました。招待してくれた @GoogleDeepMind に感謝します。\n仕立て屋の店内でテキストをミラーリングすることから、コミックをフェルトセットとして再構築することまで、11 のテストを実行しました。 Nano Banana 3は「単なるイメージモデル」ではありません。編集、レンダリング、そしてもちろん画像作成にも優れています。このスレッド内のすべてのテスト 🧵:\n#GooglePartner"
-        },
-        {
-          "title": "Some of the most interesting tech jobs right now are on a factory floor.\n@HadrianInc just made its year-end State of the Company update public. The team grew from 346 to 886 people this year, and Hadrian bought its first factory, a defense steel foundry in Pennsylvania.\nWhat I like most is who's doing the work. Some join straight out of school, others switch over from transportation, education, hospitality or the military.\nIf you want to see your work turn into real parts, the film is worth a watch. The full update is here:\nHadrian (@HadrianInc)\nEvery year, we give the Hadrian team a look at what we built together. This year, we’re sharing that update publicly.\nOur annual State of the Company shows how we’re rebuilding American manufacturing and highlights the people doing the work.\nVideo\n— https://x.com/HadrianInc/status/2130331576495939923",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2129669655052877824/dot9Ob1X?format=jpg&name=800x419",
-            "https://pbs.twimg.com/amplify_video_thumb/2130173670438141952/img/9q0hm9ERl5n2xvfL.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2130335938794676391",
-          "domain": "x.com",
-          "published": "2026-12-09T01:17:22+09:00",
-          "published_label": "2026/12/9(水) 01:17",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "現在、最も興味深いテクノロジー関連の仕事のいくつかは工場現場にあります。\n@HadrianInc は、年末の会社概要の最新情報を公開しました。今年、チームの従業員数は 346 人から 886 人に増加し、ハドリアン氏は最初の工場であるペンシルベニア州の防衛用鉄鋼鋳造工場を購入しました。\n私が最も気に入っているのは、誰がその仕事をしているかということです。学校を卒業してすぐに参加する人もいますし、交通機関、教育、接客サービス、または軍隊から転向する人もいます。\n自分の作品が実際のパーツになるのを見たいなら、この映画は一見の価値があります。完全なアップデートはここにあります:\nハドリアン (@HadrianInc)\n毎年、私たちは Hadrian チームに、一緒に構築したものを見てもらいます。今年はその最新情報を一般公開します。\n年次報告書では、アメリカの製造業をどのように再構築しているかを示し、その仕事に携わる人々に焦点を当てています。\nビデオ\n— https://x.com/HadrianInc/status/2130331576495939923"
-        },
-        {
-          "title": "\"With 256K tokens of context, Muse Ember 1.1 costs about as much per generated token as Muse Ember 1.0 did with 48K. We’re passing those savings on to developers with a 50% price cut for cached input reads, making it cheaper to reuse the same context across requests. We’ve also cut prices for new input and output tokens by 30% and removed the long-context premium.\"\nFantastic",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZB3JTYWcAAu1rg.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2130333716291752158",
-          "domain": "x.com",
-          "published": "2026-12-09T01:08:32+09:00",
-          "published_label": "2026/12/9(水) 01:08",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "「コンテキストのトークンが 256,000 個あるため、Muse Ember 1.1 は、生成されたトークンあたりのコストが Muse Ember 1.0 の 48,000 個とほぼ同じです。キャッシュされた入力読み取りの価格を 50% 削減して、その節約分を開発者に還元し、リクエスト間で同じコンテキストを再利用する方が安くなります。また、新しい入力トークンと出力トークンの価格を 30% 削減し、長いコンテキストのプレミアムを削除しました。」\n素晴らしい"
-        },
-        {
-          "title": "First release of the day and oh boy does this looks like an amazing price-performance release! Muse Ember 1.1 seems to be a fantastic deal.\nMark Zuckerberg (@finkd)\nMuse Ember 1.1 is now available and is pushing the Pareto frontier. Free for the next week on the Meta Model API.\n— https://x.com/finkd/status/2130331586524819547",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZB1vgaXwAARWq1.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2130332427566420162",
-          "domain": "x.com",
-          "published": "2026-12-09T01:03:25+09:00",
-          "published_label": "2026/12/9(水) 01:03",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "その日の最初のリリースですが、おお、これは驚くべきコストパフォーマンスのリリースのようですね! Muse Ember 1.1 は素晴らしいもののようです。\nマーク・ザッカーバーグ (@finkd)\nMuse Ember 1.1 が利用可能になり、パレートのフロンティアを押し広げています。 Meta Model API は来週無料でご利用いただけます。\n— https://x.com/finkd/status/2130331586524819547"
-        },
-        {
-          "title": "For the Superintelligence Podcast, Peter and I sat down with @annikagarbers, CPO at @mixpanel .\nHer prediction: in 24 months, most traffic will come from AI agents. We talk about why agents have zero patience, whether brand loyalty survives, and how to tell agents from humans.\nAlso on YouTube:",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2130323238756478976/img/6_G7dlwDx4DN8q2h.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2130325876952740259",
-          "domain": "x.com",
-          "published": "2026-12-09T00:37:23+09:00",
-          "published_label": "2026/12/9(水) 00:37",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "Superintelligence ポッドキャストでは、ピーターと私は @mixpanel の CPO である @annikagarbers と話をしました。\n彼女の予測は、24 か月後にはトラフィックのほとんどが AI エージェントからのものになるというものです。なぜエージェントは忍耐力がないのか、ブランドロイヤルティは存続するのか、そしてエージェントと人間を見分ける方法について話します。\nYouTube にもあります:"
-        },
-        {
-          "title": "Microsoft says AI agents have started seeking out other agents on their own to coordinate, and they talk to each other in a language humans can't understand, called neuralese.\nBrad Smith warns that today's problems could look small next to a future where AI systems update themselves, grab compute and communicate across large agent networks in that language.\nLooks like that scared them massively which resulted in the governmental request to regulate frontier models.\nMajor Microsoft leader like Mustafa Suleyman now joins the request.\nChubby♨️ (@kimmonismus)\nHuh? Microsoft is asking Congress for a law that lets the US government stop AI model releases?!\nBrad Smith wants an AI safety bill passed in the first half of 2027. Frontier models would need government evaluations before launch, and the government could halt a release it considers too dangerous.\nHe also wants autonomous recursive self-improvement put off limits, a ban on private companies deploying AI built to break encryption, and cloud providers checking who buys compute, the way banks check their customers. Smith writes that labs are close to AI that improves itself without human guidance, and that agents have started talking to each other in a language humans can't read. \"The AI sector will not save itself.\"\n— https://x.com/kimmonismus/status/2130306798930342339",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZBlaLZWsAA28_0.jpg?name=small",
-            "https://pbs.twimg.com/media/HZBeXS1WQAA-IAs.jpg?name=small",
-            "https://pbs.twimg.com/media/HZBeYZRXgAE3v0f.jpg?name=small",
-            "https://pbs.twimg.com/media/HZBeZLHXwAAqwrk.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2130314211884474387",
-          "domain": "x.com",
-          "published": "2026-12-08T23:51:02+09:00",
-          "published_label": "2026/12/8(火) 23:51",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "マイクロソフトによると、AIエージェントは調整してくれる他のエージェントを自ら探し始めており、ニューラレーゼと呼ばれる人間には理解できない言語で相互に会話しているという。\nブラッド・スミス氏は、AI システムが自らを更新し、コンピューティングを獲得し、その言語で大規模なエージェント ネットワーク間で通信する未来に比べれば、今日の問題は小さなものに見える可能性があると警告しています。\nそれが彼らを大いに怖がらせた結果、フロンティアモデルを規制するよう政府に要請したようだ。\nムスタファ・スレイマン氏のようなマイクロソフトの主要リーダーも現在、この要請に参加している。\nぽっちゃり♨️ (@kimmonismus)\nえ？マイクロソフトは、米国政府が AI モデルのリリースを停止できる法律の制定を議会に求めている?!\nブラッド・スミス氏は、AI安全法案の2027年上半期の可決を望んでいる。フロンティアモデルは発売前に政府の評価が必要となり、政府が危険すぎると判断した場合は発売を中止する可能性がある。\n同氏はまた、自律的再帰的自己改善の制限の先送り、暗号化を破るために構築されたAIを導入する民間企業の禁止、銀行が顧客をチェックする方法と同様に、クラウドプロバイダーがコンピューティングを誰が購入するかをチェックすることも求めている。スミス氏は、研究所は人間の指導なしで自らを改善するAIに近づいており、エージェントは人間が読めない言語で互いに会話し始めていると書いている。 「AIセクターは自らを救うことはできない。」\n— https://x.com/kimmonismus/status/2130306798930342339"
-        },
-        {
-          "title": "Source:",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2130367888859234304/LUxwrBJT?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/kimmonismus/status/2130306828487831815",
-          "domain": "x.com",
-          "published": "2026-12-08T23:21:41+09:00",
-          "published_label": "2026/12/8(火) 23:21",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
+          "title_ja": "13/ 灯台は、Gemini の組み込み油絵プリセットから作成されました。 (注目に値します: 組み込みのプリセットは問題なく動作しましたが、起動前のテストでは、再利用可能なカスタム スタイルの参照をインポートする際にまだ荒削りな部分がありました。)\nNano Banana 3 を使用してスタイルを探索したり、シーンの一部を修正したりして、引き渡す前に実際のエクスポートを確認します。\nそうです、かなり素晴らしいリリースです!やったね、グーグル！"
         }
       ],
-      "elapsed": 0.7
+      "elapsed": 0.6
     },
     {
       "id": "x_haider1",
@@ -1208,6 +1201,42 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
+          "title": "gemini 4 neon is far less restricted and surprisingly good at understanding intent without clear instructions but makes mistakes in complex code\ni use neon CLI to orchestrate codex across three tiers: sol 6.2 high/max and astra 6.2 max, and Neon can tell which model is better and frequently picks astra max",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/haider1/status/2130512764271755281",
+          "domain": "x.com",
+          "published": "2026-12-09T13:00:00+09:00",
+          "published_label": "2026/12/9(水) 13:00",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "gemini 4 neon は制限がはるかに少なく、明確な指示がなくても意図を理解することに驚くほど優れていますが、複雑なコードでは間違いを犯します\n私は neon CLI を使用して、sol 6.2 high/max と astra 6.2 max の 3 層にわたるコーデックスを調整します。Neon はどちらのモデルが優れているかを判断し、頻繁に astra max を選択します。"
+        },
+        {
+          "title": "Demis Hassabis says humans must stay in control of AI. We should build it as the ultimate tool for science, not as an unaccountable, fully autonomous or conscious entity we risk losing control to\nWe shouldn't move toward closed-loop RSI where machines build new versions of themselves without human oversight",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2129946040854048768/img/ibNMsZiCbNj1m0-E.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2130469980651085980",
+          "domain": "x.com",
+          "published": "2026-12-09T10:10:00+09:00",
+          "published_label": "2026/12/9(水) 10:10",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "デミス・ハサビス氏は、人間がAIを制御し続けなければならないと語る。私たちはそれを科学のための究極のツールとして構築すべきであり、コントロールを失う危険性がある説明責任のない、完全に自律的または意識的な存在として構築すべきではありません。\n人間の監視なしに機械が自分自身の新しいバージョンを構築する閉ループ RSI に移行すべきではありません。"
+        },
+        {
           "title": "mathematician: can you help me solve this problem?\nclaude: sorry, this might threaten post-quantum cryptography as only our golden boy levent alpöge is allowed to do serious math\naccount banned...\nfuck every corporation trying to gatekeep human knowledge\nSam McCandlish (@Sam_McCandlish)\nWe've expanded our cybersecurity safeguards for Fable 5.2, Opus 5.5, and Mythos 5.2, and we're updating our usage policy. We aim to stop Claude from being used to advance methods to break the cryptography that the world's digital infrastructure depends on.\nAI's capabilities in math and cryptography are improving rapidly, and our safeguards need to keep pace. Our goal is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of defenders.\nWe expect the new safeguards will block some cryptography and math research that doesn't violate our policies. We are working hard to lower the false positive rate. Please report issues as you find them with /feedback in Claude Code, and this will help us make further refinements.\nThese changes aren't intended to restrict defensive work, such as auditing cryptography code for bugs, replacing outdated cipher suites, and adding encryption to apps.\nClaude is playing a major role in cyber defense. Thousands of organizations use our most advanced models to find and fix vulnerabilities. I view it as an imperative to give defenders a long-term edge over attackers, and we'll continue to update and strengthen our classifiers as these risks evolve.\n— https://x.com/Sam_McCandlish/status/2130348692603597277",
           "summary": "",
           "images": [
@@ -1224,7 +1253,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "数学者: この問題を解くのを手伝ってくれませんか?\nクロード: 申し訳ありませんが、これは量子後暗号を脅かす可能性があります。なぜなら、私たちの黄金の少年レベント・アルポージだけが本格的な数学を行うことを許可されているからです。\nアカウントが禁止されました...\n人類の知識を守ろうとしている企業はクソだ\nサム・マッキャンドリッシュ (@Sam_McCandlish)\nFable 5.2、Opus 5.5、Mythos 5.2 のサイバーセキュリティ保護措置を拡張し、使用ポリシーを更新します。私たちは、世界のデジタル インフラストラクチャが依存する暗号を破る方法を開発するためにクロードが利用されるのを阻止することを目指しています。\nAI の数学と暗号化の能力は急速に向上しており、私たちの安全対策もそれに歩調を合わせる必要があります。私たちの目標は、ますます強力な AI を防御側の手に渡しながら、クロードが悪用されないようにすることです。\n新しい保護措置により、ポリシーに違反しない暗号化と数学の研究の一部がブロックされることが予想されます。私たちは偽陽性率を下げるために懸命に取り組んでいます。問題を見つけたら、クロード コードの /フィードバック を使用して報告してください。これは、さらなる改善に役立ちます。\nこれらの変更は、暗号化コードのバグの監査、古い暗号スイートの置き換え、アプリへの暗号化の追加などの防御作業を制限することを目的としたものではありません。\nクロードはサイバー防御において重要な役割を果たしています。数千の組織が当社の最先端モデルを使用して脆弱性を見つけて修正しています。私は、防御側に攻撃側に対して長期的な優位性を与えることが不可欠であると考えており、今後も分類器の更新と強化を継続していきます。"
         },
         {
@@ -1241,7 +1270,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "White Circle は 5 億ドルの評価額で 6,000 万ドルを調達し、興味深いことに @Lovable はすでに自社の技術を使用してすべてのメッセージとツール呼び出しをリアルタイムでチェックしています\n一度に何千ものエージェントが働いている場合、彼らの行動を誰が監視しているでしょうか?\nおそらく別のモデル\nホワイトサークル (@whitecircle)\nWhite Circle が DST Global Partners 主導により、5 億ドルの評価額で 6,000 万ドルのシリーズ A を調達したことを発表できて興奮しています。\n私たちは、トレーニングと本番の両方で AI を制御するリアルタイム監視モデルのファミリーを構築する独立した AI アラインメント ラボです。\n35 人のチームはパリ、ロンドン、ニューヨークで働いており、積極的に採用中です。\n— https://x.com/whitecircle/status/2130365913060831509"
         },
         {
@@ -1258,7 +1287,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "グーグルという眠れる巨人が目覚めた\nセルゲイ・ブリンが復帰し、デミス・ハサビスが日常業務から退いたことで、グーグルの状況は完全に変わった。現在、彼らは慎重な研究室から、純粋な出荷速度と再帰的な自己改善に移行しています。"
         },
         {
@@ -1277,7 +1306,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "AI、特に数学における進歩の驚異的なペースを説明する言葉が本当に不足していると思います\n...そして、もし誰かが今日私たちが目撃していることを予測するSF小説を書いたとしたら、私はそれを完全に非現実的であるとして却下しただろう\nそれでも私たちはここにいる"
         },
         {
@@ -1296,7 +1325,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "今日の数学で起こったことを見逃したなら...\nchatgptによると：\n「もしこの投稿のすべてが当てはまるなら、数学的重要性の点で彼のオリジナルのリーマン仮説のブレークスルーよりも大幅に大きいと私は主張するでしょう。」\nレベント (@__alpoge__)\ngrh の数日後、今のところ匿名の同僚と私は、Claude を多用して次の情報を取得しました。\n1. abc (数値フィールド上、均一、一次への最適化、Szpiro など)\n2. 有効な Roth (亜空間など)\n3. 効果的なモーデル (シャファレヴィッチ、…)\n4. ヴォイタ (ボンビエリラング、…)\n5. すべての混合志村品種に効果的なジルバーピンク\n6. 絶対的シュツキのもっともらしい候補概念\n7. erh、artin、dedekind の新しい証明 (私は E/\\Q でうまくいったと信じている動機について rh に向かう線を持っています。artin と同様に、特定の逆定理による自己同型を期待し、その線を越えて継続します)\n8. [さらに離れたところでも多くの結果が得られます。スコーレムの決定可能性など】\n検索して最終的に見つかった重要なことは正しい定義であり、その時点ですべての準備が整いました。数論的には、そのようなものが舞台裏のどこかにあるに違いないと誰もが感じましたが、実際にそれを手にすると、非常にSF的であると言っても過言ではないと思います。個人的にはやっと整数に初めて出会えた感じです。確かに、来年は人々がすべての定義を再検討し、理論構築を楽しく進めることになると思います。 （汚染には気を付けています。例：仕事は知りませんが、物で"
         },
         {
@@ -1313,7 +1342,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "anthropic の内部モデルが openai よりも数学的に優れているとは思えません。\noai は数学的推論により多くの投資を行っており、より多くのユーザーデータから恩恵を受けている可能性がありますが、そのリードを最大限に活用できていませんが、現時点で人類を際立たせているのは levent alpöge です。\nエイサー (@AcerFur)\nLevent は OpenAI が数学的優位性を失いつつあるように見せかけている\nカードを持ち続けるのをやめる\n— https://x.com/AcerFur/status/2130092196560810104"
         },
         {
@@ -1424,45 +1453,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "サム・アルトマン氏は、OpenAIの最新の内部モデルは、これらのモデルができることとできないことについての私たちの直感がいかに間違っているかを明らかにしていると語る\n1 年前、私は、どんな計算をしても解読できないことをコンピューターは証明できない、と言っていたでしょう。さて、これらすべてについて、私は不可知論者です"
-        },
-        {
-          "title": "one incredible thing about frontier AI economics is how quickly expensive capabilities become cheap\nit took 17 months for grok 4.1 Fast to match claude 3.5 sonnet's coding performance at 1/10th of the cost. gpt-5.6 luna achieved the same with opus 4.8 in just six weeks",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HY8NgItbEAEwPdB.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2129969189079163369",
-          "domain": "x.com",
-          "published": "2026-12-08T01:00:02+09:00",
-          "published_label": "2026/12/8(火) 01:00",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "フロンティア AI 経済学の驚くべき点の 1 つは、高価な機能が急速に安価になることです。\ngrok 4.1 Fast が 1/10 のコストで claude 3.5 ソネットのコーディング パフォーマンスに匹敵するまでには 17 か月かかりました。 gpt-5.6 luna は、opus 4.8 と同じことをわずか 6 週間で達成しました"
-        },
-        {
-          "title": "dario only wants to slow things down now that google is pulling ahead and nobody cares about braindead opus 5.5 anymore\nneon and carbon have worried openai and anthropic who've dominated for almost a full year and google came out of nowhere and arguably has the fastest pace of improvement right now",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2129928109386604911",
-          "domain": "x.com",
-          "published": "2026-12-07T22:16:48+09:00",
-          "published_label": "2026/12/7(月) 22:16",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "ダリオは、グーグルが先を行っていて、もう誰もブレインデッド作品5.5のことを気にしていないので、物事を遅らせたいだけです\nネオンとカーボンは、ほぼ丸一年支配してきたオープンアイとアントロピックを心配してきたが、グーグルはどこからともなく現れ、間違いなく現在最速の改善ペースを持っている"
         }
       ],
-      "elapsed": 0.8
+      "elapsed": 3.3
     },
     {
       "id": "x_testingcatalog",
@@ -1488,8 +1481,84 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "毎日の AI ブリーフ 🗞 — 12 月 8 日\nモデル予測 👀:\n- ナノバナナ3：今日!?\n- ジェミニ 4 ヘリウム、クリプトン、またはその他: 今月は?\n- Gemini Omni Flash 1.3: 今月\n- クロード作品 5.6 とソネット 5.6: 今月?\n- GPT 6.3 アストラと GPT 6.3 ソル: 今月?\n- Grok 4.8: 12 月 9 日!?\n- Muse Spark 1.4: もうすぐ?\n- MiniMax M4 (オープンウェイト): 今月\n- GLM-5.4 (オープンウェイト): 今月\n- ステップ 5 (オープンウェイト): 今月\n- Qwen4-27B および Qwen4-4B: 近日中に\n- DeepSeek V4.1 Pro: もうすぐ?\n- GLM-5.5: もうすぐではないですか?\n- Nemotron 4 スーパー: 1 月\n- シーダンス 3.0: もうすぐ?\nオープンナイ🔥:\n- OpenAI、Microsoft、Nvidia は、プラットフォーム間でエージェント コンテキストを移植できるようにするために、Notion の Interoperable Context ワーキング グループに参加しました。\n- Codex の新しい Capture プラグインは、プル リクエストのアプリのビデオ ウォークスルーを記録および編集します。\n- 1Password は、資格情報を公開せずに ChatGPT Work でログインを入力できるようになりました。\nGoogle $287.75 (+0.83%) 🔥:\n- Neon Banana 3 が確認されており、おそらく今日中に 4K 出力、透明 PNG、GIF のサポートが提供される可能性があります。\n- 最新の Antigravity ビルドに隠された Neon Banana マスコットは、新しい Neon Banana イメージのモデル名またはサブエージェントを示唆しています。\n- Nano Banana 3 は、LMArena 上で gemini-nano-banana-2.1 としてステルス ルーティングされています (lyraxana 経由)。\n- gemini-nano-banana-3 エントリが Google Cloud のクォータ ページに表示されました (AiBattle_ 経由)。\n- Google は、Neon が xhigh に設定されている場合、Antigravity で新しいモデルをステルス ルーティングしています (LuminaBench 経由)。\n- Gemini のキャッシュ ヒット率は多くの場合 10% 以上増加し、グローバル キャッシュ ミスはおよそ半分になりました。"
+        },
+        {
+          "title": "OPENAI 🔥: Dots on ChatGPT are getting their own emails!\nThe feature is available to Pro and Business users, and in preview for Enterprise. Plus users are expected to get it later.\nHowever, it seems there are currently issues with email claiming due to high load. Switching to a different region via VPN or trying a different email address may help.",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2130424065878077440/img/Ba_Y4ZyVLgrgM3-K.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2130433146789490770",
+          "domain": "x.com",
+          "published": "2026-12-09T07:43:38+09:00",
+          "published_label": "2026/12/9(水) 07:43",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "OPENAI 🔥: ChatGPT のドットが独自のメールを受信して​​います!\nこの機能は Pro および Business ユーザーが利用でき、Enterprise 向けにはプレビュー版が提供されています。さらに、ユーザーは後でそれを入手できると予想されます。\nただし、現在、高負荷によるメールの請求に問題が発生しているようです。 VPN 経由で別の地域に切り替えるか、別の電子メール アドレスを試すと解決する場合があります。"
+        },
+        {
+          "title": "Neon Banana is now live on Antigravity 🍌\nNeon Banana is a new Image Generator subagent that operates the Nano Banana 3 model.\nIt seems I need several new skills and workflows now!\nVarun Mohan (@_mohansolo)\nNano banana 3 is rolling out to all plans of Antigravity with a nice easter egg 🍌\nEnjoy generating some great images and designs, truly a step function improvement!\n— https://x.com/_mohansolo/status/2130349590910218556",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZC8u0jXoAAWG0s.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2130410653722529952",
+          "domain": "x.com",
+          "published": "2026-12-09T06:14:15+09:00",
+          "published_label": "2026/12/9(水) 06:14",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Neon Banana は Antigravity でライブ中です 🍌\nNeon Banana は、Nano Banana 3 モデルを操作する新しい Image Generator サブエージェントです。\n今、私にはいくつかの新しいスキルとワークフローが必要なようです。\nヴァルン・モハン (@_mohansolo)\nNano Banana 3 は、素敵なイースターエッグとともに Antigravity のすべてのプランに展開されています 🍌\n素晴らしい画像やデザインを生成して、まさにステップ関数の改善をお楽しみください。\n— https://x.com/_mohansolo/status/2130349590910218556"
+        },
+        {
+          "title": "The round includes CapitalG, Sequoia Capital, Intel, SBVA, Daybreak Ventures, Timeless Ventures, Strider Capital, Han River Ventures, SV Angel, Sozo Ventures, Japan Airlines Ventures, and Kindred Ventures. Angels include Hans Tung and Palmer Luckey.\nMecka expects general-purpose robot models to arrive in the next 12 months, so the model that folds laundry and the model that runs a lab bench become the same model.\nAnd they are hiring 👀",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/testingcatalog/status/2130403372473925751",
+          "domain": "x.com",
+          "published": "2026-12-09T05:45:19+09:00",
+          "published_label": "2026/12/9(水) 05:45",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "このラウンドにはCapitalG、Sequoia Capital、Intel、SBVA、Daybreak Ventures、Timeless Ventures、Strider Capital、Han River Ventures、SV Angel、Sozo Ventures、Japan Airlines Ventures、Kindred Venturesが含まれる。エンゼルスにはハンス・トゥンとパーマー・ラッキーがいる。\nMecka 氏は、汎用ロボット モデルが今後 12 か月以内に登場すると予想しているため、洗濯物をたたむモデルと実験台を動かすモデルは同じモデルになります。\nそして彼らは雇用しています👀"
+        },
+        {
+          "title": "Mecka has raised a $126M Series C at a $1.4B valuation, led by Lightspeed.\nMecka is the data infrastructure for robot learning - it tests robot models, supplies the missing data, and runs robots in the real world so the loop never stops. According to Mecka, it works with any robot and any model.\nThe new money goes to evaluation infrastructure, which Mecka calls its new biggest bet, plus a broader set of data products and robots deployed globally in real-world environments.\nJosh (@joshavata)\nToday @MeckaAI announces our $126M Series C at a $1.4B valuation led by @lightspeedvp, with @CapitalG\nWe continue to accelerate towards a future of abundant general purpose robotics and it seems closer than ever\n— https://x.com/joshavata/status/2130358491034554688",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZC2kdRXYAEXtkf.jpg?name=small",
+            "https://pbs.twimg.com/media/HZC2kdZXcAETd0J.jpg?name=small",
+            "https://pbs.twimg.com/media/HZCJnRraQAA3p8k.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2130403367231050001",
+          "domain": "x.com",
+          "published": "2026-12-09T05:45:18+09:00",
+          "published_label": "2026/12/9(水) 05:45",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Mecka は、Lightspeed が主導し、14 億ドルの評価額で 1 億 2,600 万ドルのシリーズ C を調達しました。\nMecka はロボット学習用のデータ インフラストラクチャです。ロボット モデルをテストし、欠落しているデータを提供し、現実世界でロボットを実行するため、ループが止まらなくなります。 Mecka 氏によると、これはあらゆるロボット、あらゆるモデルで動作するとのことです。\n新たな資金は、Mecka が新たな最大の賭けと呼ぶ評価インフラストラクチャに加え、現実世界の環境で世界中に展開される広範なデータ製品とロボットのセットに投入されます。\nジョシュ (@joshavata)\n本日、@MeckaAI が、@lightspeedvp と @CapitalG が主導し、14 億ドルの評価額で 1 億 2,600 万ドルのシリーズ C を発表しました。\n私たちは汎用ロボットが豊富に存在する未来に向けて加速し続けており、その実現はこれまで以上に近づいているようです。\n— https://x.com/joshavata/status/2130358491034554688"
         },
         {
           "title": "GOOGLE 🔥: Comics are rolling out on Gemini Notebook to Pro and Ultra users!\nComics feature is powered by Nano Banana 3 and let users generate comic books based on their sources.\nFree users will get it soon as well 👀",
@@ -1507,7 +1576,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "GOOGLE 🔥: Gemini Notebook で Pro および Ultra ユーザー向けにコミックが公開されています。\nコミック機能は Nano Banana 3 を利用しており、ユーザーはソースに基づいてコミック本を生成できます。\n無料ユーザーもすぐに入手できます 👀"
         },
         {
@@ -1526,7 +1595,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "GOOGLE 🔥: Nano Banana 3 が正式に発表され、再設計された画像作成および編集エクスペリエンスとともに Gemini アプリで展開されています。\n> ユーザーは、キャンバス上の個々の要素を選択して編集し、色、フォント、参照を含むスタイル パックを保存し、一度に最大 4 枚の画像、または Pro と Ultra では 10 枚の画像を生成できるようになりました。\n> また、Pro および Ultra 加入者向けに、透明な背景、より鮮明なテキスト、より強力な文字の一貫性、および最大 2K の解像度が追加されます。\nテストの時間です！ 👀"
         },
         {
@@ -1545,7 +1614,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "ユーザーは、友人がブラウザで開いてプレイできるリンクを介してゲームをオンラインで共有することもできます。\nAura のアプリは App Store で公開されており、Android では近日中に公開されます。\n試してみてください 👀"
         },
         {
@@ -1565,7 +1634,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Aura は、ユーザーが携帯電話でプレイ可能なゲームを作成できるモバイル アプリをリリースしました。\nこのアプリは、必要なすべての 3D キャラクターとオブジェクトを含むゲームを構築します。ユーザーはワンクリックでゲームを Unreal Engine または Unity にエクスポートし、手動で改善し続けることができます。\nこのアプリは、ゲーム スタジオが Unreal や Unity でゲームを構築するためにすでに使用している Aura の AI エージェント上で実行されます。\nビデオ\nオーラ (@Aura_Assistant)\niOS 向けに Aura: Build、Share、Play をリリースし、間もなく Android 向けにもリリースします。\nプロのゲーム開発者が使用するのと同じツールを使用して、インスピレーションが湧いたときにどこでもゲームを構築できます。これは、これまで携帯電話向けに作られた中で最も強力なゲーム作成ツールです。\nAura Mobile を使用すると、次のことが可能になります。\n•⁠ ⁠高品質のゲームを作成します。\n•⁠ 友達とすぐに共有できます。\n•⁠ ⁠携帯電話から Unity および Unreal ゲームで作業できます。\n•⁠ ⁠PC なしで Blender などの強力なツールにアクセスします。\nまた、Aura をゼロから完全に再構築し、より高速かつ正確になるようにしました。\nビデオ\n— https://x.com/Aura_Assistant/status/2130352305719611514"
         },
         {
@@ -1586,7 +1655,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "META 🔥: Muse Ember 1.1 が Meta API プラットフォームで展開されます。\n> 「Muse Ember は、Meta の小型で効率性を重視したマルチモーダル推論モデルであり、AI エージェントのワークフロー内で反復的なタスクを実行するように設計されています。」\nAA インテリジェンス インデックスのスコアは 41 ですが、Muse Ember 1.0 のスコアは 36 です。\nAI トラッカー ボット (@aitrackerbot)\nメタ🚀\nmuse-ember-1.1 がメタ API でリリースされました。\n— https://x.com/aitrackerbot/status/2130329420573311395"
         },
         {
@@ -1607,7 +1676,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "速報 🔥: Nano Banana 3 が Gemini アプリで一部のユーザーに展開され始めました。\n> Nano Banana 3 はこちら - 新しい外観、新しいツール、新しいモデル。あなたの最大のアイデアに全力で取り組んでください。\nバナナのテストタイムです！ 🍌🍌🍌\nサード (@SaadhJawwadh)\nGoogle Nano Banana 3 が Gemini アプリで利用できるようになりました。\n— https://x.com/SaadhJawwadh/status/2130315151173898438"
         },
         {
@@ -1626,7 +1695,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "ANTHROPIC 🔥: QuickBooks が Claude で利用できるようになり、ユーザーは取引を分類し、アカウントを調整し、請求書を管理できるようになります。\n> 新しいプラグインにより、Claude は総勘定元帳の読み取りと更新、未処理の状況の把握、取引と請求書の照合、遅延した支払いの追跡、キャッシュ フローの確認が可能になります。\n> ユーザーは銀行口座、カード、Shopify、PayPal、Stripe、Square の販売を接続できます。\n米国のみ 👀"
         },
         {
@@ -1645,7 +1714,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "文書化されました 🗞️"
         },
         {
@@ -1664,7 +1733,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Google は、Antigravity の「deepagent」機能と「review-agent」機能に取り組んでいます。\n> deepagent - 実験的です。ディープ エージェントを呼び出して、複雑なコーディング タスクを計画、構築、検証します。\n> review-agent - 実験的です。レビュー エージェントを呼び出して、コードの変更を監査し、バグを明らかにし、正確さを検証します。\nこれらのエージェントはまだ開発中であり、後で適切な機能に変換される可能性があります。\n/deepagent 👀 「さらに深く掘り下げる必要があります」"
         },
         {
@@ -1685,89 +1754,11 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "GOOGLE 🔥: Nano Banana 3 モデルのリファレンスが Google Cloud Platform のクォータ ページと SKU に表示されました。\n以前のティーザーに基づくと、今日入手できる可能性が高く、価格は Nano Banana 2.1 と同様になると予想されます。\nところで、ネオン バナナは、NB3 を運用するアンチグラビティの専属サブエージェントの名前である可能性もあります (推測)。\nすぐ！ 👀\nアイバトル (@AiBattle_)\nNano Banana 3 が Google Cloud の [割り当て] ページに表示されるようになりました\nローガンのツイートから判断すると、ジェミニ4ネオンをベースにしている可能性があります\nNano Banana 2.1 は Gemini 3.6 Flash をベースにしていました。 NB 3 は大幅に改善されるはずです\n— https://x.com/AiBattle_/status/2130147792412672137"
-        },
-        {
-          "title": "GIFs!!! 👀👀👀\nDmitry Lyalin (@LyalinDotCom)\nNeon City\n— https://x.com/LyalinDotCom/status/2130081637648281829",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/testingcatalog/status/2130100687937974614",
-          "domain": "x.com",
-          "published": "2026-12-08T09:42:34+09:00",
-          "published_label": "2026/12/8(火) 09:42",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "GIF！！ 👀👀👀\nドミトリー・リャリン (@LyalinDotCom)\nネオンシティ\n— https://x.com/LyalinDotCom/status/2130081637648281829"
-        },
-        {
-          "title": "GOOGLE 🔥: Neon Banana 3 confirmed and likely to arrive with 4K support, transparent PNGs and more!\nLooks like we may even get it tomorrow!\nSoon 🍌🍌🍌\n🚨 AI News | TestingCatalog (@testingcatalog)\nBREAKING 🔥: Neon Banana is coming to Antigravity!\nA new animated banana mascot has been added to the latest Antigravity build (still hidden).\nA native Image generation capability may be added there, too. Does it mean that the new image generation model will be named Neon Banana instead? As we already know, it is based on Gemini 4.\nThat's a real Neon Banana there! 👀\n— https://x.com/testingcatalog/status/2129985611717067253",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HY-eF0vWoAAHFKB.jpg?name=small",
-            "https://pbs.twimg.com/media/HY-eF0lXcAAv23h.jpg?name=small",
-            "https://pbs.twimg.com/media/HY86fo0XQAAJbP6.jpg?name=small",
-            "https://pbs.twimg.com/media/HY86hBKWgAACHH4.png?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2130094977489526946",
-          "domain": "x.com",
-          "published": "2026-12-08T09:19:52+09:00",
-          "published_label": "2026/12/8(火) 09:19",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "GOOGLE 🔥: Neon Banana 3 が確認され、4K サポート、透明 PNG などを備えたバージョンがリリースされる可能性があります。\n明日も入荷できるようですよ！\nもうすぐ🍌🍌🍌\n🚨 AI ニュース |テストカタログ (@testingcatalog)\n速報🔥: ネオンバナナがAntigravityに登場します!\n新しいアニメーションのバナナ マスコットが最新の Antigravity ビルドに追加されました (まだ非表示です)。\nネイティブの画像生成機能もそこに追加される場合があります。新しい画像生成モデルの名前が Neon Banana になるということでしょうか?すでにご存知のとおり、これは Gemini 4 に基づいています。\nそれは本物のネオンバナナです！ 👀\n— https://x.com/testingcatalog/status/2129985611717067253"
-        },
-        {
-          "title": "A no prompt sample from 2 images 👀",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2129994425145163777/img/z4m4UfjYxagpOqUk.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2129994462315061278",
-          "domain": "x.com",
-          "published": "2026-12-08T02:40:27+09:00",
-          "published_label": "2026/12/8(火) 02:40",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "2 つの画像からの即時サンプル 👀"
-        },
-        {
-          "title": "ALIBABA 🔥: HappyWan, a new video generation model, has been announced!\n> HappyWan supports up to 70 omni-modal references and can generate up to 45 seconds of video in one shot.\n> Earlier, this model was tested under the name \"Black Falcon\" and reportedly outperformed Seedance 2.5.\nHappy testing time! 👀\nAlibaba Group (@AlibabaGroup)\nIntroducing HappyWan, the world’s first video model capable of generating 45-second clips in a single pass! 🎥\nWith up to 70 omni-modal reference inputs, cinematic visuals, frame-accurate editing, and native multilingual support, it’s storytelling reimagined for creators.\n#AlibabaAI #HappyWan\n— https://x.com/AlibabaGroup/status/2129976124898005053",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HY9CX5sXsAAts0g.jpg?name=small",
-            "https://pbs.twimg.com/media/HY9CZpqXsAQNKMt.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2129994457323872469",
-          "domain": "x.com",
-          "published": "2026-12-08T02:40:26+09:00",
-          "published_label": "2026/12/8(火) 02:40",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "ALIBABA 🔥: 新しいビデオ生成モデル HappyWan が発表されました!\n> HappyWan は最大 70 のオムニモーダル参照をサポートし、ワンショットで最大 45 秒のビデオを生成できます。\n> 以前、このモデルは「Black Falcon」という名前でテストされ、Seedance 2.5 を上回ったと報告されていました。\n楽しいテストタイムです！ 👀\nアリババグループ (@AlibabaGroup)\nシングルパスで 45 秒のクリップを生成できる世界初のビデオ モデル、HappyWan を紹介します。 🎥\n最大 70 のオムニモーダルなリファレンス入力、映画のようなビジュアル、フレーム精度の高い編集、ネイティブの多言語サポートを備え、クリエイター向けにストーリーテリングが再考されました。\n#アリババAI #ハッピーワン\n— https://x.com/AlibabaGroup/status/2129976124898005053"
         }
       ],
-      "elapsed": 3.5
+      "elapsed": 3.4
     }
   ]
 }
