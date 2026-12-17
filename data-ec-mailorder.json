@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T18:41:34+09:00",
-  "generated_at_label": "2026/12/17 18:41 JST",
+  "generated_at": "2026-12-18T01:30:21+09:00",
+  "generated_at_label": "2026/12/18 01:30 JST",
   "title": "通販・健康・コスメ54社 ニュース監視",
-  "total": 248,
+  "total": 243,
   "sources": [
     {
       "id": "ecm_01",
@@ -188,7 +188,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.5
+      "elapsed": 2.0
     },
     {
       "id": "ecm_03",
@@ -374,7 +374,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 3.9
+      "elapsed": 1.2
     },
     {
       "id": "ecm_05",
@@ -419,6 +419,22 @@
           "is_new": false
         },
         {
+          "title": "（再送）業績修正（取引時間中）－神島化学工業、ファーマフーズ",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JTXRnc2JEMWd2LWFFcU8tcmFuZzBpU1o1aHlfa01MYkQxXzMzUUpHZklIV01LSTlXbHRtcUZwS2ZRWXRmMER6akZlMlE5c2tIVGdLejlYSlJ4QVJPX1Yxblgya2tLV0V3WjNsOVRxZw?oc=5",
+          "domain": "id.tradingview.com",
+          "published": "2026-12-11T07:13:57+09:00",
+          "published_label": "2026/12/11(金) 07:13",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "ファーマフーズ、借入で病院食供給会社を買収 売上高予想を引き上げ、利益予想は据え置き",
           "summary": "",
           "images": [],
@@ -449,25 +465,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "後場コメント No.4 住友電、ファーマフーズ、日東精、ガリレイ、スズキ、小糸製(トレーダーズ・ウェブ)",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaldUdVNBSlJTT0Q1OVA2VnYtTjdJTDZkOG9HTllRSG9jRFBteUdqcXlMUE12aU1vT0NESUdzZDdfcW51djNjazRrdlN1ME5SZ2w4VzR4VEtoLVhkemZ4dFZwN3hMejdqalhidklDUkpvenV0elU3S0JlekJBX0N3N3NUVThGM0U?oc=5",
-          "domain": "finance.yahoo.co.jp",
-          "published": "2026-12-10T15:36:07+09:00",
-          "published_label": "2026/12/10(木) 15:36",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.5
     },
     {
       "id": "ecm_06",
@@ -560,7 +560,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.4
+      "elapsed": 1.6
     },
     {
       "id": "ecm_07",
@@ -653,100 +653,36 @@
           "is_new": false
         }
       ],
-      "elapsed": 2.3
+      "elapsed": 2.0
     },
     {
       "id": "ecm_08",
       "type": "google_news",
       "name": "日本薬師堂",
       "handle": "",
-      "status": "ok",
-      "error": null,
+      "status": "partial",
+      "error": "https://www.yakushido.com/news/ -> HTTP Error 503: Service Unavailable",
       "via": "https://news.google.com/rss/search?q=%22%E6%97%A5%E6%9C%AC%E8%96%AC%E5%B8%AB%E5%A0%82%22&hl=ja&gl=JP&ceid=JP:ja",
-      "count": 5,
+      "count": 1,
       "items": [
         {
-          "title": "薬師堂の年末年始休業のご案内",
+          "title": "夜間尿・頻尿・軽い尿漏れを改善する漢方薬 第2類医薬品『薬師八味地黄錠』新発売 | 株式会社日本薬師堂のプレスリリース",
           "summary": "",
           "images": [],
-          "link": "https://www.yakushido.com/news/detail/?cms_id=830",
-          "domain": "yakushido.com",
-          "published": "2026-11-20T09:00:00+09:00",
-          "published_label": "2026/11/20(金)",
-          "badge": "公式",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YdHJhLVV5Y1M3bHd2YVpQci1wOEZyTVpIMDNVWkxlRzVZYmVUczZfLXA3dHczRU1QQ2JBQ2UweUN4NEhQYTFibS1GRHNNSHpEcEdkOHhUWlZVdnFaakZrVEVVQ2hBUGZnbmc?oc=5",
+          "domain": "prtimes.jp",
+          "published": "2020-11-17T17:00:00+09:00",
+          "published_label": "2020/11/17(火) 17:00",
+          "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
           "type": "google_news",
-          "origin": "site",
-          "priority": 1,
-          "is_new": false
-        },
-        {
-          "title": "秋のキャンペーン 期間限定プレゼント",
-          "summary": "",
-          "images": [],
-          "link": "https://www.yakushido.com/news/detail/?cms_id=812",
-          "domain": "yakushido.com",
-          "published": "2026-10-21T09:00:00+09:00",
-          "published_label": "2026/10/21(水)",
-          "badge": "公式",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "site",
+          "origin": "",
           "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "薬師堂本店感謝祭のご案内",
-          "summary": "",
-          "images": [],
-          "link": "https://www.yakushido.com/news/detail/?cms_id=810",
-          "domain": "yakushido.com",
-          "published": "2026-10-09T09:00:00+09:00",
-          "published_label": "2026/10/9(金)",
-          "badge": "公式",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "site",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "福岡サンセルコ店・久留米店 感謝祭のご案内",
-          "summary": "",
-          "images": [],
-          "link": "https://www.yakushido.com/news/detail/?cms_id=811",
-          "domain": "yakushido.com",
-          "published": "2026-10-09T09:00:00+09:00",
-          "published_label": "2026/10/9(金)",
-          "badge": "公式",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "site",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "サンセルコ直営店、臨時休業について",
-          "summary": "",
-          "images": [],
-          "link": "https://www.yakushido.com/news/detail/?cms_id=807",
-          "domain": "yakushido.com",
-          "published": "2026-09-24T09:00:00+09:00",
-          "published_label": "2026/9/24(木)",
-          "badge": "公式",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "site",
-          "priority": 1,
-          "is_new": false
+          "is_new": true
         }
       ],
-      "elapsed": 1.6
+      "elapsed": 5.7
     },
     {
       "id": "ecm_09",
@@ -772,7 +708,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "ティラミスのドリンク ダイドードリンコ",
@@ -836,7 +772,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         }
       ],
       "elapsed": 0.5
@@ -977,22 +913,6 @@
           "is_new": false
         },
         {
-          "title": "Shop Japan コンタクトセンターに Cresta の AI プラットフォームを導入 | 株式会社オークローンマーケティングのプレスリリース",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RcExQNkxCWmJZVmJENUQxZ2tFdlZRZDd6eG5BNHZ4anlCR0k4MGhOZjMta3RMN3VKTDRNcTBLVUFVYjFjWXFEZ1dkeXo4WFAyelJpaHJobko4NjVwekZialBoWDRldThfVkE?oc=5",
-          "domain": "prtimes.jp",
-          "published": "2026-11-11T17:00:00+09:00",
-          "published_label": "2026/11/11(水) 17:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
           "title": "【トゥルースリーパー】低反発マットレス市場13年連続売上金額No.1 | 株式会社オークローンマーケティングのプレスリリース",
           "summary": "",
           "images": [],
@@ -1023,9 +943,25 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "虫歯予防の日に見直す「歯と健康寿命」世界販売台数190万個突破！「オーラルスマイル」 “歯間ケア不足”という課題に、最短1回10秒の新習慣 | 株式会社オークローンマーケティングのプレスリリース",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzUkpDQmp1T0c2TVloUzV2Q0NvR3R3bURJbzJCaEdvNVQ3NHRjV1FxSkxnSXAtdl81Ukd3M3g2R0QyN05oWEpMT1FaSlZEUGQ3MEVJUzd5aUpVVkZOMW5EdHd3cDBCelBDc2c?oc=5",
+          "domain": "prtimes.jp",
+          "published": "2026-06-04T16:00:00+09:00",
+          "published_label": "2026/6/4(木) 16:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.7
     },
     {
       "id": "ecm_12",
@@ -1118,7 +1054,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 2.2
+      "elapsed": 2.5
     },
     {
       "id": "ecm_13",
@@ -1211,7 +1147,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.3
+      "elapsed": 1.4
     },
     {
       "id": "ecm_14",
@@ -1304,7 +1240,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.3
     },
     {
       "id": "ecm_15",
@@ -1397,7 +1333,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.5
     },
     {
       "id": "ecm_16",
@@ -1490,7 +1426,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.6
     },
     {
       "id": "ecm_17",
@@ -1676,7 +1612,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.8
+      "elapsed": 2.0
     },
     {
       "id": "ecm_19",
@@ -1686,7 +1622,7 @@
       "status": "ok",
       "error": null,
       "via": "https://news.google.com/rss/search?q=%22%E3%82%A8%E3%83%A2%E3%83%86%E3%83%B3%E3%83%88%22&hl=ja&gl=JP&ceid=JP:ja",
-      "count": 2,
+      "count": 1,
       "items": [
         {
           "title": "エモテントとクオン、長崎生姜のファンコミュニティを開設",
@@ -1703,25 +1639,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "農産物の魅力を『動画』で伝える産直通販アプリをリリース | 株式会社エモテントのプレスリリース",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1SWJOQ0JmSXdublFfandYNmJMSzRkcVIwSWF0UXRBT0NBQ1NSV1FieWVSMjhQTUNHTUpRc0NQY0VZYjNkWlBBQ1h5M3l3MTFnNmgyR3Y3bklOaktJeHlFUmgwN01OZXhBRlE?oc=5",
-          "domain": "prtimes.jp",
-          "published": "2022-05-26T16:00:00+09:00",
-          "published_label": "2022/5/26(木) 16:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.3
     },
     {
       "id": "ecm_20",
@@ -1779,7 +1699,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "はぐくみプラス、沢尻エリカをアンバサダー起用 累計65万本販売のスキンケア",
@@ -1814,7 +1734,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.7
+      "elapsed": 0.5
     },
     {
       "id": "ecm_21",
@@ -1830,17 +1750,17 @@
           "title": "JIMOS、「マインドフル フレグランス」を刷新 新名称で4種を先行発売",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpcElKV0hIcWM2QzVvdUhYOTdEbFotendaVXktc1JTRS1vRnY2bnRDY0t4NWpRMXctVnd1ZDF4Tlp3WEI3TmxnRzRsTnMtWWJuUnVJYU93?oc=5",
-          "domain": "netkeizai.com",
-          "published": "2026-12-11T09:32:59+09:00",
-          "published_label": "2026/12/11(金) 09:32",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wR2pxNEFRdDRNSGxpOHhlMUtRaURZai1hWlhQZDJOdXRhWmU5enNjX1JrbTNncFk4WEYtaDFyek1Ma3pTNmFZaFphemxzeWYtSFZoMlEtRnVNbUxhT1FTRGI5SVZybzAtMkh4aERXOEJwdXZkOG5TU2VuN0Q1MUHSAYQBQVVfeXFMT01pUW55WWRITzY5eGxSR2xOaFNNUDBNb3RnQW5Zck1JQUZzMWpaaVQ1MTRBUlAxcHVJZnM0dWk3U0tyQi1SVmZOQ25DOUdpVmlDbEhuZmJ4V1FZRVBMeWNjRm5nS01UaUlDTTRhekZnNXhIMFFlWG9mX3dSeTBWOWVzWDZP?oc=5",
+          "domain": "topics.smt.docomo.ne.jp",
+          "published": "2026-12-11T09:00:00+09:00",
+          "published_label": "2026/12/11(金) 09:00",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
           "title": "【特集:コンタクトセンター】JIMOS、LTV伸ば3指標で体制化 顧客の声から定番商品開発も",
@@ -1907,7 +1827,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.7
+      "elapsed": 0.5
     },
     {
       "id": "ecm_22",
@@ -2000,7 +1920,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.2
+      "elapsed": 1.3
     },
     {
       "id": "ecm_23",
@@ -2093,7 +2013,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.3
     },
     {
       "id": "ecm_24",
@@ -2154,7 +2074,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.3
     },
     {
       "id": "ecm_25",
@@ -2260,22 +2180,6 @@
       "count": 5,
       "items": [
         {
-          "title": "普段の移動を「手軽な運動」に変えるchocoZAP監修シューズ 「アピタ・ピアゴ」での売れ行き好調により「ドン・キホーテ」にて販売開始 | RIZAPグループ株式会社",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9PY3dJeFlFU2hlVnpJUEZiZjgyTGs5aDJHZjE0WlItSll4a2J6cks4dmVXeGFKSi0tYXpoQ1otWEt6V0E?oc=5",
-          "domain": "digitalpr.jp",
-          "published": "2026-12-17T11:04:12+09:00",
-          "published_label": "2026/12/17(木) 11:04",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
           "title": "RIZAPグループの保有銘柄一覧",
           "summary": "",
           "images": [],
@@ -2338,9 +2242,25 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "RIZAPグループ Research Memo（2）：唯一無二の理念の下、自己投資産業でグローバルNo.1を目指す 執筆 Fisco",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5relk4clQ5Mlg3ZGxwQ0RNc3hjeUdFNFlreWd6N2dLVlpORFhQTjd5SzMzS3ZLdnFUOGxYaTJxZ3JZcVBkenNZQzdicnliQ1NkNlhDOGFSRmxKalpBNTcza1U0YzFYcHNORXh4NnpMNVc?oc=5",
+          "domain": "jp.investing.com",
+          "published": "2026-12-11T11:15:00+09:00",
+          "published_label": "2026/12/11(金) 11:15",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.5
     },
     {
       "id": "ecm_27",
@@ -2353,13 +2273,13 @@
       "count": 5,
       "items": [
         {
-          "title": "新日本製薬、ライジングゼファーフクオカWheelchairの選手・スタッフへ『パーフェクトワン』商品1年分を進呈 - 写真・画像(1/1)",
+          "title": "新日本製薬、ライジングゼファーフクオカWheelchairの選手・スタッフへ『パーフェクトワン』商品1年分を進呈",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Ka0p3bnBFQldEZ2RWT3ljdHZ5dFlvVnVrZW9HY09vREpMVlJGYVlvS1kyZW40MVdwYmF4NmI5TDduVF9hcWlqTEN1RFlRRGcxcjVHRi14SQ?oc=5",
-          "domain": "nishinippon.co.jp",
-          "published": "2026-12-17T15:06:29+09:00",
-          "published_label": "2026/12/17(木) 15:06",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIT0o5Ti1qQlJhVWszd1hHZmhDSndSM19qRFdQTWxzOXEtYlBPRENCZUYwWVo1VnVLRnpoWDRidURRd244aFIyVTJYc2NMeHBubUdLWnk0TW9nQkxTTVJyeGhPN3VMeGJB?oc=5",
+          "domain": "news.nicovideo.jp",
+          "published": "2026-12-17T22:45:27+09:00",
+          "published_label": "2026/12/17(木) 22:45",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
@@ -2369,23 +2289,7 @@
           "is_new": true
         },
         {
-          "title": "新日本製薬、パーフェクトワン SPナイトクリームを10月15日に発売へ",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14Zm8zU00teldnTDFOcGtVQ3VrTWNodG1SVEN5WXlUb1ZzNzlFV2xIMjc3SHhjU0d1TzVMdHpSSEM1NWVpX0Y5QWJKZDd4VjlCVFI3OG9VUWMwOW1LTlIwVA?oc=5",
-          "domain": "news.dellows.jp",
-          "published": "2026-12-11T07:03:12+09:00",
-          "published_label": "2026/12/11(金) 07:03",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "「化粧品」グランプリは新日本製薬『パーフェクトワンフォーカス スムースクレンジングバーム』【「通販・ECヒット商品グランプリ」結果発表】",
+          "title": "「化粧品」グランプリは新日本製薬『パーフェクトワンフォーカス スムースクレンジングバーム』【「通販・ECヒット商品グランプリ」結果発表】｜Infoseekニュース",
           "summary": "",
           "images": [],
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wU083R012Y0JuQlZsWFpGVUkzZVprNXp5WS1CVWs2TnNFNzFyQzltQ1pETTI0bzg4SnBUcWVFbHg3bEJOblJCd01FZjRhcnktOEtJOEpOcDM0MjV2WTg3Wkc2M0w4Mm95VHZEUkVXaXRWQQ?oc=5",
@@ -2431,9 +2335,25 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "新日本製薬[4931]：第38回定時株主総会招集ご通知 2026年12月1日(適時開示) ：日経会社情報DIGITAL",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Fc2xKdk94LU1obHhJWU9rQlgzbmwzMEZJeVFKZWoyeWhuWll5SWxyLUlPQ1ptQ2tQSHpTelMxR2VCdXJzblJIZUktckVjR1BLYkQ5Z0wyVjNSSnI2QlVFclRKYUFnY2NNdnc?oc=5",
+          "domain": "nikkei.com",
+          "published": "2026-12-01T17:00:00+09:00",
+          "published_label": "2026/12/1(火) 17:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.6
     },
     {
       "id": "ecm_28",
@@ -2696,12 +2616,12 @@
           "is_new": false
         },
         {
-          "title": "「EYアントレプレナー・オブ・ザ・イヤー 2026 ジャパン」 日本代表にジャパネットホールディングス髙田旭人が選出 〜「マスター＆ファミリービジネスリーダー部門」にて受賞、世界大会へ",
+          "title": "「EYアントレプレナー・オブ・ザ・イヤー 2026 ジャパン」日本代表にジャパネットホールディングス髙田旭人が選出",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2MXkyLURwUFdldkFMd250eGpsMVdybjF3QjZST0xpdUgwT3NtQ21uckd2cFpfRW92aDhYUzhiYjhxN1AzeU9xYVlUTkpUdWJ4dC1VbmExcVhaYlI5UXZ1OTBHcw?oc=5",
-          "domain": "corporate.japanet.co.jp",
-          "published": "2026-12-15T10:00:50+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBiWm9jV2ZQYlpfcmt4SEVSbFF6UzE0U3JzZEkxbFFfd2VDT29jUV9nZnlwMmgweEtYQkc2emdHSC1vRjNy?oc=5",
+          "domain": "sportsmania.jp",
+          "published": "2026-12-15T10:00:00+09:00",
           "published_label": "2026/12/15(火) 10:00",
           "badge": "JP",
           "badge_class": "badge-news",
@@ -2709,10 +2629,10 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.7
     },
     {
       "id": "ecm_31",
@@ -2738,29 +2658,13 @@
           "type": "google_news",
           "origin": "site",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "対象商品5,000円以上で半額クーポン配布中！",
           "summary": "",
           "images": [],
           "link": "https://seedcoms.net/blogs/news/half",
-          "domain": "seedcoms.net",
-          "published": "2026-12-16T09:00:00+09:00",
-          "published_label": "2026/12/16(水)",
-          "badge": "公式",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "site",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "【ラッキーセブンデー】７のつく日は７％ポイント還元！",
-          "summary": "",
-          "images": [],
-          "link": "https://seedcoms.net/blogs/news/lucky-seven-day",
           "domain": "seedcoms.net",
           "published": "2026-12-16T09:00:00+09:00",
           "published_label": "2026/12/16(水)",
@@ -2803,6 +2707,22 @@
           "origin": "site",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "リビングアイ3「野草の持つ健康のチカラ」11月23日放送｜野草酵素ドリンクと角田京子｜11/23 15:00",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Ma1lDV081Znc4dWhrZ1pGd0JsdnA4eS1Uc3ZIc2JNZnVPQ2phSzJOV3BpUHNaakxGTWZsOGtGVThCSlEwOVkzdERLRzZycG0xNmFTbkdwMlJGVHh1ZVQyQXd1OGIwaHZvc1VDN1ctRmhkakxpMjRrdUln?oc=5",
+          "domain": "terukosan.com",
+          "published": "2026-11-23T17:00:00+09:00",
+          "published_label": "2026/11/23(月) 17:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
       "elapsed": 0.9
@@ -2898,7 +2818,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.8
+      "elapsed": 1.4
     },
     {
       "id": "ecm_33",
@@ -2991,7 +2911,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.3
+      "elapsed": 1.2
     },
     {
       "id": "ecm_34",
@@ -3081,7 +3001,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         }
       ],
       "elapsed": 0.6
@@ -3139,7 +3059,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "画像1 / 10＞未来を生きる当事者に、“今”活躍できる場を…。ユーグレナ社が「18歳以下のCFO(最高未来責任者)」を設置する理由とは？",
@@ -3203,7 +3123,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         }
       ],
       "elapsed": 0.1
@@ -3299,7 +3219,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.5
     },
     {
       "id": "ecm_38",
@@ -3405,13 +3325,13 @@
       "count": 5,
       "items": [
         {
-          "title": "サントリーウエルネス、最大約95万件が流出 「KARTE」の情報漏えいで（日本ネット経済新聞）",
+          "title": "サントリーウエルネス、最大約95万件が流出 「KARTE」の情報漏えいで (日本ネット経済新聞)",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wOUhPSDc5UmNnSzBMLXRTZURWS3BibFlrWnQ1enhCWUcyNHNPaFRtYmh1MGFybF9CcXI2amVlR1NzOXRHeTdDeWpiNWs4dmh1QVlic3A2MGk4b1Z0cDhLOERjM1JQUW1BSnRhSFY1MjJYYTFQUjhFT0Z3ZExEaDQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRXBrUzNZUVBsV19TWlF5bHVMcnM3UjQ5aTM5R3JiNjBWaFhsbFEzV3JIZVZpVVlRdU5xcDZIRXA5NnFNN0ZIRE5BMEJFVV9oTjR2RFpFWDNlLTJOSTI2V3dkeHVuUm1VY2NiRGpveTEtRlpQMW5YWVo1ckJYeFp5VWhQY19sOE9ZWWhyU1RB?oc=5",
           "domain": "news.yahoo.co.jp",
-          "published": "2026-12-17T11:30:00+09:00",
-          "published_label": "2026/12/17(木) 11:30",
+          "published": "2026-12-17T12:01:10+09:00",
+          "published_label": "2026/12/17(木) 12:01",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
@@ -3485,7 +3405,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.5
     },
     {
       "id": "ecm_40",
@@ -3607,7 +3527,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.2
+      "elapsed": 1.3
     },
     {
       "id": "ecm_42",
@@ -3700,7 +3620,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.9
+      "elapsed": 1.7
     },
     {
       "id": "ecm_43",
@@ -3793,7 +3713,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.3
     },
     {
       "id": "ecm_44",
@@ -3886,7 +3806,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.2
+      "elapsed": 1.3
     },
     {
       "id": "ecm_45",
@@ -3898,22 +3818,6 @@
       "via": "https://news.google.com/rss/search?q=%22%E3%83%93%E3%82%BF%E3%83%96%E3%83%AA%E3%83%83%E3%83%89%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 5,
       "items": [
-        {
-          "title": "ビタブリッドジャパンのデイリーGABA、睡眠サポート市場のGABA区分で売上1位",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB5dkdZN3U3UVROUDhWQVFCbkZBQ2lKWEo2M1BmZGdCMk5NUi1PazRHVzZ0eUFGS1haN001Y0xnTE5HNmJxSXFn?oc=5",
-          "domain": "news.dellows.jp",
-          "published": "2026-12-14T18:01:20+09:00",
-          "published_label": "2026/12/14(月) 18:01",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
         {
           "title": "ビタブリッドジャパン、フェムケアブランド「Jia」始動 デリケートゾーン用2商品発売",
           "summary": "",
@@ -3960,7 +3864,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "【開催レポート】売上6,000万円から150億円超へ。ビタブリッドジャパン大塚社長が語る親子上場の舞台裏",
@@ -3977,6 +3881,22 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "ビタブリッドジャパンー3日続伸 新フェムケアブランド「Jia」立ち上げ新商品販売開始(トレーダーズ・ウェブ)",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnlEUTZpTVp0YTZFU2U3WUk0VmNoMU5HdHBONkxUSHZzVHpNSEJxSlZZX3FqTms2SmFZcTFYcVpCVFh2LTZKR3djTVg5MUZhcWF5N2J3QW11RDlOa3dCWWE3dHJnY1ljeHFPRGE5SUU0ZnVrMEc3X2Q5emZ3UVVNUFFGUXQzMlE?oc=5",
+          "domain": "finance.yahoo.co.jp",
+          "published": "2026-12-04T09:41:04+09:00",
+          "published_label": "2026/12/4(金) 09:41",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
       "elapsed": 0.1
@@ -4005,7 +3925,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "フレージュが楽天スーパーSALEで人気サプリや化粧品を最大半額で販売",
@@ -4037,7 +3957,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "【最大60％OFF】人気の石けん＆ひざケアサプリがお得に！ フレージュ公式オンラインショップで11月9日より期間限定セール開催",
@@ -4178,22 +4098,6 @@
       "count": 5,
       "items": [
         {
-          "title": "【特集:コンタクトセンター】メディプラス、顧客の「自己効力感」高める接客 継続提案の成功率を重視",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhSWJnSFNDdEhNdDc4VU4zM2lERFc0VFVpQVAyalFtX1kxTEEtY1VvdU5uMFFGbEdqVm9sRmxYbDhDaTlZZzVVamcyOEIyMnpzVEZiYlUzUQ?oc=5",
-          "domain": "online.bci.co.jp",
-          "published": "2026-11-05T17:00:00+09:00",
-          "published_label": "2026/11/5(木) 17:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
           "title": "アライドアーキテクツ[6081]：メディプラスが参加、西井敏恭氏との個別コンサル企画【Brand Growth 壁打ち道場】をアライドアーキテクツが開催 2026年11月4日(適時開示) ：日経会社情報DIGITAL",
           "summary": "",
           "images": [],
@@ -4256,9 +4160,25 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "衣類に貼りつかず、快適な“さらすべ”肌へ。メディプラスのノイズカットライン第二弾「ノイズカットボディゲルミルク」販売開始",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wVkxJWi1CbHBIY213RVdHY0N3VkdxMVZkaGdocENWeTlCOFR6V0xKUENRZ0U3YV92MFp1aktvNG9sV2p6V2dZSG44OVZzelZ6WTlCYUYwVkpUdzNpVnJoeFYybkNHMFhfa1E?oc=5",
+          "domain": "prtimes.jp",
+          "published": "2026-10-01T16:00:00+09:00",
+          "published_label": "2026/10/1(木) 16:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.6
     },
     {
       "id": "ecm_49",
@@ -4316,7 +4236,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "ベースフード、至学館大学男子バスケ部とサプライヤー契約",
@@ -4351,7 +4271,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.6
     },
     {
       "id": "ecm_50",
@@ -4456,7 +4376,7 @@
       "via": "https://news.google.com/rss/search?q=%22%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A4%E3%83%B3%E3%82%B0%22%20%E9%B9%BF%E5%85%90%E5%B3%B6%20OR%20%E5%8C%96%E7%B2%A7%E5%93%81%20OR%20%E5%81%A5%E5%BA%B7%E9%A3%9F%E5%93%81&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.3
+      "elapsed": 0.4
     },
     {
       "id": "ecm_52",
@@ -4671,7 +4591,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.3
     }
   ]
 }
