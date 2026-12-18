@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T10:29:02+09:00",
-  "generated_at_label": "2026/12/18 10:29 JST",
+  "generated_at": "2026-12-18T17:07:42+09:00",
+  "generated_at_label": "2026/12/18 17:07 JST",
   "title": "ライブコマース・TikTok Shop 4社 ニュース監視ボード",
   "total": 100,
   "sources": [
@@ -28,7 +28,7 @@
           "type": "google_news",
           "origin": "site",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "TikTokライブコマース「燕チャンネル」、Oxye(オキシー)「Oasis O2 Liquid Max」を販売開始約10分で900点以上販売",
@@ -43,6 +43,22 @@
           "pinned": false,
           "type": "google_news",
           "origin": "prtimes",
+          "priority": 0,
+          "is_new": false
+        },
+        {
+          "title": "株式会社Sホールディングス、「TikTok Shop Japan Awards 2026」で2部門受賞",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5YcS03b2lnQ0pMdUcyVTNlSjE0SE1jemVrUGo5ZGZ5MUtvUFBxU1ZyTlBOWTRwd28zMHBTUFBOU3UwY2szNkZF?oc=5",
+          "domain": "news.dellows.jp",
+          "published": "2026-12-18T04:22:00+09:00",
+          "published_label": "2026/12/18(金) 04:22",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
           "priority": 0,
           "is_new": false
         },
@@ -187,22 +203,6 @@
           "pinned": false,
           "type": "google_news",
           "origin": "site",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "株式会社Sホールディングス、「TikTok Shop Japan Awards 2026」で2部門受賞",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5YcS03b2lnQ0pMdUcyVTNlSjE0SE1jemVrUGo5ZGZ5MUtvUFBxU1ZyTlBOWTRwd28zMHBTUFBOU3UwY2szNkZF?oc=5",
-          "domain": "news.dellows.jp",
-          "published": "2026-12-11T06:00:01+09:00",
-          "published_label": "2026/12/11(金) 06:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
           "priority": 0,
           "is_new": false
         },
@@ -415,7 +415,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 2.2
+      "elapsed": 1.8
     },
     {
       "id": "lc4_cellest",
@@ -427,6 +427,22 @@
       "via": "https://news.google.com/rss/search?q=%22Cellest%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 25,
       "items": [
+        {
+          "title": "第二回「LIVE COMMERCE FESTIVAL 2026」で、ライブコマース専門事務所「トキバナ」所属のゆきちゃが、「のむシリカ賞（GMV1位）」と「ルーキー賞」をダブル受賞！",
+          "summary": "",
+          "images": [],
+          "link": "https://prtimes.jp/main/html/rd/p/000000156.000102719.html",
+          "domain": "prtimes.jp",
+          "published": "2026-12-18T15:07:13+09:00",
+          "published_label": "2026/12/18(金) 15:07",
+          "badge": "PRT",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "prtimes",
+          "priority": 0,
+          "is_new": true
+        },
         {
           "title": "TikTok Shop「トクトクSALE BIG LIVE チャレンジ」でライブコマース専門事務所「トキバナ」所属のKanaが、GMV2,500万円を突破！2回目の目標GMV達成！",
           "summary": "",
@@ -617,7 +633,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Cellest、ライブコマーサー・Kanaさんが「TikTok Shop LIVE」で北海道産グルメを約450万円販売",
@@ -665,7 +681,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "最高月間GMV2億円のライブコマースチャンネル「ぞうねこちゃんねる」で、元アパレル店員の「Ren」がライブコマーサーデビュー！ | 株式会社Cellestのプレスリリース",
@@ -793,7 +809,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "「女上司と部下」コント動画で話題！SNS総フォロワー数10万人以上のクリエイター「カノン社長」がライブコマース専門事務所「トキバナ」に所属決定！",
@@ -810,33 +826,17 @@
           "origin": "prtimes",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "TikTok「トクトクSALE BIG LIVE」で目標GMVを達成！「ぞうねこちゃんねる」が1,711万円、「くまかなライブコマーサー」が2,100万円を24時間以内に突破！",
-          "summary": "",
-          "images": [],
-          "link": "https://prtimes.jp/main/html/rd/p/000000138.000102719.html",
-          "domain": "prtimes.jp",
-          "published": "2026-10-02T16:31:33+09:00",
-          "published_label": "2026/10/2(金) 16:31",
-          "badge": "PRT",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "prtimes",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 1.7
+      "elapsed": 2.4
     },
     {
       "id": "lc4_gastroduce",
       "type": "google_news",
       "name": "Gastroduce Japan株式会社",
       "handle": "",
-      "status": "partial",
-      "error": "https://gastroduce-japan.co.jp/?cat=18&feed=rss2 -> <urlopen error timed out>",
+      "status": "ok",
+      "error": null,
       "via": "https://news.google.com/rss/search?q=%22Gastroduce%20Japan%22%20OR%20%22GastroduceJapan%22%20OR%20%22%E3%82%AC%E3%82%B9%E3%83%88%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 25,
       "items": [
@@ -873,6 +873,22 @@
           "is_new": false
         },
         {
+          "title": "【速報】Gastroduce Japan、TikTok Shop Japan Awards 2026「Best TSP Partner」受賞 ご支援先の松屋フーズ様と合わせて四冠",
+          "summary": "",
+          "images": [],
+          "link": "https://gastroduce-japan.co.jp/2026/11/30/tiktok-shop-japan-awards-2026-best-tsp-partner/?utm_source=rss&utm_medium=rss&utm_campaign=tiktok-shop-japan-awards-2026-best-tsp-partner",
+          "domain": "gastroduce-japan.co.jp",
+          "published": "2026-11-30T22:20:16+09:00",
+          "published_label": "2026/11/30(月) 22:20",
+          "badge": "公式",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "site",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "Gastroduce Japan【ガストロ】、TikTok Shop Japan Awards 2026 受賞 当社ご支援先の松屋フーズ様と合わせて四冠！",
           "summary": "",
           "images": [],
@@ -903,6 +919,38 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "お取り寄せ・お得情報のブログ「FOOD FORCE STUDIO」を公開しました",
+          "summary": "",
+          "images": [],
+          "link": "https://gastroduce-japan.co.jp/2026/11/09/%e3%81%8a%e5%8f%96%e3%82%8a%e5%af%84%e3%81%9b%e3%83%bb%e3%81%8a%e5%be%97%e6%83%85%e5%a0%b1%e3%81%ae%e3%83%96%e3%83%ad%e3%82%b0%e3%80%8cfood-force-studio%e3%80%8d%e3%82%92%e5%85%ac%e9%96%8b%e3%81%97/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2581%258a%25e5%258f%2596%25e3%2582%258a%25e5%25af%2584%25e3%2581%259b%25e3%2583%25bb%25e3%2581%258a%25e5%25be%2597%25e6%2583%2585%25e5%25a0%25b1%25e3%2581%25ae%25e3%2583%2596%25e3%2583%25ad%25e3%2582%25b0%25e3%2580%258cfood-force-studio%25e3%2580%258d%25e3%2582%2592%25e5%2585%25ac%25e9%2596%258b%25e3%2581%2597",
+          "domain": "gastroduce-japan.co.jp",
+          "published": "2026-11-09T23:02:12+09:00",
+          "published_label": "2026/11/9(月) 23:02",
+          "badge": "公式",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "site",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "Gastroduce Japan、創業10年目へ。食品EC支援の9年の感謝と、次の10年の挑戦",
+          "summary": "",
+          "images": [],
+          "link": "https://gastroduce-japan.co.jp/2026/11/03/gastroduce-japan-10th-year/?utm_source=rss&utm_medium=rss&utm_campaign=gastroduce-japan-10th-year",
+          "domain": "gastroduce-japan.co.jp",
+          "published": "2026-11-03T22:42:31+09:00",
+          "published_label": "2026/11/3(火) 22:42",
+          "badge": "公式",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "site",
+          "priority": 0,
+          "is_new": true
         },
         {
           "title": "Gastroduce Japan【ガストロ】運営「FOOD-FORCE-STUDIO」、「TikTok Shop Local in 北海道フービーフェスティバル」にLIVE配信クリエイターとして参加",
@@ -1001,6 +1049,22 @@
           "is_new": false
         },
         {
+          "title": "「Wantedly Awards 2026」TEAM OF THE YEAR LOCALを受賞",
+          "summary": "",
+          "images": [],
+          "link": "https://gastroduce-japan.co.jp/2026/10/01/wantedly-awards-2026-team-of-the-year-local/?utm_source=rss&utm_medium=rss&utm_campaign=wantedly-awards-2026-team-of-the-year-local",
+          "domain": "gastroduce-japan.co.jp",
+          "published": "2026-10-01T18:19:48+09:00",
+          "published_label": "2026/10/1(木) 18:19",
+          "badge": "公式",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "site",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "TikTok Shop「ザ・ブランドデー」モスバーガーデーの運用をGastroduceJapanが支援",
           "summary": "",
           "images": [],
@@ -1015,6 +1079,22 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "TikTok Shop「ザ・ブランドデー｜モスバーガーデー」の運用を支援｜食品ブランド2社目のTSP採用",
+          "summary": "",
+          "images": [],
+          "link": "https://gastroduce-japan.co.jp/2026/08/27/mos-burger-day-tiktok-shop/?utm_source=rss&utm_medium=rss&utm_campaign=mos-burger-day-tiktok-shop",
+          "domain": "gastroduce-japan.co.jp",
+          "published": "2026-08-27T10:20:00+09:00",
+          "published_label": "2026/8/27(木) 10:20",
+          "badge": "公式",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "site",
+          "priority": 0,
+          "is_new": true
         },
         {
           "title": "GastroduceJapanがTikTok Shop食品EC支援で月間流通3.5億円突破、全国3拠点のライブ配信体制を確立",
@@ -1049,6 +1129,22 @@
           "is_new": false
         },
         {
+          "title": "食品ECの「占有率」を獲る。2026年上半期の事業成果を発表",
+          "summary": "",
+          "images": [],
+          "link": "https://gastroduce-japan.co.jp/2026/07/29/food-ec-share-2026-h1-results/?utm_source=rss&utm_medium=rss&utm_campaign=food-ec-share-2026-h1-results",
+          "domain": "gastroduce-japan.co.jp",
+          "published": "2026-07-29T19:06:27+09:00",
+          "published_label": "2026/7/29(水) 19:06",
+          "badge": "公式",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "site",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "松屋フーズ食品カテゴリー初の\"TikTokshopジャック\"が実現×「オムライス兄さん」「あやんぬ」がTikTok Shop初参入",
           "summary": "",
           "images": [],
@@ -1063,6 +1159,22 @@
           "origin": "prtimes",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "食品カテゴリー初のTikTok Shop「ザ・ブランドデー｜松屋フーズデー」を企画・運営",
+          "summary": "",
+          "images": [],
+          "link": "https://gastroduce-japan.co.jp/2026/04/24/matsuya-foods-day-tiktok-shop-brand-day/?utm_source=rss&utm_medium=rss&utm_campaign=matsuya-foods-day-tiktok-shop-brand-day",
+          "domain": "gastroduce-japan.co.jp",
+          "published": "2026-04-24T12:30:00+09:00",
+          "published_label": "2026/4/24(金) 12:30",
+          "badge": "公式",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "site",
+          "priority": 0,
+          "is_new": true
         },
         {
           "title": "Gastroduce Japanの食品EC戦略が「AdverTimes.」に掲載",
@@ -1081,6 +1193,38 @@
           "is_new": false
         },
         {
+          "title": "松屋フーズのTikTok Shop活用事例が宣伝会議「AdverTimes.」に掲載",
+          "summary": "",
+          "images": [],
+          "link": "https://gastroduce-japan.co.jp/2025/12/18/matsuya-tiktok-shop-advertimes/?utm_source=rss&utm_medium=rss&utm_campaign=matsuya-tiktok-shop-advertimes",
+          "domain": "gastroduce-japan.co.jp",
+          "published": "2025-12-18T13:45:58+09:00",
+          "published_label": "2025/12/18(木) 13:45",
+          "badge": "公式",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "site",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "【この1年で、ガストロは“別の会社”になった】",
+          "summary": "",
+          "images": [],
+          "link": "https://gastroduce-japan.co.jp/2025/12/13/gastroduce-transformation-2025/?utm_source=rss&utm_medium=rss&utm_campaign=gastroduce-transformation-2025",
+          "domain": "gastroduce-japan.co.jp",
+          "published": "2025-12-13T21:40:22+09:00",
+          "published_label": "2025/12/13(土) 21:40",
+          "badge": "公式",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "site",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "日経MJ一面でも紹介！TikTokShop開始わずか数カ月で攻略済み！食品EC専門のGastroduceJapan株式会社、TikTok食品カテゴリを席巻",
           "summary": "",
           "images": [],
@@ -1095,153 +1239,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "松屋フーズ×GastroduceJapan、TikTokShopで食品特化戦略を開始。食品EC新時代へ――TikTokShopを活用した売上最大化戦略とは",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yQ0ZhLVVvcnhZVERVNW9qNUdldkNRbW02TDlvLWVyZnpwTFVpandyV3VDZUFmMGt5ZGhaQngwSDNmS3JaaGMwRUd0SmhET3RKelZxTnI3ZHNabEY4QldxTUNsNUJ4WklBMWc?oc=5",
-          "domain": "prtimes.jp",
-          "published": "2025-06-11T16:00:00+09:00",
-          "published_label": "2025/6/11(水) 16:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "【TikTokShop × 食品EC】若年層・飲食店が主役に！食品ECにパラダイムシフト到来──第二成長期を牽引する“新モール”が7月本格始動",
-          "summary": "",
-          "images": [],
-          "link": "https://prtimes.jp/main/html/rd/p/000000026.000056558.html",
-          "domain": "prtimes.jp",
-          "published": "2025-06-11T11:10:01+09:00",
-          "published_label": "2025/6/11(水) 11:10",
-          "badge": "PRT",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "prtimes",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "松屋フーズと GastroduceJapan の共同ベンチャー「モールハック」が食品EC向け次世代支援サービスを拡大強化",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14cDhydlJQbjZ4RWRCWlRMT2JoTUp4eXAxMl82cTlrWEJaVDFJUFRfbk5aNnhzMW9yOEJXZjlhRlJWX3hBTmNjY3R4b052Z2kybmdBcEln?oc=5",
-          "domain": "commercepick.com",
-          "published": "2025-05-07T16:00:00+09:00",
-          "published_label": "2025/5/7(水) 16:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "松屋フーズとGastroduceJapanが手を組み、食品ECに革命を。",
-          "summary": "",
-          "images": [],
-          "link": "https://prtimes.jp/main/html/rd/p/000000024.000056558.html",
-          "domain": "prtimes.jp",
-          "published": "2025-05-07T10:00:03+09:00",
-          "published_label": "2025/5/7(水) 10:00",
-          "badge": "PRT",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "prtimes",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "松屋フーズ、食品EC支援のジョイントベンチャー設立 GastroduceJapanと共同で",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uV0M2WldKMnR4a1M4NWU1cklKSU83WUlzUTdhazgwQmtFTU14UmVMQkJhMTE3WHlZbk1GYVNTLXJtWFJ4WXVycDlGQk5KNWphRlVtM2Fn?oc=5",
-          "domain": "netkeizai.com",
-          "published": "2024-11-20T17:00:00+09:00",
-          "published_label": "2024/11/20(水) 17:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "松屋フーズ、GastroduceJapanとジョイントベンチャー「モールハック」を設立",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8waUdfX1otaURHMV9aV042YTNCTnFHZTNyVVEtWm9zQWlSbDlTYnJkRTlPUmpaNTI2MGlHVjJRbVJCU0VCdTlucGU2Tm9PQ1pDaXljRTdUUUJ0ZkVOaDU4b0tGc0tVSUV0QkVpTw?oc=5",
-          "domain": "nikkei.com",
-          "published": "2024-11-18T17:00:00+09:00",
-          "published_label": "2024/11/18(月) 17:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "「Amazon！冷凍即日配送！」食品ECに革命を起こす！松屋フーズとGastroduceJapan株式会社がジョイントベンチャー設立！",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81NV9YbFdTZTFVS2JvdE0tVkhjbFdKNnkybzY3SFptQ0s5MUstbDJCbjNLanlhN05ZU3UwNnBOQlNPOWYyU1FIeDBHLUl1OHV3X2p3MGlLcTZCWHE0SkloSWt1M2RQd2RI?oc=5",
-          "domain": "matsuyafoods.co.jp",
-          "published": "2024-11-18T17:00:00+09:00",
-          "published_label": "2024/11/18(月) 17:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "GastroduceJapan株式会社、創業第8期目！食品ECの「最強」実績を引っ提げAmazon食品販売支援に本格参入！",
-          "summary": "",
-          "images": [],
-          "link": "https://prtimes.jp/main/html/rd/p/000000023.000056558.html",
-          "domain": "prtimes.jp",
-          "published": "2024-11-07T10:00:02+09:00",
-          "published_label": "2024/11/7(木) 10:00",
-          "badge": "PRT",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "prtimes",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "「ともに戸畑にルーツ」ニッスイ×照寿司の奇跡のコラボレーションが実現。",
-          "summary": "",
-          "images": [],
-          "link": "https://prtimes.jp/main/html/rd/p/000000022.000056558.html",
-          "domain": "prtimes.jp",
-          "published": "2024-05-14T10:00:02+09:00",
-          "published_label": "2024/5/14(火) 10:00",
-          "badge": "PRT",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "prtimes",
-          "priority": 0,
-          "is_new": true
         }
       ],
-      "elapsed": 64.7
+      "elapsed": 3.0
     },
     {
       "id": "lc4_creok",
@@ -1363,7 +1363,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "「日本でライブコマースは無理」は本当か TikTok Shopで初年度GMV15億円 CREOKが明かす全国FCの勝算",
@@ -1427,7 +1427,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "『CREOK 1st. ANNIVERSARY - 一周年記念発表会 -』を開催、トークセッション実施｜CREOK、ライブコマース事業全国FC展開を始動。シヤチハタ等と「AI時代の信頼インフラ」構築へ（PR TIMES）",
@@ -1654,7 +1654,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.8
+      "elapsed": 0.5
     }
   ]
 }
