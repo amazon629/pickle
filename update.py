@@ -2402,8 +2402,60 @@ def run(args) -> int:
         print("更新したボード: " + " / ".join(f"{s['title']}" for s in ran))
     # settings.tolerate_errors のボードは、一部ソースの失敗で終了コードを落とさない
     # （社名検索のように一時的に取れないことがあるボードで、他のボードの更新を止めないため）
+    if os.environ.get("GITHUB_ACTIONS") == "true" and not args.dry_run:
+        refresh_pokeso_cache()
+
     fatal = [s for s in ran if s["errors"] and not s.get("tolerate")]
     return 0 if not fatal else 1
+
+
+def refresh_pokeso_cache() -> None:
+    """GitHub Actions 上から pokeso.jp/chusen と win-rates を取得して data-pokeso.json に保存する。"""
+    ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+    try:
+        req = urllib.request.Request(
+            "https://pokeso.jp/chusen",
+            headers={"User-Agent": ua, "Accept-Language": "ja,en;q=0.8"},
+        )
+        with urllib.request.urlopen(req, timeout=25) as r:
+            html_text = r.read().decode("utf-8", "ignore")
+        if "__next_f" not in html_text:
+            print(f"[pokeso] __next_f not found (len={len(html_text)}), skipping")
+            return
+        chunks = re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', html_text, re.DOTALL)
+        items = None
+        for ch in chunks:
+            decoded = json.loads(f'"{ch}"')
+            idx = decoded.find('"items":[')
+            if idx != -1:
+                start = idx + len('"items":')
+                items, _ = json.JSONDecoder().raw_decode(decoded, start)
+                break
+        if not items:
+            print("[pokeso] items not found in __next_f, skipping")
+            return
+        wr = {}
+        try:
+            wreq = urllib.request.Request(
+                "https://pokeso.jp/api/v1/lottery/win-rates",
+                headers={"User-Agent": ua, "Accept": "application/json"},
+            )
+            with urllib.request.urlopen(wreq, timeout=15) as wr_resp:
+                wr = json.loads(wr_resp.read().decode("utf-8", "ignore"))
+        except Exception as we:
+            print(f"[pokeso] win-rates warn: {we}")
+        out_path = os.path.join(BASE_DIR, "data-pokeso.json")
+        payload = {
+            "fetched_at": datetime.now(timezone(timedelta(hours=9))).isoformat(timespec="seconds"),
+            "count": len(items),
+            "items": items,
+            "win_rates": wr,
+        }
+        with open(out_path, "w", encoding="utf-8") as f:
+            json.dump(payload, f, ensure_ascii=False)
+        print(f"[pokeso] cached {len(items)} items to data-pokeso.json")
+    except Exception as e:
+        print(f"[pokeso] cache skip: {e}")
 
 
 def main(argv=None) -> int:
