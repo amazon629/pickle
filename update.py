@@ -2412,6 +2412,8 @@ def run(args) -> int:
 def refresh_pokeso_cache() -> None:
     """GitHub Actions 上から pokeso.jp/chusen と win-rates を取得して data-pokeso.json に保存する。"""
     ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+    html_text = ""
+    wr_text = ""
     try:
         req = urllib.request.Request(
             "https://pokeso.jp/chusen",
@@ -2419,6 +2421,38 @@ def refresh_pokeso_cache() -> None:
         )
         with urllib.request.urlopen(req, timeout=25) as r:
             html_text = r.read().decode("utf-8", "ignore")
+    except Exception as e:
+        print(f"[pokeso] direct fetch failed ({e}), trying playwright...")
+
+    if "__next_f" not in html_text:
+        try:
+            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "playwright"], check=True)
+            subprocess.run([sys.executable, "-m", "playwright", "install", "chromium"], check=True)
+            pw_code = (
+                "from playwright.sync_api import sync_playwright\n"
+                "with sync_playwright() as p:\n"
+                "    b = p.chromium.launch(headless=True)\n"
+                "    ctx = b.new_context(user_agent=" + repr(ua) + ", locale='ja-JP')\n"
+                "    pg = ctx.new_page()\n"
+                "    pg.goto('https://pokeso.jp/chusen', wait_until='networkidle', timeout=45000)\n"
+                "    pg.wait_for_timeout(4000)\n"
+                "    html = pg.content()\n"
+                "    wr = pg.evaluate(\"async () => { try { const r = await fetch('/api/v1/lottery/win-rates'); return await r.text(); } catch { return ''; } }\")\n"
+                "    b.close()\n"
+                "import json as _j\n"
+                "print(_j.dumps({'html': html, 'wr': wr}))\n"
+            )
+            res = subprocess.run([sys.executable, "-c", pw_code], capture_output=True, text=True, timeout=120)
+            if res.returncode == 0 and res.stdout.strip():
+                obj = json.loads(res.stdout.strip().splitlines()[-1])
+                html_text = obj.get("html", "")
+                wr_text = obj.get("wr", "")
+            else:
+                print(f"[pokeso] playwright err: {res.stderr[-300:]}")
+        except Exception as pe:
+            print(f"[pokeso] playwright fallback failed: {pe}")
+
+    try:
         if "__next_f" not in html_text:
             print(f"[pokeso] __next_f not found (len={len(html_text)}), skipping")
             return
@@ -2435,15 +2469,21 @@ def refresh_pokeso_cache() -> None:
             print("[pokeso] items not found in __next_f, skipping")
             return
         wr = {}
-        try:
-            wreq = urllib.request.Request(
-                "https://pokeso.jp/api/v1/lottery/win-rates",
-                headers={"User-Agent": ua, "Accept": "application/json"},
-            )
-            with urllib.request.urlopen(wreq, timeout=15) as wr_resp:
-                wr = json.loads(wr_resp.read().decode("utf-8", "ignore"))
-        except Exception as we:
-            print(f"[pokeso] win-rates warn: {we}")
+        if wr_text:
+            try:
+                wr = json.loads(wr_text)
+            except Exception:
+                wr = {}
+        if not wr:
+            try:
+                wreq = urllib.request.Request(
+                    "https://pokeso.jp/api/v1/lottery/win-rates",
+                    headers={"User-Agent": ua, "Accept": "application/json"},
+                )
+                with urllib.request.urlopen(wreq, timeout=15) as wr_resp:
+                    wr = json.loads(wr_resp.read().decode("utf-8", "ignore"))
+            except Exception as we:
+                print(f"[pokeso] win-rates warn: {we}")
         out_path = os.path.join(BASE_DIR, "data-pokeso.json")
         payload = {
             "fetched_at": datetime.now(timezone(timedelta(hours=9))).isoformat(timespec="seconds"),
