@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T04:44:03+09:00",
-  "generated_at_label": "2026/12/19 04:44 JST",
+  "generated_at": "2026-12-19T05:56:31+09:00",
+  "generated_at_label": "2026/12/19 05:56 JST",
   "title": "AI監視ボード",
   "total": 375,
   "sources": [
@@ -287,7 +287,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 2.3
+      "elapsed": 1.3
     },
     {
       "id": "x_okapi_fukugyo",
@@ -333,7 +333,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Claudeに「質問」している人ほど、AIで仕事が速くなりません。\n逆説に聞こえますよね。\nでも、この12月にClaudeで起きたことを見ると、そう言うしかないんです。\nこの2週間で、Claudeは「別々のアプリ」を次々と本体に吸収しました。\n・12/14 デザインやスライドを作る「Claude Design」が、Claude本体に統合\n・12/15 営業管理のSalesforceがClaudeの中で使えるように(Team/Enterprise)\n・12/16 研究用の「Claude Science」も、単体アプリを終えて本体へ\n・OutlookのメールやカレンダーにClaudeが入るアドインも、有料プランで正式提供に\n一言でまとめると、\nClaudeは「話しかけに行くAI」から、「あなたの仕事場に出社してくるAI」に変わりました。\n出社してきた新人に、あなたは「質問」しますか?\nしませんよね。\n「仕事を引き継ぐ」はずです。\n━━━━━━━━━━\n■ ① こんなモヤモヤ、ありませんか?\n━━━━━━━━━━\n「ChatGPTもClaudeも触った。たしかに賢い」\n「でも結局、メールの言い回しを直してもらうくらいしか使っていない」\n「若手は\"AIで資料を作りました\"と言うのに、自分は何を頼めばいいか分からない」\n「AIの使い方を学ぶ時間なんて、正直どこにもない」\nこのモヤモヤの正体は、能力不足でも勉強不足でもありません。\nAIを「検索の上位版」として使っているからです。\n検索の上位版として使う限り、AIはあなたの仕事を「1問ずつ」しか助けてくれません。\n1問ずつなら、20年仕事をしてきたあなたが自分で考えた方が速い。\n「自分でやった方が早い」と感じるのは、だから当たり前なんです。\n━━━━━━━━━━\n■ ② 私のスタンス\n━━━━━━━━━━\n先に言っておきます。\n「神プロンプト100選」\n「これをコピペするだけでAI上級者」\n私は、この風潮が好きではありません。\nプロンプトは、毎月のように陳腐化します。\n現に今月だけで、Claudeの使い方の前提がいくつも変わりました。\n変わらないのは、\n「この仕事のゴールは何で、何をやってはいけないか」\nを言葉にする力のほうです。\nだから私は、テクニック集を配るつもりはありません。\n「自分の仕事を、AIに引き継げる形にする」\nそこに本気で向き合いたい人だけ、この先を読んでください。\n━━━━━━━━━━\n■ ③ 私のダサい失敗談\n━━━━━━━━━━\nClaudeを使い始めた頃、私は毎朝こうしていました。\n「このメールに丁寧に返信して」\n「この表を要約して」\n「会議のアジェンダを考えて」\n1日20回くらい、細かく質問しては、コピペして直す。\n「AIを使いこなしている」つもりでした。\nでもある日、気づいたんです。\n質問して、コピペして、直す。この往復で、仕事の時間はほとんど減っていなかった。\n減ったのは「考える時間」だけで、そのぶん「AIの出力を直す時間」が増えていました。\n正直、ショックでした。\n「40代の自分に、AIは向いていないのかもしれない」と本気で思いました。\nそれでも続けているのは、ある日、思いきってこう頼んでみたからです。\n「来週の部内会議の準備を任せたい。目的はこれ、材料はこのメールとこのExcel、完成形はA4一枚、数字は絶対に丸めないで」\n返ってきたものは、一発で8割の出来でした。\n変わったのはAIではありません。\n私の「頼み方」でした。\n━━━━━━━━━━\n■ ④ 常識を変えてください\n━━━━━━━━━━\n❌ 古い常識:AIには「上手に質問」するもの\n⭕ 新しい常識:AIには「仕事を引き継ぐ」もの\n12月の統合で、Claudeは\n・メールやカレンダー(Outlook)\n・Microsoft 365のファイル\n・資料やスライドのデザイン\nを、1つの画面で扱えるようになりつつあります。\nつまり、細切れの質問ではなく、\n「材料集め → 作成 → 仕上げ」までをまとめて渡せる環境が整ってきた、ということです。\nここで効いてくるのは、プロンプトの小技ではありません。\n部下や後輩に仕事を任せてきた、あなたの「引き継ぎ力」です。\n若手が持っていなくて、40代が持っているもの。\nそれが今、AI活用の一番の武器になりました。\n━━━━━━━━━━\n■ 今日から使える「引き継ぎ書」5項目\n━━━━━━━━━━\nClaudeに頼む前に、この5つを書くだけです。\n①目的:何のための仕事か\n例)部長が来週の予算判断をするため\n②材料:どれを見ればいいか\n例)先週の〇〇さんからのメール、売上管理.xlsxの11月シート\n③完成形:誰向けに、どの形で、どのくらいの量か\n例)部長向け、A4一枚、結論を最初に\n④NG:やってはいけないこと\n例)数字は丸めない、推測で埋めない、社外秘の内容は書かない\n⑤相談ポイント:途中で確認してほしいこと\n例)数字が合わなければ、作る前に教えて\n▼そのまま使える依頼文\n「あなたに来週の部内会議の準備を引き継ぎます。\n目的:部長が12月の予算判断をするための材料作り。\n材料:添付のメール3通と、売上管理.xlsxの11月シート。\n完成形:部長向けのA4一枚。結論→根拠→懸念点の順。\nNG:数字は丸めない。分からないところは推測せず【要確認】と書く。\n相談:元データで数字が合わない箇所があれば、作る前に教えてください。」\nポイントは④と⑤です。\n「やってはいけないこと」と「相談してほしいタイミング」を伝えるだけで、手戻りがぐっと減ります。\nこれは部下への指示と、まったく同じですよね。\n━━━━━━━━━━\n■ 会社員目線の注意点\n━━━━━━━━━━\n・Outlookとの連携は有料プラン、Salesforceとの連携はTeam/Enterpriseプランが対象です。会社のアカウントで使う前に、情報システム部門のルールを確認しましょう\n・社外秘・個人情報を含む材料は、会社が許可した環境でだけ渡してください\n・最後の確認と責任は人間に残ります。8割はAI、残りの2割の判断があなたの仕事です\n━━━━━━━━━━\n■ 最後に\n━━━━━━━━━━\nAIの新機能は、これからも毎週のように出てきます。\n全部を追いかける必要はありません。\nただ一つだけ、今日から変えてみてください。\nClaudeに「質問」するのをやめて、\n「引き継ぎ書」を渡してみる。\n部下を育ててきたあなたなら、もうその書き方を知っているはずです。\nAIに使われる側に回るのか、AIに仕事を任せる側に立つのか。\nその分かれ目は、意外なほど「人に仕事を頼む力」にあります。\n━━━━━━━━━━\n■ 最後に:引き継げるようになったら、次は「現場監督」へ\n━━━━━━━━━━\nここまでで、「質問」から「引き継ぎ」へ切り替える話をしてきました。\nでも、引き継ぎ書が書けるようになると、すぐに次の壁にぶつかります。\n「Claude、1人じゃ足りない」\n報告書をまとめてもらっている間に、別の資料も頼みたい。\n集計の続きも進めたい。\nでも1つのチャット画面では、仕事が1本ずつしか進みません。\nここで私が今いちばん注目しているのが「T3 Code」です。\nT3 Codeは、AIそのものではありません。\nClaude Codeのような「手を動かすAI」を、1つの画面でまとめて指揮するための、無料のオープンソースアプリです。\nイメージは、AIの「現場監督席」です。\n▼ T3 Codeで変わる3つのこと\n①何人ものClaudeに同時に引き継げる\n作業場所を分けて、複数のClaudeを並行して動かせます。\n「Aさんは報告書、Bさんは集計、Cさんはチェック」と、チームに仕事を割り振る感覚です。\n②スマホから進み具合を見て、OKを出せる\niPhoneやAndroidのアプリから、会社や自宅のPCで動いているClaudeの様子を確認し、承認や追加の指示ができます。\n通勤電車の中で「そこはOK、次はこっちを進めて」と返すだけ。\nまさに、外出先から部下に指示を出す部長の動き方です。\n③今使っている契約のまま、無料で使える\nT3 Code本体は無料です。Claudeの料金は、今の契約のものがそのまま適用されます。\n▼ 始め方(PCでの準備)\n1. Claude Codeをインストールして、ログインする\n2. T3 Codeを入れる\nMac:brew install --cask t3-code\nWindows:winget install T3Tools.T3Code\n3. 新しいスレッドを作り、さっきの「引き継ぎ書」をそのまま貼る\n▼ 正直に書く注意点\n・もともとはエンジニア向けの道具です。最初の準備には少しだけ黒い画面(ターミナル)を使います\n・AIが動くのはスマホではなくPCです。PCがスリープすると止まります\n・新しいスレッドは、初期設定だとAIに広い権限が渡ります。最初は「Supervised(都度確認)」に切り替えるのがおすすめです\n・ファイルの中身は各AI会社に送られます。会社のPCで使う前に、必ず社内ルールを確認してください\n・Anthropicの公式ツールではありません\n━━━━━━━━━━\nAIの新機能は、これからも毎週のように出てきます。\n全部を追いかける必要はありません。\n順番はこうです。\nSTEP1 Claudeに「質問」するのをやめて、「引き継ぎ書」を渡す\nSTEP2 引き継げるようになったら、T3 Codeで「複数のClaude」に割り振る\nSTEP3 あなたは現場監督として、スマホでOKを出し、最後の判断だけをする\n20年かけて、\n人に仕事を任せ、\n進み具合を見守り、\n最後に責任を持ってOKを出してきたあなたへ。\nそれは、AIを指揮する仕事そのものです。\n若手がプロンプトの小技を覚えている間に、\n私たちは「AIのチームを率いる側」に回りましょう。\nおかぴ🦒⚡️｜AIニュース解説 (@okapi_fukugyo)\nArticle\nClaude・ChatGPT・Geminiを、スマホ1画面一斉指揮。無料OSS「T3 Code」で始めるAI並列オーケストレーション\n— https://x.com/okapi_fukugyo/status/2132476096700383317",
@@ -576,7 +576,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.8
+      "elapsed": 0.7
     },
     {
       "id": "x_codexneo4",
@@ -869,7 +869,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.8
+      "elapsed": 2.1
     },
     {
       "id": "x_beku_ai",
@@ -915,7 +915,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "これなら動画アフィにも参入しやすいね\nやまもとりゅうじ｜日本一のアフィリエイター (@ryuji_affiliate)\nArticle\nMuse×ショート動画｜ワンオペ主婦が月113万円稼いだ流れを完全公開（プロンプト付き）\n— https://x.com/ryuji_affiliate/status/2133879769423053302",
@@ -1132,7 +1132,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.4
+      "elapsed": 0.8
     },
     {
       "id": "x_ritsuto_nft_vt",
@@ -1418,7 +1418,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.0
+      "elapsed": 0.3
     },
     {
       "id": "x_taki_auto",
@@ -1683,7 +1683,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.5
+      "elapsed": 0.9
     },
     {
       "id": "x_sora19ai",
@@ -1956,7 +1956,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.3
+      "elapsed": 1.0
     },
     {
       "id": "x_shota7180",
@@ -2243,7 +2243,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.7
+      "elapsed": 1.0
     },
     {
       "id": "x_ichiaimarketer",
@@ -2527,7 +2527,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.8
+      "elapsed": 0.4
     },
     {
       "id": "x_aiaircle34052",
@@ -2817,7 +2817,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.9
+      "elapsed": 1.1
     },
     {
       "id": "x_ai_masaou",
@@ -3084,7 +3084,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.9
+      "elapsed": 1.2
     },
     {
       "id": "x_gosrum",
@@ -3361,7 +3361,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 2.2
+      "elapsed": 1.3
     },
     {
       "id": "x_keitowebai",
@@ -3643,7 +3643,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 2.1
+      "elapsed": 1.3
     },
     {
       "id": "x_sugurukun_ai",
@@ -3933,7 +3933,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 2.1
+      "elapsed": 1.5
     },
     {
       "id": "x_ctgptlb",
@@ -4216,7 +4216,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 2.3
+      "elapsed": 1.4
     },
     {
       "id": "x_niwakunihiko",
@@ -4484,7 +4484,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 2.4
+      "elapsed": 1.5
     },
     {
       "id": "x_npaka123",
@@ -4513,6 +4513,96 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "Irodori-TTS-v5-Small-PDD 追加\n音声合成AI ・ 音声認識AI ・ 音声翻訳AI のリリース年表｜npaka @npaka123",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2133122297808769025/zuym0N4i?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/npaka123/status/2134026041614356546",
+          "domain": "x.com",
+          "published": "2026-12-19T05:40:31+09:00",
+          "published_label": "2026/12/19(土) 05:40",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "Gemini Helium の概要｜npaka @npaka123",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2134024082467569664/dpIAiqBA?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/npaka123/status/2134024040134344835",
+          "domain": "x.com",
+          "published": "2026-12-19T05:32:34+09:00",
+          "published_label": "2026/12/19(土) 05:32",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "Noetra-110B / Noetra-226B-A20B 追加\nロボット関連 のAIリリース年表｜npaka @npaka123",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2133589581316739072/UuMiw3zA?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/npaka123/status/2134018306415927299",
+          "domain": "x.com",
+          "published": "2026-12-19T05:09:47+09:00",
+          "published_label": "2026/12/19(土) 05:09",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "Gemini Helium 追加\nGoogle ・ Google DeepMind のAIリリース年表｜npaka @npaka123",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2133505676060368896/1EBaAjnz?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/npaka123/status/2134017488950313171",
+          "domain": "x.com",
+          "published": "2026-12-19T05:06:32+09:00",
+          "published_label": "2026/12/19(土) 05:06",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "GPT-Live-1.2 追加\nOpenAI のAIリリース年表｜npaka @npaka123",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2131545067861188608/LgbHaXTT?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/npaka123/status/2134017323514409097",
+          "domain": "x.com",
+          "published": "2026-12-19T05:05:52+09:00",
+          "published_label": "2026/12/19(土) 05:05",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         },
         {
           "title": "Muse Realtime Voice の概要｜npaka @npaka123",
@@ -4676,99 +4766,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "PoCoRA 追加\n3D Gaussian Splatting のリリース年表｜npaka @npaka123",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2133472785846636544/eBXG3yrY?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/npaka123/status/2133472802443530536",
-          "domain": "x.com",
-          "published": "2026-12-17T17:02:08+09:00",
-          "published_label": "2026/12/17(木) 17:02",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "Optimist の概要 - 未知のロボットをゼロショットで制御する世界行動モデル｜npaka @npaka123",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2133452162256785408/f2Jn5_iw?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/npaka123/status/2133452163137589360",
-          "domain": "x.com",
-          "published": "2026-12-17T15:40:07+09:00",
-          "published_label": "2026/12/17(木) 15:40",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "π₁ の概要 - 推論と行動を統合した次世代ロボット基盤モデル｜npaka @npaka123",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2133446223818616832/IrZBbuTF?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/npaka123/status/2133446222539284927",
-          "domain": "x.com",
-          "published": "2026-12-17T15:16:31+09:00",
-          "published_label": "2026/12/17(木) 15:16",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "Gemini Live 1 ・ Gemini Live Duplex 1 の概要｜npaka @npaka123",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2133438367992008704/ElOh0NWe?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/npaka123/status/2133438325440778737",
-          "domain": "x.com",
-          "published": "2026-12-17T14:45:08+09:00",
-          "published_label": "2026/12/17(木) 14:45",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "π₁ 追加\nロボット関連 のAIリリース年表｜npaka @npaka123",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2133589581316739072/UuMiw3zA?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/npaka123/status/2133340985656750105",
-          "domain": "x.com",
-          "published": "2026-12-17T08:18:21+09:00",
-          "published_label": "2026/12/17(木) 08:18",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 3.2
+      "elapsed": 2.2
     },
     {
       "id": "x_itnavi2022",
@@ -4814,7 +4814,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "恐れを持たないものが一番強い❓\nChubby♨️ (@kimmonismus)\nGoogle is fully RSI committed. \"We’re starting to get on that RSI treadmill and now our researchers and the model work hand in hand on the next version.\"\nGoogle co-founder Sergey Brin reportedly believes whoever achieves recursive self-improvement first will dominate AI and reach AGI.\nAccording to the FT, Brin redirected compute from Jeff Dean’s chip project toward Gemini training and RSI research. Disputes over compute contributed to the departures of both Jeff Dean and Noam Shazeer.\n— https://x.com/kimmonismus/status/2133653400604524979",
@@ -4832,7 +4832,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "🚀Google、高速・低コストの新AIモデル「Gemini Helium」を発表\n🔹Googleは、大量のタスク処理や複数のサブエージェントの並列実行に最適化したGemini Heliumを発表。\n🔹標準の思考設定で、従来のGemini Hydrogenの最高性能に匹敵しながら、出力トークンを40％以上削減。\n🔹Artificial Analysisの知能指数は50から55に向上し、同クラスで首位を獲得。\n🔹社内のコーディングテストでは、思考レベルmediumでコストを20～30％削減し、xhighでは最大2倍に高速化。\n🔹上位モデルのGemini Neonが指揮し、25個のHeliumが並列で3Dゲームのバグを探すデモも公開。\n🔹コンテキスト長は100万トークン。API料金は100万トークン当たり入力1.5ドル、出力7.5ドル。\n🔹新しいGeminiエージェントの標準モデルに採用。Geminiアプリでは無料ユーザーもモデルの自動選択を通じて利用可能。",
@@ -4850,7 +4850,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "🚀OpenAI、見ながら聞いて話せる、最高性能の新音声モデル「GPT-Live-1.2」を発表\n🔹OpenAIは、全二重（フルデュプレックス）映像処理にネイティブ対応し、「聞く・話す・見る」を同時に行える新音声モデル「GPT-Live-1.2」を発表。\n🔹カメラ映像やスマホの共有画面を継続的に認識し、適切なタイミングでAIが自発的に発言。複雑な推論は最先端モデルに委ねる。\n🔹家具の組み立てや家電の修理、ヨガの姿勢指導、外国語の看板の翻訳、アプリの操作案内などをリアルタイムで支援。\n🔹推論能力や指示追従性、会話の自然さが向上。騒がしい環境でも複数の話者を識別できる。\n🔹映像・音声のベンチマークで、それぞれ5項目中4項目で首位（映像は同率を含む）を獲得。\n🔹ChatGPTに15種類の音声を追加し、計11言語41種類に拡大。APIでも提供開始。\n🔹Plus、Pro、Business、EnterpriseではChatGPT、Codex、dotの標準音声モデルに採用。iOS・Androidでライブ映像と画面共有に対応。Free・Goには「GPT-Live-1.2 Quip」を提供。",
@@ -4868,7 +4868,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "🍄市販ゲームのようなクオリティのゲームが一瞬でできる。\nGPT-6.3 Astraで作りました。作成時間は11分58秒。\nブラウザゲームなので、リンクをクリックしてすぐプレー可能。ホーム画面に追加すれば、次回からアイコンのクリックだけで起動できる。",
@@ -5051,7 +5051,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 2.4
+      "elapsed": 0.4
     },
     {
       "id": "x_panchaaan_2",
@@ -5336,7 +5336,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 2.1
+      "elapsed": 1.8
     },
     {
       "id": "x_haider1",
@@ -5368,6 +5368,25 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
+          "title": "holy shit.\ncan we appreciate how google just made opus 5.5-level intelligence available to billions for free at flash speeds with gemini 4 helium?\n- xhigh matches opus 5.5 max at 69% less cost and 62% less time\n- high beats opus 5.5 high at 45% less cost and 42% less time",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ13NQlaIAA0waW.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2134012070731428179",
+          "domain": "x.com",
+          "published": "2026-12-19T04:45:00+09:00",
+          "published_label": "2026/12/19(土) 04:45",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "なんてことだ。\nGoogle が Gemini 4 ヘリウムを使用して Opus 5.5 レベルのインテリジェンスをフラッシュ速度で無料で何十億人も利用できるようにしたことを理解できますか?\n- xhigh は、69% 少ないコストと 62% 少ない時間で Opus 5.5 の最大値と一致します。\n- 高音域は Opus 5.5 高音域を 45% 少ないコストと 42% 短い時間で上回ります"
+        },
+        {
           "title": "whatever's happening internally at google is starting to look a lot like RSI as they've nearly DOUBLED their release pace in a SINGLE generation\ngemini 3.x averaged one new model every 32.5 days\nwith gemini 4 that's down to just 16.5 days\nLogan Kilpatrick (@OfficialLoganK)\nIntroducing Gemini Helium, our new model for everyday tasks, punching way above its weight class, with the same cost as Gemini Hydrogen ($1.5 in, $7 out) , but much more intelligence and cheaper in real world use.\nAvailable in the API, AI Studio, Antigravity, Gemini App, etc!\n— https://x.com/OfficialLoganK/status/2133964274292982215",
           "summary": "",
           "images": [
@@ -5384,7 +5403,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Google の内部で起こっていることは何であれ、RSI は 1 世代でリリースペースをほぼ 2 倍にしたため、RSI によく似てきています。\ngemini 3.x は平均して 32.5 日ごとに 1 つの新しいモデルをリリース\nGemini 4 ではわずか 16.5 日まで短縮されます\nローガン・キルパトリック (@OfficialLoganK)\nGemini Helium をご紹介します。これは、日常業務向けの新しいモデルであり、その重量クラスをはるかに上回っており、Gemini Hydrogen と同じコスト (1.5 ドル、7 ドル) で、実際の使用でははるかに優れたインテリジェンスと低コストを実現しています。\nAPI、AI Studio、Antigravity、Gemini アプリなどで利用可能です。\n— https://x.com/OfficialLoganK/status/2133964274292982215"
         },
         {
@@ -5605,26 +5624,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "Googleは、フロンティアモデルを構築するために数学の問題を解くのにすべてのコンピューティングを費やす必要がないことを証明しており、人間的で悲しいことに現在openaiが行っているような破滅的なマーケティングを彼らが行っていないことを嬉しく思います\nAnthropic の IPO 後に Google で何が起こっても、私はそれを支持します"
-        },
-        {
-          "title": "fable 5.2 was released 38 days ago\nopus 5.5 was released 86 days ago\ni doubt anthropic will let openai dominate the christmas break with astra 6.3 when so many developers have time on their hands -- but if nothing drops this week i doubt we'll see a release until january 2027",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2133494972603121852",
-          "domain": "x.com",
-          "published": "2026-12-17T18:30:14+09:00",
-          "published_label": "2026/12/17(木) 18:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "fable 5.2 は 38 日前にリリースされました\nopus 5.5 は 86 日前にリリースされました\n非常に多くの開発者が時間に余裕があるときに、Anthropic がクリスマス休暇中に Openai に Astra 6.3 を独占させるとは思えません -- しかし、今週何も落ちなければ、2027 年 1 月までリリースされるとは思えません"
         }
       ],
-      "elapsed": 1.9
+      "elapsed": 1.5
     },
     {
       "id": "x_lxgtugtlrsh8yxw",
@@ -5652,7 +5654,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Muse動画！\nVideo\nmirai | AI活用を応援･MIRAICHI共同代表 (@mirai_spark)\n🌈MIRAICHIから新しいイベントのお知らせ\nインスタに保存した投稿、見返すだけで終わっていませんか？\n12/25は、MetaのAIエージェント「Muse」を\nふだんの仕事や発信に使うワークショップを開きます！\n保存した投稿の活用から、Muse Mail、\n資料をもとに質問できるNotebookLMとの連携まで。\n講師はmirai（@mirai_spark）。一緒に手を動かしてみましょう😊\n12/25（金）21:00〜23:00｜Zoom・無料\n開催内容と無料チケットはリプライへ👇\n— https://x.com/mirai_spark/status/2133906383238201412",
@@ -5912,7 +5914,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 3.2
+      "elapsed": 1.7
     },
     {
       "id": "x_ytiskw",
@@ -6197,7 +6199,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 2.1
+      "elapsed": 1.8
     },
     {
       "id": "x_ayami_marketing",
@@ -6484,7 +6486,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 2.1
+      "elapsed": 1.7
     },
     {
       "id": "x_super_bonochin",
@@ -6746,7 +6748,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 2.1
+      "elapsed": 1.6
     },
     {
       "id": "x_shodaiiiiii",
@@ -7029,7 +7031,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 3.2
+      "elapsed": 1.7
     }
   ]
 }

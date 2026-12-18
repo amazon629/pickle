@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T04:44:02+09:00",
-  "generated_at_label": "2026/12/19 04:44 JST",
+  "generated_at": "2026-12-19T05:56:31+09:00",
+  "generated_at_label": "2026/12/19 05:56 JST",
   "title": "AI新着 監視ボード",
   "total": 90,
   "sources": [
@@ -47,7 +47,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "主要なオープンウェイト モデル全体で、さまざまな推論プロバイダーから提供されるトークンは、モデル メーカーから直接提供されるものよりも安価です。\nDeepSeek V4.1 Flash の推論プロバイダー 42 社のうち 15 社の平均価格は、DeepSeek 自体の価格を下回っています。"
         },
         {
@@ -64,7 +64,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "これが OpenRouter リーダーボードで始まったことを嬉しく思います。 @cline が成長していくのを見るのはとても楽しいです。 @cline と @Replit の皆さん、おめでとうございます!\nクリス・パイク (@cpaik)\n私たちが最初に @cline を見つけたのは、@OpenRouter リーダーボードでした。私たちはインディアナポリスに飛び、パネラブレッドで @sdrzn にタームシートを手渡しました。\n当時のビジョンは現在と同じで、ユーザーに最大限のエージェント コーディング能力とモデルの最大限の選択肢を提供します。ハッカソン プロジェクトとして始まったこのプロジェクトは、複数のフォークに影響を与え、数え切れないほどの人々の構築方法を変えてきました。\n私たちは物語の小さな一部であることが大好きでした。 Saoud、チーム、そして @Replit におめでとうございます!\n— https://x.com/cpaik/status/2133708170094665791"
         },
         {
@@ -83,7 +83,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "この件に関して Vantage と提携できることを嬉しく思います。 OpenRouter の LLM トークン割り当てが開始されました。\nヴァンテージ (@JoinVantage)\nVantage は @OpenRouter の LLM トークン割り当てをサポートするようになりました 🤖\nチーム、ユーザー、アプリ、または機能ごとにリクエストをタグ付けすると、Vantage は OpenRouter と BYOK プロバイダーのコストをトークン シェアに応じて分割し、請求書と調整してコスト レポート、仮想タグ、予算に表示します。\n— https://x.com/JoinVantage/status/2133625786930250203"
         },
         {
@@ -102,7 +102,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "@GoogleDeepMind の Gemini Helium が OpenRouter で公開されています。\nGoogle は、同じトークンあたりの価格で、xhigh の Hydrogen よりも最大 2 倍高速なコーディング ターンを報告しています。\nOpenRouter のモデル (@ModelsOnOR)\n1/ @GoogleDeepMind の Gemini Helium が OpenRouter で公開されています。\nGoogleによると、デフォルトの思考レベルでは、Heliumは人工分析インテリジェンスインデックスにおけるGemini Hydrogenの最高スコアに匹敵し、出力トークンは40％以上少ないという。\n— https://x.com/ModelsOnOR/status/2133970300106932547"
         },
         {
@@ -298,7 +298,7 @@
           "title_ja": "Decisions API は OpenRouter で v1 になりました。\nDecisions と Extraction は 1 つのエンドポイントになりました。/api/v1/decions への 1 回のリクエストで、1 世代、1 つの請求書でドキュメントを判断し、そこから型指定された値を引き出すことができます。\n詳細については、以下をご覧ください。"
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "x_opencode",
@@ -911,7 +911,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Helium が本当に Opus 5.5 のレベルに達するかどうかは関係なく (少なくとも AAII ベンチマークによれば)、本当に注目すべき点は、品質の点では Opus に近づきながら、コストが Opus の約 3 分の 1 であることです。それが本当に特別なことなのです。\n人工分析 (@ArtificialAnlys)\nGoogle の新しい Gemini Helium は、タスクあたりのコストの約 3 分の 1 で、インテリジェンス インデックスで Claude Opus 5.5 に匹敵します。\n@GoogleDeepMind は、Gemini 4 Hydrogen の後継となる Gemini Helium をリリースしました。 Helium (xhigh) は、Artificial Analysis Intelligence Index v5.1 で 55 のスコアを獲得し、Hydrogen (xhigh、50) より 5 ポイント、GPT-6.2 Sol (最大、54) より 1 ポイント上回っており、Claude Opus 5.5 (最大、55) と同レベルで、Opus のタスクあたりのコストの約 32% ($3.80 対 $11.99) です。\nデフォルトの高い労力では、Helium のスコアは 50 で、タスクあたりのコストが約 37% 低い ($2.28 対 $3.61) という点で水素 (xhigh、50) と同等です。\n重要なポイント:\n➤ タスクあたりのコストが同程度で、すべての努力レベルで Gemini 4 水素よりも賢い: ヘリウムは、タスクあたりのコストとトークン価格が同等かそれ以下で、各共有努力レベルで水素よりも 3 ～ 5 ポイント高いスコアを示します。タスクごとの出力トークンは各エフォート レベルで一致しています (xhigh では、ヘリウムの場合は最大 166K、水素の場合は最大 169K)\n➤ AA-Briefcase の #1 プレゼンテーション スコア: AA-Briefcase では、当社独自のエージェント知識作業評価であるヘリウム (xhigh) は 1753 Elo に達し、水素 (xhigh、1563) よりも 190 ポイント早く、GPT-6.3 Astra (最大、1751) と一致しています。プレゼンテーション・エロ (1884) をリードし、GP を 82 ポイント上回っている"
         },
         {
@@ -930,7 +930,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Anthropic quietly dropped a new programming language on GitHub: Rattle lets you mathematically prove that a program does exactly what it should, all the way down to the bytes the processor runs.\nTwo demos from the repo:\n- A proven zlib (the compression code inside countless apps) that unpacks files about 1.5x faster than the fastest unproven library, according to Anthropic\n- Their own proof checker re-verified nearly all of Lean's Mathlib (230,000+ theorems) and the 1.4 GB proof of the Generalized Riemann Hypothesis that Levent Alpöge built with Claude",
@@ -948,7 +948,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Anthropic は新しいプログラミング言語を GitHub に静かにドロップしました。Rattle を使用すると、プロセッサが実行するバイトに至るまで、プログラムが本来あるべき動作を正確に実行することを数学的に証明できます。\nリポジトリからの 2 つのデモ:\n- Anthropic によると、実証済みの zlib (無数のアプリ内の圧縮コード) は、最速の実証されていないライブラリよりも約 1.5 倍の速度でファイルを解凍します。\n- 独自の証明チェッカーが、リーンの Mathlib (230,000 以上の定理) のほぼすべてと、Levent Alpöge が Claude と構築した一般化リーマン仮説の 1.4 GB の証明を再検証しました。"
         },
         {
@@ -965,7 +965,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "2/ キャプチャから開始します。会話や音声メモを録音したり、保存しておきたいものをインポートすると、Sutyo はそれを、概要、重要なポイント、フォローアップを含むメモリー カードに変換します。\nアプリは電話だけで動作します。 Sutyo Cueメガネでも試してみました\nBluetooth 経由でペアリングし、会話の両側を維持するか、自分の発言のみを維持するかを選択します。プライバシー モードではマイクがオフになります。"
         },
         {
@@ -984,7 +984,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "1/ ChatGPT は、ChatGPT に入力した内容を記憶します。覚えておくべきことのほとんどは会議や電話で大声で言われ、書き留められることはほとんどありません。\n@sutyoai はそのギャップのために構築されたアプリで、同社独自のメガネでも動作します。私たちは両方をチームとしてテストしました。その結果は次のとおりです 🧵"
         },
         {
@@ -1004,7 +1004,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Google の新しい Gemini Helium は、62.5% 低いトークン価格で人工分析インテリジェンス インデックスの Claude Opus 5.5 に匹敵します。\nGPT-6.3 アストラ: 61 ($8/$40)\nクロード Opus 5.5: 55 ($4/$20)\nジェミニヘリウム: 55 ($1.50/$7.50)\nソネット 5.5: 52 ($2/$10)\n1M 入出力トークンあたりの価格。\nGoogleは逃走中です！\nぽっちゃり♨️ (@kimmonismus)\nGoogle の新しい Gemini Helium に早期アクセスできました。このインタラクティブなソーラー システムは 12 分 34 秒で構築されました。\n惑星は実際の速度で移動します。約32年先へジャンプしました。海王星は太陽の周りを一周するのに 165 年かかるので、70.10°移動するはずです。画面上では 70.14° 移動しました。わずか0.04°ずれます。\nHelium は、大量の作業向けの Google の新しい高速モデルです。これは本日、Gemini アプリ、Google AI Studio、Gemini API、Antigravity で展開されます。これを使用して 7 つの 3D デモ、2 つのゲーム、5 つのコーディング タスクを作成しました。\nスレッド🧵:\n@GoogleDeepMind #earlyaccess に感謝します。 #GooglePartner\nビデオ\n— https://x.com/kimmonismus/status/2133964118118072355"
         },
         {
@@ -1023,7 +1023,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "私は中世のレッド・デッド・リデンプションを求めました。馬を盗んで、税金の馬車に飛び乗って、警備員に捕まる前に橋を渡らせてください。\nあなたが見ているのは、ノーカットの 1 つのランです。 22秒かかりました。\nGemini Helium は、29 の 3D モデルすべてを構築するスクリプトも作成しました。このバージョンに到達するまでに約 2.5 時間かかり、私からのフィードバックは 14 回かかりました。"
         },
         {
@@ -1042,7 +1042,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Google の新しい Gemini Helium に早期アクセスできました。このインタラクティブなソーラー システムは 12 分 34 秒で構築されました。\n惑星は実際の速度で移動します。約32年先へジャンプしました。海王星は太陽の周りを一周するのに 165 年かかるので、70.10°移動するはずです。画面上では 70.14° 移動しました。わずか0.04°ずれます。\nHelium は、大量の作業向けの Google の新しい高速モデルです。これは本日、Gemini アプリ、Google AI Studio、Gemini API、Antigravity で展開されます。これを使用して 7 つの 3D デモ、2 つのゲーム、5 つのコーディング タスクを作成しました。\nスレッド🧵:\n@GoogleDeepMind #earlyaccess に感謝します。 #GooglePartner"
         },
         {
@@ -1063,7 +1063,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "OpenAI は、おそらくこれまでで最高のリアルタイム音声およびビデオ モデルである GPT-Live-1.2 をリリースしました。\n見る、聞く、話すを同時に行うことができ、ユーザーの行動に積極的に反応します。\nOpenAIによれば、音声ベンチマーク5つ中4つで勝利し、ビデオベンチマーク5つ中4つで勝利または同点となっているという。\nOpenAI が実行中です!\nオープンAI (@OpenAI)\n聞く、話す、見るのすべてを同時に行える音声モデル。 GPT-Live-1.2 は次のことを実現します。\n- 見ているものについて話すライブビデオ\n- より良い推論と次の指示\n- 画面共有で携帯電話で何が起こっているかを表示\n- ChatGPT の 15 の新しい音声と、言語間のより自然なアクセント\nビデオ\n— https://x.com/OpenAI/status/2133960979360985268"
         },
         {
@@ -1082,7 +1082,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Anthropic は、Claudeai、Claude Code、Cowork、API 全体で Claude Fable 5.2 と Mythos 5.2 のエラー率が上昇していることを確認しています。\nこの問題は現在調査中です。"
         },
         {
@@ -1099,7 +1099,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "6.3 が私の毎日の原動力となっているので、@thsottiaux の毎日のリセットがこれまで以上に恋しくなります。"
         },
         {
@@ -1160,7 +1160,7 @@
           "title_ja": "Anthropic が Claude Opus 5.5 をリリースしてから 87 日が経過しました。これはすでに2026年の最長ギャップであり、オーパス4以来2番目に長いギャップとなっている。\nOpus リリース間の日数:\n作品4.6 — 73日\n作品4.7 — 70日\n作品4.8 — 42日\n作品5 — 57日\n作品5.5 — 60日\n私が気になるのは、彼らがもっと良いモデルをリリースできることを*知っている*ということです。彼らはどういうわけかそれを一般に公開することに興味がありません。少し混乱していますが、もっとイライラしています。\nAnthropic が安全性について非常に「慎重」で真剣であることを私は知っています。でもさあ..."
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "x_haider1",
@@ -1192,6 +1192,25 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
+          "title": "holy shit.\ncan we appreciate how google just made opus 5.5-level intelligence available to billions for free at flash speeds with gemini 4 helium?\n- xhigh matches opus 5.5 max at 69% less cost and 62% less time\n- high beats opus 5.5 high at 45% less cost and 42% less time",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ13NQlaIAA0waW.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2134012070731428179",
+          "domain": "x.com",
+          "published": "2026-12-19T04:45:00+09:00",
+          "published_label": "2026/12/19(土) 04:45",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "なんてことだ。\nGoogle が Gemini 4 ヘリウムを使用して Opus 5.5 レベルのインテリジェンスをフラッシュ速度で無料で何十億人も利用できるようにしたことを理解できますか?\n- xhigh は、69% 少ないコストと 62% 少ない時間で Opus 5.5 の最大値と一致します。\n- 高音域は Opus 5.5 高音域を 45% 少ないコストと 42% 短い時間で上回ります"
+        },
+        {
           "title": "whatever's happening internally at google is starting to look a lot like RSI as they've nearly DOUBLED their release pace in a SINGLE generation\ngemini 3.x averaged one new model every 32.5 days\nwith gemini 4 that's down to just 16.5 days\nLogan Kilpatrick (@OfficialLoganK)\nIntroducing Gemini Helium, our new model for everyday tasks, punching way above its weight class, with the same cost as Gemini Hydrogen ($1.5 in, $7 out) , but much more intelligence and cheaper in real world use.\nAvailable in the API, AI Studio, Antigravity, Gemini App, etc!\n— https://x.com/OfficialLoganK/status/2133964274292982215",
           "summary": "",
           "images": [
@@ -1208,7 +1227,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Google の内部で起こっていることは何であれ、RSI は 1 世代でリリースペースをほぼ 2 倍にしたため、RSI によく似てきています。\ngemini 3.x は平均して 32.5 日ごとに 1 つの新しいモデルをリリース\nGemini 4 ではわずか 16.5 日まで短縮されます\nローガン・キルパトリック (@OfficialLoganK)\nGemini Helium をご紹介します。これは、日常業務向けの新しいモデルであり、その重量クラスをはるかに上回っており、Gemini Hydrogen と同じコスト (1.5 ドル、7 ドル) で、実際の使用でははるかに優れたインテリジェンスと低コストを実現しています。\nAPI、AI Studio、Antigravity、Gemini アプリなどで利用可能です。\n— https://x.com/OfficialLoganK/status/2133964274292982215"
         },
         {
@@ -1429,26 +1448,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "Googleは、フロンティアモデルを構築するために数学の問題を解くのにすべてのコンピューティングを費やす必要がないことを証明しており、人間的で悲しいことに現在openaiが行っているような破滅的なマーケティングを彼らが行っていないことを嬉しく思います\nAnthropic の IPO 後に Google で何が起こっても、私はそれを支持します"
-        },
-        {
-          "title": "fable 5.2 was released 38 days ago\nopus 5.5 was released 86 days ago\ni doubt anthropic will let openai dominate the christmas break with astra 6.3 when so many developers have time on their hands -- but if nothing drops this week i doubt we'll see a release until january 2027",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2133494972603121852",
-          "domain": "x.com",
-          "published": "2026-12-17T18:30:14+09:00",
-          "published_label": "2026/12/17(木) 18:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "fable 5.2 は 38 日前にリリースされました\nopus 5.5 は 86 日前にリリースされました\n非常に多くの開発者が時間に余裕があるときに、Anthropic がクリスマス休暇中に Openai に Astra 6.3 を独占させるとは思えません -- しかし、今週何も落ちなければ、2027 年 1 月までリリースされるとは思えません"
         }
       ],
-      "elapsed": 2.0
+      "elapsed": 1.3
     },
     {
       "id": "x_testingcatalog",
@@ -1493,7 +1495,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "OpenAI は、ユーザーがチャットを 1 つの画像に要約できる新しい 2026 Sticker Pack 機能を準備しています。\nこれには新しい画像モデルが必要のようです 👀"
         },
         {
@@ -1512,7 +1514,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "OpenAI は @xQc の「ストリーマー モード」に取り組んでいます\n> 「スレッド内の機密設定を非表示にし、パスワード、API キー、電子メール、IP アドレス、電話番号をマスクします。」\n同時に、クロードにも同様の特徴があります。\nストリーミング時間👀"
         },
         {
@@ -1531,7 +1533,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "SPACEXSI 🔥: Grok Bot が Apple CarPlay に登場しました!\n> ユーザーは車の画面からボットを呼び出し、音声でタスクを渡すことができます。\n> Grok Bot モバイル バージョン 1.32.0 で出荷されます。 Grok Bot は Tesla にも組み込まれており、ユーザーがボットと通信するには自動車ソフトウェア v15 が必要です。\nテスト用にテスラが必要です 👀"
         },
         {
@@ -1550,7 +1552,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "文書化されました 🗞️"
         },
         {
@@ -1569,7 +1571,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "OPENAI 🔥: GPT-Live-1.2 が発表されました!聞く・話す・見るが同時にできるボイスモデルです！\n> ユーザーはライブ ビデオをオンにしてカメラに映っているものについて話したり、電話の画面を共有してそこに映っているものについて話したりすることができます。\n> また、口頭でのリクエストよりも適切に判断し、どの程度詳細に回答するか、いつ連絡するかなどの指示により厳密に従います。\n> ChatGPT は、いくつかの言語でより自然なアクセントを持つ 15 の新しい音声を追加します。\n> OpenAI は、ビデオ ベンチマーク 5 つ中 4 つでテストした他のすべてのモデルよりも高いスコアまたは同点、音声ベンチマーク 5 つ中 4 つで他のすべてのモデルよりも高いスコアを獲得したと述べています。\n> Plus、Pro、Business、Enterprise では、これが ChatGPT と Codex のデフォルトの音声モデルとなり、ドットによる音声通話を強化します。 Free および Go ユーザーは GPT-Live-1.2 Quip を入手します。開発者は、全二重ビデオを含め、OpenAI API でこれを使用できます。\nライブテストの時間です！ 👀"
         },
         {
@@ -1588,7 +1590,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "GOOGLE 🔥: Gemini Helium が正式に発表され、Gemini アプリと API で利用できるようになりました。\n> Artificial Analysis Intelligence Index v5.1 のスコアは 55 で、Gemini Hydrogen の 50 から上昇し、Claude Sonnet 5.5 の 52 および GPT-6.1 Terra の 47 を上回っています。\n> また、SWE スイープ、Agents' Last Exam、AutomationBench、GraphWalks、HLE-Diamond においてもこれら 3 つをリードしており、GraphWalks は Hydrogen の 58.5% から 86.8% に急上昇しています。\n> デフォルトの思考設定では、出力トークンを 40% 以上削減しながら、Hydrogen のトップ インテリジェンス スコアと一致し、内部コーディング テストでは、xhigh で最大 2 倍高速に回転することが示されています。\n> 開発者は、迅速かつ単純なリクエストに対する最小限の思考レベルに加え、より緊密なコード編集とより正確な分析を得ることができます。 Gemini アプリでは、複数ステップのタスクをより適切に処理できるため、Gemini エージェントのデフォルト モデルになりました。\n> これは、Gemini API、Google AI Studio、Google Antigravity、および Gemini for Business に導入されています。\nテストの時間です！ 👀"
         },
         {
@@ -1607,7 +1609,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "OpenAI の API 用に構築されたアプリは、書き換えを必要とせずに Grid に切り替えることができ、商用利用は無料です。\n見てください👀"
         },
         {
@@ -1627,7 +1629,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Tether は、NVIDIA GPU で実行される AI モデルを高速化するための新しいオープンソース ソフトウェアである QVAC Grid を発表しました。\nGrid は、サポートされている各モデルと GPU に合わせて事前に調整された、最高速度を達成するための設定テンプレートを提供します。 8 個の B300 GPU で実行される DeepSeek V4.1 Flash を使用した Tether のテストでは、Grid は SGLang よりも 2.6 倍高速に推論を実行しました。\n64 人のユーザーが同じリグで実行している場合、Grid は SGLang よりも 68% 優れたパフォーマンスを示し、他のトップ フリー エンジンである vLLM よりも 7% 優れたパフォーマンスを示しました。\nQVAC（@qvac）\n別の GPU を購入せずに推論を最大 2.6 倍高速化したいですか?\n専用 GPU 用の新しいオープンソース推論エンジンである QVAC Grid をご紹介します。これは、NVIDIA GPU の最速の推論エンジンです。\n8xB300 で DeepSeek V4.1 Flash を実行すると、SGLang は単一ストリームで 195 トーク/秒に達します。グリッドは509に達しました。\nGrid は、64 人の同時ユーザーまで、2 つの最先端のオープンソース推論エンジンである SGLang と vLLM の両方を上回ります。\nビデオ\n— https://x.com/qvac/status/2133925491115704425"
         },
         {
@@ -1647,7 +1649,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "OPENAI 🔥: 新しい gpt-live-1.2 モデルが API と OpenAI プラットフォームで利用できるようになりました。\nGPT Live 音声モードの新機能は追加されますか?\nAI トラッカー ボット (@aitrackerbot)\nオペナイ🚀\nOpenAI は、OpenAI 開発者の全モデルで gpt-live-1.2 をリリースしました。\n• 入力: オーディオ、テキスト、ビデオ\n• 出力: オーディオとテキスト\n— https://x.com/aitrackerbot/status/2133955540426412415"
         },
         {
@@ -1669,7 +1671,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "速報 🚨: Gemini 4 Helium が Gemini アプリで展開され始めました。\n> 「ヘリウム - 日常のお手伝い」\nテストの時間です！ 👀\nシュラヴァン (@Shravan672624)\nGemini 4 Helium が Gemini アプリに追加されました 🥳🥳\n@testingcatalog\n— https://x.com/Shravan672624/status/2133945814066082004"
         },
         {
@@ -1753,7 +1755,7 @@
           "title_ja": "SPACEXSI🔥: Elon Musk は、アップグレードされた C++ インフラストラクチャを基盤とした次の 3 つの Grok リリースを説明しました。\n> Grok 4.8 (1.7T) は RL を通過し、4.7 を大きく上回るものとして来週出荷されますが、マスク氏はまだこの分野のトップにはならないと述べています。\n> Grok 4.9 (1.8T、アップグレードされたデータでループ) は、RL の前に来週トレーニングを終了し、3 ～ 4 週間でのロールアウトを目標としています。彼のチャートは、中間点の前に 1.7T の最終符号化損失を通過していることを示しています。\n> ループ型 3.6T モデルは 12 月 24 日にトレーニングを開始し、マスク氏はそれがトップフロンティアモデルに匹敵すると期待している。\n見てみましょう 👀\nイーロン・マスク (@elonmusk)\nGrok 1.7T は RL にあり、来週 Grok 4.8 としてリリースされます。 Grok 4.7 から大幅に改善されましたが、まだ主要なモデルではありません。\nループされ、データが大幅に改善された Grok 1.8T は来週トレーニングを終了し、その後 RL に移行し、約 3 ～ 4 週間後に Grok 4.9 としてリリースされます。すべての兆候は、それが強いことを示唆しています。\nGrok 3.6T (ループ) はクリスマスイブにトレーニングを開始します。フロンティア競争力がなかったら驚くでしょう。\n当社の C++ スタックはモデルの生産ラインをうまく推進しています。\n— https://x.com/elonmusk/status/2133743338071212488"
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.4
     }
   ]
 }
