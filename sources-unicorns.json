@@ -1870,6 +1870,22 @@
     {
       "id": "uc_63",
       "type": "google_news",
+      "company": "Current Research Labs",
+      "name": "Current Research Labs｜3,900億円",
+      "query": "\"Current Research Labs\"",
+      "must_match": [
+        "Current Research Labs"
+      ],
+      "limit": 5,
+      "enabled": true,
+      "feeds": [
+        "https://news.google.com/rss/search?q=%22Current%20Research%20Labs%22&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=%22Current%20Research%20Labs%22&hl=ja&gl=JP&ceid=JP:ja"
+      ]
+    },
+    {
+      "id": "uc_64",
+      "type": "google_news",
       "company": "Medici Brands",
       "name": "Medici Brands（David Protein）｜3,520億円",
       "query": "\"Medici Brands\"",
@@ -1921,7 +1937,7 @@
       ]
     },
     {
-      "id": "uc_64",
+      "id": "uc_65",
       "type": "google_news",
       "company": "Nuvia",
       "name": "Nuvia｜3,443億円",
@@ -1937,7 +1953,7 @@
       ]
     },
     {
-      "id": "uc_65",
+      "id": "uc_66",
       "type": "google_news",
       "company": "Panthalassa",
       "name": "Panthalassa｜3,042億円",
@@ -1953,7 +1969,7 @@
       ]
     },
     {
-      "id": "uc_66",
+      "id": "uc_67",
       "type": "google_news",
       "company": "Parallel Web Systems",
       "name": "Parallel Web Systems｜3,000億円",
@@ -2005,7 +2021,7 @@
       ]
     },
     {
-      "id": "uc_67",
+      "id": "uc_68",
       "type": "google_news",
       "company": "Microsoft",
       "name": "Microsoft｜2,504億円",
@@ -2021,7 +2037,7 @@
       ]
     },
     {
-      "id": "uc_68",
+      "id": "uc_69",
       "type": "google_news",
       "company": "Stark Future",
       "name": "Stark Future｜2,430億円",
@@ -2073,7 +2089,7 @@
       ]
     },
     {
-      "id": "uc_69",
+      "id": "uc_70",
       "type": "google_news",
       "company": "Emergent",
       "name": "Emergent｜2,350億円",
@@ -2106,7 +2122,7 @@
       ]
     },
     {
-      "id": "uc_70",
+      "id": "uc_71",
       "type": "google_news",
       "company": "Arda",
       "name": "Arda｜2,347億円",
@@ -2146,7 +2162,7 @@
       ]
     },
     {
-      "id": "uc_71",
+      "id": "uc_72",
       "type": "google_news",
       "company": "Overland AI",
       "name": "Overland AI｜2,340億円",
@@ -2162,7 +2178,7 @@
       ]
     },
     {
-      "id": "uc_72",
+      "id": "uc_73",
       "type": "google_news",
       "company": "Irregular",
       "name": "Irregular｜2,340億円",
@@ -2178,7 +2194,7 @@
       ]
     },
     {
-      "id": "uc_73",
+      "id": "uc_74",
       "type": "google_news",
       "company": "Eka Robotics",
       "name": "Eka Robotics｜2,269億円",
@@ -2230,7 +2246,7 @@
       ]
     },
     {
-      "id": "uc_74",
+      "id": "uc_75",
       "type": "google_news",
       "company": "Tractian",
       "name": "Tractian｜2,191億円",
@@ -2282,7 +2298,7 @@
       ]
     },
     {
-      "id": "uc_75",
+      "id": "uc_76",
       "type": "google_news",
       "company": "Mecka AI",
       "name": "Mecka AI｜2,191億円",
@@ -2298,7 +2314,7 @@
       ]
     },
     {
-      "id": "uc_76",
+      "id": "uc_77",
       "type": "google_news",
       "company": "Vibe",
       "name": "Vibe（vibe.co）｜2,184億円",
@@ -2337,7 +2353,7 @@
       ]
     },
     {
-      "id": "uc_77",
+      "id": "uc_78",
       "type": "google_news",
       "company": "Cathedral",
       "name": "Cathedral｜2,184億円",
@@ -2383,7 +2399,7 @@
       ]
     },
     {
-      "id": "uc_78",
+      "id": "uc_79",
       "type": "google_news",
       "company": "Method Security",
       "name": "Method Security｜2,184億円",
@@ -2399,7 +2415,7 @@
       ]
     },
     {
-      "id": "uc_79",
+      "id": "uc_80",
       "type": "google_news",
       "company": "Mecka",
       "name": "Mecka｜2,184億円",
@@ -2415,7 +2431,7 @@
       ]
     },
     {
-      "id": "uc_80",
+      "id": "uc_81",
       "type": "google_news",
       "company": "Wabi",
       "name": "Wabi｜1,956億円",
@@ -2443,7 +2459,7 @@
       ]
     },
     {
-      "id": "uc_81",
+      "id": "uc_82",
       "type": "google_news",
       "company": "Doppel",
       "name": "Doppel｜1,950億円",
@@ -2459,7 +2475,7 @@
       ]
     },
     {
-      "id": "uc_82",
+      "id": "uc_83",
       "type": "google_news",
       "company": "Warhound",
       "name": "Warhound｜1,878億円",
@@ -2511,7 +2527,7 @@
       ]
     },
     {
-      "id": "uc_83",
+      "id": "uc_84",
       "type": "google_news",
       "company": "Glow",
       "name": "Glow｜1,872億円",
@@ -2547,7 +2563,7 @@
       ]
     },
     {
-      "id": "uc_84",
+      "id": "uc_85",
       "type": "google_news",
       "company": "Norm Ai",
       "name": "Norm Ai｜1,800億円",
@@ -2564,7 +2580,7 @@
       ]
     },
     {
-      "id": "uc_85",
+      "id": "uc_86",
       "type": "google_news",
       "company": "Enter",
       "name": "Enter｜1,800億円",
@@ -2612,7 +2628,7 @@
       ]
     },
     {
-      "id": "uc_86",
+      "id": "uc_87",
       "type": "google_news",
       "company": "Marlowe",
       "name": "Marlowe｜1,794億円",
@@ -2628,7 +2644,7 @@
       ]
     },
     {
-      "id": "uc_87",
+      "id": "uc_88",
       "type": "google_news",
       "company": "Skyroot",
       "name": "Skyroot（スカイルート）｜1,716億円",
@@ -2681,7 +2697,7 @@
       ]
     },
     {
-      "id": "uc_88",
+      "id": "uc_89",
       "type": "google_news",
       "company": "Datology",
       "name": "Datology｜1,560億円",
@@ -2697,7 +2713,7 @@
       ]
     },
     {
-      "id": "uc_89",
+      "id": "uc_90",
       "type": "google_news",
       "company": "DatologyAI",
       "name": "DatologyAI｜1,560億円",
@@ -2713,7 +2729,7 @@
       ]
     },
     {
-      "id": "uc_90",
+      "id": "uc_91",
       "type": "google_news",
       "company": "All Purpose",
       "name": "All Purpose｜1,560億円",
@@ -2729,7 +2745,7 @@
       ]
     },
     {
-      "id": "uc_91",
+      "id": "uc_92",
       "type": "google_news",
       "company": "Blacksmith",
       "name": "Blacksmith｜1,500億円",
@@ -2758,7 +2774,7 @@
       ]
     },
     {
-      "id": "uc_92",
+      "id": "uc_93",
       "type": "google_news",
       "company": "Reliable Robotics",
       "name": "Reliable Robotics｜1,500億円",
@@ -2810,7 +2826,7 @@
       ]
     },
     {
-      "id": "uc_93",
+      "id": "uc_94",
       "type": "google_news",
       "company": "Town",
       "name": "Town｜1,500億円",
@@ -2857,7 +2873,7 @@
       ]
     },
     {
-      "id": "uc_94",
+      "id": "uc_95",
       "type": "google_news",
       "company": "Blank Street Coffee",
       "name": "Blank Street Coffee｜1,500億円",
@@ -2909,7 +2925,7 @@
       ]
     },
     {
-      "id": "uc_95",
+      "id": "uc_96",
       "type": "google_news",
       "company": "Nominal",
       "name": "Nominal｜1,500億円",
@@ -2949,7 +2965,7 @@
       ]
     },
     {
-      "id": "uc_96",
+      "id": "uc_97",
       "type": "google_news",
       "company": "Corma",
       "name": "Corma｜1,500億円",
