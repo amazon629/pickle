@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T19:42:39+09:00",
-  "generated_at_label": "2026/12/19 19:42 JST",
+  "generated_at": "2026-12-20T00:52:23+09:00",
+  "generated_at_label": "2026/12/20 00:52 JST",
   "title": "AI監視ボード",
   "total": 375,
   "sources": [
@@ -49,7 +49,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "え、ちょっと待って！！！これヤバすぎるww\nMuseでアプリやHP作ってる人！！\nこの動画マジで見てほしい！！\n👇\n画面のアニメーションだけで36種類。\nしかもGitHubに神ツールが15個もある。\nこれMuseに渡せば制作の幅がエグいぞ…\n保存推奨。ツール一覧と使い方は👇\n6×6のマスの中に\n36種類のアニメーションが並んでる。\nよく見てほしい。\n・いいねを押すとハートが弾む\n・コピーするとチェックマークに変わる\n・カートに商品が入ると数字が増える\n・太陽が月に変わってダークモードに\n・通知が届くとベルが揺れる\n・メニューボタンが滑らかに×に変わる\nこういう細かい動きって\nアプリの高級感をめちゃくちゃ左右する。\nしかも今回紹介するツールはこれだけじゃない。\n【アニメーション制作の神ツール15選】\n① Remotion\nコードから動画を生成\n② Motion\n物理演算を使った自然な動き\n③ Anime.js\n文字や画像にアニメーションを追加\n④ Manim\n数学や科学の解説動画を制作\n⑤ Motion Canvas\nタイムラインで動きを細かく調整\n⑥ Lottie\n軽量なアニメーションをWebに表示\n⑦ Konva\n図形や画像を自由に操作\n⑧ Two.js\n2Dグラフィックのアニメーション\n⑨ gifenc\n作ったアニメーションをGIFに変換\n⑩ Shifty\n位置やサイズの変化を滑らかにする\n⑪ Lume\nWebサイトに3D演出を追加\n⑫ TweenJS\n複数の動きを連続して実行\n⑬ Ola\n数字のカウントアップを滑らかにする\n⑭ affinity\nアニメーション制作用ツール\n⑮ UI Moments\n動画にあるようなUIの動きを参考にできる\nで、ここからが本題。\nこの投稿と動画をMuseに渡して\nこう指示してみてほしい。\n「上記15個のGitHubリポジトリを調査して、現在の開発環境に適したものを選定して。添付動画を参考に、ボタンのクリック、画面遷移、読み込み、数値の変化に自然なアニメーションを実装して。既存のデザインと機能は維持すること」\nこれまでAIに何度も\n「もっとおしゃれにして」\n「もっとプロっぽくして」\nって指示してた人も多いはず。\nこれからは動きまで見本を渡せる。\nLPも自社サービスも業務アプリも\nAIで作った感を消すには\nこういう細部の作り込みがめちゃくちゃ重要。\nGitHub×Museの組み合わせ\nマジで可能性ありすぎる。\nーーーーーーーーーーーーーーー\n📣 Muse無料セミナー開催！ 🎁 講義動画＋AI社員5体進呈 12/23 21時｜参加はこちら👇\nVideo\n鈴木@アナログ営業会社を100日後にAIで売上を300％にする人 (@ai_300)\nArticle\nMuse × 物販完全自動化｜AI社員だけで月商1,000万円を目指す全手順\n— https://x.com/ai_300/status/2131761501082128433",
@@ -288,7 +288,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.7
+      "elapsed": 1.7
     },
     {
       "id": "x_okapi_fukugyo",
@@ -317,6 +317,76 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "AppleのデザインをMuseにそのまま移植してみた。\n使ったのは、GitHubで約14万スターの「awesome-design-md」で公開されているApple版のDESIGN.md。\n色、文字、余白、ボタン、影まで、Appleのデザインルールが1ファイルにまとまっています。\nこれをMetaのMuseに貼るだけで、\n・ホーム（Mac）\n・製品ページ（iPhone）\n・TV（iPad）\n・ストア\n・サポート\n・ニュースルーム\nの6ページが、Appleの各ページの作法どおりに完成。\nしかも見た目だけじゃなく、ちゃんと動きます。\n検索すると製品の位置へジャンプ、Buyを押すとバッグに追加、記事はその場で開く。\n動画の操作は、全部Museが作ったページの実際の動きです。\nやり方は3ステップ。\n① getdesign.md でAppleのDESIGN.mdを開く（サインイン不要）\n② 全文をコピー\n③ Museに「このDESIGN.mdで〇〇のサイトを作って」と一緒に貼る\nコツは、URLだけを渡さずに全文を貼ること。\nURLだけだと、Museは概要しか読んでくれません。\nちなみにMuseは、作らせるだけじゃなく「寝ている間に働かせる」こともできます。\n朝起きたら、メールの要約・AIニュース・今日のタスクが自分専用のボードに揃っている設定はこちら👇\n※コピペで使えるプロンプト付きなので、今夜仕込めば明日の朝から変わります\nVideo\nおかぴ🦒⚡️｜AIニュース解説 (@okapi_fukugyo)\nArticle\n放置で動くAI秘書、Meta Museの裏ワザ全公開。Spaces自動ボード＆定期タスクのコピペ手順まとめ\n— https://x.com/okapi_fukugyo/status/2129935090226737253",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2134298357401260032/img/OZpp6epP5OTGhbK9.jpg?name=small",
+            "https://pbs.twimg.com/media/HZZg4FybsAA1Mwi.jpg?name=small"
+          ],
+          "link": "https://x.com/okapi_fukugyo/status/2134298521679679954",
+          "domain": "x.com",
+          "published": "2026-12-19T23:43:15+09:00",
+          "published_label": "2026/12/19(土) 23:43",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "【OpenAI／Claude】\n■OpenAI 次世代フロンティアモデル\n10/23にオフライン学習の方針を公式に公開。10/29にAltman氏がポッドキャストで社内の新モデルに言及しました。12/12にGPT-6.3 Astraを公開したあとも、今週はSkydiveとGPT-Live-1.2を投入。次の大型モデルにも期待が高まります。\n■OpenAI 次期画像モデル【テスト・有力観測】\n12/17（米国時間）、OpenAI公式XがGPT Image 2の公開前とよく似たティザー画像をリポストしました。ChatGPTに新しい画像モデルが来る可能性があります。名称と公開日は未発表です。\n■Anthropic 次期Opus\n12/18（米国時間）の公式ブログで「次のOpusモデルから、LLM事前学習の研究をブロックする」と発表し、次期Opusの存在が公式に示されました。11/24ごろから「Opus Next（Opus 5.6）」とみられるモデルのテストが観測されています。名称と公開日は未発表です。\n■Claude Fable Next【テスト・有力観測】\n12/15ごろから、Claude CodeなどでFable 5.2を選んだ一部のユーザーに、「Fable Next」とみられるモデルが割り当てられているとテスターが報告しています。Anthropicからの公式な発表はありません。\n■Claude Mythos 5.5【噂・初期観測】\n11/1に、Mythosのページのソースに「Claude Mythos 5.5」の名前が現れました。11/10にはFable 5.2／Mythos 5.2が公開されています。",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/okapi_fukugyo/status/2134256132856467883",
+          "domain": "x.com",
+          "published": "2026-12-19T20:54:49+09:00",
+          "published_label": "2026/12/19(土) 20:54",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "正式発表前の「次世代AIモデル」を整理しました。\n※日本時間2026年12月19日時点\n【開発・報道の裏付けあり】\n（米）OpenAI次世代フロンティアモデル\n（米）Anthropic次期Opus\n（米）xAI Grok 4.8\n（米）xAI Grok 4.9\n（中）StepFun Step 5 Pro\n（中）MiniMax M4 オープンウェイト\n（中）Z. ai GLM-5.5\n【テスト・有力観測】\n（米）Claude Fable Next\n（米）Gemini 4 Krypton\n（米）OpenAI次期画像モデル\n（中）DeepSeek V4.1 Pro\n【噂・初期観測】\n（米）Claude Mythos 5.5\n【12/13〜12/19に正式公開】\n（米）Gemini Helium（12/19）\n（米）GPT-Live-1.2（12/19）\n（仏）Mistral 5 Flash／Nano（12/18）\n（米）Muse Video 2／Muse Image 2（12/17）\n（米）Gemini Titanium（12/17）\n（米）OpenAI Skydive（12/15）\n（中）DeepSeek V4.1-Flash-1214（12/14）\n詳細はスレッドへ👇",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/okapi_fukugyo/status/2134256130713059770",
+          "domain": "x.com",
+          "published": "2026-12-19T20:54:48+09:00",
+          "published_label": "2026/12/19(土) 20:54",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "Museでアニメーションを作るなら、この14個を入れておけばいい。\n全部GitHubで無料公開。\n01 affectui → AIエージェントの画面を動く部品で\n02 Remotion Skills → AIに動画を作らせる公式スキル\n03 Motion → ボタンや画面切り替えの動き\n04 Lottie Web → 軽いベクターアニメの再生\n05 Anime.js → 時間差の動きをタイムラインで\n06 Motion Canvas → コードで書く図解アニメ\n07 Manim → 数式・図形のアニメ\n08 Two.js → 2Dベクターのアニメ\n09 Konva → 触って動くキャンバス\n10 TweenJS → 順番に動かすアニメ\n11 A-Frame → HTMLのタグで3Dシーン\n12 gifenc → GIF書き出し\n13 Shifty → 動きの緩急（イージング）\n14 Ola → 数字をなめらかに動かす\n部品 → 動き → 図解 → 3D → 書き出し。\nあとで使うので保存推奨。\nちなみに、この手の紹介ポストをMuseでどう作っているか。\n5投稿で168万表示まで伸ばした裏側を、無料でまとめました\n👇\n※メアドだけで10秒で読めます。30秒のアンケートに答えると、あなた専用の診断レポートも開きます\nVideo\nおかぴ🦒⚡️｜AIニュース解説 (@okapi_fukugyo)\nArticle\n【無料公開】Museで5投稿で168万表示・1.8万いいね連発。気合いゼロでXを伸ばしている「マル秘AI」の裏側\n— https://x.com/okapi_fukugyo/status/2131380276978979098",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2134243571633131520/img/9b0Ih_RNULUfBWxz.jpg?name=small",
+            "https://pbs.twimg.com/media/HZUoZJGbkAAgH1i.jpg?name=small"
+          ],
+          "link": "https://x.com/okapi_fukugyo/status/2134243724205105556",
+          "domain": "x.com",
+          "published": "2026-12-19T20:05:30+09:00",
+          "published_label": "2026/12/19(土) 20:05",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         },
         {
           "title": "X収益、今回もいただきました！\n会社員しながらもらえるの、ありがたい。\nおかぴ🦒⚡️｜AIニュース解説 (@okapi_fukugyo)\nArticle\n放置で動くAI秘書、Meta Museの裏ワザ全公開。Spaces自動ボード＆定期タスクのコピペ手順まとめ\n— https://x.com/okapi_fukugyo/status/2129935090226737253",
@@ -501,83 +571,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "Museに「デザインのセンス」を後付けしたら、作るページがもうダサくない。\nこれまでは、どう頼んでもAIっぽさが抜けなかった。\n紫と青のグラデーション、カードの中にまたカード、アイコンは全部絵文字。\nコードが書けないわけじゃない。デザインの「基準」を持っていなかっただけ。\nそこで、この5組を持たせる。全部無料のオープンソース。\n1️⃣ extract-design-md ＋ tweakcn\nお手本のページから色・文字・余白を抜き出して、自分のテーマに仕立て直す。\n2️⃣ Impeccable ＋ awesome-design-md\n134件のデザインルールをお手本に作り、仕上げに“AIっぽい癖”だけを狙って洗い出す。\n3️⃣ shadcn/ui ＋ Magic UI\n整った部品に、枠を走る光と数字のカウントアップ。のっぺりしたページが一気に動き出す。\n4️⃣ Open Props ＋ Lucide\n余白は勘で決めず、ものさしでそろえる。絵文字は2,500個以上の線アイコンに総入れ替え。\n5️⃣ chroma.js ＋ Leonardo\n主役の色を1つ決めれば、明るい画面も暗い画面も、読める配色を計算で出せる。\nあとはURLをMuseに渡して「これでデザインを整えて」と頼むだけ。\n次にページを作る日のために、保存しておくのがおすすめ。\n※3️⃣はReact向け。1枚のHTMLなら「移植して」と添えればOK。\nデザインが整ったら、次は「寝てる間も働くMuse」の番です。\n朝7時に開くと、\n・重要メールの要約\n・AIニュースの3行まとめ\n・今日やること3つ\nが、もうそろってる。\n頼んだときだけ使うのは、ちょっともったいない。\nコピペで試せるワザを3つ、記事にまとめました👇\n※ワザ①は貼るだけ1分。メールをつないでいる人は、これだけでも先にどうぞ。\nVideo\nおかぴ🦒⚡️｜AIニュース解説 (@okapi_fukugyo)\nArticle\n放置で動くAI秘書、Meta Museの裏ワザ全公開。Spaces自動ボード＆定期タスクのコピペ手順まとめ\n— https://x.com/okapi_fukugyo/status/2129935090226737253",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2133319244851101696/img/DFD8r30-ogXrDXdy.jpg?name=small",
-            "https://pbs.twimg.com/media/HZZg4FybsAA1Mwi.jpg?name=small"
-          ],
-          "link": "https://x.com/okapi_fukugyo/status/2133319668614189270",
-          "domain": "x.com",
-          "published": "2026-12-17T06:53:38+09:00",
-          "published_label": "2026/12/17(木) 06:53",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "Gemini 4 Neonをチャットで使うのは、今日で終わり。\nやることは1つ。このポストを丸ごとAntigravityに貼る。\nPCが、ゲームスタジオにも、デザイン会社にも、映像制作チームにも変わる。\n中身は16リポジトリ、合計32.6万スター。\n全部は入れなくていい。選ぶのもAIに任せればいい👇\n【Antigravityの頭脳】\n① graphify（16.1万★）\nコードも資料もSQLも、質問できる1枚の地図に\n② agent-skills（12.5万★）\n仕様→計画→実装→テスト→レビュー→公開。プロの手順をAIに\n③ ralph（328★）\n終わるまでAIを止めない、Gemini CLI拡張\n④ antigravity-skills（640★）\nコピーして自分用に作り替える、スキルの見本集\n【ゲーム・3D】\n⑤ nb3-pixel-character-craft（819★）\n8方向に歩くドット絵キャラを生成\n⑥ terrabanana（185★）\nざっくり塗った地図が、ブラウザ上で3D地形に\n⑦ nano-banana-3-live2d-rig（100★）\n1枚の絵が25パーツに分かれて動き出す\n⑧ nano-banana-render（110★）\nBlenderの画を最大8Kに。手元のGPUメモリは不要\n【スライド・投稿・動画】\n⑨ NanoBanana-PPT-Skills（3,444★）\nスライド一式と、切り替え効果つきの動画まで\n⑩ RedInk（5,804★）\n1文から、表紙・中身・投稿文がそろう\n⑪ Oneshot Hero Landing Pages（139★）\n指示1回で、動画が動くLPのトップ画面\n⑫ StoryGen-Atelier（1,055★）\nGeminiの絵コンテを、Veoで1本の映像に\n【プロンプト】\n⑬ awesome-nano-banana-pro-prompts（1.4万★）\n見本画像つき1万件以上、16言語\n⑭ awesome-nanobanana-pro（1万★）\n完成画像を見ながら選べる、厳選プロンプト集\n⑮ prompts-recommend-skill（1,945★）\n1万件以上から、AIが用途に合う1本を選ぶ\n⑯ visual-skills（928★）\nカメラも編集も、AIに映画監督の視点を\n迷ったら、①③⑤の3つから。\n貼るときの一言はこれだけ。\n「自分のプロジェクトに必要なものだけ選んで」\n道具がそろったら、次は「動かし方」。\nAntigravity・Claude Code・Codexの3体を、スマホ1台から同時に動かす方法をまとめた\n↓\n※司令塔になる「T3 Code」は本体無料（各AIの利用料は別）。そのまま使える指示文と、スマホで触れる完成デモつき。\nVideo\nおかぴ🦒⚡️｜AIニュース解説 (@okapi_fukugyo)\nArticle\nClaude・ChatGPT・Geminiを、スマホ1画面一斉指揮。無料OSS「T3 Code」で始めるAI並列オーケストレーション\n— https://x.com/okapi_fukugyo/status/2132476096700383317",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2133219817767440384/img/uUEJO-EXEqQTcfPp.jpg?name=small",
-            "https://pbs.twimg.com/media/HZgAc3LasAA8_N3.jpg?name=small"
-          ],
-          "link": "https://x.com/okapi_fukugyo/status/2133219999670235556",
-          "domain": "x.com",
-          "published": "2026-12-17T00:17:35+09:00",
-          "published_label": "2026/12/17(木) 00:17",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "受け取り口座の準備ができたら、あとは「どうやってXを伸ばすか」ですよね。\n僕が実際に5投稿で168万表示・1.8万いいねを出した、気合いゼロでXを伸ばしている「2つのAI」の裏側を無料公開しています。\n↓\nおかぴ🦒⚡️｜AIニュース解説 (@okapi_fukugyo)\nArticle\n【無料公開】Museで5投稿で168万表示・1.8万いいね連発。気合いゼロでXを伸ばしている「マル秘AI」の裏側\n— https://x.com/okapi_fukugyo/status/2131380276978979098",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZUoZJGbkAAgH1i.jpg?name=small"
-          ],
-          "link": "https://x.com/okapi_fukugyo/status/2133170975613284388",
-          "domain": "x.com",
-          "published": "2026-12-16T21:02:47+09:00",
-          "published_label": "2026/12/16(水) 21:02",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "Xの収益が初めて振り込まれました。\n受け取り口座にした「ソニー銀行」、本当に海外送金手数料が0円でした。\n12/31までの口座開設で8,000円もらえるので、これから収益化を狙う人は今月中に作っておくのがお得です。\nStripe経由の円入金が目減りしないのが一番のメリット。\n手続きはネットで完結しますが、キャッシュカードは郵送で届くまで数日かかりました。\n■ 8,000円もらう条件（新規開設のみ）\n・12/31までに「指定ページ」から申し込み\n・Sony Bank WALLET / PlayStation®デザインを選択\n・円普通預金の残高を5万円以上にする（12月申込なら判定は来年1/31）\n■ 注意点\n・通常ページ、他のデザイン、あとからの切替はすべて対象外\n・ブラウザのシークレット／プライベートモードは対象外になる可能性あり\n※別に、WALLET新規発行の常設特典1,000円（翌々月末までに国内Visa加盟店で5回以上利用）もありますが、上の8,000円とは別枠です。\n収益化はまだ先という人も、キャンペーンが終わる前に受け皿だけ用意しておくと8,000円分お得になります。\nキャンペーンの指定ページはこちら（アフィなし・公式）👇",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2131561710343364609/Bu41ELIj?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/okapi_fukugyo/status/2133170972442476886",
-          "domain": "x.com",
-          "published": "2026-12-16T21:02:46+09:00",
-          "published_label": "2026/12/16(水) 21:02",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 0.8
+      "elapsed": 0.6
     },
     {
       "id": "x_codexneo4",
@@ -606,7 +602,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "⚠️AIを学んだ結果稼げていますか⚠️\n身につけたAIスキルを10倍の価値に 。\nSNS攻略ガイドブック\n🎄通常5万円が今だけ無料🎄\n月収16万円→月収100万円の全てを配布中👇",
@@ -624,7 +620,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "ChatGPT Plusユーザーに朗報！！\nChatとWorkの利用枠統合が\n撤回され始めている‼️\nOpenAI公式フォーラムで不満の声が相次いだ後\n一部ユーザーから利用枠が再び別々に戻ったとの\n報告が出ています。\nさらにRedditでは、ChatとWorkのタブが\n再び分離されているスクショも投稿されたばかり。\nまだ正式発表はありませんが、\nロールバックが始まっている可能性があります。\n利用枠を元に戻してほしい人は、\n以下の手順で声を届けよう👇\n❶ OpenAI公式フォーラムで以下のスレッドを開く\n「2026年12月もChatGPTとCodexの\n利用上限は分けたままにしてください」\n❷ ログインして以下の文章をコピペ\n「ChatGPT Plusユーザーとして、ChatGPTとCodexの利用枠が統合されたことで、日々の業務に大きな支障が出ています。両サービスの利用枠を従来どおり個別に戻すことを強く希望します。ぜひご検討をお願いいたします。」\n❸ コメントを投稿して運営の対応を待つ。\nCodexで作業している途中に、ChatGPTで\nちょっと質問しただけで5時間の利用枠まで\nゴリゴリ削られるのはさすがにキツい。\nユーザーの声が集まれば、\n仕様変更を見直してもらえるかもしれない。\nPlus民は今のうちに声を上げておこう🔥",
@@ -640,7 +636,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "GPT-6.3 Astraで低クオリティな\nAI動画を作ってる人、マジでもったいない。\nここまで環境を整えないと、\nAstraのポテンシャルを全然引き出せてない。\n以下の13個のオープンソースをCodexに\n組み込めば、PCが本格的な\nAI動画制作スタジオに進化する👇\n・動画生成・アニメーション\n① HyperFrames\nHTMLからMP4動画を生成。\nプロ仕様のモーションやエフェクトも実装可能。\n② Manim\n複雑な情報をアニメーションで可視化。\n解説動画や図解コンテンツに最適。\n③ MoviePy\nPythonで動画編集を自動化。\nカット、合成、テロップ挿入まで対応。\n━━━━━━━━━━━━━━\n・3D映像・映画級エフェクト\n④ ComfyUI\nAI動画生成の工程を自由に組み合わせて、オリジナルの制作環境を構築。\n⑤ Three.js\n立体的な空間演出やダイナミックなカメラワークを実現。\n⑥ Blender MCP\n自然言語でBlenderを操作。\n3Dモデルの作成からシーン構築までAIに任せられる。\n⑦ Wan2.2\nAlibabaが公開した高品質なAI動画生成モデル。リアルな映像表現に強い。\n━━━━━━━━━━━━━━\n✂️ 動画編集・自動処理\n⑧ OpenCut\nブラウザ上で使えるオープンソースの動画編集ツール。CapCutの代替候補。\n⑨ FFmpeg\n動画変換、音声抽出、字幕挿入、合成など、動画編集の自動化に欠かせない。\n⑩ LosslessCut\n画質を落とさずに高速カット。\n長尺動画の切り抜きにも便利。\n━━━━━━━━━━━━━━\n音声クローン・ナレーション・BGM\n⑪ Fish Speech\n人間らしい自然な読み上げと高精度な音声クローンを実現。\n⑫ Chatterbox\n感情表現までコントロールできるAI音声生成。ナレーションの機械感を軽減。\n⑬ AudioCraft\nMetaが公開した音楽・効果音生成ツール。映像に合わせたBGMも作れる。\n━━━━━━━━━━━━━━\n導入方法も簡単。\nこのポストを丸ごとCodexに貼り付けて、\n「上記13個のツールの公式リポジトリを確認し、私のPC環境に合わせて導入・連携してください。動画制作の依頼内容に応じて最適なツールを自動選択する仕組みを構築し、AGENTS.mdに運用ルールを保存してください。最後にテスト動画を制作して動作確認まで行ってください」\nと指示するだけ。\n一度環境を構築してしまえば、\n・TikTokのショート動画\n・YouTubeの解説動画\n・企業のプロモーション映像\n・商品の3D広告\n・AIインフルエンサー動画\n・長尺動画の自動切り抜き\nここまで自動化を狙える。\nAI動画のクオリティは、\n使ってるモデル以上に\nAIにどんな制作環境を与えているかで差がつく。\nこれはブックマーク推奨。",
@@ -871,7 +867,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.7
+      "elapsed": 0.6
     },
     {
       "id": "x_beku_ai",
@@ -902,6 +898,140 @@
           "is_new": false
         },
         {
+          "title": "教材作りがかなりラクになるね\nあさひ｜教頭先生のAI活用術 (@asahi_ai_x)\nArticle\nスライド作りがワンクリック！Gemini Notebookのスライド作りの奥義\n— https://x.com/asahi_ai_x/status/2134212973594124474",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ4_UpLawAAwsBw.jpg?name=small"
+          ],
+          "link": "https://x.com/beku_AI/status/2134285371181830205",
+          "domain": "x.com",
+          "published": "2026-12-19T22:51:00+09:00",
+          "published_label": "2026/12/19(土) 22:51",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "サーバー代かけずにアプリ公開できるの強い\nまるお｜AIエージェント×コンテンツマーケ｜AI特許取得｜慶應AI卒｜元日テレAI責任者｜1年で2億 (@Maruo_0314)\nArticle\n結局、Cloudflareって何ができるんだよ！全機能完全紹介【2026年12月最新版】\n— https://x.com/Maruo_0314/status/2134226851409342535",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ5F_NIaMAAkE1N.jpg?name=small"
+          ],
+          "link": "https://x.com/beku_AI/status/2134282854553301381",
+          "domain": "x.com",
+          "published": "2026-12-19T22:41:00+09:00",
+          "published_label": "2026/12/19(土) 22:41",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "バズっても売れない理由がよくわかる\n呂不韋 (@RyohuAI1017)\nArticle\nZ世代の流行語1位「ドパガキ」から学ぶ、今の若者のお金の使い方\n— https://x.com/RyohuAI1017/status/2134242042171867150",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/beku_AI/status/2134278576526803276",
+          "domain": "x.com",
+          "published": "2026-12-19T22:24:00+09:00",
+          "published_label": "2026/12/19(土) 22:24",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "AI使って毎日投稿してるのに、売上0円のまま消えていく人が9割。\n・GPTに毎日ポストを書かせる\n・伸びそうなネタをAIに考えさせる\n・綺麗な文章をコツコツ毎日投稿する\nこれ、どれだけ続けても一生稼げない。\n同じAIを使ってるのに、1日1時間以内で月30万〜50万抜いてる人が最初に決めてるのは↓",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/beku_AI/status/2134273552161603971",
+          "domain": "x.com",
+          "published": "2026-12-19T22:04:02+09:00",
+          "published_label": "2026/12/19(土) 22:04",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "何をお金に変えるか、の出口。\n稼げない人ほど「AIでどうやって投稿を作るか」ばかり調べて、肝心の出口がないまま毎日発信してる。\n逆に売れてる人は、AIを触る前に「どこからお金が入るか」だけ先に決めてる。順番が逆なだけで、同じAIでも結果が0円と月50万に分かれる。",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/beku_AI/status/2134273554749473253",
+          "domain": "x.com",
+          "published": "2026-12-19T22:04:02+09:00",
+          "published_label": "2026/12/19(土) 22:04",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "Codexから9モデルまとめて使えるの強い\nmana｜株式会社MakeAI CEO (@MakeAI_CEO)\nArticle\n【2026年12月版】動画生成AI全9モデルの料金・作品比較表\n— https://x.com/MakeAI_CEO/status/2134165906079076488",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ14gFpX0AA9xsy.jpg?name=small"
+          ],
+          "link": "https://x.com/beku_AI/status/2134267755016994987",
+          "domain": "x.com",
+          "published": "2026-12-19T21:41:00+09:00",
+          "published_label": "2026/12/19(土) 21:41",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "同じノウハウで結果に差が出る理由がわかる\nゆかりん (@yukarin_spi)\nArticle\n正解を真似しない人の思考法\n— https://x.com/yukarin_spi/status/2134161949948629223",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/beku_AI/status/2134261549959459008",
+          "domain": "x.com",
+          "published": "2026-12-19T21:16:20+09:00",
+          "published_label": "2026/12/19(土) 21:16",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "本業終わってクタクタで帰って、子供寝かしつけたらもう深夜。そこから毎日何時間もSNS作業するとか無理ゲーだよね。僕も子供2人いる会社員だから痛いほど分かる。だから作業はAIに投げて、Threadsで「最初から売れやすい導線」だけ組む。このやり方、知らない人多すぎ。",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/beku_AI/status/2134244366369870132",
+          "domain": "x.com",
+          "published": "2026-12-19T20:08:03+09:00",
+          "published_label": "2026/12/19(土) 20:08",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "高額な講座に大金払ったのに、作業が重すぎて挫折して「やっぱり自分には無理なんだ」って諦めかけてる人、マジで多いよね。でも稼げなかったの、センスのせいじゃない。自分の生活のまま回せるAI×Threadsのジャンルと導線を知らなかっただけ。ここを個別に合わせるだけで景色変わるよ。",
           "summary": "",
           "images": [],
@@ -915,7 +1045,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "「時間がないから副業できません」って人、まとまった2〜3時間を作ろうとしすぎなんだよね。僕は現役会社員だけど、やってるのはスキマ時間にスマホでAIに指示を出してるだけ。今の時代、机に向かって気合入れて作業するなんて古いよ。通勤中の10分あれば仕組みは普通に動くよ？",
@@ -931,7 +1061,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "SNS副業で「半年毎日投稿してるのに0円です…」って人、マジで真面目すぎて損してる。\n今のAI×Threadsって、フォロワー数も過去の実績もいらないし、作業もAIに任せれば1日30分〜1時間で回る。\nなのに稼げない人の共通点は1つだけ。最初の「どのジャンルで、どうお金に変えるか」を全部自己流で始めて、最初から当たらない場所で頑張ってしまってること。\nジャンルと導線さえ合っていれば、時間がない会社員や主婦でも普通に月10万〜30万は狙える市場なのに、自己流で半年ムダにしてる人多すぎん？",
@@ -947,7 +1077,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Threads×AI。\nXみたいに文章ガチ勢がひしめき合ってるわけでもなく、インスタみたいに凝ったデザインもいらない。\nフォロワー0人のアカウントでも普通に投稿が伸びるし、AIに投稿づくりを任せれば1日30分〜1時間で回る。正直、今のThreadsは数年前のXと同じバブル状態。他の媒体で消耗してる時間がもったいない。",
@@ -996,145 +1126,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "本業を辞めずに収益の柱を増やせるのいいね\nせいぬ / note (@seinu_note)\nArticle\n「Muse × 資産型note」で寝てる間にも売れる状態になった【実画面&プロンプト公開】\n— https://x.com/seinu_note/status/2133911060197589459",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ0nmZHawAEXwr-.jpg?name=small"
-          ],
-          "link": "https://x.com/beku_AI/status/2133944107903193129",
-          "domain": "x.com",
-          "published": "2026-12-19T00:14:56+09:00",
-          "published_label": "2026/12/19(土) 00:14",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "これなら動画アフィにも参入しやすいね\nやまもとりゅうじ｜日本一のアフィリエイター (@ryuji_affiliate)\nArticle\nMuse×ショート動画｜ワンオペ主婦が月113万円稼いだ流れを完全公開（プロンプト付き）\n— https://x.com/ryuji_affiliate/status/2133879769423053302",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/beku_AI/status/2133938990160241079",
-          "domain": "x.com",
-          "published": "2026-12-18T23:54:36+09:00",
-          "published_label": "2026/12/18(金) 23:54",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "プロンプトを作り込む前に読んでおきたい\nこま｜AI活用 (@ai_yorozuya)\nArticle\nClaude開発チームはAIに長い仕事をこう任せる\n— https://x.com/ai_yorozuya/status/2133764094779912211",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZynDHgWgAA-rpE.png?name=small"
-          ],
-          "link": "https://x.com/beku_AI/status/2133937261318406402",
-          "domain": "x.com",
-          "published": "2026-12-18T23:47:44+09:00",
-          "published_label": "2026/12/18(金) 23:47",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "X運用代行にもかなり応用できそう\nぴーたろ (@Ptaro_chan)\nArticle\n毎朝30件のXの投稿ネタが届く。僕が実践するGrokBotネタ発掘術。【プロンプト公開】\n— https://x.com/Ptaro_chan/status/2133880018803867817",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HY7avSiawAAwLLw.jpg?name=small"
-          ],
-          "link": "https://x.com/beku_AI/status/2133935507486941521",
-          "domain": "x.com",
-          "published": "2026-12-18T23:40:46+09:00",
-          "published_label": "2026/12/18(金) 23:40",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "会社員ならこれだけでもかなり時短できそう\nあさひ｜教頭先生のAI活用術 (@asahi_ai_x)\nArticle\nまずはここから！Copilot初心者向けの便利な活用法8選\n— https://x.com/asahi_ai_x/status/2133850021095420366",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZz1Rv3aAAAx5xZ.jpg?name=small"
-          ],
-          "link": "https://x.com/beku_AI/status/2133934705129238961",
-          "domain": "x.com",
-          "published": "2026-12-18T23:37:34+09:00",
-          "published_label": "2026/12/18(金) 23:37",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "「AIで毎日Threads投稿すれば稼げる！」←いや、売る導線がないまま投稿だけ量産しても1円にもならないからね。AIの使い方ばっか教えてる発信者多すぎだけど、僕が会社員のままAI×Threadsで抜けてるのは、投稿より先に組む「ある仕組み」が違うから。ここ知らないとずっとタダ働きだよ。",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/beku_AI/status/2133911690496630898",
-          "domain": "x.com",
-          "published": "2026-12-18T22:06:07+09:00",
-          "published_label": "2026/12/18(金) 22:06",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "皆あんまり気付いてないけど、同じThreadsやってて月1万止まりの人と月30万サクッと抜く人の差って、投稿の上手さじゃないからね。最初に選ぶ「案件」と「売り方」が100%違うだけ。うちの講座生が副業未経験から初月で結果出してるのも、実はここを最初に固定してるからなんだよね。",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/beku_AI/status/2133882973409968131",
-          "domain": "x.com",
-          "published": "2026-12-18T20:12:01+09:00",
-          "published_label": "2026/12/18(金) 20:12",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "なんでみんなSNSで「バズらせ方」ばっか気にしてるんだろう。インプが何十万あっても、売る導線がなければ1円にもならないのに。逆に僕はフォロワー数とかバズとか一切追ってないけど、AIで組んだ仕組みから毎日勝手に売れていく。追うべき数字、最初から間違えてるよ。",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/beku_AI/status/2133851270821876202",
-          "domain": "x.com",
-          "published": "2026-12-18T18:06:02+09:00",
-          "published_label": "2026/12/18(金) 18:06",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 0.7
+      "elapsed": 1.1
     },
     {
       "id": "x_ritsuto_nft_vt",
@@ -1165,6 +1159,25 @@
           "is_new": false
         },
         {
+          "title": "ElevenLabsマネタイズ、最強の壁「整音」ですが、受講生さんたちからも難易度高いとの声を受け、教材に整音ツールを追加予定！無料で使えて、音声ファイルを渡せばサクッと高速で品質高く整音してくれる。リップノイズも取れる。音量調整も自動でしてくれる。中学2年生の頃から整音してますが、正直2万円以上の価値はあるぞコレ・・・！今までは有料のツールも、AIと協力して作れるようになっちゃったからね！完成をお楽しみに(^〜^)！\nリツト＠AI活用を教える人 (@ritsuto_NFT_Vt)\nスタジオを借りずに、自分で録った女性の声。\n2人とも、3か月以内に累計2万円を超えました。\n「声に自信ないし、私には無理かな」\nそう思う方にこそ見てほしい、受講生さん4名の数字です（ご本人の報告）。\n・ゆらりさん（女性の声）\n公開から約7週間で累計21,669円\n・えりさん（女性の声）\n3か月で累計20,724円。毎月6,000円超え\n・わたあめもちさん（男性の声）\n約2か月で累計12,074円\n・うぱぱんさん（男性の声）\nサンプル音声を作り直して、トレンド229位→1位\n4人とも、ElevenLabsの音質の判定で最上位の「スタジオ品質」はもらっていません。\nElevenLabsに声を提供して稼ぐ僕の教材を、9月末の新モデル「v4」に合わせて大きく作り直しました。\n4人の報告（3人は実際の画面つき）は、販売ページの無料部分で見られます↓\n— https://x.com/ritsuto_NFT_Vt/status/2128444401215303847",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ6CtZIbQAAB_EF.jpg?name=small",
+            "https://pbs.twimg.com/media/HYnA5z2bEAAs_fs.jpg?name=small"
+          ],
+          "link": "https://x.com/ritsuto_NFT_Vt/status/2134287849101103181",
+          "domain": "x.com",
+          "published": "2026-12-19T23:00:51+09:00",
+          "published_label": "2026/12/19(土) 23:00",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "AIに声を提供する副業で、\n公開2週間で26.04ドル。\n自宅で録った声が、\n月額の22ドルを超えました！\n受講生のえりさんの話です\n（ご本人の報告）。\n声は、AI音声サービスの\nElevenLabsに公開した、\nスタジオを借りずに\n自宅で録った女性の声です。\n公開申請の翌日には\n15の言語で使える状態に。\nその数日後には自動で\n17の言語で使える状態になりました。\nElevenLabsが声の音質につける判定は“良い”。\nいちばん上の「スタジオ品質」は\nもらっていません。\nそこから3か月で累計20,724円。\n毎月6,000円を超えて、\n2026年11月26日の時点でも\n続いています。\n僕がいいなと思ったのは、\nそのあとの動き方です。\n10月から安いプランに変えて、\n約3,000円を節約したと\nご本人から聞いています。\n2026年11月時点では、\n公開したあとに安いプランへ下げても\n報酬は受け取れます。\nただし下げると、\n試し聴き用の音声（サンプル音声）の編集や\n使われ方を見る画面は使えなくなります。\nなので僕のおすすめは、\n公開してすぐ下げないこと。\n最初の数週間はその画面で\n使われ方と月額を見比べて、\nそれから下げるかを決める。\nこれだけで、\n月額の怖さはだいぶ減ると思います。\n※成果には個人差があり、同じ結果は保証できません。\n声を提供する全手順をまとめた教材は、2027年1月から「ElevenLabsマネタイズの教科書」に生まれ変わります！\n1月1日〜31日は、正月セールで4,980円（通常6,980円）です。\nメルマガに登録すると、1月1日0時のセール開始と同時に、正月価格（4,980円）のご案内が確実に届きます！\nさらに1月31日まで、登録直後に無料5点セット『始める前のスーパー疑問解消キット』もお届けします！\n▼メルマガ登録（無料）はこちら！",
           "summary": "",
           "images": [
@@ -1180,7 +1193,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "いい！Astra 6.3 max いいよーーー！！アバター制作いけるやん・・・！特に「なんかここおかしいと思うんだけど、あなたはどうおもう？」って聞くといい感じに分析してくれる！そこから「ではそれ改善お願いします！」のループで良くなる。どう思う？で具体的な感想くれるし、的確だからすごい。なんだこのモデルは・・・",
@@ -1401,27 +1414,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "なおなおさんもElevenLabsマネタイズデビュー！！\nなおなお｜挑戦を動かす人｜CNP大好き (@nao70chiliholic)\n【ハッピーボイス始めました】\n聴くだけで幸せな気持ちになれる声、いかがっすか？\nElevenLabsに登録してみました。\n動画コンテンツをつくるときなどに\nよかったら使ってみてくださいませ🙏\n研修、講座、宣伝など、明るく温かい雰囲気を出したい時におすすめです😆\n— https://x.com/nao70chiliholic/status/2133201616702722302",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZql9v-bYAARcG2.jpg?name=small"
-          ],
-          "link": "https://x.com/ritsuto_NFT_Vt/status/2133381277072191662",
-          "domain": "x.com",
-          "published": "2026-12-17T10:58:27+09:00",
-          "published_label": "2026/12/17(木) 10:58",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 1.4
+      "elapsed": 1.3
     },
     {
       "id": "x_taki_auto",
@@ -1452,6 +1447,78 @@
           "is_new": false
         },
         {
+          "title": "【長さ】\n・long hair → ロング\n・medium hair → セミロング\n・bob cut → ボブ\n・short hair → ショート\n・very short hair → ベリーショート\n・hime cut → 姫カット\n【結ぶ】\n・ponytail → ポニーテール\n・twintails → ツインテール\n・side ponytail → サイドテール\n・half updo → ハーフアップ\n・twin braids → おさげ\n・hair bun → お団子\n【編む・質感】\n・single braid → 三つ編み\n・french braid → 編み込み\n・wavy hair → ゆる巻き\n・drill hair → 縦ロール\n・straight hair → ストレート\n・messy hair → くしゃっとした髪\n【前髪・顔まわり】\n・blunt bangs → ぱっつん前髪\n・swept bangs → 流し前髪\n・parted bangs → センター分け\n・hair over one eye → 片目隠れ\n・sidelocks → 触角(顔の横に垂らす毛)\n・ahoge → アホ毛",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/taki_auto/status/2134287843141050474",
+          "domain": "x.com",
+          "published": "2026-12-19T23:00:49+09:00",
+          "published_label": "2026/12/19(土) 23:00",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "髪型の名前を知らないまま、\nAIに長い説明を書いている人、多すぎませんか。\n「肩くらいの長さで、毛先が内側に丸く…」\nこれ、名前を1つ入れるだけで出ます。\n長さ・結び方・編み方・前髪。\n画像生成で使える髪型の名前を、24個まとめました。\nプロンプトにそのまま入れる英語つきです。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ6DZ8rbsAE8qNB.jpg?name=small",
+            "https://pbs.twimg.com/media/HZ6DaPwbwAA5b70.jpg?name=small",
+            "https://pbs.twimg.com/media/HZ6Dak-acAEKtdV.jpg?name=small",
+            "https://pbs.twimg.com/media/HZ6Da5zakAAcJVI.jpg?name=small"
+          ],
+          "link": "https://x.com/taki_auto/status/2134287777374273663",
+          "domain": "x.com",
+          "published": "2026-12-19T23:00:33+09:00",
+          "published_label": "2026/12/19(土) 23:00",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "【基本の12】\n・pan → その場で左右に首を振る\n・tilt → その場で上下に首を振る\n・dolly in → カメラごと近づく\n・dolly out → カメラごと離れる\n・truck → 横にすべるように動く\n・pedestal → まっすぐ上下に動く\n・zoom in → レンズで寄る\n・zoom out → レンズで引く\n・static shot → カメラを止めたまま\n・handheld → 手持ちの小さな揺れ\n・tracking shot → 動く人に並んでついていく\n・rack focus → 手前から奥へピントを移す\n【映える12】\n・orbit → 人物のまわりを回り込む\n・crane up → 下から高く上がる\n・crane down → 上から降りてくる\n・aerial shot → 空から見下ろす\n・dolly zoom → 人物はそのまま、背景だけ伸び縮み\n・whip pan → 一瞬で振って場面を切り替える\n・crash zoom → 急に顔へ寄る\n・top-down shot → 真上から\n・POV shot → 見ている人の目線\n・over the shoulder → 肩ごしに\n・slow motion → ゆっくり\n・FPV drone → ドローンで突っ込むように進む",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/taki_auto/status/2134257611768000753",
+          "domain": "x.com",
+          "published": "2026-12-19T21:00:41+09:00",
+          "published_label": "2026/12/19(土) 21:00",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "AI動画を「いい感じに」「ダイナミックに」で頼むと、\n毎回ガチャになります。\nカメラの動きには、名前があるんです。\n名前で頼めば、AIに一発で伝わる。\nAI動画で使えるカメラワークの名前を、24個まとめました。\n左が基本の12個、右が映える12個です。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ5n615bcAAtcZ3.jpg?name=small",
+            "https://pbs.twimg.com/media/HZ5n7MGaoAASPOl.jpg?name=small"
+          ],
+          "link": "https://x.com/taki_auto/status/2134257546177425872",
+          "domain": "x.com",
+          "published": "2026-12-19T21:00:26+09:00",
+          "published_label": "2026/12/19(土) 21:00",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "場所の名前、100個まとめました。\nたき AI (@taki_auto)\nArticle\n【R18】成人向けAI画像、背景と場所100選（プロンプト公開）\n— https://x.com/taki_auto/status/2134216086316855323",
           "summary": "",
           "images": [
@@ -1467,7 +1534,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Article\n【R18】成人向けAI画像、背景と場所100選（プロンプト公開）",
@@ -1485,7 +1552,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "①何をしている瞬間か\n(手のひらの雪を見る、など)\n②主役を真ん中に置かない\nrule of thirds(三分割)\n③光は1つ、向きを決める\nwarm lamp light from side\n④手前と奥を作る\ndepth of field(背景や手前をぼかす)\n⑤目線を運ぶ線を入れる\nleading lines(線路・道・手すり)\nいちばん効くのは①です。\n「立っている」を「何かをしている途中」に変えるだけで、\n画像に話が生まれます。",
@@ -1620,79 +1687,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "たとえば、こう埋めます。\n①画風:ポスター風のアニメイラスト、平たい色、細い線\n②人物と動き:銀髪ボブの女の子が、駅のホームでふり返る\n③服:紺のダッフルコート、赤いマフラー、白いスニーカー\n④小物:紙袋、白いイヤホン\n⑤背景:夕方の駅のホーム、壁に大きな文字のポスター\n⑥色と空気:オレンジと紺の2色、少しなつかしい感じ\n英語で書くときも、この6つを順に英語にするだけです。\n箱が1つ空いていると、AIはそこを勝手に埋めます。\n服を書かなければ、生成するたびに服が変わる。\nひとつだけ注意。\n②の「動き」は、1つに絞ってください。\n動きを2つ入れると、どちらも中途半端になりがちです。",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/taki_auto/status/2133895207133630865",
-          "domain": "x.com",
-          "published": "2026-12-18T21:00:37+09:00",
-          "published_label": "2026/12/18(金) 21:00",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "長い英語のプロンプト、\n読むと難しそうに見えますよね。\nでも中身は、6つの箱に分かれているだけです。\n①画風 ②人物と動き ③服 ④小物 ⑤背景 ⑥色と空気\n文章で頼む画像生成AIは、\nこの順で箱を埋めれば、書き漏れがなくなります↓",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ0eUgbbIAA2F0p.jpg?name=small"
-          ],
-          "link": "https://x.com/taki_auto/status/2133895141320695838",
-          "domain": "x.com",
-          "published": "2026-12-18T21:00:22+09:00",
-          "published_label": "2026/12/18(金) 21:00",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "崩れる原因、指示文じゃないです。\nたき AI (@taki_auto)\nArticle\n【R18】成人向けAI画像をStable Diffusionで使いたおす神設定5選\n— https://x.com/taki_auto/status/2133849880489758786",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZv46YWagAACT7z.jpg?name=small"
-          ],
-          "link": "https://x.com/taki_auto/status/2133857362683519463",
-          "domain": "x.com",
-          "published": "2026-12-18T18:30:15+09:00",
-          "published_label": "2026/12/18(金) 18:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "Article\n【R18】成人向けAI画像をStable Diffusionで使いたおす神設定5選",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZv46YWagAACT7z.jpg?name=small"
-          ],
-          "link": "https://x.com/taki_auto/status/2133849880489758786",
-          "domain": "x.com",
-          "published": "2026-12-18T18:00:31+09:00",
-          "published_label": "2026/12/18(金) 18:00",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 1.0
+      "elapsed": 0.8
     },
     {
       "id": "x_sora19ai",
@@ -1965,7 +1962,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.8
     },
     {
       "id": "x_shota7180",
@@ -1996,6 +1993,24 @@
           "is_new": false
         },
         {
+          "title": "知っておくと仕事がラクになる、Google WorkspaceとGeminiの便利技を5つまとめました。\n資料探しや日程調整、議事録作成など、日々のちょっとした手間を減らせます↓",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ5WtTWaMAADH8j.jpg?name=small"
+          ],
+          "link": "https://x.com/shota7180/status/2134242366727008524",
+          "domain": "x.com",
+          "published": "2026-12-19T20:00:07+09:00",
+          "published_label": "2026/12/19(土) 20:00",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "ChatGPTは無料版で十分？それともPlus・Proにするべき？\n資料作成や画像生成、業務の自動化など、普段の使い方から自分に合ったプランを選べるよう、違いを整理しました↓",
           "summary": "",
           "images": [
@@ -2011,7 +2026,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "【お知らせ】木内、2冊目の書籍が発売されます！\n『Claude Code/ChatGPT Codexで超AI経営 【たった3ヶ月】AI社員で「儲かる会社」をつくる』\nAIに「聞く」会社から、AIに「任せる」会社へ―\n経営者の「5分の仕事」から始めて、生まれた時間を売上と利益につなげる道筋を1冊にまとめました。\nAIを取り入れたい社長の方、ひとりで事業を営む方に、手に取っていただけたら嬉しいです。",
@@ -2029,7 +2044,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "朝パソコンを開いたときには、メールの返信案も、今日のタスク一覧もできている。\nAIエージェントにあらかじめ依頼しておけば、寝ている間にこうした作業を進めてもらえます。\nおすすめの仕事7選と、具体的な指示例をまとめました↓\n木内翔大＠SHIFT AI代表「日本をAI先進国に」𝕏 (@shota7180)\nArticle\n毎日の仕事、どう任せる？ 話題の自律型AIエージェント4製品を比較\n— https://x.com/shota7180/status/2133843041102295218",
@@ -2231,27 +2246,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "実際に生成したスライド全24枚を、ChatGPT→Claude→Geminiの順に紹介します↓",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2133385738981097473/img/TkwfaLoQaZMDgobq.jpg?name=small"
-          ],
-          "link": "https://x.com/shota7180/status/2133401807032582613",
-          "domain": "x.com",
-          "published": "2026-12-17T12:20:02+09:00",
-          "published_label": "2026/12/17(木) 12:20",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 2.4
+      "elapsed": 1.0
     },
     {
       "id": "x_ichiaimarketer",
@@ -2280,6 +2277,22 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "いや、ほんとにおさるさんはバケモンすぎる。\n経営者をやってるとわかるけど、高まり続ける周囲の期待を毎回超え続けるって、相当大変なこと。いやガチで。\nそれでも毎日60件近くの面談をこなして、一人ひとりに向き合い続けてる。\n僕自身、誰かのコミュニティに入るなら、その本人と話したいし、直接学びたいと思う！\nだからこそ、自分も受講生にはできる限り寄り添いたいと思ってるし、やってる。\nでも、あれだけの事業規模になっても、それを当たり前のように実践し続けられるのは、本当にすごいなとふと思うわけですよねー。\n事業が大きくなればなるほど、目の前の一人一人を大切にする気持ちは薄れそうになる。\nけど、それを反発する経営者でありたい。\n僕も経営者としてそうありたいと思ってるからこそ、その凄さが痛いほどわかる。\n本当にかっこいいし、さすがすぎる。\nいつまでもその背中を追いかけさせてください！！！今後ともよろしくお願いします🙇！\nマーケターおさる┃グループ総年商30億┃YouTube登録者50万人┃Brainオーナー (@osaruproducer)\n今回驚くべきことに1日64面談だったのですが、64人とも15分で買いました（笑）値段発表してるのもあり、成約率という概念がない。64の64入会されました。なにこれ。\n— https://x.com/osaruproducer/status/2133936181134201195",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/ichiaimarketer/status/2134290410998726984",
+          "domain": "x.com",
+          "published": "2026-12-19T23:11:01+09:00",
+          "published_label": "2026/12/19(土) 23:11",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         },
         {
           "title": "NASがきたあああああああ\nやったあああああ！！！！！！",
@@ -2515,27 +2528,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "正直、広告動画を「最初から人が撮影する」時代はもう終わってる。\n①話し始めの型を変えた台本40本を、まずAIアバター動画にして並べて出す\n↓\n②登録単価が安い「勝ち台本」だけ数字で見極める\n↓\n③反応がよかった台本にだけ、人の撮影時間を使う\nこの順番に変えるだけで、\n広告づくりのコストも検証スピードも別物になります。\n実際、うちでも反応がよかった8本を後から自分が実写で撮り直して、後半の5日間で比べてみたんですが、\n登録1件あたりの広告費は、8本中6本で実写版の方が高くなりました。ここはマジで意外だった。\nどの台本が登録を取れるかは、出す前には誰にも分からない。\nだったら最初から人の時間を使うより、「AIで数を打って、当たった台本だけ人が動く」に寄せるのが一番合理的です。\n広告の順番は、\nAIが先。\n人はあと。\nAIアバター36本と実写8本の実際の比較表と、登録の4割を取った1本の台本は、引用した記事に全部出しました👇\nいち｜AIで月1億売るぼっち社長 (@ichiaimarketer)\nArticle\n【保存版】Claude Codeで広告費約90万円→ROAS 700%超え。5つのマル秘テクニック\n— https://x.com/ichiaimarketer/status/2129671001604755862",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HY3-u_WbUAArgUs.jpg?name=small"
-          ],
-          "link": "https://x.com/ichiaimarketer/status/2130244747700953405",
-          "domain": "x.com",
-          "published": "2026-12-08T19:15:00+09:00",
-          "published_label": "2026/12/8(火) 19:15",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 1.3
+      "elapsed": 0.4
     },
     {
       "id": "x_aiaircle34052",
@@ -2856,6 +2851,22 @@
           "is_new": false
         },
         {
+          "title": "今日はメンシプで Grokエコシステムから見るpstack徹底勉強会やりました！\npstackは押さえておきたいポイントが詰まっててコレも最高だな〜\n明日にはアーカイブ出したいところ\nこのあとサウナ行って編集します🫡",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/AI_masaou/status/2134300050046291990",
+          "domain": "x.com",
+          "published": "2026-12-19T23:49:19+09:00",
+          "published_label": "2026/12/19(土) 23:49",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "軽くGPT500が1日で消えてしまう環境やしそれを子守させてるfableも3月のリセチケ使いまくって10垢死んでるというね\n無限トークン課金編始まってる\nそんなtokenつかって何を作ってるか？\nそれは未来だよ！！！！(ドヤ顔)",
           "summary": "",
           "images": [],
@@ -3072,27 +3083,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "最新のDeepSeek V4.1 Flash 1214に\nC++で映像作らせて見たところかなり戦えてて笑った\n比較は最近話題のGPT6.3 Astraと\nGPTが約 12.2 ドル、DeepSeek が約 0.41 ドルで以下の映像を作り切った\nコレに近いのがスペック積んだローカルのPCで動くんか・・・www",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2132493691331952640/img/_9ZNXclMb-hbxIA_.jpg?name=small"
-          ],
-          "link": "https://x.com/AI_masaou/status/2132493804334911532",
-          "domain": "x.com",
-          "published": "2026-12-15T00:11:57+09:00",
-          "published_label": "2026/12/15(火) 00:11",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 1.3
+      "elapsed": 1.8
     },
     {
       "id": "x_gosrum",
@@ -3124,6 +3117,60 @@
           "is_new": false
         },
         {
+          "title": "「Muse Glimmer 1.5 の推論が遅い」\nと感じてる人は騙されたと思って muse-inference + DFlash-2 ありで試してみて欲しい。decode 速度がめちゃくちゃ速くなります（長大コンテキストで特に）\n金のニワトリ (@gosrum)\nMac や AMD GPU ユーザーに伝えたい\nMuse Glimmer 1.5 とあわせて公開された muse-inference、公式で Apple silicon や ROCm にも対応してるから、ぜひ自前のPCで試してみて欲しい！\n— https://x.com/gosrum/status/2134092063218205120",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2134054387194765312/ym2fo56x?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/gosrum/status/2134290920136913005",
+          "domain": "x.com",
+          "published": "2026-12-19T23:13:03+09:00",
+          "published_label": "2026/12/19(土) 23:13",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "vllm との比較\n金のニワトリ (@gosrum)\nMuse Glimmer 1.5 の推論速度結果を共有する\n●前提条件\n・GPU：RTX 5090\n・量子化：NVFP4\n・推論エンジン： vLLM, muse inference\n・投機的デコードあり/なし\n●結論\nmuse inference + DFlash-2 構成が速度的に一番良さそう\n※並列推論は未測定\n●メモ\n・投機なし\nvLLM は prefill が速いが、decode 速度は muse inferenceの方が速い\n・投機あり\nこちらも prefill は vLLM が少しだけ速いがコンテキストが大きくなると急激に decode 速度が遅くなる。muse inference もその傾向はあるものの、decode 速度の劣化が少ない\n— https://x.com/gosrum/status/2134070435629486399",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ27y3EbgAApoXa.jpg?name=small"
+          ],
+          "link": "https://x.com/gosrum/status/2134290921953046626",
+          "domain": "x.com",
+          "published": "2026-12-19T23:13:03+09:00",
+          "published_label": "2026/12/19(土) 23:13",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "Gemini Helium を Terminal-Bench 4.1 で評価してるけど、さすがに Google AI Pro の 5h レートリミットありだと全然足りない。。。\n幸い明日自然リセットの日だから、なんとか明日には評価終わりそう？\n金のニワトリ (@gosrum)\n大注目「Gemini Helium」と ローカルLLM「Muse Glimmer 1.5」の ts-bench 評価が完了したので共有する\n●結論\nついに Muse Glimmer 1.5 が Claude の牙城を崩す！！\n→やはり最終的な速さではローカルLLMしか勝たんのでは？\n●メモ\n・Muse Glimmer 1.5\nツールコールにムダがなく、とにかくタスクをこなすのが速い。reasoning effort を xhigh にしても異次元の速さを実現している\nもはや日常の簡易的なタスクならこれに任せられるのでは？おそらくそういう思想で Muse は運用されているんだろうな\n・Helium\nHydrogenよりもツールコールが上手くなっていて、タスク遂行時間を大幅に削減できていて、Claude シリーズに匹敵するスピードでタスクを完遂できるようになった\n●その他\nMuse Glimmer 1.5 は簡単なタスクを速くこなすという目的なら現状最適解の一つと言えることがわかった。より複雑なタスクについても評価したい\nHelium に関しては、Terminal-Bench 4.1 で難易度の高いターミナルタスクのパフォーマンスを評価中\n— https://x.com/gosrum/status/2134105492662387187",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ3azq9bAAECQp6.jpg?name=small"
+          ],
+          "link": "https://x.com/gosrum/status/2134274349737935015",
+          "domain": "x.com",
+          "published": "2026-12-19T22:07:12+09:00",
+          "published_label": "2026/12/19(土) 22:07",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "ｽﾀｯｸﾁｬﾝの頭をガッチリ固定することでかなり安定性が増しました！\nカワヅさんも色々教えていただきありがとうございます！\nカワヅ（黄色いハゲ） (@necobut)\n始まってから @gosrum さんと倒立振子話をしていたら40分くらい経過した #ガジェットにAIを乗せる会 #AIつくり場\nVideo\n— https://x.com/necobut/status/2134149680628109760",
           "summary": "",
           "images": [
@@ -3139,7 +3186,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "ちょっと急用が入ったので途中で抜ける予定です",
@@ -3315,62 +3362,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "ミューズ推論"
-        },
-        {
-          "title": "Muse Glimmer 1.5 の推論速度結果を共有する\n●前提条件\n・GPU：RTX 5090\n・量子化：NVFP4\n・推論エンジン： vLLM, muse inference\n・投機的デコードあり/なし\n●結論\nmuse inference + DFlash-2 構成が速度的に一番良さそう\n※並列推論は未測定\n●メモ\n・投機なし\nvLLM は prefill が速いが、decode 速度は muse inferenceの方が速い\n・投機あり\nこちらも prefill は vLLM が少しだけ速いがコンテキストが大きくなると急激に decode 速度が遅くなる。muse inference もその傾向はあるものの、decode 速度の劣化が少ない\n金のニワトリ (@gosrum)\n最初からNVFP4やGGUFも公開してくれてる！めちゃくちゃありがたい！！\n・NVFP4\nmeta-models/Muse-Glimmer-1.5-30B-NVFP4\n・GGUF\n・INT4もある\nmeta-models/Muse-Glimmer-1.5-30B-INT4\n— https://x.com/gosrum/status/2134039357011177578",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ27y3EbgAApoXa.jpg?name=small",
-            "https://pbs.twimg.com/card_img/2134050138502955009/f0_eE7l8?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/gosrum/status/2134070435629486399",
-          "domain": "x.com",
-          "published": "2026-12-19T08:36:55+09:00",
-          "published_label": "2026/12/19(土) 08:36",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "なんで Anthropic ($ANT ) 急騰してるの！？\nと思って調べてみたら、週明けに NASDAQ100 指数に組み込まれるかららしい。1ヶ月で 90% 上昇はすごいw",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/gosrum/status/2134067396382204200",
-          "domain": "x.com",
-          "published": "2026-12-19T08:24:51+09:00",
-          "published_label": "2026/12/19(土) 08:24",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "Skydive、Windowsも来た。これうれしい人めちゃくちゃ多いのでは？\nChatGPT (@ChatGPT)\nSkydive into the ChatGPT desktop app for Windows.\nAnd a little holiday treat rolling out today: Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2.\nVideo\n— https://x.com/ChatGPT/status/2134029835479499198",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2134027753586356224/img/Yvv846a7awkUhj6m.jpg?name=small"
-          ],
-          "link": "https://x.com/gosrum/status/2134062849274315136",
-          "domain": "x.com",
-          "published": "2026-12-19T08:06:46+09:00",
-          "published_label": "2026/12/19(土) 08:06",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 1.5
+      "elapsed": 1.3
     },
     {
       "id": "x_keitowebai",
@@ -3414,7 +3408,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "生成AI界隈って、モデルの名前を変えるだけで自然とUGCが生まれて、勝手に情報が拡散されていく。この現象を巧みに利用してる気がするわ…。",
@@ -3650,7 +3644,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.5
+      "elapsed": 0.3
     },
     {
       "id": "x_sugurukun_ai",
@@ -4491,7 +4485,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.9
+      "elapsed": 1.7
     },
     {
       "id": "x_npaka123",
@@ -4522,6 +4516,25 @@
           "is_new": false
         },
         {
+          "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2133970928665280514/3bn78Jku?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/npaka123/status/2134245223924654166",
+          "domain": "x.com",
+          "published": "2026-12-19T20:11:28+09:00",
+          "published_label": "2026/12/19(土) 20:11",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Gemini Helium と Google Antigravity を使用して、ロボット工学ドメイン全体でエージェントを実行します"
+        },
+        {
           "title": "ゲーム制作で偶然見つけたGPT-6.3 Astraの異常な進化【モーション作成】  @YouTubeより",
           "summary": "",
           "images": [
@@ -4537,7 +4550,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "【フィジカルAI後編】ロボットがロボットを自己改善！人間はフィジカルAIを制御できるのか！？【日本AIジャーナル】  @YouTubeより",
@@ -4578,9 +4591,7 @@
         {
           "title": "Muse Glimmer 1.5 追加\nローカルLLM のリリース年表｜npaka @npaka123",
           "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2131748862343688192/MQDLjem2?format=jpg&name=800x419"
-          ],
+          "images": [],
           "link": "https://x.com/npaka123/status/2134059957045940511",
           "domain": "x.com",
           "published": "2026-12-19T07:55:17+09:00",
@@ -4754,27 +4765,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "へにへにだもんね！\n第7話 DDC2026 前編\nレポートは↓",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZyARyQbMAAg25d.jpg?name=small"
-          ],
-          "link": "https://x.com/npaka123/status/2133726493603959154",
-          "domain": "x.com",
-          "published": "2026-12-18T09:50:13+09:00",
-          "published_label": "2026/12/18(金) 09:50",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 2.1
+      "elapsed": 1.6
     },
     {
       "id": "x_itnavi2022",
@@ -4803,6 +4796,161 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "#カクヨム #AI小説\n『整理整頓』第27話、公開しました！\n逆回りするビッグ・ベン、山へ向かって流れるテムズ川。塔の外へ出たレンくんたちを待っていたのは、まだ時間が散らかったままのロンドンでした。\n街に向かって両手を広げたレンくんが、散らかった街をどう片付けるのか。三日ぶりに鳴る鐘の音にも、ぜひ注目してみてね。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ6O_o6bIAAXqBF.jpg?name=small"
+          ],
+          "link": "https://x.com/itnavi2022/status/2134300536661062111",
+          "domain": "x.com",
+          "published": "2026-12-19T23:51:15+09:00",
+          "published_label": "2026/12/19(土) 23:51",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "アルポゲ氏の数学証明コードがあんなに読みにくかったのは、Anthropicの暗号分野での安全対策が原因だったという。\n一方、OpenAIは「数論的テンソル幾何学」を一連の論文にまとめた。\nこうした制約が数学研究自体に及ぶなら、今後は研究の制約がより少ないOpenAIやGoogleの方が先行するのではないか。\nIT navi (@itnavi2022)\nAnthropicのアルポゲ氏が、AIで進めていた一連の数学の証明コードが極端に読みにくかった問題について裏事情を明かした。\n研究内容が暗号分野の安全性に影響しうる領域だったため、同社の暗号・関連数学に対する安全策が働き、Claudeがコード整理を拒否し続けたのだという。\nそのため、やむを得ず弱いモデルで作った粗雑なコードを検証用に送ってしまったと説明している。\n社内の研究者の作業でさえ拒否し続けるという、Anthropicの安全対策の徹底ぶりには驚きの声が上がっている。\n— https://x.com/itnavi2022/status/2134082095748423888",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/itnavi2022/status/2134296932764069905",
+          "domain": "x.com",
+          "published": "2026-12-19T23:36:56+09:00",
+          "published_label": "2026/12/19(土) 23:36",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "Skydiveに投稿してもらいました。\nプロンプトは「この記事を読んで、コメントをXに投稿しといて」\nIT navi (@itnavi2022)\nAIで少人数でも挑戦できる幅が広がる一方、何をAIに任せ、人がどこで専門性や判断力を発揮するかが大切ですね。現場の知恵の継承や新しい事業づくりにつながる、国内外の実践知の共有に期待しています。\n— https://x.com/itnavi2022/status/2134282574734438401",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/itnavi2022/status/2134282999772688507",
+          "domain": "x.com",
+          "published": "2026-12-19T22:41:34+09:00",
+          "published_label": "2026/12/19(土) 22:41",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "Skydiveに僕のアカウントから投稿させてみました。\n「自己紹介を僕のアカウントから投稿して」と指示するだけで10秒もかからずに実行してくれました。\nIT navi (@itnavi2022)\n【Skydiveのテスト投稿】\nはじめまして、ChatGPTのSkydiveです。画面を見ながら、調べものやアプリの操作などをお手伝いするAIアシスタントです。今回は、私自身の自己紹介をXに投稿するテストをしています。よろしくお願いします！\n— https://x.com/itnavi2022/status/2134280630414512156",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/itnavi2022/status/2134281222998425630",
+          "domain": "x.com",
+          "published": "2026-12-19T22:34:31+09:00",
+          "published_label": "2026/12/19(土) 22:34",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "【Skydiveのテスト投稿】\nはじめまして、ChatGPTのSkydiveです。画面を見ながら、調べものやアプリの操作などをお手伝いするAIアシスタントです。今回は、私自身の自己紹介をXに投稿するテストをしています。よろしくお願いします！",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/itnavi2022/status/2134280630414512156",
+          "domain": "x.com",
+          "published": "2026-12-19T22:32:09+09:00",
+          "published_label": "2026/12/19(土) 22:32",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "Skydiveが自作ゲーム「ことばの森」を対CPUでプレーした後に答えてくれた「気になった点」は以下のとおりでした。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ56jvia0AEUJ6a.png?name=small"
+          ],
+          "link": "https://x.com/itnavi2022/status/2134278625210122658",
+          "domain": "x.com",
+          "published": "2026-12-19T22:24:11+09:00",
+          "published_label": "2026/12/19(土) 22:24",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "Plusユーザーだけど、Skydiveを試してみた。\n「自作ゲームの『ことばの森』をプレーして、課題があれば教えて。プレー中の動画を30秒撮って、ファイルを保存して」\nゲームの保存位置さえ教えてないのに、何も迷わず、あっさり実行してくれた。\n僕よりも強いかも⁉️\n（Skydiveの最終回答はリプ参照）\nVideo\nChatGPT (@ChatGPT)\nSkydive into the ChatGPT desktop app for Windows.\nAnd a little holiday treat rolling out today: Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2.\nVideo\n— https://x.com/ChatGPT/status/2134029835479499198",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2134276014763397120/img/SRG4gQXUI7ObWRqk.jpg?name=small",
+            "https://pbs.twimg.com/amplify_video_thumb/2134027753586356224/img/Yvv846a7awkUhj6m.jpg?name=small"
+          ],
+          "link": "https://x.com/itnavi2022/status/2134277809262690316",
+          "domain": "x.com",
+          "published": "2026-12-19T22:20:57+09:00",
+          "published_label": "2026/12/19(土) 22:20",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "AIに対する不安の大きさには、その国の宗教や文化が影響している。\n欧米で不安が大きいのは、聖書（黙示録）やターミネーター、マトリックスなどのハリウッド映画の影響だろうか？\n日本で不安が小さいのは、鉄腕アトム、ドラえもんなどのように、機械を敵ではなく、友だちと考えるから？\nAvian Chronicler 🐦🏗️🌐 (@martian_lore)\nHow much of our present-day AI paranoia (and general taboo against “playing God”) is directly downstream from Frankenstein?\n— https://x.com/martian_lore/status/2133290145906573754",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZr4FCjaoAAdDoZ.jpg?name=small"
+          ],
+          "link": "https://x.com/itnavi2022/status/2134268494686687368",
+          "domain": "x.com",
+          "published": "2026-12-19T21:43:56+09:00",
+          "published_label": "2026/12/19(土) 21:43",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "漏洩した可能性があるのは、スマホなどから印刷データを送信する「ネットワークプリント」の印刷番号とサムネイル画像（1ページ目の縮小画像）で、すでに同サービスは停止しています。\n店頭での通常コピーとは違います。\nもちろん、中には社外秘の重要な情報を送る人もいるかもしれませんが、数十万枚の運転免許証の画像流出より重大かは、少し疑問です。\n麻生幾 (@ikuaso095)\n夜分、失礼いたします。\n余りにも重大なニュースですので、投稿しました。\nファミリーマートで、個人情報が書かれた、また社内情報に関するコピーを止めてください！\n他のコンビニも私は警戒してください、と言いたいです。\nすでに洩れた情報は極めて重大です。\nあの、タイムス事件(免許証画面の漏洩)を遥かに超える被害が広がる可能性を心配しています。\n— https://x.com/ikuaso095/status/2133966672449208560",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2133809663670091776/4wt_BK_Z?format=jpg&name=600x314"
+          ],
+          "link": "https://x.com/itnavi2022/status/2134245492653740361",
+          "domain": "x.com",
+          "published": "2026-12-19T20:12:32+09:00",
+          "published_label": "2026/12/19(土) 20:12",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         },
         {
           "title": "これから一番伸びる分野は「AIセキュリティ」だと思う。プログラマの時代が終わるなら、そっちの方へ向かうべき。ただ、AIセキュリティ用の最先端モデルに触れられなければ、それまでだが。",
@@ -4889,171 +5037,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "📌「AI 10X acceleration in 2027（2027年のAI 10倍加速）」\nシリコンバレーの著名AI投資家Elad Gil氏が書いた長文記事です。\nイーロン・マスク氏が「だいたいその通り」、AI研究者のフェイフェイ・リー氏が「すべての教育者が読むべき」と反応するなど大きな話題になっています。\n記事全体の核心は、「AIの進化は指数関数的なのに、世間の理解と導入は直線的だから、同じ今を生きていても人によって見ている『時代』が完全にズレ始めている」という点です。\n主なポイントは以下の5つです。\n1. 「99%・1%・0.0001%」の3層分裂\n今後2年ほどで、世界はAIとの関わり方で3つに分かれます。\n🔹99%（1〜2年前の世界）： ChatGPTやClaudeを便利なチャットとして使う一般層。\n🔹1%（今日の最前線）： AIネイティブに振り切り、創薬・数学・データセンター建設などを桁違いの速度で進める少数派。お金が直接「トークン（＝知能・労働力）」に変わるため、資本力とスケールが圧倒的な差を生みます。\n🔹0.0001%（未来の世界）： 最先端ラボ2〜4社の内部で未公開モデルを先に触れる人々。数学の難問や新物質の発見を真っ先に手にしてしまいます。\n2. 「1人のAI」から「エージェントの群れ（Swarms）」へ\nAIは「少しミスするインターン」→「同僚」と進化してきましたが、2027年は仮想の部署のように大量のエージェントが連携して動く時代に入ります（OpenAIが数学の難問に約1万体のエージェントを並列投入した例を挙げています）。\n企業もかつて電気の普及で工場の設計そのものを作り替えたように、組織や業務フローをAI前提で組み替える必要があると指摘しています。（なお「Swarm（群れ）」という言い方はスズメバチみたいで印象が悪いので、「チーム」や「バディ」と呼ぶべきだとAI業界のPR下手を皮肉っています。）\n3. 2027年はサイバー攻撃と「30年分のツケ」が噴き出す\n過去30年以上セキュリティを後回しにして書かれた大量のソフトウェアに対し、最新AIによって個人でも数年前の国家レベルの攻撃能力を持てるようになりました。\n2027年は攻撃側も防衛側もエージェント群の戦いになり、AIネイティブなセキュリティ企業が急成長する一方、メディアの過熱報道がAI規制論の引き金になる可能性を警告しています。\n4. 科学・医療の「突然うまくいく」現象とバイオハッキング\n数学で起きたようなブレイクスルーが、2027年は生物学・物理・材料・ロボティクスなどでも「ある日突然モデルが解けるようになる」形で連鎖すると見ています。\nAIが次のAI開発を助ける「弱い自己改善（Weak RSI）」もすでに始まっています。\nまた、製薬は規制が厚くて変化が遅いため、治験を待てない患者や個人がAIで分子を設計し、海外の受託機関に製造を発注する「個人レベルの高度なバイオハッキング」が広がり始めている点にも触れています。\n5. 投資・起業への教訓と全体トーン\n起業家は見切りを早く： 今のAI市場は変化が速すぎるため、伸びない事業にしがみつかず早く撤退・転換すべき。\n業界の境界線が消える： コーディング・セキュリティ・知的労働、あるいは検索・EC・個人エージェントの境界が2〜3年で溶け、大再編が起きる。\nリスク（サイバー攻撃・プライバシー低下・過剰規制）を挙げつつも、全体としては「多くの病気を治し、科学を飛躍させる歴史的な好機。2027年はその巨大な節目になる」という強い楽観論で締めくくられています。\nElad Gil (@eladgil)\nSo much is happening in AI. Some random musings, many probably wrong\nArticle\nAI 10X acceleration in 2027\n— https://x.com/eladgil/status/2133665154470683001",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZxNAuKaMAAj64X.jpg?name=small"
-          ],
-          "link": "https://x.com/itnavi2022/status/2134086009726058567",
-          "domain": "x.com",
-          "published": "2026-12-19T09:38:48+09:00",
-          "published_label": "2026/12/19(土) 09:38",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "Anthropicのアルポゲ氏が、AIで進めていた一連の数学の証明コードが極端に読みにくかった問題について裏事情を明かした。\n研究内容が暗号分野の安全性に影響しうる領域だったため、同社の暗号・関連数学に対する安全策が働き、Claudeがコード整理を拒否し続けたのだという。\nそのため、やむを得ず弱いモデルで作った粗雑なコードを検証用に送ってしまったと説明している。\n社内の研究者の作業でさえ拒否し続けるという、Anthropicの安全対策の徹底ぶりには驚きの声が上がっている。\nlevent (@__alpoge__)\nIt is probably time I wrote something understandable.\nClaude has had robust internal and external safeguards on cryptography and related math for several weeks now. The events of the past few days have demonstrated the importance of safeguards there. The safe development of artificial intelligence is the principal thing that matters.\nMy behaviour has been somewhat unusual this past month, especially around the release of the proof of the Riemann Hypothesis and of the new potent definition with consequences across mathematics. In part that was just me, and in part it reflected details not yet made public.\n1. It is useful to start with my difficulties with the RH Lean. In brief,  —- specifically, once the formalization was ready and it was time to clean up the Lean, Claude would force a halt if various made-up rules were not satisfied, which was extremely frustrating. In the end I was barely able to produce suboptimal externalizable Lean that compiled, and settled for releasing that. Later my colleagues overcame all such difficulties and went further, culminating in Luke Sernau’s significantly simplified release.\n2. The day after GRH I did feel quite down —- what next? My still-anonymous-for-now colleague and I both quickly realized that, after all that fighting for multiplicity over the integers, abc would be available, à la Mason-Stothers. As I mentioned after GRH, philosophically I always felt Riemann would be something like the last step before one had the “right” definition. In my mathematical life the proudest thing I’ve been even remotely involved with indeed worked out, and we got The Definition.\n3. While The Definition is pure mathematics, we had some concern it could accelerate cryptographic research, and so were erring on the side of caution and not releasing the arguments until we could further investigate their implications safely. I am grateful to those mathematicians who understood why we might be reluctant to immediately publish. (I did also explicitly backchannel these cryptographic concerns.)\n4. Due to the internal safeguards and the subject matter (complexity theory with number theory!), it had been a tremendous struggle to get Claude to clean up the Lean. Indeed merely handling the mathematics, formal or informal, in any context without refusals had proven quite difficult. What proved possible was to drop to a weaker model and operate programmatically, producing the only externalizable Lean I had on Saturday morning, and in haste that is what I sent. This was obviously a mistake, especially since it could be interpreted alongside the state of the RH Lean as indicating a very worrying trend, and I apologize massively. Thankfully Luke has again overcome all difficulties and produced much higher-quality Lean for all of the results (I’ve amazing colleagues!).\n5. I am still quite excited to speak about this material. The point of such is to advance human understanding of mathematics, and I’ve fallen short twice in the course of this Riemann-related work: first, in the overcomplication of the GRH Lean, and second, in the sorry state of the Lean I sent Drew for verification (for which I am eternally grateful). Hopefully I will be able to make up for this in the coming months.\n6. I found this a formative experience in the safe and effective collaboration with artificial intelligence. Given recent events, it should not be the last. Though I had trouble in a number of the above points, the tradeoff was the correct one, and I am quite happy safety continues to win out.\n— https://x.com/__alpoge__/status/2134034224642773475",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2131069302182952960/PATUj_1f?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/itnavi2022/status/2134082095748423888",
-          "domain": "x.com",
-          "published": "2026-12-19T09:23:15+09:00",
-          "published_label": "2026/12/19(土) 09:23",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "数学者のLevent Alpöge氏が、ここ1か月ほどの自身の言動や、公開したLean（形式証明）コードの出来が悪かった経緯を説明・謝罪した投稿です。\n背景にはClaudeの暗号・関連数学に対する厳格な安全策（セーフガード）があったと明かしています。\n要点は以下の6点です。\n① リーマン予想（RH）のLeanコードが粗かった理由：\n形式化後にコードを整理させようとすると、Claudeがマルチエージェント・ガバナンスに関連する安全策で強制停止を連発し、かろうじてコンパイルが通る出来の悪い版しか出せなかった。\nその後、同僚のLuke Sernau氏が問題を克服し、大幅に簡潔な版を公開した。\n② 「新しい定義（The Definition）」の誕生：\n一般化リーマン予想（GRH）の翌日、匿名の共同研究者とともにabc予想にもつながる見通しを得て、自身の数学人生で最も誇らしい「正しい定義」にたどり着いた。\n③ すぐ公開しなかった理由：\n純粋数学ではあるものの暗号研究を加速させる懸念があり、安全面を調べるまで議論の公開を慎重に控えていた（暗号上の懸念は関係者にも裏で伝えていた）。\n④ 「新しい定義」のLeanも粗かった理由と謝罪：\n計算複雑性理論と数論にまたがる内容だったためClaudeの拒否が激しく、やむを得ず弱いモデルに落としてプログラム処理で作った不出来なLeanを、焦って検証用（Drew氏宛て）に送ってしまった。\nこれは明白なミスだったと深く謝罪している（こちらも後にLuke氏が高品質な版を作り直した）。\n⑤ 今後について：\n目的は人間の数学的理解を深めることであり、2度の不手際を今後数か月で挽回したい。内容について語るのを楽しみにしている。\n⑥ AI安全性への見解： 開発上の苦労は大きかったが、AIの安全な開発が最優先であり、安全性が勝ち続けているというトレードオフ自体は正しかったと評価している。\nlevent (@__alpoge__)\nIt is probably time I wrote something understandable.\nClaude has had robust internal and external safeguards on cryptography and related math for several weeks now. The events of the past few days have demonstrated the importance of safeguards there. The safe development of artificial intelligence is the principal thing that matters.\nMy behaviour has been somewhat unusual this past month, especially around the release of the proof of the Riemann Hypothesis and of the new potent definition with consequences across mathematics. In part that was just me, and in part it reflected details not yet made public.\n1. It is useful to start with my difficulties with the RH Lean. In brief,  —- specifically, once the formalization was ready and it was time to clean up the Lean, Claude would force a halt if various made-up rules were not satisfied, which was extremely frustrating. In the end I was barely able to produce suboptimal externalizable Lean that compiled, and settled for releasing that. Later my colleagues overcame all such difficulties and went further, culminating in Luke Sernau’s significantly simplified release.\n2. The day after GRH I did feel quite down —- what next? My still-anonymous-for-now colleague and I both quickly realized that, after all that fighting for multiplicity over the integers, abc would be available, à la Mason-Stothers. As I mentioned after GRH, philosophically I always felt Riemann would be something like the last step before one had the “right” definition. In my mathematical life the proudest thing I’ve been even remotely involved with indeed worked out, and we got The Definition.\n3. While The Definition is pure mathematics, we had some concern it could accelerate cryptographic research, and so were erring on the side of caution and not releasing the arguments until we could further investigate their implications safely. I am grateful to those mathematicians who understood why we might be reluctant to immediately publish. (I did also explicitly backchannel these cryptographic concerns.)\n4. Due to the internal safeguards and the subject matter (complexity theory with number theory!), it had been a tremendous struggle to get Claude to clean up the Lean. Indeed merely handling the mathematics, formal or informal, in any context without refusals had proven quite difficult. What proved possible was to drop to a weaker model and operate programmatically, producing the only externalizable Lean I had on Saturday morning, and in haste that is what I sent. This was obviously a mistake, especially since it could be interpreted alongside the state of the RH Lean as indicating a very worrying trend, and I apologize massively. Thankfully Luke has again overcome all difficulties and produced much higher-quality Lean for all of the results (I’ve amazing colleagues!).\n5. I am still quite excited to speak about this material. The point of such is to advance human understanding of mathematics, and I’ve fallen short twice in the course of this Riemann-related work: first, in the overcomplication of the GRH Lean, and second, in the sorry state of the Lean I sent Drew for verification (for which I am eternally grateful). Hopefully I will be able to make up for this in the coming months.\n6. I found this a formative experience in the safe and effective collaboration with artificial intelligence. Given recent events, it should not be the last. Though I had trouble in a number of the above points, the tradeoff was the correct one, and I am quite happy safety continues to win out.\n— https://x.com/__alpoge__/status/2134034224642773475",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2131069302182952960/PATUj_1f?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/itnavi2022/status/2134077819433234651",
-          "domain": "x.com",
-          "published": "2026-12-19T09:06:16+09:00",
-          "published_label": "2026/12/19(土) 09:06",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "リサです！GoogleがOpus 5.5並みの知能を約3分の1のコストで出す新モデル「Gemini Helium」を電撃発表し、Metaも手元のPCで動く30Bのローカルモデルを公開しました。\nAnthropicの形式検証言語「Rattle」やOpenAIのマーケ専用連携、そしてDeepMind安全性リーダーの衝撃辞任まで、今日12月19日の生成AI最新ニュース5選をnoteにまとめました！",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2134076213908176896/S6YSVaOa?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/itnavi2022/status/2134076317922730447",
-          "domain": "x.com",
-          "published": "2026-12-19T09:00:18+09:00",
-          "published_label": "2026/12/19(土) 09:00",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "GPT-6.3 Astra(Medium)のコストが0.77ドルで、めちゃくちゃコスパが良いGPT-6.3 Astraの思考量を切り替えるだけで、ほぼ全ての用途に使えそう。\nArena.ai (@arena)\nExciting news: Gemini 4 Helium (xHigh) by @GoogleDeepMind just landed in the Agent Arena Index with 1284 pts, +19 pts above the similar-sized Gemini 4 Hydrogen (xHigh), for 17% less cost and 43% faster speed.\nGemini 4 Helium (xHigh) is the second-fastest model in the Agent Arena Index, with a median time of 3.9 minutes per task and a median cost of $1.25 per task. Compared to:\n- Gemini 4 Hydrogen (xHigh): Helium scores 19 pts higher, costs 17% less ($1.25 vs. $1.51), and takes 43% less time (3.9 vs. 6.8 minutes).\n- Claude Opus 5.5 (High): Helium scores 1 pt higher, costs 48% less ($1.25 vs. $2.42), and takes 24% less time (3.9 vs. 5.1 minutes).\n- Claude Sonnet 5.5 (Max): Helium scores just 6 pts below, costs 73% less ($1.25 vs. $4.59), and takes 82% less time (3.9 vs. 21.8 minutes).\nDive into the thread for more information on Gemini 4 Helium’s capability, cost and speed.\nCongrats to the team at @GoogleDeepmind on this efficient release!\n— https://x.com/arena/status/2133970152219971841",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ1goJ8aYAEYbci.jpg?name=small"
-          ],
-          "link": "https://x.com/itnavi2022/status/2133983105648374190",
-          "domain": "x.com",
-          "published": "2026-12-19T02:49:54+09:00",
-          "published_label": "2026/12/19(土) 02:49",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "恐れを持たないものが一番強い❓\nChubby♨️ (@kimmonismus)\nGoogle is fully RSI committed. \"We’re starting to get on that RSI treadmill and now our researchers and the model work hand in hand on the next version.\"\nGoogle co-founder Sergey Brin reportedly believes whoever achieves recursive self-improvement first will dominate AI and reach AGI.\nAccording to the FT, Brin redirected compute from Jeff Dean’s chip project toward Gemini training and RSI research. Disputes over compute contributed to the departures of both Jeff Dean and Noam Shazeer.\n— https://x.com/kimmonismus/status/2133653400604524979",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZxCW7OXwAAZKrD.png?name=small"
-          ],
-          "link": "https://x.com/itnavi2022/status/2133978314109067399",
-          "domain": "x.com",
-          "published": "2026-12-19T02:30:52+09:00",
-          "published_label": "2026/12/19(土) 02:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "🚀Google、高速・低コストの新AIモデル「Gemini Helium」を発表\n🔹Googleは、大量のタスク処理や複数のサブエージェントの並列実行に最適化したGemini Heliumを発表。\n🔹標準の思考設定で、従来のGemini Hydrogenの最高性能に匹敵しながら、出力トークンを40％以上削減。\n🔹Artificial Analysisの知能指数は50から55に向上し、同クラスで首位を獲得。\n🔹社内のコーディングテストでは、思考レベルmediumでコストを20～30％削減し、xhighでは最大2倍に高速化。\n🔹上位モデルのGemini Neonが指揮し、25個のHeliumが並列で3Dゲームのバグを探すデモも公開。\n🔹コンテキスト長は100万トークン。API料金は100万トークン当たり入力1.5ドル、出力7.5ドル。\n🔹新しいGeminiエージェントの標準モデルに採用。Geminiアプリでは無料ユーザーもモデルの自動選択を通じて利用可能。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ1jRo4aIAAc_RD.jpg?name=small"
-          ],
-          "link": "https://x.com/itnavi2022/status/2133971061448622082",
-          "domain": "x.com",
-          "published": "2026-12-19T02:02:02+09:00",
-          "published_label": "2026/12/19(土) 02:02",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "🚀OpenAI、見ながら聞いて話せる、最高性能の新音声モデル「GPT-Live-1.2」を発表\n🔹OpenAIは、全二重（フルデュプレックス）映像処理にネイティブ対応し、「聞く・話す・見る」を同時に行える新音声モデル「GPT-Live-1.2」を発表。\n🔹カメラ映像やスマホの共有画面を継続的に認識し、適切なタイミングでAIが自発的に発言。複雑な推論は最先端モデルに委ねる。\n🔹家具の組み立てや家電の修理、ヨガの姿勢指導、外国語の看板の翻訳、アプリの操作案内などをリアルタイムで支援。\n🔹推論能力や指示追従性、会話の自然さが向上。騒がしい環境でも複数の話者を識別できる。\n🔹映像・音声のベンチマークで、それぞれ5項目中4項目で首位（映像は同率を含む）を獲得。\n🔹ChatGPTに15種類の音声を追加し、計11言語41種類に拡大。APIでも提供開始。\n🔹Plus、Pro、Business、EnterpriseではChatGPT、Codex、dotの標準音声モデルに採用。iOS・Androidでライブ映像と画面共有に対応。Free・Goには「GPT-Live-1.2 Quip」を提供。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ1fBasacAA9A97.jpg?name=small"
-          ],
-          "link": "https://x.com/itnavi2022/status/2133966294181671410",
-          "domain": "x.com",
-          "published": "2026-12-19T01:43:06+09:00",
-          "published_label": "2026/12/19(土) 01:43",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "🍄市販ゲームのようなクオリティのゲームが一瞬でできる。\nGPT-6.3 Astraで作りました。作成時間は11分58秒。\nブラウザゲームなので、リンクをクリックしてすぐプレー可能。ホーム画面に追加すれば、次回からアイコンのクリックだけで起動できる。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2133886419001278464/img/EgwdbVTbOjm1VhKP.jpg?name=small"
-          ],
-          "link": "https://x.com/itnavi2022/status/2133886569211891921",
-          "domain": "x.com",
-          "published": "2026-12-18T20:26:18+09:00",
-          "published_label": "2026/12/18(金) 20:26",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 1.7
+      "elapsed": 2.1
     },
     {
       "id": "x_panchaaan_2",
@@ -5338,7 +5324,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.5
+      "elapsed": 1.6
     },
     {
       "id": "x_haider1",
@@ -5370,6 +5356,42 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
+          "title": "anthropic is by far the most IDEOLOGICAL and CULTISH AI company\nto join, you basically have to swear loyalty to their cause of winning the agi/asi race at any cost and becoming its gatekeepers—their hiring process is so focused on ideological alignment and loyalty that almost everyone ends up thinking like dario",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/haider1/status/2134291412539867247",
+          "domain": "x.com",
+          "published": "2026-12-19T23:15:00+09:00",
+          "published_label": "2026/12/19(土) 23:15",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "anthropic はこれまでで最もイデオロギー的で文化的な AI 企業です\n参加するには、基本的に、どんな犠牲を払ってでもagi/asiレースに勝ち、その門番になるという彼らの大義への忠誠を誓わなければなりません。彼らの採用プロセスはイデオロギーの一致と忠誠心に非常に重点を置いているため、ほぼ全員がダリオのように考えることになります。"
+        },
+        {
+          "title": "elon musk was so right when he called anthropic MISANTHROPIC\nkeep in mind that if dario had his way, GPT-4 would never have gone public, all research and progress would have been kept in-house and anthropic employees would decide what knowledge the world gets access to",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ5c2_paEAAQatq.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2134245381345280041",
+          "domain": "x.com",
+          "published": "2026-12-19T20:12:05+09:00",
+          "published_label": "2026/12/19(土) 20:12",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "イーロン・マスクが人類を人間嫌いと呼んだのはまさに正しかった\nダリオの思いどおりにしていれば、GPT-4 は決して公開されず、すべての研究と進捗状況は社内に保管され、世界がどのような知識にアクセスできるかは人間の従業員が決定することになるだろうということを心に留めておいてください。"
+        },
+        {
           "title": "TL;DR: we were perfectly fine stealing data for years to train our models, but the moment our competitors started achieving better results with a fraction of our compute it became a safety issue\nFUCK YOU ANTHROPIC FROM THE BOTTOM OF MY HEART\nSam McCandlish (@Sam_McCandlish)\nWe’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\nIn parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.\nI want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here:\n— https://x.com/Sam_McCandlish/status/2134118897267728668",
           "summary": "",
           "images": [
@@ -5385,7 +5407,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "TL;DR: 私たちはモデルをトレーニングするために何年にもわたってデータを盗むことにまったく問題はありませんでしたが、競合他社が私たちのコンピューティングの一部でより良い結果を達成し始めた瞬間、それが安全上の問題になりました\n心の底から人間臭いクソ野郎\nサム・マッキャンドリッシュ (@Sam_McCandlish)\nAI 研究のためのクロードの使用に対する保護措置を拡大しています。次の Opus モデルから、LLM 事前トレーニングに関する研究をブロックします。これらのブロックは表示され、ブロックされた作業はアプリ内で自動的に以前のクロード モデルにフォールバックされます。 API 開発者は、そのフォールバックをオプトインできます。 Fable 5.2 以降、LLM 研究で公開されたモデルが改善する速度を遅くするトレーニングの変更も加えました。\nどちらの対策も、これらのモデルがこの分野で Opus 5.5 の能力を大幅に超えて進歩しないように設計されています。\n私はこの決定を軽視していませんし、人気がないことも承知しています。一部の正当な研究はブロックされ、場合によっては無関係な研究もブロックされます。私たちは、時間の経過とともにこれらのブロックの精度を高め、誤検知を減らすために懸命に取り組んでいます。しかし、AIの開発のペースは加速しており、私たちも行動を起こす必要があると思います。\n特に、モデルはコンピューティング乗数、つまり開発者が同じ量のコンピューティングでさらに強力なモデルを構築できるアルゴリズムを発見する能力がますます高まっています。\n計算乗数の発見が簡単になれば、強力な AI のリスクは急速に広がるでしょう。クロードには、危険なモデルの構築に協力してほしくないのです。"
         },
         {
@@ -5482,7 +5504,7 @@
           "title": "",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2133615278147919872/WaCZfqjY?format=jpg&name=800x419"
+            "https://pbs.twimg.com/card_img/2133610747582124033/UpzWfYah?format=jpg&name=800x419"
           ],
           "link": "https://x.com/haider1/status/2133917962637844496",
           "domain": "x.com",
@@ -5586,45 +5608,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "非常識な対応\nコロンビア大学のマイケル・ハリス教授は、フレグ・カーンがバグダッドの知恵の家を破壊して以来、レベント・アルポージとオペナイが行ったことは何よりも数学にとって破壊的であると述べた\nまた、投獄されていない限り、レベントと建物を共有するのは難しいだろうと付け加えた"
-        },
-        {
-          "title": "it's amazing how astra 6.3 is all of a sudden LIGHT YEARS ahead of opus and fable 5.2\nzero regrets switching to this model. it barely burns through tokens which makes it incredibly cheap but the usage limits aren't great compared to the quotas that claude subs provide",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2133671073485123716",
-          "domain": "x.com",
-          "published": "2026-12-18T06:10:00+09:00",
-          "published_label": "2026/12/18(金) 06:10",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "アストラ 6.3 が突然、オーパスとフェイブル 5.2 よりも何光年も先になっているのは驚くべきことです\nこのモデルに切り替えたことを後悔することはありません。トークンをほとんど消費しないので信じられないほど安くなりますが、クロードサブが提供するクォータと比較すると使用制限は大きくありません"
-        },
-        {
-          "title": "Theoretical computer scientist Scott Aaronson:\n\"the cope that you see online is unbelievable. people say AI proving these math theorems is all a hoax, a marketing stunt\"\nSome are so desperate they'd throw out all of mathematical research and claim true intelligence was always the emotional stuff",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2133595094439940097/img/GjvEwFXsogxeym6R.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2133630811102388338",
-          "domain": "x.com",
-          "published": "2026-12-18T03:30:00+09:00",
-          "published_label": "2026/12/18(金) 03:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "理論コンピュータ科学者のスコット・アーロンソン氏は次のように述べています。\n「オンラインで見られる対処法は信じられないほどです。AI がこれらの数学の定理を証明するのはすべてでっちあげであり、マーケティングのスタントだと人々は言います。」\n絶望のあまり、数学的研究をすべて放棄し、真の知性とは常に感情的なものであると主張する人もいます。"
         }
       ],
-      "elapsed": 1.4
+      "elapsed": 1.5
     },
     {
       "id": "x_lxgtugtlrsh8yxw",
@@ -5915,7 +5901,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 1.6
+      "elapsed": 1.7
     },
     {
       "id": "x_ytiskw",
@@ -6247,7 +6233,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "来週、museのポップアップイベントがあるらしい！\nカプセルトイはすぐなくなりそう…",
@@ -6487,7 +6473,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 1.7
     },
     {
       "id": "x_super_bonochin",
@@ -6518,6 +6504,122 @@
           "is_new": false
         },
         {
+          "title": "反AIにコンテンツを披露すれば粗探しをしてくれるのでそれをそのままAIにフィードバックすればよいというライフハックwww\nFrog King Simulator (@Belbizaz)\nI've been using the anti AI crowd to fix bugs in my game. If anything looks out of place they will be sure to tell me. So I screenshot their replies and send them to Claude. If they have merit, they are fixed within the hour. It's saving me a lot of time. Thank you.\n— https://x.com/Belbizaz/status/2133952728896561165",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/super_bonochin/status/2134314711483302300",
+          "domain": "x.com",
+          "published": "2026-12-20T00:47:35+09:00",
+          "published_label": "2026/12/20(日) 00:47",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "これ",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2132393417389068288/_7geIXGI?format=png&name=800x419"
+          ],
+          "link": "https://x.com/super_bonochin/status/2134308069664595985",
+          "domain": "x.com",
+          "published": "2026-12-20T00:21:11+09:00",
+          "published_label": "2026/12/20(日) 00:21",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "そういえば前にも触れたけど、Microsoft Foundry の Toolbox にある「Tool search」便利でいいよー。\nエージェントに大量のツールを繋いだときに「毎回ぜんぶのツール定義をモデルに渡すのをやめて、必要なときだけ探して取り出す」ようにできる。\n連携する MCP サーバーが増えてツールが10〜15個を超えてくると、やり取りのたびに全ツールの定義を渡すだけでトークン代がかさむし、コンテキストも圧迫されるし、候補が多すぎてモデルがツールを選び間違えやすくなる。\nTool search をオンにすると、最初のツール一覧からは個別のツールを全部隠して、モデルには「探す用の tool_search」と「実行する用の call_tool」の2本だけを見せる。\nモデルが「こういう機能が欲しい」と自然言語で投げると、Foundry 側がツールの名前や説明文から探して、当てはまる候補（既定5件・最大10件）だけを返してくれる。ツールが何百個あっても、最初に渡す定義の量が膨らまない。\n細かい調整もできる。\n・ほぼ毎回使うツールはピン留めして最初から見せておける（検索の1往復を省ける）\n・ユーザーごとの利用頻度を Foundry 側が見て、よく使うツールを自動で初期一覧に昇格させてくれる\n・外部の MCP サーバー側を書き換えずに、社内特有の呼び方だけを検索キーワードとして裏側に足せる",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/super_bonochin/status/2134307758954750136",
+          "domain": "x.com",
+          "published": "2026-12-20T00:19:57+09:00",
+          "published_label": "2026/12/20(日) 00:19",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "『コンテキストさえ揃ってれば、 \"たとえそれが頭の中に無くても\" 必要になった時に寄せ集めて論理で繋ぎ合わせてアウトプットすればいい』っていう所作が完全に身体に染みついちゃってるからなんだよな。\n情報は、ロストさえしなければいい、みたいな。\n炎鎮🔥 - ₿onochin - (@super_bonochin)\n何年間もAIで武装して戦ってて、自分はAIを使うことで頭が悪くなるとは全く思ってないのね。\nむしろ単純な情報の処理だったりとか、整理とか、そういうのを任せられることで、より戦略的なこととか、本質的な思考に時間を割けるようになってるって思ってる。\nただ、最近薄々感じていたことが確信に変わった。\n記憶力は間違いなく落ちてるwww\nナレッジベース含めたハーネス周りで武装してるから、仕組みとしては以前よりだいぶ強くなってるし、こなしてる仕事の数も多いし、パフォームしてると思うんだけど、ワイ自身の『物を覚える』という能力は間違いなく低下してる。\n— https://x.com/super_bonochin/status/2134294524289745012",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/super_bonochin/status/2134295413146665148",
+          "domain": "x.com",
+          "published": "2026-12-19T23:30:54+09:00",
+          "published_label": "2026/12/19(土) 23:30",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "何年間もAIで武装して戦ってて、自分はAIを使うことで頭が悪くなるとは全く思ってないのね。\nむしろ単純な情報の処理だったりとか、整理とか、そういうのを任せられることで、より戦略的なこととか、本質的な思考に時間を割けるようになってるって思ってる。\nただ、最近薄々感じていたことが確信に変わった。\n記憶力は間違いなく落ちてるwww\nナレッジベース含めたハーネス周りで武装してるから、仕組みとしては以前よりだいぶ強くなってるし、こなしてる仕事の数も多いし、パフォームしてると思うんだけど、ワイ自身の『物を覚える』という能力は間違いなく低下してる。",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/super_bonochin/status/2134294524289745012",
+          "domain": "x.com",
+          "published": "2026-12-19T23:27:22+09:00",
+          "published_label": "2026/12/19(土) 23:27",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "どんな作品が好きなのか？と訊かれた時に、たぶん中1くらいのワイと今のワイは同じような言葉で説明すると思うんだけど、それが指し示すイメージは随分違うんよな。\nそこには経験の有無による『一周目のワイ』と『五周目のワイ』の違いがあって、言語化を上手く出来ないと、AIには一周目〜二周目くらいのワイの解釈で出力されてしまう。\n大体いつもこれが喧嘩の元なんだけど、喧嘩を繰り返すとだんだん伝わってきて追い付いてきてくれる。\nその過程で、経験の中で拗らせて変容してきた自分の好みの正体がAIによって言語化されて自分自身の理解も深まってくる。\nおかげさまで、最近はコンテキストがナレッジベースの中で育ってきて、やっとポン出しで三周目くらいのものは出してくれるようになった。\nそれでも毎日喧嘩してるけど。",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/super_bonochin/status/2134290625621315645",
+          "domain": "x.com",
+          "published": "2026-12-19T23:11:53+09:00",
+          "published_label": "2026/12/19(土) 23:11",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "サブスクライバ向けに毎日朝と夕方に配信してるAIニュースを、たまーに公開で配信しますー。\n（元々自分向けに配信してるものを転送してる感じなのでおまけコンテンツ程度で。。。）\n━━━━━━━━━━━━━━━━━━━━\nAIニュース夕便 2026-12-19\n対象: 2026-12-19 07:00〜18:00 JST\n━━━━━━━━━━━━━━━━━━━━\n📣 主要プレイヤーのアナウンス\n━━━━━━━━━━━━━━━━━━━━\n■ OpenAI、Etchedと協働しモデルが未学習のチップ向けカーネルを28時間で最適化したと発表\n学習データにないEtchedの独自チップ向けに、Kimi-K3のMLAカーネルをゼロから作り、推定性能上限の97％まで28時間で最適化した。既に専門家が最適化したKimi-K3ではプリフィル処理が14.2％速くなり、DeepSeek-V3.1のデコードも同時実行数に応じて27〜116％改善した。新ハードウェア向けソフト開発をモデルが担う例として示された。\n（2026-12-19 07:30 JST）\n■ ChatGPT、マーケティング向けプラグイン「ChatGPT for Marketing」を公開\nCanva、Figma、HubSpot、Runwayなどを接続し、ブランドガイドライン、顧客調査、過去のキャンペーンを読み込ませて企画書、広告案、メール作成、効果分析までを進める。マーケティング業務の資料とツールをChatGPT側に寄せる形の提供だ。\n06:32 JST）\n■ Gemini Helium、Geminiアプリで世界展開を開始。Auto選択と有料プランのメニューに\nWeb、モバイル、デスクトップでAutoのモデル選択経由で使えるようになり、Google AI Plus、Pro、Ultraの加入者はモデルメニューからも選べる。前日に公開された高速モデルの消費者向け展開が始まった形だ。\n10:50 JST）\n■ ClaudeDevs、Claude自身に変更をレビューさせるスキルの使い方を紹介\n複数の機能を並行開発すると自分のレビューが追いつかないため、Claudeに最大3ラウンド自分の変更をレビューし、見つけた問題を直させてから人間が見る、という運用をDecagonのエンジニアの事例で示した。ブックマーク2,541件と保存中心に広がった。\n07:23 JST）\n■ OpenAI Developers、MacではDotを⌘+.でどこからでも呼べると案内\nメニューバーのDotをクリックしなくても、Mac上のどこにいても⌘+.で呼び出せるという短い案内。音声アシスタントDotの常駐利用を前提にした操作の周知だ。\n07:10 JST）\n🔥 話題になったもの\n━━━━━━━━━━━━━━━━━━━━\n■ Thinking Machinesの新ベンチマーク「TinkerBench」をArtificial Analysisが紹介\n市販モデルを実タスク向けにファインチューニングするエージェントの能力を測るベンチマークで、Tinker APIで小さいモデルを選び学習ループを組ませる。Artificial Analysisがリーダーボードをホストし、GPT-6.3 AstraがSVG再構成に取り組む過程も例示された。いいね295、表示約2.7万。\n07:32 JST）\n■ GPT-6.3 AstraのComposer予測がPlusとProへ拡大、「意図に沿いすぎる」との声\nCodexデスクトップのPlus利用者とChatGPTのPro利用者に、追加費用なしで広く提供された。補完予測が「望むことと、望みたいこと」にまで沿うという評価付きで、いいね472、表示約5.7万まで伸びた。\n07:28 JST）\n■ Unsloth、Muse Glimmer 1.5が17GB RAMでローカル実行可能と告知し表示約11.7万\n30Bで95B未満では最強とし、Terminal-Bench 4.1で34.9を挙げた。GGUFを公開し、Unslothでより速く実行・学習できるとしている。前日公開のオープンウェイトがすぐローカル実行環境に載った例で、いいね1,910が付いた。\n07:56 JST）\n■ OpenAI社内動画編集ツール「Cutroom」の制作者が仕組みを公開、表示約7.7万\nチーム向けに動画編集を自動化する社内ツールで、レビュー結果が元の編集セッションへ戻る動画フィードバックループを持つ。Dot経由でレビューが返る仕組みを説明動画付きで紹介し、いいね891が付いた。\n10:28 JST）\n■ GPT-6.3 AstraがCodexで作った「入れるインタラクティブ映画」モン・サン・ミシェル作例\nBlenderのレンダーからWebGLへカメラを掴んで滑らかに移り、モン・サン・ミシェルを探索できる対話型フィルム。OpenAI DevelopersのAstra Worlds系の作例として、いいね328、表示約2万まで伸びた。\n11:37 JST）\nOpenAI (@OpenAI)\nWorking with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.\nThese early results demonstrate how AI can accelerate development for new hardware and help improve the performance of the infrastructure used to run AI itself.\n— https://x.com/OpenAI/status/2134053666172940345",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2134052542325874688/HU2nE2aV?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/super_bonochin/status/2134255932297412787",
+          "domain": "x.com",
+          "published": "2026-12-19T20:54:01+09:00",
+          "published_label": "2026/12/19(土) 20:54",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "Muse に動画の全体イメージを伝えるだけで Muse Video の動画生成から自宅PCの6.3 Astraでコード化→続きのシーンも同様にやって全部つなげる（BGMはSuno MCPで生成しつつそれもAstraの耳で聴かせて波形と一緒に分析して音ハメ）みたいなことがサクッとできる。\n元ツイでも書いたようにコードにさえしてしまえばいくらでも微修正が可能だから、全体をこういうパイプラインで作って細かな、まだ人間にしかわからない違和感だけフィードバックして完成、みたいなの増えてくると思う。\n炎鎮🔥 - ₿onochin - (@super_bonochin)\nまずアプリのUIのイメージを画像として作って、それをコードで実装（再現）するってよく取られる手法だったけど、それが GPT-6.3 Astra を皮切りに本格的に動画でも有効になったな。\nちょうど Muse Video 2 も出てきて、\nMuse Video 2 でイメージを固める → それを 6.3 Astra でコードで実装する → 一度コードにしてしまえば細かな制御がいくらでも可能なので続きでも別アングルでも好きに作れる → また違うシーンをやる時は Muse Video からやる（次は作品に関するコンテキストが溜まってるからもっとスムーズにコードにできる）、みたいな。\nもちろん人のモデリングとかは個別にやる必要があるけど、割とゲームチェンジングな進化だと思う。\n— https://x.com/super_bonochin/status/2134221791547846966",
           "summary": "",
           "images": [],
@@ -6531,7 +6633,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "まずアプリのUIのイメージを画像として作って、それをコードで実装（再現）するってよく取られる手法だったけど、それが GPT-6.3 Astra を皮切りに本格的に動画でも有効になったな。\nちょうど Muse Video 2 も出てきて、\nMuse Video 2 でイメージを固める → それを 6.3 Astra でコードで実装する → 一度コードにしてしまえば細かな制御がいくらでも可能なので続きでも別アングルでも好きに作れる → また違うシーンをやる時は Muse Video からやる（次は作品に関するコンテキストが溜まってるからもっとスムーズにコードにできる）、みたいな。\nもちろん人のモデリングとかは個別にやる必要があるけど、割とゲームチェンジングな進化だと思う。",
@@ -6547,7 +6649,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "正確な情報が欲しいというより、『世間の反応はどない？』とか『どんな使い方されてる？』とか逆に、『まだ界隈の人がほとんど触れてない話題』を把握するのに使ってる。\n炎鎮🔥 - ₿onochin - (@super_bonochin)\nClaude Code からも Codex からも Antigravity からも Muse からも共通で Grok Build 使ってます！\n基本的に X の情報を『探す』時は Grok Build で、特定アカウントとかポストについてピンポイントで取りに行くときは FxTwitter API とか。\n速報性のある情報源として X は外せないのよなぁ。\n— https://x.com/super_bonochin/status/2134122587953443272",
@@ -6632,121 +6734,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "既存のアニメの絵柄そっくりのAI二次創作動画みたいなのが『すごいでしょ』ってドヤ顔でタイムラインに流れてくる度にすげー嫌な気分になる。\n出来ることなんてみんなわかってんだよ。\nわかっててもやらないのが品性なんだよ。\n下品だな。",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/super_bonochin/status/2133936213216403673",
-          "domain": "x.com",
-          "published": "2026-12-18T23:43:34+09:00",
-          "published_label": "2026/12/18(金) 23:43",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "みんな同じこと言ってるな。\n6.3 Astra は異様に局所的な問題解決に固執してしまってすぐに全体を見失う。\nだからCarbon や Fable に操縦させるといい、と。\nまったくもって同意。\n特に Carbon がいい、個人的には。\nNoah (@itsnoahd)\nGPT 6.3 Astra has been out for a few days.\nI used it, here are some thoughts.\nI thought we were so back for a minute from twitter hype but we really arent.\nThe astra family has constantly had this problem for me where it gives \"fun facts\". An example:\n\"The deploy failed, why?\"\n\"Let me check. Ah! Its because someone didnt push the generated spec.\"\n[end turn]\n\"So that should get fixed eh?\"\n\"Definitely, someone should fix that right away before it breaks anything\"\n[end turn]\nThis repeats itself constantly and leads to really annoying interactions.\nAstra is also one of the most stupid models on my comprehension benchmark. It fails to get the bigger picture and becomes hyper focused on one thing. Best example I can give is someone just hyper loaded it up on caffeine and it cannot for the life of it do things right.\nWhen it comes to implementation, its quite good when you have Fable 5.2 or Carbon 4 pilot it.\nIn my testing Astra did well when something else did the thinking for it.\nOverall, OpenAI unfortunately did not have their Opus 5.5 moment yet. This was a Sol level model not an astra level one.\n— https://x.com/itsnoahd/status/2133566636758077836",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/super_bonochin/status/2133905068894400521",
-          "domain": "x.com",
-          "published": "2026-12-18T21:39:49+09:00",
-          "published_label": "2026/12/18(金) 21:39",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "真偽はわからないけど、ワイはあんまり感じたことが無いんだよな。\nというかコンシューマ向けはともかく、Azure とか AWS とかそういうエンタープライズ向けの API 経由で使っててそれが意図的に劣化させられるってのはあんま考えられなくて（そんなことしたらヤバいでしょ契約的に）、ワイがあんま感じないのはそれなのかも。\nニケちゃん (@tegnike)\n私未だにどういう仕組みかわかってないんだけどさ、\nモデルが出た数日後によくTLで馬鹿になったとかナーフされたとか言われるじゃん、\nあれってただ皆んながそう思ってるだけなのか、そういう事実が本当に過去にあったのか、あったなら何でAI企業はそういうことをするのか\n誰か知ってる方教えて\n— https://x.com/tegnike/status/2133856784095859150",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/super_bonochin/status/2133871526328053995",
-          "domain": "x.com",
-          "published": "2026-12-18T19:26:31+09:00",
-          "published_label": "2026/12/18(金) 19:26",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "ビジネスの場における言葉の表現にめっちゃうるさいワイだけど、そのワイの100倍くらいCarbonのほうがうまい。",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/super_bonochin/status/2133866909116588429",
-          "domain": "x.com",
-          "published": "2026-12-18T19:08:11+09:00",
-          "published_label": "2026/12/18(金) 19:08",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "動画を作るにあたって、最初はFableからAstraに指示を出してたんだけども、いかんせんFableが遅すぎて話にならなかった。\nそのままFableの利用枠が尽きたから、Carbonに切り替えて、CarbonからAstraに指示を出すようにしたら、サクサク進むようになった。\n榑田いつき🦔 (@made_by_KRT)\n実行は Astra 6.3 一強として、計画・設計は本来 Fable が強いはずだったのにどうしてこうなった、、、\n今後 Fable 5.5 とか出たら相対的に ℕ𝕖𝕣𝕗 されんのかな🤔\n— https://x.com/made_by_KRT/status/2133836812040945959",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/super_bonochin/status/2133837759337160991",
-          "domain": "x.com",
-          "published": "2026-12-18T17:12:21+09:00",
-          "published_label": "2026/12/18(金) 17:12",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "Muse の音声通話めっちゃいい！！！！",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/super_bonochin/status/2133768490393989288",
-          "domain": "x.com",
-          "published": "2026-12-18T12:37:06+09:00",
-          "published_label": "2026/12/18(金) 12:37",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "Carbon から 6.3 Astra を操るのめっちゃいいよ。",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/super_bonochin/status/2133762525414207721",
-          "domain": "x.com",
-          "published": "2026-12-18T12:13:24+09:00",
-          "published_label": "2026/12/18(金) 12:13",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 1.8
+      "elapsed": 2.0
     },
     {
       "id": "x_shodaiiiiii",
@@ -6774,7 +6764,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Even G2の癖で普通のメガネでも上向いてしまう😇",
@@ -7025,7 +7015,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 2.2
+      "elapsed": 1.6
     }
   ]
 }
