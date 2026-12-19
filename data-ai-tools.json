@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T04:47:55+09:00",
-  "generated_at_label": "2026/12/20 04:47 JST",
+  "generated_at": "2026-12-20T07:59:42+09:00",
+  "generated_at_label": "2026/12/20 07:59 JST",
   "title": "AI新着 監視ボード",
   "total": 90,
   "sources": [
@@ -571,7 +571,7 @@
           "title_ja": "Tinsel Alpha は今後数日間無料です\n- 1M コンテキスト\n- マルチモーダル\n- データに関するトレーニングはありません\n大量のコーディングやツールを使用するタスク向けの小規模モデル。地域限定でご利用いただけます。"
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.9
     },
     {
       "id": "x_aimirai46487",
@@ -583,6 +583,22 @@
       "via": "https://nitter.cf/AIMIRAI46487/rss",
       "count": 15,
       "items": [
+        {
+          "title": "ChatGPT(Codex)の利用上限がリセットされました。\nTibo (@thsottiaux)\nBack to 100%. What will you do this weekend?\n— https://x.com/thsottiaux/status/2134413765903069224",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/AIMIRAI46487/status/2134417990787743958",
+          "domain": "x.com",
+          "published": "2026-12-20T07:37:59+09:00",
+          "published_label": "2026/12/20(日) 07:37",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
         {
           "title": "■参考\nSam McCandlish (@Sam_McCandlish)\nWe’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\nIn parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.\nI want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here:\n— https://x.com/Sam_McCandlish/status/2134118897267728668",
           "summary": "",
@@ -837,28 +853,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "■引用元\nGoogle AI Studio (@GoogleAIStudio)\nmeet Gemini Helium, rolling out today in AI Studio & the Gemini API\nbuilt for high-volume workloads, parallel subagents, and complex everyday tasks\nfewer tokens, faster turns, and minimal thinking is back\nVideo\n— https://x.com/GoogleAIStudio/status/2133964878956187721",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2133945503435964416/img/47x9wqJ4h3qd3UjT.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2134075444253409710",
-          "domain": "x.com",
-          "published": "2026-12-19T08:56:49+09:00",
-          "published_label": "2026/12/19(土) 08:56",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "■引用元\nGoogle AI スタジオ (@GoogleAIStudio)\nGemini Helium との出会い、AI Studio と Gemini API で本日展開\n大量のワークロード、並列サブエージェント、複雑な日常タスク向けに構築\nトークンが減り、ターンが速くなり、最小限の思考が戻ってきました\nビデオ\n— https://x.com/GoogleAIStudio/status/2133964878956187721"
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 1.1
     },
     {
       "id": "x_kimmonismus",
@@ -890,6 +887,40 @@
           "title_ja": "@satyanadella に直接会うのはいつもとても嬉しいです。\nAI時代を推進する現代の最も重要な人物の1人。"
         },
         {
+          "title": "I’d genuinely love to hear @ilyasut take right now on the calls for an AI slowdown, Anthropic’s decision to restrict the use of Claude for AI research, and how he sees the next 12 months playing out.\nHe's been too quite lately. We need him back.",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2134406670206026181",
+          "domain": "x.com",
+          "published": "2026-12-20T06:53:00+09:00",
+          "published_label": "2026/12/20(日) 06:53",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "AI の減速を求める声、AI 研究へのクロードの使用を制限するという Anthropic の決定、そして今後 12 か月の展開をどう見ているかについて、@ilyast が今どのように受け止めているかを聞きたいと心から思っています。\n彼は最近あまりにも静かだ。彼を取り戻してほしい。"
+        },
+        {
+          "title": "Even Yann Lecun joins the declaude movement. Anthropic f'd up big times. And tbh im still mad about what they did.\nYann LeCun (@ylecun)\n\"Time to declaude\"\n💯\n— https://x.com/ylecun/status/2134295429923676256",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2134385803141025828",
+          "domain": "x.com",
+          "published": "2026-12-20T05:30:05+09:00",
+          "published_label": "2026/12/20(日) 05:30",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "ヤン・レクンもデクロード運動に参加している。人間は大失敗しました。そして、私は彼らがしたことに今でも怒っています。\nヤン・ルクン (@ylecun)\n「宣言する時が来た」\n💯\n— https://x.com/ylecun/status/2134295429923676256"
+        },
+        {
           "title": "Sam’s post got 5.5M impressions in just 14 hours. And the backlash has been brutal.\nAnthropic made a bad call today. Trying to monopolize AI and shut everyone else out, even researchers, is wrong (\"Some legitimate research will be blocked, and sometimes unrelated work, too.\" -- again, let that sink in!)\nWider access, collaboration, and openness are the way forward.\nSam McCandlish (@Sam_McCandlish)\nWe’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\nIn parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.\nI want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here:\n— https://x.com/Sam_McCandlish/status/2134118897267728668",
           "summary": "",
           "images": [
@@ -906,7 +937,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "サムの投稿はわずか 14 時間で 550 万回のインプレッションを獲得しました。そしてその反発は凄まじいものだった。\n今日、アントロピックは悪い判断をした。 AI を独占し、研究者を含む他のすべての人を締め出そうとするのは間違いです (「一部の正当な研究はブロックされ、場合によっては無関係な研究もブロックされることになります。」 -- 繰り返しになりますが、そのことをよく理解してください!)\nより広範なアクセス、コラボレーション、オープン性が前進への道です。\nサム・マッキャンドリッシュ (@Sam_McCandlish)\nAI 研究のためのクロードの使用に対する保護措置を拡大しています。次の Opus モデルから、LLM 事前トレーニングに関する研究をブロックします。これらのブロックは表示され、ブロックされた作業はアプリ内で自動的に以前のクロード モデルにフォールバックされます。 API 開発者は、そのフォールバックをオプトインできます。 Fable 5.2 以降、LLM 研究で公開されたモデルが改善する速度を遅くするトレーニングの変更も加えました。\nどちらの対策も、これらのモデルがこの分野で Opus 5.5 の能力を大幅に超えて進歩しないように設計されています。\n私はこの決定を軽視していませんし、人気がないことも承知しています。一部の正当な研究はブロックされ、場合によっては無関係な研究もブロックされます。私たちは、時間の経過とともにこれらのブロックの精度を高め、誤検知を減らすために懸命に取り組んでいます。しかし、AIの開発のペースは加速しており、私たちも行動を起こす必要があると思います。\n特に、モデルはコンピューティング乗数、つまり開発者が同じ量のコンピューティングでさらに強力なモデルを構築できるアルゴリズムを発見する能力がますます高まっています。\n乗数を計算する場合"
         },
         {
@@ -925,7 +956,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "音声からテキストへのクイックスタート:"
         },
         {
@@ -944,7 +975,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "インタビューの文字起こしで最も難しいのは、名前を正確に当てることです。\nパリでの XPENG の Jacky Gu 氏へのインタビューには、スーパーインテリジェンス、パワートレイン、全固体電池、熱管理システムなど、それらが満載です。 2 人のスピーカー、2 つのアクセント、たくさんの「ご存知」。\n私はこれを Scribe v3 で実行しました。現在は @elevenlabs の イレブン API で利用できます。カスタム語彙を追加する前に、最初のパスでこれらの用語をすべて正確に取得できました。キーワードが追加されると、XPENG と同じように、IRON も大文字で書かれます。\nインタビューから切り取ったすべてのキャプションやクリップはそのトランスクリプトから始まるので、そこを正しくしたいのです。\n#スポンサー付き #Python #AI #音声テキスト"
         },
         {
@@ -1108,49 +1139,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "くそー、@thsottiaux ありがとう！ 6.3 コーデックス リセットが到着しました!今すぐ永続モードでレートを燃やしましょう!これはドリルではありません\nティボ (@thsottiaux)\nわかりました。明日の太平洋標準時間午後 4 時までに着陸をリセットしてください。メリー GPT-6.3 アストラ。\n— https://x.com/thsottiaux/status/2134162240869916889"
-        },
-        {
-          "title": "Wtf where did that come from? Muse Glimmer 1.5 achieves 74,1 in DeepSWE and 34,9 in TerminalBench; for a 30b model is crazy good.\nYep, looks like I’m going to test this model asap! A new small star arises!\nAI at Meta (@AIatMeta)\nToday we’re releasing Muse Glimmer 1.5, our 30B open-weights model that delivers best-in-class agentic and coding performance. You can run it locally on a supported Mac or PC with a single consumer GPU.\nMuse Glimmer 1.5 is built on the same efficient architecture of Muse Glimmer 1.0 and is fully retrained to reach performance previously only possible with hundreds of billions of parameters. It marks a major leap in agentic and coding capability, reasons more efficiently with fewer tool calls, and runs faster on local hardware, making it the best locally deployable model of its size.\nWe’re releasing Muse Glimmer 1.5 under Apache 2.0 along with muse-inference, an open source local inference package optimized for Muse Glimmer 1.5.\nLearn more on our research blog:\n— https://x.com/AIatMeta/status/2134035004175028414",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ2oq01XUAAQYve.jpg?name=small",
-            "https://pbs.twimg.com/media/HZ2dbJ1bMAAxlXk.jpg?name=small",
-            "https://pbs.twimg.com/media/HZ2dcilbkAAJYq6.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2134047257821667691",
-          "domain": "x.com",
-          "published": "2026-12-19T07:04:49+09:00",
-          "published_label": "2026/12/19(土) 07:04",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "一体それはどこから来たのですか？ Muse Glimmer 1.5 は、DeepSWE で 74,1、ターミナルベンチで 34,9 を達成しました。 30bモデルとしては非常に優れています。\nはい、早速このモデルをテストしてみようと思います！新たな小さなスター誕生！\nAI アット メタ (@AIatMeta)\n本日、クラス最高のエージェントとコーディングのパフォーマンスを提供する 30B オープンウェイト モデルである Muse Glimmer 1.5 をリリースします。単一のコンシューマ GPU を搭載したサポートされている Mac または PC 上でローカルで実行できます。\nMuse Glimmer 1.5 は、Muse Glimmer 1.0 と同じ効率的なアーキテクチャに基づいて構築されており、以前は数千億のパラメータでのみ可能であったパフォーマンスに到達するように完全に再トレーニングされています。これは、エージェント機能とコーディング機能が大幅に向上し、少ないツール呼び出しでより効率的に推論でき、ローカル ハードウェア上でより高速に実行できるため、この規模のモデルとしては最高のローカル展開可能なモデルとなっています。\n私たちは、Apache 2.0 で Muse Glimmer 1.5 を、Muse Glimmer 1.5 用に最適化されたオープンソースのローカル推論パッケージである muse-inference とともにリリースします。\n詳細については、研究ブログをご覧ください。\n— https://x.com/AIatMeta/status/2134035004175028414"
-        },
-        {
-          "title": "Skydive is such a win for OpenAI. Rollout for windows started. All I need is higher rates\nChatGPT (@ChatGPT)\nSkydive into the ChatGPT desktop app for Windows.\nAnd a little holiday treat rolling out today: Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2.\nVideo\n— https://x.com/ChatGPT/status/2134029835479499198",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2134027753586356224/img/Yvv846a7awkUhj6m.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2134030823850401801",
-          "domain": "x.com",
-          "published": "2026-12-19T05:59:31+09:00",
-          "published_label": "2026/12/19(土) 05:59",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "Skydive は OpenAI にとって大きな勝利です。 Windows 向けのロールアウトが開始されました。必要なのはより高い料金だけです\nチャットGPT (@ChatGPT)\nWindows 用 ChatGPT デスクトップ アプリにスカイダイブします。\nそして、今日からちょっとしたホリデー特典が登場します。Windows と Mac の両方を使用している Plus および Business Standard ユーザーは、1 月 2 日まで、週に最大 1 時間、無料で Skydive を体験できます (使用量も含まれます!)。\nビデオ\n— https://x.com/ChatGPT/status/2134029835479499198"
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 1.4
     },
     {
       "id": "x_haider1",
@@ -1182,6 +1173,44 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
+          "title": "stop paying for CLAUDE and move to GEMINI\nneon beats opus 5.5, even helium is on par at half the price and twice the speed while google has been on a roll lately with shipping new models every month without going overboard with safeguards\nanthropic has completely lost me",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ6X2x8aQAEsv2m.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2134417240405561627",
+          "domain": "x.com",
+          "published": "2026-12-20T07:35:00+09:00",
+          "published_label": "2026/12/20(日) 07:35",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "CLAUDEへの支払いをやめてGEMINIに移る\nネオンはオーパス 5.5 を上回り、ヘリウムでも価格は半額、速度は 2 倍で同等である一方、Google は最近、安全策を過剰に講じることなく新しいモデルを毎月出荷して好調に推移しています。\n人間は完全に私を失った"
+        },
+        {
+          "title": "introducing the LLM research sabotage benchmark\nanthropic has officially confirmed it's slowing claude's progress in LLM research and will block pretraining research starting with the next opus\nof course their own internal research models have none of these safeguards",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ62V6sbwAARTVx.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2134375716376674757",
+          "domain": "x.com",
+          "published": "2026-12-20T04:50:00+09:00",
+          "published_label": "2026/12/20(日) 04:50",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "LLM 研究妨害ベンチマークの導入\nanthropic は、それが LLM 研究におけるクロードの進歩を遅らせていることを公式に認め、次の作品から事前訓練研究をブロックする予定です\nもちろん、彼ら自身の内部研究モデルにはこれらの保護手段はありません"
+        },
+        {
           "title": "in case you missed it:\nyesterday meta dropped muse glimmer 1.5 which is a 30b dense open-weight model that fucked haiku 5.5 at coding while using nearly 4x fewer tokens\nyou can run it locally on consumer hardware:\nRTX 4070 (12gb): 37 tok/s\nRTX 3090 (24gb): 100–110 tok/s\nRTX 5090 (32gb): 300–400 tok/s",
           "summary": "",
           "images": [
@@ -1197,7 +1226,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "in case you missed it:\n昨日メタは Muse Glimmer 1.5 をドロップしました。これは 300 億密度のオープンウェイト モデルで、コーディング時に Haiku 5.5 を破り、使用するトークンの量が 4 分の 1 近くになりました。\nコンシューマ ハードウェア上でローカルに実行できます。\nRTX 4070 (12GB): 37 トーク/秒\nRTX 3090 (24GB): 100–110 トーク/秒\nRTX 5090 (32GB): 300–400 トーク/秒"
         },
         {
@@ -1349,7 +1378,7 @@
           "title": "",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2133610747582124033/UpzWfYah?format=jpg&name=800x419"
+            "https://pbs.twimg.com/card_img/2133615278147919872/WaCZfqjY?format=jpg&name=800x419"
           ],
           "link": "https://x.com/haider1/status/2133917962637844496",
           "domain": "x.com",
@@ -1398,45 +1427,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "今すぐ\nOPENAI > Google > 人造人間\n先週\nGoogle > 人類学 > OPENAI\n来週（人類が減少した場合）\nアントロピック > OPENAI > Google\nそしてそのサイクルは続く…"
-        },
-        {
-          "title": "elon just shared an update on three upcoming Grok models:\ngrok 4.8 (1.7t) is in RL and launching next week with a big jump over 4.7 but still behind the frontier\ngrok 4.9 (1.8t) uses a looped architecture with much better data and finishes training next week before entering RL with a launch expected in 3 to 4 weeks\ngrok X (3.6t) is also looped and starts training on christmas eve with 2x the context length of 1.8t and potentially nearly 2x the unique tokens\nElon Musk (@elonmusk)\nGrok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.\nGrok 1.8T, which is looped and has much improved data, finishes training next week, then moves to RL and releases in about 3 or 4 weeks as Grok 4.9. All signs suggest it will be strong.\nGrok 3.6T (looped) starts training on Christmas Eve. I would be surprised if it is not frontier competitive.\nOur C++ stack is driving the model production line well.\n— https://x.com/elonmusk/status/2133743338071212488",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZyUQc_XcAAIKno.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2133820930501787695",
-          "domain": "x.com",
-          "published": "2026-12-18T16:05:28+09:00",
-          "published_label": "2026/12/18(金) 16:05",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "elon は、次の 3 つの Grok モデルに関する最新情報を共有しました。\ngrok 4.8 (1.7t) は RL にあり、来週発売され、4.7 を大幅に上回るが、まだフロンティアには及ばない\ngrok 4.9 (1.8t) は、はるかに優れたデータを備えたループ アーキテクチャを使用しており、RL に入る前に来週トレーニングを終了し、3 ～ 4 週間でリリースされる予定です\ngrok X (3.6t) もループされ、クリスマスイブにコンテキスト長の 2 倍の 1.8t と潜在的にほぼ 2 倍の固有トークンを使用してトレーニングを開始します。\nイーロン・マスク (@elonmusk)\nGrok 1.7T は RL にあり、来週 Grok 4.8 としてリリースされます。 Grok 4.7 から大幅に改善されましたが、まだ主要なモデルではありません。\nループされ、データが大幅に改善された Grok 1.8T は来週トレーニングを終了し、その後 RL に移行し、約 3 ～ 4 週間後に Grok 4.9 としてリリースされます。すべての兆候は、それが強いことを示唆しています。\nGrok 3.6T (ループ) はクリスマスイブにトレーニングを開始します。フロンティア競争力がなかったら驚くでしょう。\n当社の C++ スタックはモデルの生産ラインをうまく推進しています。\n— https://x.com/elonmusk/status/2133743338071212488"
-        },
-        {
-          "title": "astra 6.3 understands both video and audio which is a paradigm shift i don't think anthropic has figured out yet\nanthropic doesn't even offer audio or video or image generation. if coding is their main focus they should focus harder because astra at least matches fable's coding performance with far fewer tokens",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2133756639266172938",
-          "domain": "x.com",
-          "published": "2026-12-18T11:50:00+09:00",
-          "published_label": "2026/12/18(金) 11:50",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "アストラ 6.3 はビデオとオーディオの両方を理解しますが、これはパラダイムシフトです。人類はまだ理解していないと思います\nanthropic はオーディオ、ビデオ、画像の生成さえ提供しません。コーディングが主な焦点である場合、アストラははるかに少ないトークンで少なくとも寓話のコーディングパフォーマンスに匹敵するため、より集中する必要があります。"
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 2.6
     },
     {
       "id": "x_testingcatalog",
@@ -1464,6 +1457,44 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "🗞 毎日の AI ブリーフ — 12 月 19 日\n🟢 グーグル $282 (+0.92%):\n- 🔥 Gemini Helium は Gemini アプリ、API、Vertex AI 全体でグローバルにリリースされ、Artificial Analysis Intelligence Index v5.1 で 55 を獲得しました。\n- 👀 シリコンは、次に登場する Gemini 4 のモデル名になる可能性があります。\n- 👀 トラッカーは、開発中の未発表の「Google Home Agent アプリ」を発見しました (bedros_p 経由)。\n⚫ オープンアイ:\n- 🔥 GPT-Live-1.2 が ChatGPT とライブ ビデオ、電話画面共有、インスタント コネクトを備えた API で起動されました。\n- Skydive は ChatGPT for Windows で開始され、1 月 2 日まで Plus と Business Standard で毎週 60 分間無料で利用できます。\n- OpenAI は、外部マーケティング ツールを ChatGPT に直接接続するための ChatGPT for Marketing プラグインを開始しました。\n- OpenAI は、GPT-6.3 Astra と Codex の使用制限のリセットが本日午後 4 時 (PST) までに完了すると発表しました。\n- 👀 OpenAI は、SMS 認証を使用した Dots の通話と、機密データをマスクする「ストリーマー モード」をテストしています。\n- 👀 OpenAI は、チャットを 1 つの画像にまとめる 2026 年のステッカー パック機能を準備しています。\n- The Information によると、OpenAI の最初の AI デバイスである Jony Ive のチームによるスクリーンレス スピーカーは遅れています。\n🟢 メタ $712 (+1.23%):\n- 🔥 Meta は、Hugging Face と Meta API で 30B Apache 2.0 Muse Glimmer 1.5 をリリースし、人工分析で 31 点を獲得しました。\n- Muse Wonder、Muse Spark 1.3、および Muse Ember 1.1 が Microsoft Foundry でパブリック プレビューで開始されました。\n🟢 SPACEXSI $154 (+1.04%):\n- Grok Build には、Xcode で iOS アプリを構築し、シミュレーターでテストし、PR デモを記録するための Mac Cloud Agents が追加されました。\n- Grok Bot が Apple CarPlay のサポートを数年で展開"
+        },
+        {
+          "title": "ChatGPT usage quota has been reset as planned.\n100% persistent 💪👀\nCinna Davis (@1337isnot1337)\ncodex usage has just reset!\n— https://x.com/1337isnot1337/status/2134409094567968972",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ7yebXXAAEzizi.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2134410135711764641",
+          "domain": "x.com",
+          "published": "2026-12-20T07:06:46+09:00",
+          "published_label": "2026/12/20(日) 07:06",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "ChatGPT の使用量割り当ては計画どおりにリセットされました。\n100% 持続的です 💪👀\nシナ・デイビス (@1337isnot1337)\nコーデックスの使用法がリセットされました。\n— https://x.com/1337isnot1337/status/2134409094567968972"
+        },
+        {
+          "title": "GOOGLE 🔥: Antigravity now lets users create custom themes in the app and CLI!\n> Running /theme generates shareable color schemes, syntax styling and animated wallpapers from a prompt, mood board or screenshot.\n> CLI users can load or build their own with /theme import and /theme new.\nTheming time! 👀",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2134374135992078336/img/WrDVnjp6JQBUgWk7.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2134377694645080453",
+          "domain": "x.com",
+          "published": "2026-12-20T04:57:51+09:00",
+          "published_label": "2026/12/20(日) 04:57",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "GOOGLE 🔥: Antigravity により、ユーザーはアプリと CLI でカスタム テーマを作成できるようになりました。\n> /theme を実行すると、プロンプト、ムードボード、またはスクリーンショットから共有可能な配色、構文スタイル、およびアニメーション壁紙が生成されます。\n> CLI ユーザーは、/theme import および /theme new を使用して独自のものをロードまたは構築できます。\nテーマタイム！ 👀"
         },
         {
           "title": "Full scoop 🗞️",
@@ -1696,47 +1727,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "META 🔥: Muse Glimmer 1.5 がメタ API およびメタ API プラットフォームで利用できるようになりました。\n> 常時接続のローカル エージェント向けに構築されたオープン モデル。 Apache 2.0 に基づいてライセンスされた 30B パラメータにより、単一のコンシューマ GPU を搭載した Mac または PC 上でクラス最高のエージェントおよびコーディングのパフォーマンスを実現します。\nもうすぐ？ 👀\nAI トラッカー ボット (@aitrackerbot)\nメタ🔥\nmuse-glimmer-1.5 がメタ API に登場しました。\n— https://x.com/aitrackerbot/status/2134030594073866434"
-        },
-        {
-          "title": "OpenAI is preparing a new 2026 Sticker Pack feature that lets users summarise their chats into one image.\nLooks like this needs a new image model 👀",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ11XIjW8AAYVAh.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2133991161958449220",
-          "domain": "x.com",
-          "published": "2026-12-19T03:21:55+09:00",
-          "published_label": "2026/12/19(土) 03:21",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "OpenAI は、ユーザーがチャットを 1 つの画像に要約できる新しい 2026 Sticker Pack 機能を準備しています。\nこれには新しい画像モデルが必要のようです 👀"
-        },
-        {
-          "title": "OpenAI is working on a \"Streamer Mode\" for @xQc\n> \"Hide sensitive settings and mask passwords, API keys, emails, IP addresses, and phone numbers in threads.\"\nAt the same time, Claude has a similar feature as well.\nStreaming time 👀",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ1y3ugWcAEH8KJ.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2133988131921895440",
-          "domain": "x.com",
-          "published": "2026-12-19T03:09:52+09:00",
-          "published_label": "2026/12/19(土) 03:09",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "OpenAI は @xQc の「ストリーマー モード」に取り組んでいます\n> 「スレッド内の機密設定を非表示にし、パスワード、API キー、電子メール、IP アドレス、電話番号をマスクします。」\n同時に、クロードにも同様の特徴があります。\nストリーミング時間👀"
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 4.4
     }
   ]
 }

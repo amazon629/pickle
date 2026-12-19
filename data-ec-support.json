@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T04:47:56+09:00",
-  "generated_at_label": "2026/12/20 04:47 JST",
+  "generated_at": "2026-12-20T07:59:42+09:00",
+  "generated_at_label": "2026/12/20 07:59 JST",
   "title": "EC・支援企業34社 ニュース監視",
   "total": 144,
   "sources": [
@@ -95,7 +95,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.0
+      "elapsed": 0.1
     },
     {
       "id": "ecs_02",
@@ -121,7 +121,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "AnyMind Groupの「AnyAI Agent」が台湾のAI活用アワードで銀賞",
@@ -188,7 +188,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.5
     },
     {
       "id": "ecs_03",
@@ -278,7 +278,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         }
       ],
       "elapsed": 0.1
@@ -601,7 +601,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.1
+      "elapsed": 0.2
     },
     {
       "id": "ecs_09",
@@ -877,10 +877,10 @@
           "type": "google_news",
           "origin": "site",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         }
       ],
-      "elapsed": 1.1
+      "elapsed": 1.0
     },
     {
       "id": "ecs_12",
@@ -1075,22 +1075,6 @@
           "is_new": false
         },
         {
-          "title": "アピリッツ、「EC売上最大化×バックオフィス効率化の最適解」をテーマにしたマクロジ主催5社共催ウェビナーに登壇",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14YTF4MldMalNYcG04MjRZaEljc3ludGdObjlYRHRnNVphWDZ4bFVzcnlzZGtISFBuY1FPZjBrRDdTazZqMG1zWW56MV9nZ3dBdHdCYjFBUW55Wmh5eXRqbjRzRkdUbGpqV3c?oc=5",
-          "domain": "prtimes.jp",
-          "published": "2026-06-26T16:00:00+09:00",
-          "published_label": "2026/6/26(金) 16:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
           "title": "海外で人気のAIペットロボット「Loona（ルーナ）」—マクロジが日本国内の独占販売権を取得",
           "summary": "",
           "images": [],
@@ -1123,20 +1107,36 @@
           "is_new": false
         },
         {
-          "title": "イーコマース事業協会、マクロジが登壇 定例会で「EC×SNS」を説明",
+          "title": "当社営業部部長・柴岡が、マクロジ社のオンラインイベント「SNS HACK 2024 vol.1」に登壇します",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ieER4UkZkRUt5aFlFZFpaYmh3TnJZRk1jMmNCdWE1ME8wSVh4RlkxTzFsNUxhbXN3aTNSTll5Y0duY1U1MlRPeC1JZGN5Zkdva0VnNGhnOA?oc=5",
-          "domain": "online.bci.co.jp",
-          "published": "2024-09-06T16:00:00+09:00",
-          "published_label": "2024/9/6(金) 16:00",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkdWlpeTFNcXlkLXNTV2pDcXZpVmRuaVBrY1ZmTmNNWHpLVkszcjFNSU1QMzEzSlptclhSNFJjMThOQVFvcm80TEFralF5ZjBPTGM0YjA2YlpzU0otdWc?oc=5",
+          "domain": "hottolink.co.jp",
+          "published": "2024-07-31T16:00:00+09:00",
+          "published_label": "2024/7/31(水) 16:00",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
+        },
+        {
+          "title": "全世界1,000万枚超えの実績！キッズアパレルブランドが楽天市場で日本初展開【マクロジ×PURE BORNのタッグ】",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByNS1tT3YxanpWUmtpakNZYzIxUFkwWkxrZVVGdDd1VUc0bDZxd1dCUnNQNS1UZ2FvdzVyMHk0blZzNjc4S0sya1dPMkgxenpqNG45SHZIOTI3blVDVGxOSzQ0SUFxNmVVQXc?oc=5",
+          "domain": "prtimes.jp",
+          "published": "2024-04-22T16:00:00+09:00",
+          "published_label": "2024/4/22(月) 16:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
       "elapsed": 0.1
@@ -1232,7 +1232,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.3
     },
     {
       "id": "ecs_17",
@@ -1367,7 +1367,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "ノンカフェインの韓国伝統茶に注目 Qoo10では「パンプキンティー」が人気！～日常で親しまれている、代表的な韓国茶もご紹介～ - eBay Japan合同会社のプレスリリース",
@@ -1418,7 +1418,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.3
     },
     {
       "id": "ecs_19",
@@ -1697,7 +1697,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.9
     },
     {
       "id": "ecs_22",
@@ -1777,17 +1777,17 @@
           "title": "ホットリンクが運営するトレンド発信メディア「fasme」、2026年下半期ベストコスメを公開！",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45eGdGanBmV2FCZHI4SHFQZ01veFdxMmU4eF82TVN3Rkd1UzVtdGdqUEEwajQ2ZG1kT1ZSaTF0elpPYThuOS14VVRXZXIybXU1aXdNeDNoS2FNeDdRZGpfSTFFakJnVk5YWGpxTUd6ZjBNcGo4ckE?oc=5",
-          "domain": "news.nicovideo.jp",
-          "published": "2026-12-10T19:15:35+09:00",
-          "published_label": "2026/12/10(木) 19:15",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CZFdZc0tndHgwQUYySjNRbFItczZ2ZWd0ZlY4ek54UTEwUTV3RWpWb0Y1T3dNWjJ0djFHYzJEVEIydVd6eXpBT1RXV29Dc1ExRG0wWkxfR1psaHk3cWxQOFlvRjc1eGlLT0E?oc=5",
+          "domain": "prtimes.jp",
+          "published": "2026-12-10T11:00:02+09:00",
+          "published_label": "2026/12/10(木) 11:00",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         }
       ],
       "elapsed": 0.6
@@ -1976,7 +1976,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.6
     },
     {
       "id": "ecs_25",
@@ -2069,7 +2069,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.5
     },
     {
       "id": "ecs_26",
@@ -2162,7 +2162,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.1
     },
     {
       "id": "ecs_27",
@@ -2174,7 +2174,7 @@
       "via": "https://news.google.com/rss/search?q=%22%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE12%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.6
+      "elapsed": 0.5
     },
     {
       "id": "ecs_28",
@@ -2293,7 +2293,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Proteinum、「年末商戦 準備チェックリスト18項目」を無料公開",
@@ -2360,7 +2360,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.1
+      "elapsed": 0.2
     },
     {
       "id": "ecs_30",
@@ -2386,7 +2386,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Agentic Commerceの社会実装に向けた協業を開始 | NE株式会社のプレスリリース",
@@ -2402,7 +2402,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "NE、ChatGPTやClaudeからネクストエンジンを使える「NE STUDIO MCP」を提供開始 | NE株式会社のプレスリリース",
@@ -2453,7 +2453,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.1
+      "elapsed": 0.2
     },
     {
       "id": "ecs_31",
@@ -2546,7 +2546,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.4
     },
     {
       "id": "ecs_32",
@@ -2559,13 +2559,13 @@
       "count": 5,
       "items": [
         {
-          "title": "AI・データ分析アシスタント「LTV-AIシリーズ」を提供開始（株式会社LTV-X プレスリリース）",
+          "title": "(株)ＬＴＶ－Ｘ【655A】：株価・株式情報",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FRDdQbHd1RGNDbUZRVGU5NGxzakl2eGsxQWtFbWdHSGNyQTBsWTVLY3ljTFUydE40dk5ndFEzRHlNQ3lXSF8tMkFrUktjLVhUMkxDcA?oc=5",
-          "domain": "zaikei.co.jp",
-          "published": "2026-12-19T12:50:19+09:00",
-          "published_label": "2026/12/19(土) 12:50",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wRFl5Yl8tTUkweVFmNkcyUTczcER1YVp6MzZkeDFNc3Zaa1RUdFdkOVdWNkdEQ2xxLXRuekhRbUVCTjFjTFlDbTBxakZLb2w4OWc?oc=5",
+          "domain": "finance.yahoo.co.jp",
+          "published": "2026-12-20T02:36:22+09:00",
+          "published_label": "2026/12/20(日) 02:36",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
@@ -2575,13 +2575,13 @@
           "is_new": false
         },
         {
-          "title": "(株)ＬＴＶ－Ｘ【655A】：株価・株式情報",
+          "title": "AI・データ分析アシスタント「LTV-AIシリーズ」を提供開始（株式会社LTV-X プレスリリース）",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wRFl5Yl8tTUkweVFmNkcyUTczcER1YVp6MzZkeDFNc3Zaa1RUdFdkOVdWNkdEQ2xxLXRuekhRbUVCTjFjTFlDbTBxakZLb2w4OWc?oc=5",
-          "domain": "finance.yahoo.co.jp",
-          "published": "2026-12-19T11:31:55+09:00",
-          "published_label": "2026/12/19(土) 11:31",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FRDdQbHd1RGNDbUZRVGU5NGxzakl2eGsxQWtFbWdHSGNyQTBsWTVLY3ljTFUydE40dk5ndFEzRHlNQ3lXSF8tMkFrUktjLVhUMkxDcA?oc=5",
+          "domain": "zaikei.co.jp",
+          "published": "2026-12-19T12:50:19+09:00",
+          "published_label": "2026/12/19(土) 12:50",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
@@ -2732,7 +2732,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.1
+      "elapsed": 0.2
     },
     {
       "id": "ecs_34",
@@ -2744,7 +2744,7 @@
       "via": "https://news.google.com/rss/search?q=%22%E3%82%B7%E3%83%8A%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B9%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 0,
       "items": [],
-      "elapsed": 0.2
+      "elapsed": 0.3
     }
   ]
 }
