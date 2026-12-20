@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T23:26:33+09:00",
-  "generated_at_label": "2026/12/20 23:26 JST",
+  "generated_at": "2026-12-21T04:16:54+09:00",
+  "generated_at_label": "2026/12/21 04:16 JST",
   "title": "AI新着 監視ボード",
   "total": 90,
   "sources": [
@@ -293,7 +293,7 @@
           "title_ja": "2/ミューズイメージ2\n• 最大 10 個の入力画像を生成、編集、または結合\n• 最大 4.6MP、アスペクト比 1:4 ～ 4:1\n• リクエストごとに最大 10 枚の画像\n• リアルな写真、きれいな文字、図\n画像あたり 0.01 ドル"
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.3
     },
     {
       "id": "x_opencode",
@@ -338,7 +338,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "OpenCode Goでも利用可能になりました\nオープンコード (@opencode)\nKim K3.1 Pro Fast と GLM-5.3 Fast が OpenCode API で利用可能になりました\n— https://x.com/opencode/status/2134193080353837127"
         },
         {
@@ -886,6 +886,40 @@
           "title_ja": "@satyanadella に直接会うのはいつもとても嬉しいです。\nAI時代を推進する現代の最も重要な人物の1人。"
         },
         {
+          "title": "You know what's crazy? That OpenAI solved another millennium prize problem, but this time it feels like almost no one really cares.\nIt is certainly being discussed, and there are surely posts about it on Reddit and elsewhere. But compared to other breakthroughs, it feels more like just another typical Sunday on which history was made once again. Crazy times.",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2134713666528272464",
+          "domain": "x.com",
+          "published": "2026-12-21T03:12:53+09:00",
+          "published_label": "2026/12/21(月) 03:12",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "何がおかしいか知っていますか？ OpenAI は、もう一つのミレニアム賞金問題を解決しましたが、今回はほとんど誰も気にしていないようです。\nそれは確かに議論されており、Redditなどでそれに関する投稿が確実にあります。しかし、他の画期的な出来事と比べると、歴史が再び作られた、単なる典型的な日曜日のように感じられます。クレイジーな時代。"
+        },
+        {
+          "title": "Satya Nadella asks one of the most important questions in AI right now.\n\"As AI advances, are we breaking more things than we’re building?\"\nHis concern is that AI is making cyberattacks dramatically easier. What once required the capabilities of a nation-state can now be initiated with a simple prompt.\nBut lets not forget one thing: Interestingly, when an OpenAI agent compromised Hugging Face's infrastructure in July (\"Huggingface incident\"), commercial frontier models refused to help investigate the attack due to their safety guardrails.\nIt was China's open-weight GLM-5.2 that helped them instead!\nA closed-source model carried out the attack, an open-weight model helped the defenders. Worth remembering when discussing the dangers of open-source AI.\nSatya Nadella (@satyanadella)\nArticle\nThe asymmetry of fire and new physics of cyber\n— https://x.com/satyanadella/status/2134674194805731805",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2134678450875072813",
+          "domain": "x.com",
+          "published": "2026-12-21T00:52:57+09:00",
+          "published_label": "2026/12/21(月) 00:52",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "サティア ナデラは、AI における現在の最も重要な質問の 1 つを尋ねます。\n「AI が進歩するにつれて、私たちは構築しているものよりも壊しているものの方が多くなっているでしょうか?」\n彼の懸念は、AI によってサイバー攻撃が劇的に容易になっているということです。かつて国民国家の能力が必要であったことは、今では簡単なプロンプトで開始できるようになりました。\nしかし、一つ忘れないでください。興味深いことに、7 月に OpenAI エージェントが Hugging Face のインフラストラクチャに侵入したとき (「Huggingface インシデント」)、商用フロンティア モデルは安全ガードレールを理由に攻撃の調査に協力することを拒否しました。\n代わりに彼らを助けたのは、中国の無差別級 GLM-5.2 でした。\nクローズドソースモデルが攻撃を実行し、オープンウェイトモデルがディフェンダーを助けました。オープンソース AI の危険性について議論する際には、覚えておく価値があります。\nサティア・ナデラ (@satyanadella)\n記事\n火の非対称性とサイバーの新しい物理学\n— https://x.com/satyanadella/status/2134674194805731805"
+        },
+        {
           "title": "The pace of AI progress in mathematics is genuinely difficult to comprehend. Just had another look at today's breakthrough and its just insane if you zoom out a bit:\n- 2022: ChatGPT regularly struggled with basic arithmetic.\n- 2023: GPT-4 could solve challenging high school and university-level math problems.\n- 2024: Google DeepMind achieved silver medal performance at the International Mathematical Olympiad.\n- 2025: OpenAI and Google DeepMind achieved gold medal performance at the IMO.\nAd then the takeoff:\n- 2026: AI systems have produced proposed proofs for THREE Millennium Prize Problems in just 102 days.\n- September 8: Navier-Stokes (OpenAI)\n- November 20: Riemann Hypothesis (Claude & Levent Alpöge)\n- December 19: Birch and Swinnerton-Dyer (OpenAI)\nFor perspective, since the seven Millennium Prize Problems were announced in 2000, humanity had solved just ONE before this year.\nNow AI may have helped solve three more in less than four months.\nAnd OpenAI's latest breakthrough comes from an unnamed internal model that isn't publicly available.\nWe went from struggling with basic arithmetic to tackling some of the hardest problems in the history of mathematics in just four years. And 2026 has still two weeks left.\nI work with AI and think about it every single day. And yet: when you take a moment to step back and look at it from a distance, the sheer scale of it becomes apparent, and it literally takes your breath away.",
           "summary": "",
           "images": [
@@ -901,7 +935,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "数学における AI の進歩のペースは本当に理解するのが困難です。今日の画期的な進歩をもう一度見てみたところ、少しズームアウトすると、まったく正気の沙汰ではありませんでした。\n- 2022: ChatGPT は基本的な算術演算に定期的に苦労していました。\n- 2023: GPT-4 は、高校および大学レベルの難しい数学の問題を解決できる可能性があります。\n- 2024: Google DeepMind が国際数学オリンピックで銀メダルの成績を収めました。\n- 2025年: OpenAIとGoogle DeepMindがIMOで金メダルのパフォーマンスを達成。\n広告の次に離陸:\n- 2026年: AIシステムは、わずか102日で3つのミレニアム賞問題の証明案を作成しました。\n- 9 月 8 日: ナビエ・ストークス (OpenAI)\n- 11月20日: リーマン仮説 (Claude & Levent Alpöge)\n- 12 月 19 日: Birch と Swinnerton-Dyer (OpenAI)\n参考までに、2000 年に 7 つのミレニアム賞の問題が発表されて以来、人類が今年までに解決したのは 1 つだけです。\nAI は、4 か月以内にさらに 3 件の解決に貢献した可能性があります。\nそして、OpenAI の最新の進歩は、一般公開されていない名前のない内部モデルから生まれました。\n私たちはわずか 4 年間で、基本的な算術の苦戦から、数学史上最も難しい問題のいくつかに取り組むまでになりました。そして2026年もまだ2週間残っています。\n私は AI を使って仕事をしており、毎日 AI について考えています。それでも、一歩下がって遠くから眺めてみると、その巨大なスケールが明らかになり、文字通り息をのむでしょう。"
         },
         {
@@ -918,7 +952,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": ".@OpenAI さん、自分の名前を正しく発揮し、常に研究にオープンでいてください。人間的になってはいけない。"
         },
         {
@@ -937,7 +971,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Anthropic は、ゲームのレクリエーション、3D モデル、アニメーション、および Web サイトのクローンを対象とするために、クロードの著作権制限を密かに拡大したと伝えられています。隠された指示には、クロードに制限自体について言及することを避けるよう指示さえあります。\nOpus 5.6、あるいはそれが最終的に何と呼ばれるかが間もなくリリースされる兆しがあります。しかしどう見ても、厳しく検閲されるだろう。以前よりもさらにそうです。\nM1 (@M1Astra)\n次のオーパスがドロップされる前に、クロードへの支払いを開始するきっかけとなったプロンプトを再実行してください。\n私はこれまでに何度もクロード コードに HTML でスタートレックのコンピューター インターフェイスを構築してもらいました。\n今日は拒否されました。その後、ルールが引用しないよう指示したため、ルールを引用することを拒否しました。\n別のチャットでもそれが引用されていた。\n— https://x.com/M1Astra/status/2134414490582298844"
         },
         {
@@ -956,7 +990,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "ジェンセン・ファン氏: 「私たちはまた、AI があらゆる業界、あらゆる国、あらゆる研究者、あらゆる学生に普及することを望んでいます。\nそして、すべてが独自のものであれば、研究を行うのは難しく、上に加えて、周りに、一緒に革新を起こすことも難しくなります。\nしたがって、多くの業界が AI 革命に参加するには、オープンソースが基本的に必要です。」\nAnthropic が研究を制限している一方で、Jensen と NVIDIA はこれに対して明確な立場をとっています。 NVIDIA は、自らを歴史の正しい側に位置づけています。\nNemotronはすでに非常に優れています。オープン AI に必要な重要性を与えるために、NVIDIA が Opus 5.5 に対応できる最先端のモデルを構築する時期が来ています。\nありがとう、ジェンセン、そしてありがとう、NVIDIA!\nNVIDIA AI (@NVIDIAAI)\n研究を制限しようとすると私たちは混乱します。\nビデオ\n— https://x.com/NVIDIAAI/status/2134458337437864235"
         },
         {
@@ -976,7 +1010,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "まったく正気の沙汰ではない: OpenAI は、その未公開モデルが、100 万ドルのミレニアム賞の 7 つの問題のうちの 1 つであるバーチとスウィナートン・ダイアーの順位予想を証明したと述べている。そして今はまだ 2026 年です。\nこの予想は、楕円曲線が持つ独立した有理解がいくつあるかを、その L 関数から予測します。これまで、これはその数値が 0 または 1 の場合にのみ証明されていました。OpenAI の 896 ページの論文では、有理数上のすべての楕円曲線について証明されていると主張しています。\n私は、確信が持てないまま、OpenAI がミレニアム問題でその評判を危険にさらすことはないと思います。リーマン予想に続いて今月２回目。これがどれほどのスピードで進んでいるのか、人々が理解しているかどうかはわかりません。\nサム・アルトマン (@sama)\nQ 上の楕円曲線に対する Birch と Swinnerton-Dyer の順位予想:\n— https://x.com/sama/status/2134459705598894566"
         },
         {
@@ -1018,7 +1052,7 @@
           "summary": "",
           "images": [
             "https://pbs.twimg.com/media/HZ61J2OXEAAjJPj.jpg?name=small",
-            "https://pbs.twimg.com/card_img/2133946880086437889/XpNlpnId?format=jpg&name=800x419"
+            "https://pbs.twimg.com/card_img/2133899953164431362/SskDEKip?format=jpg&name=800x419"
           ],
           "link": "https://x.com/kimmonismus/status/2134343109198672262",
           "domain": "x.com",
@@ -1106,43 +1140,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "悲しいことに、あなたがすべての人にオープンな人工知能を提唱すると、人々はこのように反応します。私たちにはやるべきことがたくさんあります。\nウォルト・ティズニー (@BuffaloWalt)\nおそらく人類に対する最大の脅威はこの考え方です\n— https://x.com/BuffaloWalt/status/2134299766939079141"
-        },
-        {
-          "title": "It has never been more important than it is now to advocate for open and universal access to AI.\nOpen AI, open access for an open world.",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/kimmonismus/status/2134270849008173228",
-          "domain": "x.com",
-          "published": "2026-12-19T21:53:17+09:00",
-          "published_label": "2026/12/19(土) 21:53",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "AI へのオープンで普遍的なアクセスを提唱することが今ほど重要になっているときはありません。\nオープン AI、オープンワールドへのオープンアクセス。"
-        },
-        {
-          "title": "Evan Armstrong reportedly used Claude Code and just $180 in AI tokens to uncover previously unknown court records involving Rembrandt, Milton, Chaucer and Spenser, with over 20 professors providing initial confirmation ahead of peer review in 2027.\nFollowing Anthropic’s announcement today that they have restricted the use of Claude for AI research, I am concerned that other types of research involving Claude models will also be severely hindered in the future. It is a tragedy how Anthropic is currently behaving, and there is reason to worry that their quasi-monopoly will allow them to decide, at their own whim, what the models may or may not be used for.\nEvan Armstrong (@itsurboyevan)\nit has been the craziest 24 hours of my career. using claude code i've made multiple literary discoveries about rembrandt, milton, geoffrey, and others.\n20+ professors have confirmed my discoveries and they'll go into peer review next year.\n2027 will be the year of weird\n— https://x.com/itsurboyevan/status/2134016462935478569",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/kimmonismus/status/2134232622213509376",
-          "domain": "x.com",
-          "published": "2026-12-19T19:21:23+09:00",
-          "published_label": "2026/12/19(土) 19:21",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "伝えられるところによると、エヴァン・アームストロングは、クロード・コードとわずか180ドルのAIトークンを使用して、レンブラント、ミルトン、チョーサー、スペンサーに関するこれまで知られていなかった法廷記録を明らかにし、2027年の査読に先立って20人以上の教授が最初の確認を提供した。\n本日、Anthropic が AI 研究におけるクロードの使用を制限したと発表したことを受けて、将来的にはクロード モデルを使用する他の種類の研究にも大きな支障が生じるのではないかと懸念しています。 Anthropic が現在どのように行動しているかは悲劇であり、Anthropic が準独占状態にあるため、モデルを何に使用するか使用しないかを自分たちの気まぐれに決定できるようになるのではないかと心配するのは当然です。\nエヴァン・アームストロング (@itsurboyevan)\n私のキャリアの中で最もクレイジーな24時間だった。クロード コードを使用して、レンブラント、ミルトン、ジェフリーなどについて複数の文学的発見をしました。\n20人以上の教授が私の発見を確認し、来年査読を受ける予定です。\n2027年は奇妙な年になるだろう\n— https://x.com/itsurboyevan/status/2134016462935478569"
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.3
     },
     {
       "id": "x_haider1",
@@ -1174,6 +1174,42 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
+          "title": "another reminder that even fields medalists are terrible at predicting EXPONENTIAL PROGRESS\nin october, Terence Tao put progress on the riemann hypothesis around 2050\n36 days later anthropic announced a formal proof of GRH and today openai cracked another millennium prize problem",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaAClaDaUAEICx-.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2134729296707047526",
+          "domain": "x.com",
+          "published": "2026-12-21T04:15:00+09:00",
+          "published_label": "2026/12/21(月) 04:15",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "陸上競技のメダリストでさえ、指数関数的な進歩を予測するのは苦手だということを改めて思い出させてくれます。\n10月、テレンス・タオは2050年頃のリーマン予想に関する進展を発表した\n36日後、アントロピックはGRHの正式な証明を発表し、今日オープンナイは別のミレニアム賞金問題を解明した"
+        },
+        {
+          "title": "it's hard to believe that just 18 months ago AI winning gold at the IMO was one of the biggest stories in tech\ntoday, a $20 subscription gets you a model that can casually crush it while frontier models have reportedly solved 3 millennium prize problems in less than 6 months",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/haider1/status/2134696093955022915",
+          "domain": "x.com",
+          "published": "2026-12-21T02:03:04+09:00",
+          "published_label": "2026/12/21(月) 02:03",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "わずか 18 か月前、AI が IMO で金メダルを獲得したことがテクノロジー業界最大の話題の 1 つだったとは信じがたい\n現在、20 ドルのサブスクリプションで気軽にモデルを手に入れることができ、フロンティア モデルは 6 か月以内に 3 つのミレニアムの懸賞問題を解決したと伝えられています。"
+        },
+        {
           "title": "LLMs are just predicting the next token\nthey're just solving the riemann hypothesis\nthey're just solving navier–stokes\nthey're just solving the birch and swinnerton-dyer rank conjecture\nand soon they'll just be solving p vs. np...\nstochastic parrots gone crazy",
           "summary": "",
           "images": [],
@@ -1187,7 +1223,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "LLM は次のトークンを予測しているだけです\n彼らはリーマン予想を解いているだけだ\n彼らはナビエ・ストークスを解いているだけだ\n彼らはバーチとスインナートン・ダイアーの順位予想を解決しているだけだ\nそしてすぐに彼らは p 対 np を解くだけになるでしょう...\n確率論的なオウムが狂った"
         },
         {
@@ -1325,7 +1361,7 @@
           "title": "TL;DR: we were perfectly fine stealing data for years to train our models, but the moment our competitors started achieving better results with a fraction of our compute it became a safety issue\nFUCK YOU ANTHROPIC FROM THE BOTTOM OF MY HEART\nSam McCandlish (@Sam_McCandlish)\nWe’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\nIn parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.\nI want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here:\n— https://x.com/Sam_McCandlish/status/2134118897267728668",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2133946880086437889/XpNlpnId?format=jpg&name=800x419"
+            "https://pbs.twimg.com/card_img/2133899953164431362/SskDEKip?format=jpg&name=800x419"
           ],
           "link": "https://x.com/haider1/status/2134182490701250706",
           "domain": "x.com",
@@ -1390,48 +1426,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "Google: クラス最高のインテリジェンス、スピード、効率を備えた Gemini 4 ヘリウムを紹介\nopenai: これまでで最も強力なフラッグシップ モデルである gpt-6.3 astra の紹介\nanthropic: 作品 5.6 は強力すぎるため、一般公開できませんでした"
-        },
-        {
-          "title": "holy shit.\ncan we appreciate how google just made opus 5.5-level intelligence available to billions for free at flash speeds with gemini 4 helium?\n- xhigh matches opus 5.5 max at 69% less cost and 62% less time\n- high beats opus 5.5 high at 45% less cost and 42% less time",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ13NQlaIAA0waW.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2134012070731428179",
-          "domain": "x.com",
-          "published": "2026-12-19T04:45:00+09:00",
-          "published_label": "2026/12/19(土) 04:45",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "なんてことだ。\nGoogle が Gemini 4 ヘリウムを使用して Opus 5.5 レベルのインテリジェンスをフラッシュ速度で無料で何十億人も利用できるようにしたことを理解できますか?\n- xhigh は、69% 少ないコストと 62% 少ない時間で Opus 5.5 の最大値と一致します。\n- 高音域は Opus 5.5 高音域を 45% 少ないコストと 42% 短い時間で上回ります"
-        },
-        {
-          "title": "whatever's happening internally at google is starting to look a lot like RSI as they've nearly DOUBLED their release pace in a SINGLE generation\ngemini 3.x averaged one new model every 32.5 days\nwith gemini 4 that's down to just 16.5 days\nLogan Kilpatrick (@OfficialLoganK)\nIntroducing Gemini Helium, our new model for everyday tasks, punching way above its weight class, with the same cost as Gemini Hydrogen ($1.5 in, $7 out) , but much more intelligence and cheaper in real world use.\nAvailable in the API, AI Studio, Antigravity, Gemini App, etc!\n— https://x.com/OfficialLoganK/status/2133964274292982215",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ1rYMba4AAHZKg.jpg?name=small",
-            "https://pbs.twimg.com/media/HZ1V4_3boAAxwnQ.png?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2133979869914829127",
-          "domain": "x.com",
-          "published": "2026-12-19T02:37:03+09:00",
-          "published_label": "2026/12/19(土) 02:37",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "Google の内部で起こっていることは何であれ、RSI は 1 世代でリリースペースをほぼ 2 倍にしたため、RSI によく似てきています。\ngemini 3.x は平均して 32.5 日ごとに 1 つの新しいモデルをリリース\nGemini 4 ではわずか 16.5 日まで短縮されます\nローガン・キルパトリック (@OfficialLoganK)\nGemini Helium をご紹介します。これは、日常業務向けの新しいモデルであり、その重量クラスをはるかに上回っており、Gemini Hydrogen と同じコスト (1.5 ドル、7 ドル) で、実際の使用でははるかに優れたインテリジェンスと低コストを実現しています。\nAPI、AI Studio、Antigravity、Gemini アプリなどで利用可能です。\n— https://x.com/OfficialLoganK/status/2133964274292982215"
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 1.1
     },
     {
       "id": "x_testingcatalog",
@@ -1443,6 +1440,26 @@
       "via": "https://nitter.cf/testingcatalog/rss",
       "count": 15,
       "items": [
+        {
+          "title": "GOOGLE 🔥: Antigravity opened remote agents to Free, Plus and Pro trial users!\n> Previously limited to paid Pro and Ultra plans, remote agents let users run Gemini Helium swarms without needing a local computer.\n> Varun Mohan also teased more Antigravity updates for tomorrow and confirmed in a reply that a mobile app is on the way.\nSoon 👀\nVarun Mohan (@_mohansolo)\nComing very soon (tm)\n— https://x.com/_mohansolo/status/2134695270940323961",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaAEiODXYAIv6zS.jpg?name=small",
+            "https://pbs.twimg.com/media/HaAEiORXEAA-Jag.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2134711215423390061",
+          "domain": "x.com",
+          "published": "2026-12-21T03:03:09+09:00",
+          "published_label": "2026/12/21(月) 03:03",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "GOOGLE 🔥: Antigravity は Free、Plus、Pro トライアル ユーザーにリモート エージェントを開放しました!\n> 以前は有料の Pro プランと Ultra プランに限定されていましたが、リモート エージェントを使用すると、ユーザーはローカル コンピューターを必要とせずに Gemini Helium swarm を実行できます。\n> Varun Mohan 氏はまた、明日の反重力アップデートの追加を予告し、返信でモバイル アプリが準備中であることを確認しました。\nもうすぐ👀\nヴァルン・モハン (@_mohansolo)\nもうすぐ届きます (tm)\n— https://x.com/_mohansolo/status/2134695270940323961"
+        },
         {
           "title": "ChatGPT Dots now have a separate voice setting so users can have different voices configured for ChatGPT and their Dots.\nThat was needed 👌👀\nRadu Oncescu (@oncescuradu)\n💠OpenAI has added a \"Voice\" setting for OpenAI Dots on iOS.\n@btibor91 @testingcatalog\n— https://x.com/oncescuradu/status/2134262610140733733",
           "summary": "",
@@ -1713,29 +1730,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "発見されたすべてのバグは、人間に報告される前に、新しいクラウド VM 上の異なる AI モデルによってテストされます。\nプロジェクト管理者が回答したレポートの 94.6% が実際のバグであることが確認されました。\n私たちが話している間に、Swarms が Capy ユーザーに展開されています。\n試してみてください 👀"
-        },
-        {
-          "title": "Capy has launched Capy Swarms, letting Captain run hundreds of coding agents in separate cloud VMs.\n> Users can tell Captain the goal and the spending limit for the task, and it handles all the sub-agents, only asking for user input if the task really requires it.\n> In Capy's tests, its swarms found nearly 1,000 security bugs in popular open-source projects, each proven with a working exploit.\nCapy (@capydotai)\nOne coding agent can't audit hundreds of open-source repos and prove 1000 real vulnerabilities with working exploits.\nTo pull that off, we rebuilt the coding harness for true multiplayer agent swarms, and we're releasing it today:\nCapy Swarms\n• 400x faster shared state than git\n• 400+ agent runs per human turn\n• Any model, thousands of cloud VMs, adaptive spend limits\nSet a /goal, run /swarm, and only step in when a decision actually needs a person.\nVideo\n— https://x.com/capydotai/status/2133972355907309693",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ2eftJW0AAUwQF.jpg?name=small",
-            "https://pbs.twimg.com/amplify_video_thumb/2133955655736365056/img/Q_oGkjSflZhq5cym.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2134036276978323672",
-          "domain": "x.com",
-          "published": "2026-12-19T06:21:11+09:00",
-          "published_label": "2026/12/19(土) 06:21",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "Capy は Capy Swarms を開始し、Captain が個別のクラウド VM で数百のコーディング エージェントを実行できるようにしました。\n> ユーザーはキャプテンにタスクの目標と支出制限を伝えることができ、キャプテンはすべてのサブエージェントを処理し、タスクで本当に必要な場合にのみユーザー入力を求めます。\n> Capy のテストでは、その群が人気のオープンソース プロジェクトで 1,000 近くのセキュリティ バグを発見し、それぞれが有効なエクスプロイトで証明されました。\nキャピィ (@capydotai)\n1 人のコーディング エージェントが何百ものオープンソース リポジトリを監査し、実際に機能するエクスプロイトを使用して 1,000 件の実際の脆弱性を証明することはできません。\nこれを実現するために、真のマルチプレイヤー エージェント群向けのコーディング ハーネスを再構築し、本日リリースしました。\nキャピーの群れ\n• git よりも 400 倍高速な共有状態\n• 人間のターンごとに 400 以上のエージェントを実行\n• あらゆるモデル、数千のクラウド VM、適応型支出制限\n/目標を設定し、/swarm を実行し、決定に実際に人が必要な場合にのみ介入します。\nビデオ\n— https://x.com/capydotai/status/2133972355907309693"
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.5
     }
   ]
 }
