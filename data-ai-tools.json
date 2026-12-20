@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T16:59:13+09:00",
-  "generated_at_label": "2026/12/20 16:59 JST",
+  "generated_at": "2026-12-20T23:26:33+09:00",
+  "generated_at_label": "2026/12/20 23:26 JST",
   "title": "AI新着 監視ボード",
   "total": 90,
   "sources": [
@@ -47,7 +47,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "2/ 長時間のメディア呼び出しでは、オープンな HTTP 接続が保持されなくなりました。\ngenerate-image、generate-speech、generate-video、および send-batch は、タスク ハンドルをすぐに返します (resultType: \"task\")。\n続きを読む："
         },
         {
@@ -66,7 +66,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "1/ OpenRouter MCP は MCP 非同期タスクをサポートするようになりました。\nターンをブロックしたり HTTP タイムアウトが発生したりすることなく、エージェントから画像、音声、ビデオ、バッチを生成します。設定変更はゼロです。"
         },
         {
@@ -293,7 +293,7 @@
           "title_ja": "2/ミューズイメージ2\n• 最大 10 個の入力画像を生成、編集、または結合\n• 最大 4.6MP、アスペクト比 1:4 ～ 4:1\n• リクエストごとに最大 10 枚の画像\n• リアルな写真、きれいな文字、図\n画像あたり 0.01 ドル"
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "x_opencode",
@@ -321,8 +321,25 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "OpenCode v2.6.6 (現在構築中) では、サイドバーを大幅に改善しました"
+        },
+        {
+          "title": "also available in OpenCode Go now\nOpenCode (@opencode)\nKimi K3.1 Pro Fast and GLM-5.3 Fast are now available in OpenCode API\n— https://x.com/opencode/status/2134193080353837127",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/opencode/status/2134566744224362592",
+          "domain": "x.com",
+          "published": "2026-12-20T17:29:04+09:00",
+          "published_label": "2026/12/20(日) 17:29",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "OpenCode Goでも利用可能になりました\nオープンコード (@opencode)\nKim K3.1 Pro Fast と GLM-5.3 Fast が OpenCode API で利用可能になりました\n— https://x.com/opencode/status/2134193080353837127"
         },
         {
           "title": "Kimi K3.1 Pro Fast and GLM-5.3 Fast are now available in OpenCode API",
@@ -551,28 +568,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "SubQ Savant 1.4 が OpenCode で利用可能になりました\n4M コンテキスト\nマルチモーダル\nデータに関するトレーニングはありません\n今後数日間は無料"
-        },
-        {
-          "title": "mr deepseeks",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2129350615830503424/img/pKmqIVNxuTTmEHq1.jpg?name=small"
-          ],
-          "link": "https://x.com/opencode/status/2129350779769348567",
-          "domain": "x.com",
-          "published": "2026-12-06T08:02:41+09:00",
-          "published_label": "2026/12/6(日) 08:02",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "ディープシークさん"
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "x_aimirai46487",
@@ -600,7 +598,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Anthropicは、実行ファイルのバイト列まで正しさを証明できる新しいプログラミング言語「Rattle」を、オープンソースの研究プレビューとして公開しました。\n現時点ではセキュリティ監査や保守には対応していません。",
@@ -618,7 +616,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "ChatGPT(Codex)のデスクトップアプリに、機密性の高い設定項目を非表示にし、会話内に含まれる パスワード、APIキー、メアド、IPアドレス、電話番号を自動でマスク(伏せ字化)する機能(配信者モード)が実装されています。\nThariq (@trq212)\nstreamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive information at all so you may not see much of an effect\nI think there's more we could do with the sidebar in streamer mode, but it's quite unclear what to hide\n— https://x.com/trq212/status/2134383291226787907",
@@ -637,7 +635,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "■引用元\nGoogle Antigravity (@antigravity)\nBuild your own themes in the Antigravity app.\nType /theme to turn a prompt, mood board, or screenshot into a shareable theme: light and dark palettes, syntax highlighting, and animated Home and Chat wallpapers you can apply in one click.\nVideo\n— https://x.com/antigravity/status/2134374159211741691",
@@ -655,7 +653,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "■引用元\nGoogle反重力 (@antigravity)\nAntigravity アプリで独自のテーマを作成します。\n「/theme」と入力すると、プロンプト、ムードボード、またはスクリーンショットを共有可能なテーマに変換できます。明るいパレットと暗いパレット、構文の強調表示、ワンクリックで適用できるアニメーションのホームおよびチャットの壁紙が含まれます。\nビデオ\n— https://x.com/antigravity/status/2134374159211741691"
         },
         {
@@ -674,7 +672,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "ChatGPT(Codex)の利用上限がリセットされました。\nTibo (@thsottiaux)\nBack to 100%. What will you do this weekend?\n— https://x.com/thsottiaux/status/2134413765903069224",
@@ -888,6 +886,100 @@
           "title_ja": "@satyanadella に直接会うのはいつもとても嬉しいです。\nAI時代を推進する現代の最も重要な人物の1人。"
         },
         {
+          "title": "The pace of AI progress in mathematics is genuinely difficult to comprehend. Just had another look at today's breakthrough and its just insane if you zoom out a bit:\n- 2022: ChatGPT regularly struggled with basic arithmetic.\n- 2023: GPT-4 could solve challenging high school and university-level math problems.\n- 2024: Google DeepMind achieved silver medal performance at the International Mathematical Olympiad.\n- 2025: OpenAI and Google DeepMind achieved gold medal performance at the IMO.\nAd then the takeoff:\n- 2026: AI systems have produced proposed proofs for THREE Millennium Prize Problems in just 102 days.\n- September 8: Navier-Stokes (OpenAI)\n- November 20: Riemann Hypothesis (Claude & Levent Alpöge)\n- December 19: Birch and Swinnerton-Dyer (OpenAI)\nFor perspective, since the seven Millennium Prize Problems were announced in 2000, humanity had solved just ONE before this year.\nNow AI may have helped solve three more in less than four months.\nAnd OpenAI's latest breakthrough comes from an unnamed internal model that isn't publicly available.\nWe went from struggling with basic arithmetic to tackling some of the hardest problems in the history of mathematics in just four years. And 2026 has still two weeks left.\nI work with AI and think about it every single day. And yet: when you take a moment to step back and look at it from a distance, the sheer scale of it becomes apparent, and it literally takes your breath away.",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ_BY5eWQAAN-iT.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2134637395953819761",
+          "domain": "x.com",
+          "published": "2026-12-20T22:09:49+09:00",
+          "published_label": "2026/12/20(日) 22:09",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "数学における AI の進歩のペースは本当に理解するのが困難です。今日の画期的な進歩をもう一度見てみたところ、少しズームアウトすると、まったく正気の沙汰ではありませんでした。\n- 2022: ChatGPT は基本的な算術演算に定期的に苦労していました。\n- 2023: GPT-4 は、高校および大学レベルの難しい数学の問題を解決できる可能性があります。\n- 2024: Google DeepMind が国際数学オリンピックで銀メダルの成績を収めました。\n- 2025年: OpenAIとGoogle DeepMindがIMOで金メダルのパフォーマンスを達成。\n広告の次に離陸:\n- 2026年: AIシステムは、わずか102日で3つのミレニアム賞問題の証明案を作成しました。\n- 9 月 8 日: ナビエ・ストークス (OpenAI)\n- 11月20日: リーマン仮説 (Claude & Levent Alpöge)\n- 12 月 19 日: Birch と Swinnerton-Dyer (OpenAI)\n参考までに、2000 年に 7 つのミレニアム賞の問題が発表されて以来、人類が今年までに解決したのは 1 つだけです。\nAI は、4 か月以内にさらに 3 件の解決に貢献した可能性があります。\nそして、OpenAI の最新の進歩は、一般公開されていない名前のない内部モデルから生まれました。\n私たちはわずか 4 年間で、基本的な算術の苦戦から、数学史上最も難しい問題のいくつかに取り組むまでになりました。そして2026年もまだ2週間残っています。\n私は AI を使って仕事をしており、毎日 AI について考えています。それでも、一歩下がって遠くから眺めてみると、その巨大なスケールが明らかになり、文字通り息をのむでしょう。"
+        },
+        {
+          "title": ".@OpenAI, please do your name justice and stay open to research. Don’t become like Anthropic.",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2134603968881815596",
+          "domain": "x.com",
+          "published": "2026-12-20T19:56:59+09:00",
+          "published_label": "2026/12/20(日) 19:56",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": ".@OpenAI さん、自分の名前を正しく発揮し、常に研究にオープンでいてください。人間的になってはいけない。"
+        },
+        {
+          "title": "Anthropic has reportedly quietly expanded Claude’s copyright restrictions to cover game recreations, 3D models, animations and website clones. The hidden instruction even tells Claude to avoid mentioning the restriction itself.\nThere are signs that Opus 5.6, or whatever it ends up being called, is coming soon. But by all accounts, it’ll be heavily censored. Even more so than before.\nM1 (@M1Astra)\nBefore the next Opus drops, rerun the prompt that made you start paying for Claude.\nI've had Claude Code build a Star Trek computer interface in HTML countless times.\nToday it refused. Then it refused to quote the rule because the rule told it not to.\nAnother chat quoted it.\n— https://x.com/M1Astra/status/2134414490582298844",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ7w7MDXQAAuIYO.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2134593400980865200",
+          "domain": "x.com",
+          "published": "2026-12-20T19:15:00+09:00",
+          "published_label": "2026/12/20(日) 19:15",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Anthropic は、ゲームのレクリエーション、3D モデル、アニメーション、および Web サイトのクローンを対象とするために、クロードの著作権制限を密かに拡大したと伝えられています。隠された指示には、クロードに制限自体について言及することを避けるよう指示さえあります。\nOpus 5.6、あるいはそれが最終的に何と呼ばれるかが間もなくリリースされる兆しがあります。しかしどう見ても、厳しく検閲されるだろう。以前よりもさらにそうです。\nM1 (@M1Astra)\n次のオーパスがドロップされる前に、クロードへの支払いを開始するきっかけとなったプロンプトを再実行してください。\n私はこれまでに何度もクロード コードに HTML でスタートレックのコンピューター インターフェイスを構築してもらいました。\n今日は拒否されました。その後、ルールが引用しないよう指示したため、ルールを引用することを拒否しました。\n別のチャットでもそれが引用されていた。\n— https://x.com/M1Astra/status/2134414490582298844"
+        },
+        {
+          "title": "Jensen Huang: \"We also want AI to diffuse into every industry and every country, every researcher, every student.\nAnd if everything’s proprietary, it’s hard to do research, and it’s hard to innovate on top of, around, with.\nAnd so open source is fundamentally necessary for many industries to join the AI revolution.\"\nWhile Anthropic is restricting research, Jensen and NVIDIA are taking a clear stand against this. NVIDIA is positioning itself on the right side of history.\nNemotron is already very good. It is high time that NVIDIA builds frontier models capable of keeping pace with Opus 5.5, in order to give open AI the significance it needs.\nThank you Jensen, and thank you NVIDIA!\nNVIDIA AI (@NVIDIAAI)\nTrying to restrict research confuses us.\nVideo\n— https://x.com/NVIDIAAI/status/2134458337437864235",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ8eV80asAA-GXa.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2134577387622805547",
+          "domain": "x.com",
+          "published": "2026-12-20T18:11:22+09:00",
+          "published_label": "2026/12/20(日) 18:11",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "ジェンセン・ファン氏: 「私たちはまた、AI があらゆる業界、あらゆる国、あらゆる研究者、あらゆる学生に普及することを望んでいます。\nそして、すべてが独自のものであれば、研究を行うのは難しく、上に加えて、周りに、一緒に革新を起こすことも難しくなります。\nしたがって、多くの業界が AI 革命に参加するには、オープンソースが基本的に必要です。」\nAnthropic が研究を制限している一方で、Jensen と NVIDIA はこれに対して明確な立場をとっています。 NVIDIA は、自らを歴史の正しい側に位置づけています。\nNemotronはすでに非常に優れています。オープン AI に必要な重要性を与えるために、NVIDIA が Opus 5.5 に対応できる最先端のモデルを構築する時期が来ています。\nありがとう、ジェンセン、そしてありがとう、NVIDIA!\nNVIDIA AI (@NVIDIAAI)\n研究を制限しようとすると私たちは混乱します。\nビデオ\n— https://x.com/NVIDIAAI/status/2134458337437864235"
+        },
+        {
+          "title": "Absolutely insane: OpenAI says its unreleased model proved the Birch and Swinnerton-Dyer rank conjecture, one of the seven $1 million Millennium Prize problems. And it’s still 2026.\nThe conjecture predicts how many independent rational solutions an elliptic curve has, just from its L-function. Until now this was only proven when that number is 0 or 1. OpenAI's 896-page paper claims it for every elliptic curve over the rationals.\nI don't think OpenAI would risk its reputation on a Millennium problem without being sure. Second one this month after the Riemann Hypothesis. I'm not sure people realize how fast this is going.\nSam Altman (@sama)\nThe rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n— https://x.com/sama/status/2134459705598894566",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ958B5XYAAFKsQ.jpg?name=small",
+            "https://pbs.twimg.com/card_img/2134452244397625345/wD_mBhdS?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/kimmonismus/status/2134558826669957589",
+          "domain": "x.com",
+          "published": "2026-12-20T16:57:37+09:00",
+          "published_label": "2026/12/20(日) 16:57",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "まったく正気の沙汰ではない: OpenAI は、その未公開モデルが、100 万ドルのミレニアム賞の 7 つの問題のうちの 1 つであるバーチとスウィナートン・ダイアーの順位予想を証明したと述べている。そして今はまだ 2026 年です。\nこの予想は、楕円曲線が持つ独立した有理解がいくつあるかを、その L 関数から予測します。これまで、これはその数値が 0 または 1 の場合にのみ証明されていました。OpenAI の 896 ページの論文では、有理数上のすべての楕円曲線について証明されていると主張しています。\n私は、確信が持てないまま、OpenAI がミレニアム問題でその評判を危険にさらすことはないと思います。リーマン予想に続いて今月２回目。これがどれほどのスピードで進んでいるのか、人々が理解しているかどうかはわかりません。\nサム・アルトマン (@sama)\nQ 上の楕円曲線に対する Birch と Swinnerton-Dyer の順位予想:\n— https://x.com/sama/status/2134459705598894566"
+        },
+        {
           "title": "I’d genuinely love to hear @ilyasut take right now on the calls for an AI slowdown, Anthropic’s decision to restrict the use of Claude for AI research, and how he sees the next 12 months playing out.\nHe's been too quite lately. We need him back.",
           "summary": "",
           "images": [],
@@ -1048,98 +1140,6 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "伝えられるところによると、エヴァン・アームストロングは、クロード・コードとわずか180ドルのAIトークンを使用して、レンブラント、ミルトン、チョーサー、スペンサーに関するこれまで知られていなかった法廷記録を明らかにし、2027年の査読に先立って20人以上の教授が最初の確認を提供した。\n本日、Anthropic が AI 研究におけるクロードの使用を制限したと発表したことを受けて、将来的にはクロード モデルを使用する他の種類の研究にも大きな支障が生じるのではないかと懸念しています。 Anthropic が現在どのように行動しているかは悲劇であり、Anthropic が準独占状態にあるため、モデルを何に使用するか使用しないかを自分たちの気まぐれに決定できるようになるのではないかと心配するのは当然です。\nエヴァン・アームストロング (@itsurboyevan)\n私のキャリアの中で最もクレイジーな24時間だった。クロード コードを使用して、レンブラント、ミルトン、ジェフリーなどについて複数の文学的発見をしました。\n20人以上の教授が私の発見を確認し、来年査読を受ける予定です。\n2027年は奇妙な年になるだろう\n— https://x.com/itsurboyevan/status/2134016462935478569"
-        },
-        {
-          "title": "Only 6% of US households are spending for AI.\n94% use some kind of free tier. And I guess they also haven’t heard of agentic AI and use AI as a better way of googleing.\nWe are so far ahead here.\na16z (@a16z)\nOnly 6% of US households are paying for AI\nSpend per 100 households is $178 per month, up from $67 in January\nCharts of the Week:\n— https://x.com/a16z/status/2133993223169380440",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ13hwRasAEgKWR.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2134212299284185566",
-          "domain": "x.com",
-          "published": "2026-12-19T18:00:38+09:00",
-          "published_label": "2026/12/19(土) 18:00",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "AI に支出している米国の世帯はわずか 6% です。\n94% が何らかの無料利用枠を使用しています。そして、彼らはエージェント AI について聞いたこともなく、Google 検索のより良い方法として AI を使用しているのだと思います。\nここでは私たちははるかに先を行っています。\na16z (@a16z)\nAI にお金を払っている米国の世帯はわずか 6%\n100世帯あたりの支出は月額178ドルで、1月の67ドルから増加\n今週のチャート:\n— https://x.com/a16z/status/2133993223169380440"
-        },
-        {
-          "title": "So it's official: Anthropic is deliberately holding Claude back on AI research. Lets dig into what this is actually about:\nStarting with the next Opus model, Claude will block work on LLM pretraining across all model sizes. Data, tokenizers, architectures, optimizers, scaling.\nSince Fable 5.2, Anthropic has also been deliberately training its public models to improve more slowly at AI R&D, effectively capping their capabilities in this area near Opus 5.5.\nHowever: Its internal research models have no such restrictions!\nThe reason is compute multipliers. Algorithmic breakthroughs that let you train equally capable models with a fraction of the hardware. According to Anthropic, a frontier model might now discover in hours what took human researchers over a year.\nAnthropic also delayed its next major pretraining run by at least six weeks and is advocating for mandatory 60–90 day waiting periods across all frontier labs.\nBut there's an extraordinary competitive dynamic here and the actual catch:\nAnthropic gets to use its most capable AI to build even more capable AI, while deliberately limiting everyone else's ability to do the same with Claude!\nEvery generation could widen that gap. And the better AI gets at improving AI, the more valuable exclusive access to that capability becomes.\nOr, to put it another way: Anthropic forbids everyone else. except itself, from training new models. It wants to retain control over who can do what.\nAnthropic trusts no one but itself.\nThey deliberately keep this knowledge to themselves, thereby preventing open models from improving significantly and ensuring that AI serves humanity. In a sense, they are building a monopoly and claiming the sole authority to define how things are understood.\nAnd that makes me truly angry. Its a bad day for all of us. Our hope now is @OpenAI , @Google and all the open models and researchers.\nChubby♨️ (@kimmonismus)\nWhat the frick Anthropic?! This is literally the worst thing ive ever read:\n> \"Starting with our next Opus model, we’ll block research on LLM pretraining.\"\n> \"Both measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\"\n> \"Some legitimate research will be blocked, and sometimes unrelated work, too.\" (WTF??)\n> \"In parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work\"\nSo tl;dr:\nYou are no longer allowed to use Claude for LLM research, no advancing beyond Opus 5.5 in this area, they knowingly block \"sometimes unrelated work too\" and delay pretraining on the next major model by six weeks\nAgain: what the frick?! Its like they have all the knowledge to reach ASI but hide it from the outside world\n— https://x.com/kimmonismus/status/2134184906989158486",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ4vPb0WIAACb2q.jpg?name=small",
-            "https://pbs.twimg.com/media/HZ4vRKaWQAEos6U.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2134196106971980191",
-          "domain": "x.com",
-          "published": "2026-12-19T16:56:18+09:00",
-          "published_label": "2026/12/19(土) 16:56",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "これは公式です：Anthropic は意図的にクロードの AI 研究を妨げています。これが実際に何についてなのか詳しく見てみましょう。\n次の Opus モデルから、クロードはすべてのモデル サイズにわたって LLM 事前トレーニングの作業をブロックします。データ、トークナイザー、アーキテクチャ、オプティマイザー、スケーリング。\nFable 5.2 以降、Anthropic は AI 研究開発でよりゆっくりと改善するように公開モデルを意図的にトレーニングしており、この分野での能力は Opus 5.5 付近で事実上制限されています。\nただし、その内部研究モデルにはそのような制限はありません。\nその理由は乗数の計算にあります。アルゴリズムの画期的な進歩により、わずかなハードウェアで同等の機能を備えたモデルをトレーニングできるようになります。 Anthropic によると、人間の研究者が 1 年以上かかった作業を、フロンティア モデルが数時間で発見できる可能性があるとのことです。\nAnthropic はまた、次回の大規模な事前トレーニングの実施を少なくとも 6 週間延期し、すべてのフロンティア ラボで 60 ～ 90 日間の待機期間を義務付けることを提唱しています。\nしかし、ここには並外れた競争力学があり、実際の落とし穴は次のとおりです。\nAnthropic は、最も有能な AI を使用してさらに有能な AI を構築する一方で、他の全員がクロードと同じことを行う能力を意図的に制限します。\nどの世代でもその差はさらに広がる可能性があります。そして、AI が AI の改善に成功すればするほど、その機能への排他的アクセスの価値が高まります。\nあるいは、別の言い方をすると、人間主義は他のすべての人を禁止します。新しいモデルのトレーニングからそれ自体を除きます。誰が何をできるかを制御したいと考えています。\n人間は自分自身以外は誰も信頼しません。\n彼らは計画を立てる"
-        },
-        {
-          "title": "i am so mad. seriously",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/kimmonismus/status/2134185351715385751",
-          "domain": "x.com",
-          "published": "2026-12-19T16:13:33+09:00",
-          "published_label": "2026/12/19(土) 16:13",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "私はとても怒っています。真剣に"
-        },
-        {
-          "title": "What the frick Anthropic?! This is literally the worst thing ive ever read:\n> \"Starting with our next Opus model, we’ll block research on LLM pretraining.\"\n> \"Both measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\"\n> \"Some legitimate research will be blocked, and sometimes unrelated work, too.\" (WTF??)\n> \"In parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work\"\nSo tl;dr:\nYou are no longer allowed to use Claude for LLM research, no advancing beyond Opus 5.5 in this area, they knowingly block \"sometimes unrelated work too\" and delay pretraining on the next major model by six weeks\nAgain: what the frick?! Its like they have all the knowledge to reach ASI but hide it from the outside world\nSam McCandlish (@Sam_McCandlish)\nWe’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\nIn parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.\nI want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here:\n— https://x.com/Sam_McCandlish/status/2134118897267728668",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2133946880086437889/XpNlpnId?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/kimmonismus/status/2134184906989158486",
-          "domain": "x.com",
-          "published": "2026-12-19T16:11:47+09:00",
-          "published_label": "2026/12/19(土) 16:11",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "なんてクソ人間的だ?!これは文字通り、私が今まで読んだ中で最悪の内容です:\n> 「次の Opus モデルから、LLM の事前トレーニングに関する研究をブロックします。」\n> 「両方の対策は、これらのモデルがこの分野で Opus 5.5 の能力を大幅に超えて進歩するのを防ぐように設計されています。」\n> 「一部の正当な研究はブロックされ、場合によっては無関係な研究もブロックされます。」 （何という？？）\n> 「並行して、私たちは独自のリスクを管理するための措置を講じており、次の主要な事前トレーニングの実行を少なくとも 6 週間延期し、機能作業で次のフロンティア モデルを使用する前に 2 週間の待機期間をテストしています。」\nそれで、先生：\nLLM 研究にクロードを使用することはもう許可されていません。この分野では Opus 5.5 を超えて進むことはできません。彼らは意図的に「場合によっては無関係な作業も」ブロックし、次のメジャー モデルの事前トレーニングを 6 週間遅らせます。\n繰り返しますが、何というバカなことですか？彼らはASIに到達するためのすべての知識を持っているが、それを外の世界から隠しているかのようです\nサム・マッキャンドリッシュ (@Sam_McCandlish)\nAI 研究のためのクロードの使用に対する保護措置を拡大しています。次の Opus モデルから、LLM 事前トレーニングに関する研究をブロックします。これらのブロックは表示され、ブロックされた作業はアプリ内で自動的に以前のクロード モデルにフォールバックされます。 API 開発者は、そのフォールバックをオプトインできます。 Fable 5.2 以降、LLM 研究で公開されたモデルが改善する速度を遅くするトレーニングの変更も加えました。\nどちらの対策も、これらのモデルが Opus 5 の機能を大幅に超えて進歩するのを防ぐように設計されています。"
-        },
-        {
-          "title": "God damn, thank you so much @thsottiaux ! 6.3 codex reset incoming! Burn your rates on persistent mode now! This is not a drill\nTibo (@thsottiaux)\nOK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.\n— https://x.com/thsottiaux/status/2134162240869916889",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/kimmonismus/status/2134183241934414330",
-          "domain": "x.com",
-          "published": "2026-12-19T16:05:10+09:00",
-          "published_label": "2026/12/19(土) 16:05",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "くそー、@thsottiaux ありがとう！ 6.3 コーデックス リセットが到着しました!今すぐ永続モードでレートを燃やしましょう!これはドリルではありません\nティボ (@thsottiaux)\nわかりました。明日の太平洋標準時間午後 4 時までに着陸をリセットしてください。メリー GPT-6.3 アストラ。\n— https://x.com/thsottiaux/status/2134162240869916889"
         }
       ],
       "elapsed": 0.2
@@ -1174,6 +1174,23 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
+          "title": "LLMs are just predicting the next token\nthey're just solving the riemann hypothesis\nthey're just solving navier–stokes\nthey're just solving the birch and swinnerton-dyer rank conjecture\nand soon they'll just be solving p vs. np...\nstochastic parrots gone crazy",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/haider1/status/2134562437475213460",
+          "domain": "x.com",
+          "published": "2026-12-20T17:11:58+09:00",
+          "published_label": "2026/12/20(日) 17:11",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "LLM は次のトークンを予測しているだけです\n彼らはリーマン予想を解いているだけだ\n彼らはナビエ・ストークスを解いているだけだ\n彼らはバーチとスインナートン・ダイアーの順位予想を解決しているだけだ\nそしてすぐに彼らは p 対 np を解くだけになるでしょう...\n確率論的なオウムが狂った"
+        },
+        {
           "title": "in case you missed it, openai claims to have just cracked another millennium prize problem\neven chatgpt was shocked:\n\"holy shit. you weren't kidding\"\nand the solution to the Birch and Swinnerton-Dyer conjecture could be the biggest math breakthrough since 2003\nHaider. (@haider1)\nHOLY SHIT\nopenai's internal model just proposed a solution to the birch and swinnerton-dyer conjecture potentially making it the 3rd millennium prize problem solved by AI\n✅ birch and swinnerton-dyer\n✅ riemann hypothesis\n✅ navier–stokes\n⏳ p vs np\n⏳ hodge conjecture\n⏳ yang–mills existence and mass gap\n— https://x.com/haider1/status/2134466828156244461",
           "summary": "",
           "images": [
@@ -1189,7 +1206,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "見逃した方のために付け加えておきますが、openai は新たなミレニアム賞金問題を解決したと主張しています\nchatgpt もショックを受けました:\n「なんてことだ。冗談じゃなかった」\nそしてバーチ予想とスウィナートン・ダイアー予想の解決策は、2003年以来最大の数学的進歩となる可能性がある\nハイダー。 (@haider1)\nなんてことだ\nopenai の内部モデルは、バーチ予想とスインナートン・ダイアー予想の解決策を提案したばかりで、これが AI によって解決される 3 番目のミレニアム賞の問題になる可能性があります。\n✅ シラカバとスウィナートン染色家\n✅リーマン予想\n✅ ナビエ・ストークス\n⏳ p 対 np\n⏳ホッジ予想\n⏳ ヤンミルの存在と質量ギャップ\n— https://x.com/haider1/status/2134466828156244461"
         },
         {
@@ -1208,7 +1225,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "なんてことだ\nopenai の内部モデルは、バーチ予想とスインナートン・ダイアー予想の解決策を提案したばかりで、これが AI によって解決される 3 番目のミレニアム賞の問題になる可能性があります。\n✅ シラカバとスウィナートン染色家\n✅リーマン予想\n✅ ナビエ・ストークス\n⏳ p 対 np\n⏳ホッジ予想\n⏳ ヤンミルの存在と質量ギャップ\nダン・ロバーツ (@danin Theory)\n数学リポジトリにミレニアル更新を行いました。\n— https://x.com/danin Theory/status/2134458685774876774"
         },
         {
@@ -1412,27 +1429,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "Google の内部で起こっていることは何であれ、RSI は 1 世代でリリースペースをほぼ 2 倍にしたため、RSI によく似てきています。\ngemini 3.x は平均して 32.5 日ごとに 1 つの新しいモデルをリリース\nGemini 4 ではわずか 16.5 日まで短縮されます\nローガン・キルパトリック (@OfficialLoganK)\nGemini Helium をご紹介します。これは、日常業務向けの新しいモデルであり、その重量クラスをはるかに上回っており、Gemini Hydrogen と同じコスト (1.5 ドル、7 ドル) で、実際の使用でははるかに優れたインテリジェンスと低コストを実現しています。\nAPI、AI Studio、Antigravity、Gemini アプリなどで利用可能です。\n— https://x.com/OfficialLoganK/status/2133964274292982215"
-        },
-        {
-          "title": "",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2133610747582124033/UpzWfYah?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/haider1/status/2133917962637844496",
-          "domain": "x.com",
-          "published": "2026-12-18T22:31:03+09:00",
-          "published_label": "2026/12/18(金) 22:31",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.3
     },
     {
       "id": "x_testingcatalog",
@@ -1444,23 +1443,6 @@
       "via": "https://nitter.cf/testingcatalog/rss",
       "count": 15,
       "items": [
-        {
-          "title": "🗞 DAILY AI BRIEF — Dec 19\n🟢 GOOGLE $282 (+0.92%):\n- 🔥 Gemini Helium launched globally across Gemini apps, API, and Vertex AI, scoring 55 on Artificial Analysis Intelligence Index v5.1.\n- 👀 Silicon may be the next upcoming Gemini 4 model name.\n- 👀 Trackers spotted an unannounced \"Google Home Agent app\" in development (via bedros_p).\n⚫ OPENAI:\n- 🔥 GPT-Live-1.2 launched in ChatGPT and the API with live video, phone screen sharing, and Instant Connect.\n- Skydive launched on ChatGPT for Windows, with 60 free minutes weekly for Plus and Business Standard through Jan 2.\n- OpenAI launched the ChatGPT for Marketing plugin to connect external marketing tools directly to ChatGPT.\n- OpenAI announced a GPT-6.3 Astra and Codex usage limit reset landing today by 4 PM PST.\n- 👀 OpenAI is testing phone calling for Dots with SMS verification, plus a \"Streamer Mode\" that masks sensitive data.\n- 👀 OpenAI is preparing a 2026 Sticker Pack feature that summarizes chats into one image.\n- OpenAI's first AI device, a screenless speaker from Jony Ive's team, has been delayed, per The Information.\n🟢 META $712 (+1.23%):\n- 🔥 Meta released 30B Apache 2.0 Muse Glimmer 1.5 on Hugging Face and Meta API, scoring 31 on Artificial Analysis.\n- Muse Wonder, Muse Spark 1.3, and Muse Ember 1.1 launched in public preview on Microsoft Foundry.\n🟢 SPACEXSI $154 (+1.04%):\n- Grok Build added Mac Cloud Agents to build iOS apps in Xcode, test in Simulator, and record PR demos.\n- Grok Bot rolled out Apple CarPlay support in mobile v1.32.0 for voice-controlled tasks from the car screen.\n- Grok Bot activated a Referral Program in v1.13.1 (via Kevin_Logan).\n- Grok Build added Gemini Helium at $1.50 per 1M input tokens and $7.50 per 1M output tokens.\n🟢 ANTHROPIC $155 (+12.78%):\n- 🔥 Anthropic announced it will block LLM pretraining research starting with its next Opus model, sparking widespread developer backlash.\n- Claude profiles rolled out to Pro users to claim usernames, with public profiles available in select regions.\n- Claude Code Projects added voice calls so users can speak tasks while Claude works.\n- Anthropic launched self-hosted Claude Managed Agents for running autonomous agents in your own cloud or on-prem.\n- Claude connector file transfers reached general availability, and the MCP connector added beta image returns from tools.\n⚫ BYTEDANCE:\n- 🔥 ByteDance launched Seedance 2.6 and 2.6 Flash globally on Dreamina, CapCut, and BytePlus API, with native 4K video.\n🟢 MICROSOFT $452 (+2.95%):\n- GitHub Copilot made Google's Gemini Helium generally available across the Copilot app, CLI, and VS Code.\n- Microsoft accelerated its post-quantum cryptography transition to end of 2027 after an NSA warning on AI threats, per Reuters.\n⚫ PRIME INTELLECT:\n- 🔥 Prime Intellect released INTELLECT-4, an MIT-licensed 284B MoE (13B active) model with 1M context for long-horizon agents.\n⚫ MOONSHOT:\n- 👀 Kimi K3.2 Flash is in early testing with a 1M context window, vision, video, and reasoning (via lyraxana).\n⚫ PERPLEXITY:\n- Perplexity added Gemini Helium to its Agent and Orchestrator APIs and added reasoning-off support for DeepSeek V4.1 Flash.\n⚫ ARTIFICIAL ANALYSIS:\n- Artificial Analysis launched Intelligence Index v5.1 with FrontierPhysics and updated AutomationBench-AA and GDP.pdf.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n🚨 AI News | TestingCatalog (@testingcatalog)\nDAILY AI BRIEF 🗞 — Dec 18\nMODEL FORECAST 👀:\n- Gemini 4 Helium, today?!\n- Grok 4.8, next week\n- Seedance 2.6, next week?\n- GPT Image 3, next week?\n- GPT-6.3 Luna and Sol, soon?\n- Claude Fable Next, Opus 5.6 and Sonnet 5.6, soon?\n- Gemini Omni 1.3, soon?\n- Kimi K3.2, this month?\n- GLM-5.5, this month?\n- Grok 4.9, January?\n- Grok 3.6T, not soon\n- Seedance 3.0, not soon?\nMISTRAL 🔥:\n- Mistral released open-weight Mistral 5 Nano (95B/7B active) and Flash (422B/24B active), aka NemoChonks, on API and Mistral Vibe.\n- Mistral 5 Flash scored 40 on the Artificial Analysis Intelligence Index, leading open-weight models outside China.\n- Mistral Studio Workflows reached general availability on the Mistral API.\nTHINKING MACHINES 🔥:\n- Thinking Machines Lab launched Inkling Interaction, a live multimodal collaborator, in its US playground.\n- Its launch video teased metallic \"Dime headphones\" ear hardware used to talk to a computer.\nPERPLEXITY 🔥:\n- Perplexity launched Perplexity for Engineering, a coding agent spanning local machines, remote servers, and the cloud.\n- Perplexity CLI tied GitHub Copilot Fusion for #1 on the Artificial Analysis Coding Agent Index at 60.\n- Perplexity is considering moving its IPO forward to 2027, CEO Aravind Srinivas told CNBC.\nANTHROPIC $137 (+4.64%) 🔥:\n- Claude added \"quick write\" beta dictation on desktop, plus live spoken translation beta on iOS and Android.\n- Claude Sheets, Claude Whiteboards, Claude Motion, and Claude Data live sharing are now generally available.\n- Claude Code on desktop can now reply to messages mid-task without interrupting ongoing work.\n- Claude now lets Free, Pro, and Max users connect multiple Google accounts in one chat.\n- Claude Duet now supports CarPlay for voice questions and note drafting while driving.\nOPENAI 🔥:\n- ChatGPT dots rolled out on Apple Watch, gained iPhone app connections, and added a Mac menu bar shortcut.\n- OpenAI is testing a new Luna model codenamed kiro-alpha with close partners (via to_zix).\n- OpenAI teased a new image model by reposting its pre-GPT Image 2 \"This is not a screenshot\" post.\n- ChatGPT is adding profile image showcases and preparing a Startups Hub for claiming API and Codex credits.\nGOOGLE $279 (+5.23%) 🔥:\n- Gemini 4 Helium appeared in Google Cloud Platform SKUs after surfacing in Antigravity builds (via AiBattle_).\n- Antigravity rolled out voice dictation, Live Voice on web, sidebar Remote Control, and v2.42.0.\n- Nano Banana 3 is live in NotebookLM for slides and infographics, and on Pillowfort across 63 new countries.\n- Google DeepMind released EmbeddingGemma for Biomedicine, a new open model built on Gemma 4.\n- The Google Finance app officially launched on iOS with AI portfolio insights.\nSPACEXSI $152 (+3.53%) 🔥:\n- Elon Musk outlined Grok 4.8 next week, looped Grok 4.9 in 3–4 weeks, and a 3.6T training run Dec 24.\n- Grok Bot 1.12.1 rolled out with live PR cards and 3D cross-sections, after adding 150+ connectors this month.\n- Grok Bot is testing a Max mode switch and team Tasks tracking (via alexmichael).\nMETA $703 (+3.82%) 🔥:\n- Muse Realtime Voice is now available to developers via the Meta Model API.\n- Meta plans to launch Muse for Enterprise in the first half of 2027, per The Information.\nMICROSOFT $439 (+4.00%) 🔥:\n- GitHub Actions agentic workflows are generally available, and GitHub Copilot in the cloud now supports dotfiles.\n- Microsoft 365 Copilot ended September with about 38 million paid seats, up 15% from June, per The Information.\nOPENROUTER 🔥:\n- OpenRouter processed 3.2 quadrillion tokens in 2026 across 956 models and 128 providers, up 27x, and launched Universe recaps.\nNVIDIA $137 (+11.75%) 🔥:\n- Nvidia shares jumped 11.75% as Commerce Secretary Howard Lutnick defended China chip controls, per Reuters.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n— https://x.com/testingcatalog/status/2133843788778951091",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/testingcatalog/status/2134215701078442016",
-          "domain": "x.com",
-          "published": "2026-12-19T18:14:09+09:00",
-          "published_label": "2026/12/19(土) 18:14",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": true,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "🗞 毎日の AI ブリーフ — 12 月 19 日\n🟢 グーグル $282 (+0.92%):\n- 🔥 Gemini Helium は Gemini アプリ、API、Vertex AI 全体でグローバルにリリースされ、Artificial Analysis Intelligence Index v5.1 で 55 を獲得しました。\n- 👀 シリコンは、次に登場する Gemini 4 のモデル名になる可能性があります。\n- 👀 トラッカーは、開発中の未発表の「Google Home Agent アプリ」を発見しました (bedros_p 経由)。\n⚫ オープンアイ:\n- 🔥 GPT-Live-1.2 が ChatGPT とライブ ビデオ、電話画面共有、インスタント コネクトを備えた API で起動されました。\n- Skydive は ChatGPT for Windows で開始され、1 月 2 日まで Plus と Business Standard で毎週 60 分間無料で利用できます。\n- OpenAI は、外部マーケティング ツールを ChatGPT に直接接続するための ChatGPT for Marketing プラグインを開始しました。\n- OpenAI は、GPT-6.3 Astra と Codex の使用制限のリセットが本日午後 4 時 (PST) までに完了すると発表しました。\n- 👀 OpenAI は、SMS 認証を使用した Dots の通話と、機密データをマスクする「ストリーマー モード」をテストしています。\n- 👀 OpenAI は、チャットを 1 つの画像にまとめる 2026 年のステッカー パック機能を準備しています。\n- The Information によると、OpenAI の最初の AI デバイスである Jony Ive のチームによるスクリーンレス スピーカーは遅れています。\n🟢 メタ $712 (+1.23%):\n- 🔥 Meta は、Hugging Face と Meta API で 30B Apache 2.0 Muse Glimmer 1.5 をリリースし、人工分析で 31 点を獲得しました。\n- Muse Wonder、Muse Spark 1.3、および Muse Ember 1.1 が Microsoft Foundry でパブリック プレビューで開始されました。\n🟢 SPACEXSI $154 (+1.04%):\n- Grok Build には、Xcode で iOS アプリを構築し、シミュレーターでテストし、PR デモを記録するための Mac Cloud Agents が追加されました。\n- Grok Bot が Apple CarPlay のサポートを数年で展開"
-        },
         {
           "title": "ChatGPT Dots now have a separate voice setting so users can have different voices configured for ChatGPT and their Dots.\nThat was needed 👌👀\nRadu Oncescu (@oncescuradu)\n💠OpenAI has added a \"Voice\" setting for OpenAI Dots on iOS.\n@btibor91 @testingcatalog\n— https://x.com/oncescuradu/status/2134262610140733733",
           "summary": "",
@@ -1480,7 +1462,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "ChatGPT ドットには別の音声設定ができるようになり、ユーザーは ChatGPT とそのドットに対して異なる音声を設定できるようになりました。\nそれは必要でした👌👀\nラドゥ・オンセスク (@oncescuradu)\n💠OpenAI は、iOS 上の OpenAI Dots に「音声」設定を追加しました。\n@btibor91 @testingcatalog\n— https://x.com/oncescuradu/status/2134262610140733733"
         },
         {
@@ -1500,7 +1482,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Muse の音声通話と電話通話は、EU 内のより多くのユーザーに展開されます。\nこれまでのところ、この機能は他の地域でも利用できましたが、一部の国での最初の EU 展開時には表示されませんでした。\n最後の仕上げ💪👀"
         },
         {
@@ -1577,6 +1559,23 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "速報 🔥: Mistral AI は、Mistral Vibe 用の独自のプロアクティブ AI エージェントである Bytes に取り組んでいます。\n> ユーザーは独自のバイトを構築したり、テンプレートから既製のバイトを再利用したりできます。\n> エージェントのアイコンはカスタマイズ可能で、非表示の UI には「採用」ボタンも表示されます。\nもうすぐ👀"
+        },
+        {
+          "title": "🗞 DAILY AI BRIEF — Dec 19\n🟢 GOOGLE $282 (+0.92%):\n- 🔥 Gemini Helium launched globally across Gemini apps, API, and Vertex AI, scoring 55 on Artificial Analysis Intelligence Index v5.1.\n- 👀 Silicon may be the next upcoming Gemini 4 model name.\n- 👀 Trackers spotted an unannounced \"Google Home Agent app\" in development (via bedros_p).\n⚫ OPENAI:\n- 🔥 GPT-Live-1.2 launched in ChatGPT and the API with live video, phone screen sharing, and Instant Connect.\n- Skydive launched on ChatGPT for Windows, with 60 free minutes weekly for Plus and Business Standard through Jan 2.\n- OpenAI launched the ChatGPT for Marketing plugin to connect external marketing tools directly to ChatGPT.\n- OpenAI announced a GPT-6.3 Astra and Codex usage limit reset landing today by 4 PM PST.\n- 👀 OpenAI is testing phone calling for Dots with SMS verification, plus a \"Streamer Mode\" that masks sensitive data.\n- 👀 OpenAI is preparing a 2026 Sticker Pack feature that summarizes chats into one image.\n- OpenAI's first AI device, a screenless speaker from Jony Ive's team, has been delayed, per The Information.\n🟢 META $712 (+1.23%):\n- 🔥 Meta released 30B Apache 2.0 Muse Glimmer 1.5 on Hugging Face and Meta API, scoring 31 on Artificial Analysis.\n- Muse Wonder, Muse Spark 1.3, and Muse Ember 1.1 launched in public preview on Microsoft Foundry.\n🟢 SPACEXSI $154 (+1.04%):\n- Grok Build added Mac Cloud Agents to build iOS apps in Xcode, test in Simulator, and record PR demos.\n- Grok Bot rolled out Apple CarPlay support in mobile v1.32.0 for voice-controlled tasks from the car screen.\n- Grok Bot activated a Referral Program in v1.13.1 (via Kevin_Logan).\n- Grok Build added Gemini Helium at $1.50 per 1M input tokens and $7.50 per 1M output tokens.\n🟢 ANTHROPIC $155 (+12.78%):\n- 🔥 Anthropic announced it will block LLM pretraining research starting with its next Opus model, sparking widespread developer backlash.\n- Claude profiles rolled out to Pro users to claim usernames, with public profiles available in select regions.\n- Claude Code Projects added voice calls so users can speak tasks while Claude works.\n- Anthropic launched self-hosted Claude Managed Agents for running autonomous agents in your own cloud or on-prem.\n- Claude connector file transfers reached general availability, and the MCP connector added beta image returns from tools.\n⚫ BYTEDANCE:\n- 🔥 ByteDance launched Seedance 2.6 and 2.6 Flash globally on Dreamina, CapCut, and BytePlus API, with native 4K video.\n🟢 MICROSOFT $452 (+2.95%):\n- GitHub Copilot made Google's Gemini Helium generally available across the Copilot app, CLI, and VS Code.\n- Microsoft accelerated its post-quantum cryptography transition to end of 2027 after an NSA warning on AI threats, per Reuters.\n⚫ PRIME INTELLECT:\n- 🔥 Prime Intellect released INTELLECT-4, an MIT-licensed 284B MoE (13B active) model with 1M context for long-horizon agents.\n⚫ MOONSHOT:\n- 👀 Kimi K3.2 Flash is in early testing with a 1M context window, vision, video, and reasoning (via lyraxana).\n⚫ PERPLEXITY:\n- Perplexity added Gemini Helium to its Agent and Orchestrator APIs and added reasoning-off support for DeepSeek V4.1 Flash.\n⚫ ARTIFICIAL ANALYSIS:\n- Artificial Analysis launched Intelligence Index v5.1 with FrontierPhysics and updated AutomationBench-AA and GDP.pdf.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n🚨 AI News | TestingCatalog (@testingcatalog)\nDAILY AI BRIEF 🗞 — Dec 18\nMODEL FORECAST 👀:\n- Gemini 4 Helium, today?!\n- Grok 4.8, next week\n- Seedance 2.6, next week?\n- GPT Image 3, next week?\n- GPT-6.3 Luna and Sol, soon?\n- Claude Fable Next, Opus 5.6 and Sonnet 5.6, soon?\n- Gemini Omni 1.3, soon?\n- Kimi K3.2, this month?\n- GLM-5.5, this month?\n- Grok 4.9, January?\n- Grok 3.6T, not soon\n- Seedance 3.0, not soon?\nMISTRAL 🔥:\n- Mistral released open-weight Mistral 5 Nano (95B/7B active) and Flash (422B/24B active), aka NemoChonks, on API and Mistral Vibe.\n- Mistral 5 Flash scored 40 on the Artificial Analysis Intelligence Index, leading open-weight models outside China.\n- Mistral Studio Workflows reached general availability on the Mistral API.\nTHINKING MACHINES 🔥:\n- Thinking Machines Lab launched Inkling Interaction, a live multimodal collaborator, in its US playground.\n- Its launch video teased metallic \"Dime headphones\" ear hardware used to talk to a computer.\nPERPLEXITY 🔥:\n- Perplexity launched Perplexity for Engineering, a coding agent spanning local machines, remote servers, and the cloud.\n- Perplexity CLI tied GitHub Copilot Fusion for #1 on the Artificial Analysis Coding Agent Index at 60.\n- Perplexity is considering moving its IPO forward to 2027, CEO Aravind Srinivas told CNBC.\nANTHROPIC $137 (+4.64%) 🔥:\n- Claude added \"quick write\" beta dictation on desktop, plus live spoken translation beta on iOS and Android.\n- Claude Sheets, Claude Whiteboards, Claude Motion, and Claude Data live sharing are now generally available.\n- Claude Code on desktop can now reply to messages mid-task without interrupting ongoing work.\n- Claude now lets Free, Pro, and Max users connect multiple Google accounts in one chat.\n- Claude Duet now supports CarPlay for voice questions and note drafting while driving.\nOPENAI 🔥:\n- ChatGPT dots rolled out on Apple Watch, gained iPhone app connections, and added a Mac menu bar shortcut.\n- OpenAI is testing a new Luna model codenamed kiro-alpha with close partners (via to_zix).\n- OpenAI teased a new image model by reposting its pre-GPT Image 2 \"This is not a screenshot\" post.\n- ChatGPT is adding profile image showcases and preparing a Startups Hub for claiming API and Codex credits.\nGOOGLE $279 (+5.23%) 🔥:\n- Gemini 4 Helium appeared in Google Cloud Platform SKUs after surfacing in Antigravity builds (via AiBattle_).\n- Antigravity rolled out voice dictation, Live Voice on web, sidebar Remote Control, and v2.42.0.\n- Nano Banana 3 is live in NotebookLM for slides and infographics, and on Pillowfort across 63 new countries.\n- Google DeepMind released EmbeddingGemma for Biomedicine, a new open model built on Gemma 4.\n- The Google Finance app officially launched on iOS with AI portfolio insights.\nSPACEXSI $152 (+3.53%) 🔥:\n- Elon Musk outlined Grok 4.8 next week, looped Grok 4.9 in 3–4 weeks, and a 3.6T training run Dec 24.\n- Grok Bot 1.12.1 rolled out with live PR cards and 3D cross-sections, after adding 150+ connectors this month.\n- Grok Bot is testing a Max mode switch and team Tasks tracking (via alexmichael).\nMETA $703 (+3.82%) 🔥:\n- Muse Realtime Voice is now available to developers via the Meta Model API.\n- Meta plans to launch Muse for Enterprise in the first half of 2027, per The Information.\nMICROSOFT $439 (+4.00%) 🔥:\n- GitHub Actions agentic workflows are generally available, and GitHub Copilot in the cloud now supports dotfiles.\n- Microsoft 365 Copilot ended September with about 38 million paid seats, up 15% from June, per The Information.\nOPENROUTER 🔥:\n- OpenRouter processed 3.2 quadrillion tokens in 2026 across 956 models and 128 providers, up 27x, and launched Universe recaps.\nNVIDIA $137 (+11.75%) 🔥:\n- Nvidia shares jumped 11.75% as Commerce Secretary Howard Lutnick defended China chip controls, per Reuters.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n— https://x.com/testingcatalog/status/2133843788778951091",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/testingcatalog/status/2134215701078442016",
+          "domain": "x.com",
+          "published": "2026-12-19T18:14:09+09:00",
+          "published_label": "2026/12/19(土) 18:14",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": false,
+          "title_ja": "🗞 毎日の AI ブリーフ — 12 月 19 日\n🟢 グーグル $282 (+0.92%):\n- 🔥 Gemini Helium は Gemini アプリ、API、Vertex AI 全体でグローバルにリリースされ、Artificial Analysis Intelligence Index v5.1 で 55 を獲得しました。\n- 👀 シリコンは、次に登場する Gemini 4 のモデル名になる可能性があります。\n- 👀 トラッカーは、開発中の未発表の「Google Home Agent アプリ」を発見しました (bedros_p 経由)。\n⚫ オープンアイ:\n- 🔥 GPT-Live-1.2 が ChatGPT とライブ ビデオ、電話画面共有、インスタント コネクトを備えた API で起動されました。\n- Skydive は ChatGPT for Windows で開始され、1 月 2 日まで Plus と Business Standard で毎週 60 分間無料で利用できます。\n- OpenAI は、外部マーケティング ツールを ChatGPT に直接接続するための ChatGPT for Marketing プラグインを開始しました。\n- OpenAI は、GPT-6.3 Astra と Codex の使用制限のリセットが本日午後 4 時 (PST) までに完了すると発表しました。\n- 👀 OpenAI は、SMS 認証を使用した Dots の通話と、機密データをマスクする「ストリーマー モード」をテストしています。\n- 👀 OpenAI は、チャットを 1 つの画像にまとめる 2026 年のステッカー パック機能を準備しています。\n- The Information によると、OpenAI の最初の AI デバイスである Jony Ive のチームによるスクリーンレス スピーカーは遅れています。\n🟢 メタ $712 (+1.23%):\n- 🔥 Meta は、Hugging Face と Meta API で 30B Apache 2.0 Muse Glimmer 1.5 をリリースし、人工分析で 31 点を獲得しました。\n- Muse Wonder、Muse Spark 1.3、および Muse Ember 1.1 が Microsoft Foundry でパブリック プレビューで開始されました。\n🟢 SPACEXSI $154 (+1.04%):\n- Grok Build には、Xcode で iOS アプリを構築し、シミュレーターでテストし、PR デモを記録するための Mac Cloud Agents が追加されました。\n- Grok Bot が Apple CarPlay のサポートを数年で展開"
         },
         {
           "title": "OPENAI 🔥: A new usage quota reset has been scheduled to arrive soon!\nLooks like I will have one day left before my regular one to burn it.\nSoon 👀\nTibo (@thsottiaux)\nOK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.\n— https://x.com/thsottiaux/status/2134162240869916889",
