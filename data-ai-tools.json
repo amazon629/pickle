@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T07:59:42+09:00",
-  "generated_at_label": "2026/12/20 07:59 JST",
+  "generated_at": "2026-12-20T16:59:13+09:00",
+  "generated_at_label": "2026/12/20 16:59 JST",
   "title": "AI新着 監視ボード",
   "total": 90,
   "sources": [
@@ -30,6 +30,44 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "今年、皆さんは OpenRouter を使って素晴らしいものをいくつか構築しました。\n一緒に、956 のモデルと 128 のプロバイダーに 3.2 京のトークンを送信しました。これは昨年の 27 倍の量です。 🤯\nこれを記念して、私たちはあなた自身の世界を構築しました。\nで自分のランキングを調べて、順位を確認してください。"
+        },
+        {
+          "title": "2/ Long media calls no longer hold an open HTTP connection.\ngenerate-image, generate-speech, generate-video, and send-batch return a task handle immediately (resultType: \"task\").\nRead more:",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2133647877851217920/7y0_r0fd?format=png&name=800x419"
+          ],
+          "link": "https://x.com/OpenRouter/status/2134437399644221449",
+          "domain": "x.com",
+          "published": "2026-12-20T08:55:06+09:00",
+          "published_label": "2026/12/20(日) 08:55",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "2/ 長時間のメディア呼び出しでは、オープンな HTTP 接続が保持されなくなりました。\ngenerate-image、generate-speech、generate-video、および send-batch は、タスク ハンドルをすぐに返します (resultType: \"task\")。\n続きを読む："
+        },
+        {
+          "title": "1/ OpenRouter MCP now supports MCP Async Tasks.\nGenerate images, speech, video, and batches from your agent without blocking the turn or hitting HTTP timeouts. Zero config changes.",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2134437374662987776/img/W1-bN9Zv51LrZqvv.jpg?name=small"
+          ],
+          "link": "https://x.com/OpenRouter/status/2134437387875045552",
+          "domain": "x.com",
+          "published": "2026-12-20T08:55:03+09:00",
+          "published_label": "2026/12/20(日) 08:55",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "1/ OpenRouter MCP は MCP 非同期タスクをサポートするようになりました。\nターンをブロックしたり HTTP タイムアウトが発生したりすることなく、エージェントから画像、音声、ビデオ、バッチを生成します。設定変更はゼロです。"
         },
         {
           "title": "Spin up Prime Agent, the harness INTELLECT-4 was co-trained with, on your OpenRouter key:\n$ curl -fsSL  | bash\n$ ori prime-agent --model prime-intellect/intellect-4",
@@ -253,45 +291,6 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "2/ミューズイメージ2\n• 最大 10 個の入力画像を生成、編集、または結合\n• 最大 4.6MP、アスペクト比 1:4 ～ 4:1\n• リクエストごとに最大 10 枚の画像\n• リアルな写真、きれいな文字、図\n画像あたり 0.01 ドル"
-        },
-        {
-          "title": "1/ Muse Image 2 and Muse Video 2 from @AIatMeta are live on OpenRouter\nGenerate and edit an image, then use it as a reference for a video with sound.",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2133329959716544512/img/OrMmK0fRfDqnusfo.jpg?name=small"
-          ],
-          "link": "https://x.com/OpenRouter/status/2133330006155935985",
-          "domain": "x.com",
-          "published": "2026-12-17T07:34:43+09:00",
-          "published_label": "2026/12/17(木) 07:34",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "1/ @AIatMeta の Muse Image 2 と Muse Video 2 は OpenRouter で公開されています\n画像を生成して編集し、音声付きビデオのリファレンスとして使用します。"
-        },
-        {
-          "title": "raven-1 is now free on OpenRouter through Dec 31.\nGo eval all your agent runs\nLangChain (@LangChain)\nraven-1 is our new Trajectory Model for evaluating agents in production.\n• 90% of Opus 5.5's eval accuracy at ~450× lower cost\n• Cheap enough to eval every run, so you don't miss agent errors\n• Points to the exact messages and tool calls behind its answers for fast debugging\nTry it free on LangSmith or via @OpenRouter →\nVideo\n— https://x.com/LangChain/status/2133256911893983259",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2133312102706327553/hOVbsa3u?format=png&name=800x419",
-            "https://pbs.twimg.com/amplify_video_thumb/2133251353568768000/img/5xtZVaQHFi5rmx4M.jpg?name=small"
-          ],
-          "link": "https://x.com/OpenRouter/status/2133312101859164660",
-          "domain": "x.com",
-          "published": "2026-12-17T06:23:34+09:00",
-          "published_label": "2026/12/17(木) 06:23",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "raven-1 は 12 月 31 日まで OpenRouter で無料です。\n実行するすべてのエージェントを評価する\nラングチェーン (@LangChain)\nraven-1 は、運用環境でエージェントを評価するための新しい軌跡モデルです。\n• Opus 5.5 の評価精度の 90% を約 450 倍の低コストで実現\n• 実行ごとに評価できるほど低コストなので、エージェントのエラーを見逃すことがありません\n• 迅速なデバッグのために、その回答の背後にある正確なメッセージとツール呼び出しを示します。\nLangSmith または @OpenRouter 経由で無料でお試しください →\nビデオ\n— https://x.com/LangChain/status/2133256911893983259"
         }
       ],
       "elapsed": 0.3
@@ -307,6 +306,25 @@
       "count": 15,
       "items": [
         {
+          "title": "in OpenCode v2.6.6 (building now) we made the sidebar a lot better",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2134520051633942528/img/263ViGvkAG5v4bjO.jpg?name=small"
+          ],
+          "link": "https://x.com/opencode/status/2134520605877604531",
+          "domain": "x.com",
+          "published": "2026-12-20T14:25:44+09:00",
+          "published_label": "2026/12/20(日) 14:25",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": true,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "OpenCode v2.6.6 (現在構築中) では、サイドバーを大幅に改善しました"
+        },
+        {
           "title": "Kimi K3.1 Pro Fast and GLM-5.3 Fast are now available in OpenCode API",
           "summary": "",
           "images": [],
@@ -316,7 +334,7 @@
           "published_label": "2026/12/19(土) 16:44",
           "badge": "X",
           "badge_class": "badge-x",
-          "pinned": true,
+          "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
@@ -552,26 +570,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "ディープシークさん"
-        },
-        {
-          "title": "Tinsel Alpha is free for the next few days\n- 1M Context\n- Multi-modal\n- No training on data\nA small model for high-volume coding and tool-use tasks. Available in limited regions.",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/opencode/status/2129061559817076877",
-          "domain": "x.com",
-          "published": "2026-12-05T12:53:26+09:00",
-          "published_label": "2026/12/5(土) 12:53",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "Tinsel Alpha は今後数日間無料です\n- 1M コンテキスト\n- マルチモーダル\n- データに関するトレーニングはありません\n大量のコーディングやツールを使用するタスク向けの小規模モデル。地域限定でご利用いただけます。"
         }
       ],
-      "elapsed": 0.9
+      "elapsed": 0.3
     },
     {
       "id": "x_aimirai46487",
@@ -583,6 +584,98 @@
       "via": "https://nitter.cf/AIMIRAI46487/rss",
       "count": 15,
       "items": [
+        {
+          "title": "AIチャット「Gemini」のモバイルアプリの音声会話機能(+読み上げ)で、Gemini側の話す速さを調整できるようになりました(設定→音声→Geminiの音声)。\nJosh Woodward (@joshwoodward)\n✅ Papercut fixed: adjust how fast Gemini talks\nYou can now set the speaking speed between 0.75x and 2x in Settings > Voice on Android and iOS. The speed applies to Gemini Live and anything Gemini reads aloud. Any 2x’ers out there?\n— https://x.com/joshwoodward/status/2133975780048937262",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ1niiKa0AA--g2.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2134513395651203564",
+          "domain": "x.com",
+          "published": "2026-12-20T13:57:05+09:00",
+          "published_label": "2026/12/20(日) 13:57",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "Anthropicは、実行ファイルのバイト列まで正しさを証明できる新しいプログラミング言語「Rattle」を、オープンソースの研究プレビューとして公開しました。\n現時点ではセキュリティ監査や保守には対応していません。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2134513298108522496/V1fTzCjN?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2134513317419049077",
+          "domain": "x.com",
+          "published": "2026-12-20T13:56:46+09:00",
+          "published_label": "2026/12/20(日) 13:56",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "ChatGPT(Codex)のデスクトップアプリに、機密性の高い設定項目を非表示にし、会話内に含まれる パスワード、APIキー、メアド、IPアドレス、電話番号を自動でマスク(伏せ字化)する機能(配信者モード)が実装されています。\nThariq (@trq212)\nstreamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive information at all so you may not see much of an effect\nI think there's more we could do with the sidebar in streamer mode, but it's quite unclear what to hide\n— https://x.com/trq212/status/2134383291226787907",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ8GBADboAAi5Rp.png?name=small",
+            "https://pbs.twimg.com/media/HZ7VhT_a0AA8GT3.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2134431530122690603",
+          "domain": "x.com",
+          "published": "2026-12-20T08:31:47+09:00",
+          "published_label": "2026/12/20(日) 08:31",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "■引用元\nGoogle Antigravity (@antigravity)\nBuild your own themes in the Antigravity app.\nType /theme to turn a prompt, mood board, or screenshot into a shareable theme: light and dark palettes, syntax highlighting, and animated Home and Chat wallpapers you can apply in one click.\nVideo\n— https://x.com/antigravity/status/2134374159211741691",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2134374135992078336/img/WrDVnjp6JQBUgWk7.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2134431313050648621",
+          "domain": "x.com",
+          "published": "2026-12-20T08:30:55+09:00",
+          "published_label": "2026/12/20(日) 08:30",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "■引用元\nGoogle反重力 (@antigravity)\nAntigravity アプリで独自のテーマを作成します。\n「/theme」と入力すると、プロンプト、ムードボード、またはスクリーンショットを共有可能なテーマに変換できます。明るいパレットと暗いパレット、構文の強調表示、ワンクリックで適用できるアニメーションのホームおよびチャットの壁紙が含まれます。\nビデオ\n— https://x.com/antigravity/status/2134374159211741691"
+        },
+        {
+          "title": "Google Antigravityに「/theme」コマンドが追加され、テキストや参考画像をもとに、オリジナルテーマ(配色、アニメーション壁紙など)を作成し、ワンクリックで適用できるようになりました。\n※デスクトップアプリとCLI版で利用可。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2134374135992078336/img/WrDVnjp6JQBUgWk7.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2134431280800596009",
+          "domain": "x.com",
+          "published": "2026-12-20T08:30:47+09:00",
+          "published_label": "2026/12/20(日) 08:30",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
         {
           "title": "ChatGPT(Codex)の利用上限がリセットされました。\nTibo (@thsottiaux)\nBack to 100%. What will you do this weekend?\n— https://x.com/thsottiaux/status/2134413765903069224",
           "summary": "",
@@ -597,7 +690,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "■参考\nSam McCandlish (@Sam_McCandlish)\nWe’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\nIn parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.\nI want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here:\n— https://x.com/Sam_McCandlish/status/2134118897267728668",
@@ -761,101 +854,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "■引用元\nGrok Build (@build)\nWe gave Grok Build a Mac.\nCloud Agents can now run in parallel across every OS. They can build iOS apps in Xcode, test them in the Simulator, and record demos for your PRs.\nVideo\n— https://x.com/build/status/2133990381687918854",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2133987275319255040/img/UnpLwHVrXLEW6vPa.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2134075842435408144",
-          "domain": "x.com",
-          "published": "2026-12-19T08:58:24+09:00",
-          "published_label": "2026/12/19(土) 08:58",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "■引用元\nGrok ビルド (@build)\n私たちは Grok Build に Mac を与えました。\nCloud Agent は、すべての OS で並行して実行できるようになりました。 Xcode で iOS アプリを構築し、シミュレーターでテストし、PR 用にデモを記録できます。\nビデオ\n— https://x.com/build/status/2133990381687918854"
-        },
-        {
-          "title": "SpaceXSIのAIエージェント「Grok Build」のクラウドAIエージェントがmacOSに対応しました。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2133987275319255040/img/UnpLwHVrXLEW6vPa.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2134075820679553083",
-          "domain": "x.com",
-          "published": "2026-12-19T08:58:19+09:00",
-          "published_label": "2026/12/19(土) 08:58",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "SpaceXSIのAIエージェント「Grok Build」で、Googleの最新AIモデル「Gemini Helium」が使えるようになりました。\nGrok Build (@build)\nGemini Helium is now available in Grok Build.\nPriced at $1.50/M input, $7.50/M output tokens.\n— https://x.com/build/status/2134069587792781466",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ27TvlaAAAJsUm.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2134075755034509730",
-          "domain": "x.com",
-          "published": "2026-12-19T08:58:03+09:00",
-          "published_label": "2026/12/19(土) 08:58",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "■引用元\nArtificial Analysis (@ArtificialAnlys)\nGoogle's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task\n@GoogleDeepMind has released Gemini Helium, its successor to Gemini 4 Hydrogen. Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1, 5 points ahead of Hydrogen (xhigh, 50), 1 point ahead of GPT-6.2 Sol (max, 54), and level with Claude Opus 5.5 (max, 55), at ~32% of Opus's Cost per Task ($3.80 vs $11.99).\nAt its default high effort, Helium scores 50, matching Hydrogen (xhigh, 50) at ~37% lower Cost per Task ($2.28 vs $3.61)\nKey takeaways:\n➤ Smarter than Gemini 4 Hydrogen at every effort level, at a similar Cost per Task: Helium scores 3 to 5 points higher than Hydrogen at each shared effort level, at a similar or lower Cost per Task and the same token prices. Output tokens per task are in line at each effort level (at xhigh, ~166K for Helium vs ~169K for Hydrogen)\n➤ #1 Presentation score on AA-Briefcase: On AA-Briefcase, our proprietary agentic knowledge work evaluation, Helium (xhigh) reaches 1753 Elo, 190 points ahead of Hydrogen (xhigh, 1563) and in line with GPT-6.3 Astra (max, 1751). It leads on Presentation Elo (1884), 82 points ahead of GPT-6.3 Astra (max, 1802). Presentation Elo measures the visual quality of outputs such as PDF reports and PowerPoint presentations\n➤ Large gains in agentic terminal work: Helium (xhigh) gains 7 to 9 points over Hydrogen (xhigh) on Terminal-Bench 4.1 (62% vs 55%) and Terminal-Bench-Science (59% vs 50%). This puts Helium level with or slightly ahead of Claude Opus 5.5 (max, 59% on each)\n➤ A step back on hallucination: Hydrogen had one of the lowest hallucination rates on AA-Omniscience at 8%. Helium (xhigh) more than doubles that to 18%, higher than any Gemini 4 model at its top effort level, in exchange for a 6 point gain in accuracy (56% vs 50%). Helium's hallucination rate rises further at lower effort levels, to 30% at low and 59% at minimal. At xhigh, Helium still hallucinates far less than Claude Opus 5.5 (max, 50%) and GPT-6.2 Sol (max, 55%)\nKey model details:\n➤ Context Window: 1M tokens\n➤ Multimodality: Text, image, video, and speech input, with text output\n➤ Availability: Gemini Helium is available today through the Gemini API, Google AI Studio and Google Antigravity. It is also rolling out in the Gemini app for all users, and in AI Mode in Search for Google AI Pro and Ultra subscribers\n➤ Effort levels: Five levels (minimal, low, medium, high, and xhigh), with high as the default - minimal is a new extra-low effort level introduced with the Gemini Helium release\n➤ Pricing: $1.50/$7.50 per 1M input/output tokens, the same as Gemini 4 Hydrogen. Cached input tokens receive a 95% discount ($0.075)\nCongratulations to the @GoogleDeepMind team on the launch!\n— https://x.com/ArtificialAnlys/status/2133972228161327373",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ1jOwTacAAELC3.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2134075647341600798",
-          "domain": "x.com",
-          "published": "2026-12-19T08:57:38+09:00",
-          "published_label": "2026/12/19(土) 08:57",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "■引用元\n人工分析 (@ArtificialAnlys)\nGoogle の新しい Gemini Helium は、タスクあたりのコストの約 3 分の 1 で、インテリジェンス インデックスで Claude Opus 5.5 に匹敵します。\n@GoogleDeepMind は、Gemini 4 Hydrogen の後継となる Gemini Helium をリリースしました。 Helium (xhigh) は、Artificial Analysis Intelligence Index v5.1 で 55 のスコアを獲得し、Hydrogen (xhigh、50) より 5 ポイント、GPT-6.2 Sol (最大、54) より 1 ポイント上回っており、Claude Opus 5.5 (最大、55) と同レベルで、Opus のタスクあたりのコストの約 32% ($3.80 対 $11.99) です。\nデフォルトの高い労力では、Helium のスコアは 50 で、タスクあたりのコストが約 37% 低い ($2.28 対 $3.61) という点で水素 (xhigh、50) と同等です。\n重要なポイント:\n➤ タスクあたりのコストが同程度で、すべての努力レベルで Gemini 4 水素よりも賢い: ヘリウムは、タスクあたりのコストとトークン価格が同等かそれ以下で、各共有努力レベルで水素よりも 3 ～ 5 ポイント高いスコアを示します。タスクごとの出力トークンは各エフォート レベルで一致しています (xhigh では、ヘリウムの場合は最大 166K、水素の場合は最大 169K)\n➤ AA-Briefcase の #1 プレゼンテーション スコア: AA-Briefcase では、当社独自のエージェント知識作業評価であるヘリウム (xhigh) は 1753 Elo に達し、水素 (xhigh、1563) よりも 190 ポイント早く、GPT-6.3 Astra (最大、1751) と一致しました。 Presentation Elo (1884) をリードし、GPT-6.3 Astra (最大 1802) を 82 ポイント上回っています。プレゼンテーション Elo は、PDF レポートや PowerPoint プレゼンテーションなどの出力の視覚的な品質を測定します。\n➤ エージェントによるターミナル作業の大幅な向上: Terminal-Bench 4.1 では、ヘリウム (xhigh) が水素 (xhigh) より 7 ～ 9 ポイント向上しました (62% 対 55%)"
-        },
-        {
-          "title": "AIモデルの比較・分析サイトArtificial Analysisの、AIモデルの性能を測る総合ランキングで、Googleの最新AIモデル「Gemini Helium(xhigh)」が、同率4位にランクインしました。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ3CXvSawAAo8z6.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2134075597341257958",
-          "domain": "x.com",
-          "published": "2026-12-19T08:57:26+09:00",
-          "published_label": "2026/12/19(土) 08:57",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 1.1
+      "elapsed": 0.3
     },
     {
       "id": "x_kimmonismus",
@@ -900,7 +901,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "AI の減速を求める声、AI 研究へのクロードの使用を制限するという Anthropic の決定、そして今後 12 か月の展開をどう見ているかについて、@ilyast が今どのように受け止めているかを聞きたいと心から思っています。\n彼は最近あまりにも静かだ。彼を取り戻してほしい。"
         },
         {
@@ -917,7 +918,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "ヤン・レクンもデクロード運動に参加している。人間は大失敗しました。そして、私は彼らがしたことに今でも怒っています。\nヤン・ルクン (@ylecun)\n「宣言する時が来た」\n💯\n— https://x.com/ylecun/status/2134295429923676256"
         },
         {
@@ -1141,7 +1142,7 @@
           "title_ja": "くそー、@thsottiaux ありがとう！ 6.3 コーデックス リセットが到着しました!今すぐ永続モードでレートを燃やしましょう!これはドリルではありません\nティボ (@thsottiaux)\nわかりました。明日の太平洋標準時間午後 4 時までに着陸をリセットしてください。メリー GPT-6.3 アストラ。\n— https://x.com/thsottiaux/status/2134162240869916889"
         }
       ],
-      "elapsed": 1.4
+      "elapsed": 0.2
     },
     {
       "id": "x_haider1",
@@ -1173,6 +1174,44 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
+          "title": "in case you missed it, openai claims to have just cracked another millennium prize problem\neven chatgpt was shocked:\n\"holy shit. you weren't kidding\"\nand the solution to the Birch and Swinnerton-Dyer conjecture could be the biggest math breakthrough since 2003\nHaider. (@haider1)\nHOLY SHIT\nopenai's internal model just proposed a solution to the birch and swinnerton-dyer conjecture potentially making it the 3rd millennium prize problem solved by AI\n✅ birch and swinnerton-dyer\n✅ riemann hypothesis\n✅ navier–stokes\n⏳ p vs np\n⏳ hodge conjecture\n⏳ yang–mills existence and mass gap\n— https://x.com/haider1/status/2134466828156244461",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ9LeS3bYAACQNY.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2134510722218668343",
+          "domain": "x.com",
+          "published": "2026-12-20T13:46:28+09:00",
+          "published_label": "2026/12/20(日) 13:46",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "見逃した方のために付け加えておきますが、openai は新たなミレニアム賞金問題を解決したと主張しています\nchatgpt もショックを受けました:\n「なんてことだ。冗談じゃなかった」\nそしてバーチ予想とスウィナートン・ダイアー予想の解決策は、2003年以来最大の数学的進歩となる可能性がある\nハイダー。 (@haider1)\nなんてことだ\nopenai の内部モデルは、バーチ予想とスインナートン・ダイアー予想の解決策を提案したばかりで、これが AI によって解決される 3 番目のミレニアム賞の問題になる可能性があります。\n✅ シラカバとスウィナートン染色家\n✅リーマン予想\n✅ ナビエ・ストークス\n⏳ p 対 np\n⏳ホッジ予想\n⏳ ヤンミルの存在と質量ギャップ\n— https://x.com/haider1/status/2134466828156244461"
+        },
+        {
+          "title": "HOLY SHIT\nopenai's internal model just proposed a solution to the birch and swinnerton-dyer conjecture potentially making it the 3rd millennium prize problem solved by AI\n✅ birch and swinnerton-dyer\n✅ riemann hypothesis\n✅ navier–stokes\n⏳ p vs np\n⏳ hodge conjecture\n⏳ yang–mills existence and mass gap\nDan Roberts (@danintheory)\nWe made a millennial update to our math repo.\n— https://x.com/danintheory/status/2134458685774876774",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2134376922092351488/KU2wgtkq?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/haider1/status/2134466828156244461",
+          "domain": "x.com",
+          "published": "2026-12-20T10:52:02+09:00",
+          "published_label": "2026/12/20(日) 10:52",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "なんてことだ\nopenai の内部モデルは、バーチ予想とスインナートン・ダイアー予想の解決策を提案したばかりで、これが AI によって解決される 3 番目のミレニアム賞の問題になる可能性があります。\n✅ シラカバとスウィナートン染色家\n✅リーマン予想\n✅ ナビエ・ストークス\n⏳ p 対 np\n⏳ホッジ予想\n⏳ ヤンミルの存在と質量ギャップ\nダン・ロバーツ (@danin Theory)\n数学リポジトリにミレニアル更新を行いました。\n— https://x.com/danin Theory/status/2134458685774876774"
+        },
+        {
           "title": "stop paying for CLAUDE and move to GEMINI\nneon beats opus 5.5, even helium is on par at half the price and twice the speed while google has been on a roll lately with shipping new models every month without going overboard with safeguards\nanthropic has completely lost me",
           "summary": "",
           "images": [
@@ -1188,7 +1227,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "CLAUDEへの支払いをやめてGEMINIに移る\nネオンはオーパス 5.5 を上回り、ヘリウムでも価格は半額、速度は 2 倍で同等である一方、Google は最近、安全策を過剰に講じることなく新しいモデルを毎月出荷して好調に推移しています。\n人間は完全に私を失った"
         },
         {
@@ -1207,7 +1246,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "LLM 研究妨害ベンチマークの導入\nanthropic は、それが LLM 研究におけるクロードの進歩を遅らせていることを公式に認め、次の作品から事前訓練研究をブロックする予定です\nもちろん、彼ら自身の内部研究モデルにはこれらの保護手段はありません"
         },
         {
@@ -1378,7 +1417,7 @@
           "title": "",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2133615278147919872/WaCZfqjY?format=jpg&name=800x419"
+            "https://pbs.twimg.com/card_img/2133610747582124033/UpzWfYah?format=jpg&name=800x419"
           ],
           "link": "https://x.com/haider1/status/2133917962637844496",
           "domain": "x.com",
@@ -1391,45 +1430,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "Dario Amodei says we're pretty close to the models being really good at everything\nPeople are gonna be stunned by what the models can do in biology, similar to how they were stunned by what the models could do in math and coding\nWe're on the steep part of the exponential now",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2133917603815120896/img/e0T4rUjff11R8q75.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2133917959437574449",
-          "domain": "x.com",
-          "published": "2026-12-18T22:31:02+09:00",
-          "published_label": "2026/12/18(金) 22:31",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "ダリオ・アモデイ氏は、モデルたちがすべてにおいて本当に優れていることにかなり近づいていると語る\n人々は、数学やコーディングでモデルができることに唖然とするのと同じように、生物学でモデルができることに唖然とするだろう。\n私たちは今、指数関数的な急峻な部分にいます"
-        },
-        {
-          "title": "right now\nOPENAI > GOOGLE > ANTHROPIC\nlast week\nGOOGLE > ANTHROPIC > OPENAI\nnext week (if anthropic drops)\nANTHROPIC > OPENAI > GOOGLE\nand so the cycle continues...",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2133876345889505419",
-          "domain": "x.com",
-          "published": "2026-12-18T19:45:41+09:00",
-          "published_label": "2026/12/18(金) 19:45",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "今すぐ\nOPENAI > Google > 人造人間\n先週\nGoogle > 人類学 > OPENAI\n来週（人類が減少した場合）\nアントロピック > OPENAI > Google\nそしてそのサイクルは続く…"
         }
       ],
-      "elapsed": 2.6
+      "elapsed": 0.5
     },
     {
       "id": "x_testingcatalog",
@@ -1459,6 +1462,48 @@
           "title_ja": "🗞 毎日の AI ブリーフ — 12 月 19 日\n🟢 グーグル $282 (+0.92%):\n- 🔥 Gemini Helium は Gemini アプリ、API、Vertex AI 全体でグローバルにリリースされ、Artificial Analysis Intelligence Index v5.1 で 55 を獲得しました。\n- 👀 シリコンは、次に登場する Gemini 4 のモデル名になる可能性があります。\n- 👀 トラッカーは、開発中の未発表の「Google Home Agent アプリ」を発見しました (bedros_p 経由)。\n⚫ オープンアイ:\n- 🔥 GPT-Live-1.2 が ChatGPT とライブ ビデオ、電話画面共有、インスタント コネクトを備えた API で起動されました。\n- Skydive は ChatGPT for Windows で開始され、1 月 2 日まで Plus と Business Standard で毎週 60 分間無料で利用できます。\n- OpenAI は、外部マーケティング ツールを ChatGPT に直接接続するための ChatGPT for Marketing プラグインを開始しました。\n- OpenAI は、GPT-6.3 Astra と Codex の使用制限のリセットが本日午後 4 時 (PST) までに完了すると発表しました。\n- 👀 OpenAI は、SMS 認証を使用した Dots の通話と、機密データをマスクする「ストリーマー モード」をテストしています。\n- 👀 OpenAI は、チャットを 1 つの画像にまとめる 2026 年のステッカー パック機能を準備しています。\n- The Information によると、OpenAI の最初の AI デバイスである Jony Ive のチームによるスクリーンレス スピーカーは遅れています。\n🟢 メタ $712 (+1.23%):\n- 🔥 Meta は、Hugging Face と Meta API で 30B Apache 2.0 Muse Glimmer 1.5 をリリースし、人工分析で 31 点を獲得しました。\n- Muse Wonder、Muse Spark 1.3、および Muse Ember 1.1 が Microsoft Foundry でパブリック プレビューで開始されました。\n🟢 SPACEXSI $154 (+1.04%):\n- Grok Build には、Xcode で iOS アプリを構築し、シミュレーターでテストし、PR デモを記録するための Mac Cloud Agents が追加されました。\n- Grok Bot が Apple CarPlay のサポートを数年で展開"
         },
         {
+          "title": "ChatGPT Dots now have a separate voice setting so users can have different voices configured for ChatGPT and their Dots.\nThat was needed 👌👀\nRadu Oncescu (@oncescuradu)\n💠OpenAI has added a \"Voice\" setting for OpenAI Dots on iOS.\n@btibor91 @testingcatalog\n— https://x.com/oncescuradu/status/2134262610140733733",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ8IqyOXoAAh2ss.jpg?name=small",
+            "https://pbs.twimg.com/media/HZ8IqyOXIAAga8A.jpg?name=small",
+            "https://pbs.twimg.com/media/HZ5siAAWcAAOx6y.jpg?name=small",
+            "https://pbs.twimg.com/media/HZ5siAEWgAAzH8F.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2134434285855924352",
+          "domain": "x.com",
+          "published": "2026-12-20T08:42:44+09:00",
+          "published_label": "2026/12/20(日) 08:42",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "ChatGPT ドットには別の音声設定ができるようになり、ユーザーは ChatGPT とそのドットに対して異なる音声を設定できるようになりました。\nそれは必要でした👌👀\nラドゥ・オンセスク (@oncescuradu)\n💠OpenAI は、iOS 上の OpenAI Dots に「音声」設定を追加しました。\n@btibor91 @testingcatalog\n— https://x.com/oncescuradu/status/2134262610140733733"
+        },
+        {
+          "title": "Muse voice calls and phone calling are rolling out to more users in EU.\nSo far, the feature was available in other regions but didn’t appear during the initial EU rollout in some countries.\nA final touch 💪👀",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HZ8EDSNX0AAxTuX.jpg?name=small",
+            "https://pbs.twimg.com/media/HZ8EDSLWgAA4JIX.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2134429208369836106",
+          "domain": "x.com",
+          "published": "2026-12-20T08:22:33+09:00",
+          "published_label": "2026/12/20(日) 08:22",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Muse の音声通話と電話通話は、EU 内のより多くのユーザーに展開されます。\nこれまでのところ、この機能は他の地域でも利用できましたが、一部の国での最初の EU 展開時には表示されませんでした。\n最後の仕上げ💪👀"
+        },
+        {
           "title": "ChatGPT usage quota has been reset as planned.\n100% persistent 💪👀\nCinna Davis (@1337isnot1337)\ncodex usage has just reset!\n— https://x.com/1337isnot1337/status/2134409094567968972",
           "summary": "",
           "images": [
@@ -1474,7 +1519,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "ChatGPT の使用量割り当ては計画どおりにリセットされました。\n100% 持続的です 💪👀\nシナ・デイビス (@1337isnot1337)\nコーデックスの使用法がリセットされました。\n— https://x.com/1337isnot1337/status/2134409094567968972"
         },
         {
@@ -1493,7 +1538,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "GOOGLE 🔥: Antigravity により、ユーザーはアプリと CLI でカスタム テーマを作成できるようになりました。\n> /theme を実行すると、プロンプト、ムードボード、またはスクリーンショットから共有可能な配色、構文スタイル、およびアニメーション壁紙が生成されます。\n> CLI ユーザーは、/theme import および /theme new を使用して独自のものをロードまたは構築できます。\nテーマタイム！ 👀"
         },
         {
@@ -1689,47 +1734,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "Capy は Capy Swarms を開始し、Captain が個別のクラウド VM で数百のコーディング エージェントを実行できるようにしました。\n> ユーザーはキャプテンにタスクの目標と支出制限を伝えることができ、キャプテンはすべてのサブエージェントを処理し、タスクで本当に必要な場合にのみユーザー入力を求めます。\n> Capy のテストでは、その群が人気のオープンソース プロジェクトで 1,000 近くのセキュリティ バグを発見し、それぞれが有効なエクスプロイトで証明されました。\nキャピィ (@capydotai)\n1 人のコーディング エージェントが何百ものオープンソース リポジトリを監査し、実際に機能するエクスプロイトを使用して 1,000 件の実際の脆弱性を証明することはできません。\nこれを実現するために、真のマルチプレイヤー エージェント群向けのコーディング ハーネスを再構築し、本日リリースしました。\nキャピーの群れ\n• git よりも 400 倍高速な共有状態\n• 人間のターンごとに 400 以上のエージェントを実行\n• あらゆるモデル、数千のクラウド VM、適応型支出制限\n/目標を設定し、/swarm を実行し、決定に実際に人が必要な場合にのみ介入します。\nビデオ\n— https://x.com/capydotai/status/2133972355907309693"
-        },
-        {
-          "title": "hf",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2134033123260407808/ycFwqsEu?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/testingcatalog/status/2134033122098655426",
-          "domain": "x.com",
-          "published": "2026-12-19T06:08:39+09:00",
-          "published_label": "2026/12/19(土) 06:08",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "META 🔥: Muse Glimmer 1.5 is now available on Meta APIs and Meta API Platform!\n> An open model built for always-on local agents. 30B parameters, licensed under Apache 2.0, delivering best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU.\nhf soon? 👀\nAI Tracker Bot (@aitrackerbot)\nMETA 🔥\nmuse-glimmer-1.5 is out in the Meta API.\n— https://x.com/aitrackerbot/status/2134030594073866434",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ2a78hXwAALQES.jpg?name=small",
-            "https://pbs.twimg.com/media/HZ2ZgksXQAEGxQP.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2134032174928076845",
-          "domain": "x.com",
-          "published": "2026-12-19T06:04:53+09:00",
-          "published_label": "2026/12/19(土) 06:04",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "META 🔥: Muse Glimmer 1.5 がメタ API およびメタ API プラットフォームで利用できるようになりました。\n> 常時接続のローカル エージェント向けに構築されたオープン モデル。 Apache 2.0 に基づいてライセンスされた 30B パラメータにより、単一のコンシューマ GPU を搭載した Mac または PC 上でクラス最高のエージェントおよびコーディングのパフォーマンスを実現します。\nもうすぐ？ 👀\nAI トラッカー ボット (@aitrackerbot)\nメタ🔥\nmuse-glimmer-1.5 がメタ API に登場しました。\n— https://x.com/aitrackerbot/status/2134030594073866434"
         }
       ],
-      "elapsed": 4.4
+      "elapsed": 0.4
     }
   ]
 }
