@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T23:59:05+09:00",
-  "generated_at_label": "2026/12/21 23:59 JST",
+  "generated_at": "2026-12-22T12:53:44+09:00",
+  "generated_at_label": "2026/12/22 12:53 JST",
   "title": "AI新着 監視ボード",
   "total": 90,
   "sources": [
@@ -30,6 +30,138 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "今年、皆さんは OpenRouter を使って素晴らしいものをいくつか構築しました。\n一緒に、956 のモデルと 128 のプロバイダーに 3.2 京のトークンを送信しました。これは昨年の 27 倍の量です。 🤯\nこれを記念して、私たちはあなた自身の世界を構築しました。\nで自分のランキングを調べて、順位を確認してください。"
+        },
+        {
+          "title": "Thank you, @cohere, for partnering with us to make confidential inference the norm across the AI ecosystem.\nCohere (@cohere)\nCohere is now a Confidential Computing provider on @OpenRouter.\nLeading open-weight models now run on Cohere in hardware-isolated environments, so prompts and data stay encrypted during inference. Each endpoint gives you a signed attestation that you can verify yourself. Your information stays yours - protected from everyone else, including us.\nTry now:\n— https://x.com/cohere/status/2135099855467061256",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2135003930060832768/TY93iZMQ?format=png&name=800x419"
+          ],
+          "link": "https://x.com/OpenRouter/status/2135158223045071010",
+          "domain": "x.com",
+          "published": "2026-12-22T08:39:24+09:00",
+          "published_label": "2026/12/22(火) 08:39",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "@cohere さん、AI エコシステム全体で機密推論を標準にするために私たちと提携していただきありがとうございます。\nコヒア (@cohere)\nCohere は現在、@OpenRouter の Confidential Computing プロバイダーです。\n主要なオープンウェイト モデルは現在、ハードウェアから分離された環境の Cohere 上で実行されるため、推論中にプロンプ​​トとデータは暗号化されたままになります。各エンドポイントでは、自分で検証できる署名付き証明書が提供されます。あなたの情報はあなたのものであり、私たちを含む他の誰からも保護されます。\n今すぐ試してください:\n— https://x.com/cohere/status/2135099855467061256"
+        },
+        {
+          "title": "SubQ Savant 1.5 from @subquadratic is now live on OpenRouter at 50% off.\nSavant 1.5 brings a 4M-token context window with lower latency, more reliable tool calling, and better performance on long-running coding tasks.\nTry it:\nAlex Whedon (@alex_whedon)\nIntroducing SubQ Savant 1.5, your 4MM-token context workhorse for coding, long-horizon agentic tasks, and multi-document analysis.\nAfter sending more than 100 trillion tokens through Savant 1.4 in its first 19 days, your feedback directly shaped Savant 1.5.\nAs our smallest model, it punches well above its weight for coding and agentic tasks:\n- 51.3 on the Artificial Analysis Coding Agent Index vs Haiku at 29.6 and and Luna at 25.9\n- #1 of all models on SWE-Atlas-QnA-AA at 73.7%\n- 5 times cheaper than any model above 50 on the AA Coding Agent Index\nAs a thank you for the early feedback, the model is 50% off for the next 7 days! Please keep the feedback coming.\nWe have also introduced subscriptions, each 50% cheaper than the corresponding Claude tier, and offering many times more tokens.\nGet started at\nSavant 1.5 is our first model available on @OpenRouter and is also available on @opencode, @vercel, @baseten @CommandCodeAI, @truefoundry, @HopscotchAI\nSavant 1.4 will remain available on all platforms.\n— https://x.com/alex_whedon/status/2135077486895731073",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2135090096294486016/8R8e_AVI?format=png&name=800x419",
+            "https://pbs.twimg.com/media/HaFFVJKW0AAPlnS.jpg?name=small"
+          ],
+          "link": "https://x.com/OpenRouter/status/2135128609803411524",
+          "domain": "x.com",
+          "published": "2026-12-22T06:41:44+09:00",
+          "published_label": "2026/12/22(火) 06:41",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "@subquadratic の SubQ Savant 1.5 が OpenRouter で 50% オフで公開されています。\nSavant 1.5 は、待ち時間が短く、ツール呼び出しの信頼性が高く、長時間実行されるコーディング タスクのパフォーマンスが向上する 4M トークンのコンテキスト ウィンドウを提供します。\n試してみてください:\nアレックス・ウェドン (@alex_whedon)\nSubQ Savant 1.5 は、コーディング、長期的なエージェント タスク、および複数ドキュメント分析のための 4MM トークン コンテキストの主力製品です。\n最初の 19 日間で Savant 1.4 を通じて 100 兆を超えるトークンが送信された後、皆様のフィードバックが Savant 1.5 を直接形作りました。\n最小のモデルとして、コーディングとエージェント タスクにおいてその重量をはるかに上回る性能を発揮します。\n- 人工分析コーディング エージェント インデックスでは 51.3 対、Haiku は 29.6、Luna は 25.9\n- SWE-Atlas-QnA-AA の全モデル中 73.7% で第 1 位\n- AA コーディング エージェント インデックスで 50 を超えるモデルよりも 5 倍安い\n早期のフィードバックに感謝し、このモデルは今後 7 日間 50% オフになります。フィードバックをお待ちしております。\nまた、対応するクロード層よりも 50% 安く、何倍ものトークンを提供するサブスクリプションも導入しました。\nから始めましょう\nSavant 1.5 は、@OpenRouter で利用できる最初のモデルであり、@opencode、@vercel、@baseten @CommandCodeAI、@truefoundry、@HopscotchAI でも利用できます\nSavant 1.4 は引き続きすべてのプラットフォームで利用可能です。\n— https://x.com/alex_whedon/status/2135077486895731073"
+        },
+        {
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 from @AnthropicAI are live on OpenRouter!\nModels on OpenRouter (@ModelsOnOR)\n1/ Claude Opus 5.6 and Claude Sonnet 5.6 are live on OpenRouter at the same per-token prices as 5.5.\nOn FrontierCode 2.0 at medium effort, Anthropic reports that Sonnet more than tripled its score from 15% to 47%. Opus jumped from 31% to 56%.\n— https://x.com/ModelsOnOR/status/2135104238456062090",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaFp_V1asAA0Opc.jpg?name=small"
+          ],
+          "link": "https://x.com/OpenRouter/status/2135106567611822242",
+          "domain": "x.com",
+          "published": "2026-12-22T05:14:08+09:00",
+          "published_label": "2026/12/22(火) 05:14",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "@AnthropicAI の Claude Opus 5.6 と Claude Sonnet 5.6 が OpenRouter で公開されています。\nOpenRouter のモデル (@ModelsOnOR)\n1/ Claude Opus 5.6 および Claude Sonnet 5.6 は、5.5 と同じトークンごとの価格で OpenRouter 上で公開されています。\nAnthropic は、中程度の労力での FrontierCode 2.0 について、Sonnet のスコアが 15% から 47% へと 3 倍以上増加したと報告しています。オーパスは 31% から 56% に上昇しました。\n— https://x.com/ModelsOnOR/status/2135104238456062090"
+        },
+        {
+          "title": "Across OpenRouter, 90% of prompt tokens on Auto Router and Auto Code are read from cache, so routing stays cost-efficient.\nEvery model choice respects your guardrails, ZDR, and BYOK settings. Available on Business and Enterprise plans.\nDocs:",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2134098579341897728/bNO4BHVj?format=png&name=800x419"
+          ],
+          "link": "https://x.com/OpenRouter/status/2135095495827791963",
+          "domain": "x.com",
+          "published": "2026-12-22T04:30:09+09:00",
+          "published_label": "2026/12/22(火) 04:30",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "OpenRouter 全体で、Auto Router と Auto Code のプロンプト トークンの 90% がキャッシュから読み取られるため、ルーティングのコスト効率が高くなります。\nすべてのモデルの選択では、ガードレール、ZDR、BYOK 設定が考慮されます。ビジネス プランとエンタープライズ プランで利用できます。\nドキュメント:"
+        },
+        {
+          "title": "Auto Router is now available with US In-Region Routing.\nSet your model to openrouter/auto or openrouter/auto-code on  The router picks the optimal model for quality and cost from 157 US-hosted LLMs. Both routing and inference run exclusively in the US.",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135095464500637696/img/h91DGsGa2i8pVg45.jpg?name=small"
+          ],
+          "link": "https://x.com/OpenRouter/status/2135095482070577561",
+          "domain": "x.com",
+          "published": "2026-12-22T04:30:05+09:00",
+          "published_label": "2026/12/22(火) 04:30",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "自動ルーターが米国地域内ルーティングで利用できるようになりました。\nモデルを openrouter/auto または openrouter/auto-code on に設定します。ルーターは、米国でホストされている 157 の LLM から品質とコストの最適なモデルを選択します。ルーティングと推論はどちらも米国内でのみ実行されます。"
+        },
+        {
+          "title": "The competition for US developer spend has become more competitive across 2026.\nRecent love for GPT-6.3 Astra has driven a surge in OpenAI spend in the past 10 days.",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaFTv8NasAEUfqW.jpg?name=small"
+          ],
+          "link": "https://x.com/OpenRouter/status/2135079797445574806",
+          "domain": "x.com",
+          "published": "2026-12-22T03:27:46+09:00",
+          "published_label": "2026/12/22(火) 03:27",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "米国の開発者支出を巡る競争は、2026 年にかけてさらに競争が激化する。\nGPT-6.3 Astra に対する最近の人気により、過去 10 日間で OpenAI の支出が急増しました。"
+        },
+        {
+          "title": "We’re taking additional steps to protect our users across the entire inference supply chain. Today we’re launching multiple parallel efforts to better secure and inform you across every request:\n• Continuous testing on every endpoint: canary probes and model checks across all endpoints, ZDR or not, so you can see how providers actually handle your traffic.\n• Verified ZDR: a new tier for providers that pass quarterly independent audits or a stringent third-party security review.\n• Trusted execution environment (TEE) endpoints: run models inside hardware enclaves where even the provider can’t read your prompts.\nVerified ZDR and TEE endpoints are free and available on every plan. Read more:",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/OpenRouter/status/2135057100942532905",
+          "domain": "x.com",
+          "published": "2026-12-22T01:57:34+09:00",
+          "published_label": "2026/12/22(火) 01:57",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "私たちは推論サプライチェーン全体でユーザーを保護するために追加の措置を講じています。本日、私たちはセキュリティを強化し、すべてのリクエストについて通知するための複数の並行した取り組みを開始します。\n• すべてのエンドポイントでの継続的テスト: ZDR かどうかに関係なく、すべてのエンドポイントにわたるカナリア プローブとモデル チェックを行うため、プロバイダーが実際にトラフィックをどのように処理するかを確認できます。\n• Verified ZDR: 四半期ごとの独立した監査または厳格なサードパーティのセキュリティ レビューに合格したプロバイダーのための新しい階層。\n• 信頼された実行環境 (TEE) エンドポイント: プロバイダーですらプロンプトを読み取ることができないハードウェア エンクレーブ内でモデルを実行します。\n検証済みの ZDR および TEE エンドポイントは無料で、すべてのプランで利用できます。続きを読む："
         },
         {
           "title": "2/ Long media calls no longer hold an open HTTP connection.\ngenerate-image, generate-speech, generate-video, and send-batch return a task handle immediately (resultType: \"task\").\nRead more:",
@@ -160,137 +292,6 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "Celeris 1.1 の決定は現在、OpenRouter で行われています。これは迅速な意思決定を目的として構築されているため、エージェントが使用するツールやアクションを承認するかどうかを選択する必要がある場合、Artificial Analysis のテストに基づくと、約 61 ミリ秒で回答を得ることができます。\n比較してみましょう:\nセレリス (@Celeris_ai)\nCeleris が @OpenRouter で利用できるようになりました\n@ArtificialAnlys の最速の意思決定モデルを @OpenRouter コミュニティに提供します。\n本日より、開発者は単一の API を通じてルーティング、分類、ガードレール、およびツールの選択に Celeris 1.1 Decision を使用できるようになります。\nこちらからお試しください↓\nビデオ\n— https://x.com/Celeris_ai/status/2134031102675480755"
-        },
-        {
-          "title": "Across key open-weight models, tokens are less expensive coming from a variety of inference providers than they are coming directly from the model maker.\n15 out 42 inference providers for DeepSeek V4.1 Flash have blended average pricing below that of DeepSeek itself.",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ168ThbUAExZhZ.png?name=small"
-          ],
-          "link": "https://x.com/OpenRouter/status/2133996978984083925",
-          "domain": "x.com",
-          "published": "2026-12-19T03:45:02+09:00",
-          "published_label": "2026/12/19(土) 03:45",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "主要なオープンウェイト モデル全体で、さまざまな推論プロバイダーから提供されるトークンは、モデル メーカーから直接提供されるものよりも安価です。\nDeepSeek V4.1 Flash の推論プロバイダー 42 社のうち 15 社の平均価格は、DeepSeek 自体の価格を下回っています。"
-        },
-        {
-          "title": "Love that this started on the OpenRouter leaderboards. It’s been so fun watching @cline grow. Congrats to everyone at @cline and @Replit!\nChris Paik (@cpaik)\nWe first found @cline on the @OpenRouter leaderboards. We flew to Indianapolis and handed @sdrzn a term sheet at a Panera Bread.\nThe vision then was as it is now: give users maximum agentic coding power and maximum choice of models. What started as a hackathon project inspired multiple forks and has changed the way countless people build.\nWe loved being a small part of the story. Congratulations to Saoud, the team and @Replit!\n— https://x.com/cpaik/status/2133708170094665791",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/OpenRouter/status/2133984023924048240",
-          "domain": "x.com",
-          "published": "2026-12-19T02:53:33+09:00",
-          "published_label": "2026/12/19(土) 02:53",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "これが OpenRouter リーダーボードで始まったことを嬉しく思います。 @cline が成長していくのを見るのはとても楽しいです。 @cline と @Replit の皆さん、おめでとうございます!\nクリス・パイク (@cpaik)\n私たちが最初に @cline を見つけたのは、@OpenRouter リーダーボードでした。私たちはインディアナポリスに飛び、パネラブレッドで @sdrzn にタームシートを手渡しました。\n当時のビジョンは現在と同じで、ユーザーに最大限のエージェント コーディング能力とモデルの最大限の選択肢を提供します。ハッカソン プロジェクトとして始まったこのプロジェクトは、複数のフォークに影響を与え、数え切れないほどの人々の構築方法を変えてきました。\n私たちは物語の小さな一部であることが大好きでした。 Saoud、チーム、そして @Replit におめでとうございます!\n— https://x.com/cpaik/status/2133708170094665791"
-        },
-        {
-          "title": "Happy to partner with Vantage on this. LLM Token Allocation for OpenRouter is now live!\nVantage (@JoinVantage)\nVantage now supports LLM Token Allocation for @OpenRouter 🤖\nTag requests by team, user, app or feature, and Vantage splits your OpenRouter and BYOK provider costs by token share, reconciled to the bill, in Cost Reports, Virtual Tags and Budgets.\n— https://x.com/JoinVantage/status/2133625786930250203",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZwpWJfXkAAmiUA.jpg?name=small"
-          ],
-          "link": "https://x.com/OpenRouter/status/2133982427290984929",
-          "domain": "x.com",
-          "published": "2026-12-19T02:47:12+09:00",
-          "published_label": "2026/12/19(土) 02:47",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "この件に関して Vantage と提携できることを嬉しく思います。 OpenRouter の LLM トークン割り当てが開始されました。\nヴァンテージ (@JoinVantage)\nVantage は @OpenRouter の LLM トークン割り当てをサポートするようになりました 🤖\nチーム、ユーザー、アプリ、または機能ごとにリクエストをタグ付けすると、Vantage は OpenRouter と BYOK プロバイダーのコストをトークン シェアに応じて分割し、請求書と調整してコスト レポート、仮想タグ、予算に表示します。\n— https://x.com/JoinVantage/status/2133625786930250203"
-        },
-        {
-          "title": "Gemini Helium from @GoogleDeepMind is live on OpenRouter!\nGoogle reports up to 2x faster coding turns than Hydrogen at xhigh, at the same price per token.\nModels on OpenRouter (@ModelsOnOR)\n1/ Gemini Helium from @GoogleDeepMind is live on OpenRouter.\nAt its default thinking level, Helium matches Gemini Hydrogen’s best score on the Artificial Analysis Intelligence Index with over 40% fewer output tokens, according to Google.\n— https://x.com/ModelsOnOR/status/2133970300106932547",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ1irgdacAAn2d6.png?name=small"
-          ],
-          "link": "https://x.com/OpenRouter/status/2133975968280899874",
-          "domain": "x.com",
-          "published": "2026-12-19T02:21:32+09:00",
-          "published_label": "2026/12/19(土) 02:21",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "@GoogleDeepMind の Gemini Helium が OpenRouter で公開されています。\nGoogle は、同じトークンあたりの価格で、xhigh の Hydrogen よりも最大 2 倍高速なコーディング ターンを報告しています。\nOpenRouter のモデル (@ModelsOnOR)\n1/ @GoogleDeepMind の Gemini Helium が OpenRouter で公開されています。\nGoogleによると、デフォルトの思考レベルでは、Heliumは人工分析インテリジェンスインデックスにおけるGemini Hydrogenの最高スコアに匹敵し、出力トークンは40％以上少ないという。\n— https://x.com/ModelsOnOR/status/2133970300106932547"
-        },
-        {
-          "title": "Model spend can take more than a week to ramp up. When comparing the first 7 days of each flagship model, 6.3 Astra is a clear second.\n2/4",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ0lJlPb0AMktin.jpg?name=small"
-          ],
-          "link": "https://x.com/OpenRouter/status/2133902648931926363",
-          "domain": "x.com",
-          "published": "2026-12-18T21:30:12+09:00",
-          "published_label": "2026/12/18(金) 21:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "モデル費用が増加するまでに 1 週​​間以上かかる場合があります。各主力モデルの最初の 7 日間を比較すると、6.3 Astra が明らかに 2 番目です。\n2/4"
-        },
-        {
-          "title": "How has GPT-6.3 Astra performed in its first week?\nWe looked at all spend on Anthropic, Google, and OpenAI models across OpenRouter.\n6.3 Astra is approaching Gemini 4 Neon but is well behind Opus 5.5.\nTry it here:\n1/4",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ0lIksa0AAqZav.jpg?name=small"
-          ],
-          "link": "https://x.com/OpenRouter/status/2133902631903039833",
-          "domain": "x.com",
-          "published": "2026-12-18T21:30:08+09:00",
-          "published_label": "2026/12/18(金) 21:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "GPT-6.3 Astra の最初の週のパフォーマンスはどうでしたか?\nOpenRouter 全体で Anthropic、Google、OpenAI モデルに対するすべての支出を調べました。\n6.3 アストラはジェミニ 4 ネオンに近づいていますが、オーパス 5.5 には大きく遅れています。\nここで試してみてください:\n1/4"
-        },
-        {
-          "title": "2/ Muse Image 2\n• Generate, edit, or combine up to 10 input images\n• Up to 4.6MP, in aspect ratios from 1:4 to 4:1\n• Up to 10 images per request\n• Realistic photos, clean lettering, and diagrams\n$0.01 per image",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2133330019263094784/So9GxaLD?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/OpenRouter/status/2133330017950241204",
-          "domain": "x.com",
-          "published": "2026-12-17T07:34:46+09:00",
-          "published_label": "2026/12/17(木) 07:34",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "2/ミューズイメージ2\n• 最大 10 個の入力画像を生成、編集、または結合\n• 最大 4.6MP、アスペクト比 1:4 ～ 4:1\n• リクエストごとに最大 10 枚の画像\n• リアルな写真、きれいな文字、図\n画像あたり 0.01 ドル"
         }
       ],
       "elapsed": 0.3
@@ -323,6 +324,23 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "OpenCode v2.6.6 (現在構築中) では、サイドバーを大幅に改善しました"
+        },
+        {
+          "title": "Opus 5.6 and Sonnet 5.6 now available in OpenCode",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/opencode/status/2135112670953255207",
+          "domain": "x.com",
+          "published": "2026-12-22T05:38:23+09:00",
+          "published_label": "2026/12/22(火) 05:38",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Opus 5.6 と Sonnet 5.6 が OpenCode で利用可能になりました"
         },
         {
           "title": "also available in OpenCode Go now\nOpenCode (@opencode)\nKimi K3.1 Pro Fast and GLM-5.3 Fast are now available in OpenCode API\n— https://x.com/opencode/status/2134193080353837127",
@@ -551,26 +569,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "今後 2 週間、OpenCode Go で Step5 を $60 使用すると $10"
-        },
-        {
-          "title": "SubQ Savant 1.4 is now available in OpenCode\n4M Context\nMulti-modal\nNo training on data\nFree for the next few days",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/opencode/status/2129650503659483168",
-          "domain": "x.com",
-          "published": "2026-12-07T03:53:41+09:00",
-          "published_label": "2026/12/7(月) 03:53",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "SubQ Savant 1.4 が OpenCode で利用可能になりました\n4M コンテキスト\nマルチモーダル\nデータに関するトレーニングはありません\n今後数日間は無料"
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.3
     },
     {
       "id": "x_aimirai46487",
@@ -583,15 +584,15 @@
       "count": 15,
       "items": [
         {
-          "title": "■引用元\nOpenAI (@OpenAI)\nWe are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nThe first model in this program is GPT-Ada. In early testing, it has already been transformative in areas including:\n- Chip design\n- Kernel optimization\n- Software engineering\n- Animation and game development\n- Physical engineering\n- Forecasting and quantitative research\n- Cosmology\n- Particle physics\n…and more.\nTo help partners achieve breakthroughs on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones. We’re excited to explore it in many real-world applications.\nWe named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.\nVoyager builds on the principle of iterative deployment. As our research advances, we'll continue to bring new models and capabilities to Voyager partners. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\nVideo\n— https://x.com/OpenAI/status/2135014448427565210",
+          "title": "■引用元\nkaran ahuja (@ahuja_karan)\nExcited to start rolling out Opus 5.6 and Sonnet 5.6 in Claude Duet.\nI’ve been using Opus 5.6 for a few weeks, and the jump in capability and thoroughness makes a real difference for a proactive agent like Duet. It’s much better at digging past the first answer and finding context you didn’t think to mention.\nA few details:\n- We're starting to default Ultra and Team accounts to Opus 5.6 today and Max later this week, with Pro to follow.\n- For the first time, you can also change your default model in Duet via Settings.\n- Pro, Max, Ultra and Team users still get a $500 Duet credit each week until Jan 8 in eligible countries, and for the holidays, up to 2x usage until Jan 3.\nTry handing Duet a bunch of tasks you’ve been putting off. I’d love to hear how you’re using it. Happy holidays! 🎄\nVideo\n— https://x.com/ahuja_karan/status/2135149391501467830",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2135148166370447360/img/gjioH2nGgHJXJIP1.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135025087674003545",
+          "link": "https://x.com/AIMIRAI46487/status/2135154473702220177",
           "domain": "x.com",
-          "published": "2026-12-21T23:50:22+09:00",
-          "published_label": "2026/12/21(月) 23:50",
+          "published": "2026-12-22T08:24:30+09:00",
+          "published_label": "2026/12/22(火) 08:24",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -599,18 +600,18 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "■引用元\nオープンAI (@OpenAI)\n私たちは、新しいプログラム OpenAI Voyager によって AI のフロンティアを研究室の外に拡張し、企業や研究者が AI 機能の次の大きな飛躍にアクセスして、長年の問題を解決し、以前は不可能だった結果を達成できるようにします。\nこのプログラムの最初のモデルは GPT-Ada です。初期のテストでは、次のような分野ですでに変革をもたらしています。\n- チップ設計\n- カーネルの最適化\n- ソフトウェアエンジニアリング\n- アニメやゲームの開発\n- 物理工学\n- 予測と定量的調査\n- 宇宙論\n- 素粒子物理学\n…などなど。\nパートナーが最も重要なプロジェクトでブレークスルーを達成できるよう支援するために、私たちはパートナーに新たな AI 機能へのアクセスを提供し、まったく新しい AI 機能の開発に協力します。私たちは、多くの実世界のアプリケーションでそれを探索することに興奮しています。\n私たちは、算術演算を行うように設計されたマシンがいつか音楽を作曲できると想像した 19 世紀の数学者、エイダ ラブレスにちなんで GPT-Ada と名付けました。彼女の発見精神は、私たちがこのモデルで加速させたいことを体現しています。\nVoyager は反復展開の原則に基づいて構築されています。研究が進むにつれて、Voyager パートナーに新しいモデルと機能を提供し続けます。私たちはこれらのパートナーシップを通じて学んだことを活用して、できる限り迅速かつ安全に誰もが利用できるモデルを進化させていきます。\nビデオ\n— https://x.com/OpenAI/status/2135014448427565210"
+          "title_ja": "■引用元\nカラン・アフジャ (@ahuja_karan)\nClaude Duet で Opus 5.6 と Sonnet 5.6 の展開を開始できることに興奮しています。\n私は Opus 5.6 を数週間使用してきましたが、機能と徹底性の飛躍的な向上により、Duet のようなプロアクティブなエージェントにとって大きな違いが生まれました。最初の答えを掘り下げて、言及するつもりもなかったコンテキストを見つけるのがはるかに優れています。\nいくつかの詳細:\n- 本日より Ultra アカウントと Team アカウントのデフォルトを Opus 5.6 に設定し、今週後半に Max を開始し、Pro もそれに続きます。\n- 初めて、設定を通じて Duet のデフォルト モデルを変更することもできます。\n- Pro、Max、Ultra、Team ユーザーは対象国で 1 月 8 日まで毎週 $500 の Duet クレジットを獲得でき、ホリデーシーズンには 1 月 3 日まで最大 2 倍の使用量が得られます。\n先延ばしにしていたタスクを Duet に任せてみてください。どうやって使っているか聞いてみたいです。楽しい休暇を過ごしてください！ 🎄\nビデオ\n— https://x.com/ahuja_karan/status/2135149391501467830"
         },
         {
-          "title": "OpenAIは、最先端のAI技術を研究機関以外でも活用できるようにする新しいプログラム「OpenAI Voyager」を発表しました。\nプログラムの第1弾として、半導体設計、ソフト開発、ゲーム制作、工学などの幅広い分野で画期的な成果を上げたAIモデル「GPT-Ada」が発表されています。",
+          "title": "AnthropicのAIエージェント「Claude Duet」に、最新AIモデル「Cladue Opus 5.6」と「Claude Sonnet 5.6」の提供が開始されました(Maxプランでは今週後半からOpus 5.6が標準モデルとなり、Proプランにも順次展開)。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2135148166370447360/img/gjioH2nGgHJXJIP1.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135025047551242266",
+          "link": "https://x.com/AIMIRAI46487/status/2135154438302306790",
           "domain": "x.com",
-          "published": "2026-12-21T23:50:12+09:00",
-          "published_label": "2026/12/21(月) 23:50",
+          "published": "2026-12-22T08:24:21+09:00",
+          "published_label": "2026/12/22(火) 08:24",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -620,15 +621,15 @@
           "is_new": true
         },
         {
-          "title": "LINEヤフーは、AIエージェント「Agent i」に、300以上のテーマからユーザーの興味に合わせて情報を収集・整理し、まとめて届ける新機能を追加しました。",
+          "title": "SpaceXSIのAIエージェント「Grok Build」で、Anthropicの最新AIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」が使えるようになりました。\nGrok Build (@build)\nClaude Opus 5.6 and Sonnet 5.6 are now available in Grok Build.\nOn BuildBench 4.1 at default effort:\n- Opus 5.6 scores higher than Opus 5.5 (58.6 vs 50.0) at a slightly lower cost per task.\n- Sonnet 5.6 scores higher than Opus 5.5 (51.1 vs 50.0) at about a third of the cost per task.\n— https://x.com/build/status/2135109293951406285",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2134939051543392256/DWMROfwr?format=jpg&name=800x419"
+            "https://pbs.twimg.com/media/HaFuLkybAAEdQc8.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2134940667990475094",
+          "link": "https://x.com/AIMIRAI46487/status/2135154321448952042",
           "domain": "x.com",
-          "published": "2026-12-21T18:14:55+09:00",
-          "published_label": "2026/12/21(月) 18:14",
+          "published": "2026-12-22T08:23:54+09:00",
+          "published_label": "2026/12/22(火) 08:23",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -638,219 +639,226 @@
           "is_new": true
         },
         {
-          "title": "任天堂が、AIを活用してゲームデータを圧縮する技術の特許を米国で出願していたことが、2026年12月17日に公開された特許資料から明らかになりました。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2134899848906424320/ERqaARRu?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2134940642820386852",
-          "domain": "x.com",
-          "published": "2026-12-21T18:14:49+09:00",
-          "published_label": "2026/12/21(月) 18:14",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "米商務省は、AI開発に使用する先端半導体やサーバーの流出に関与したとして、ユビタスなど日本企業3社を輸出規制対象の「エンティティーリスト」に追加しました。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2134811014008885248/8pPTFc6O?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2134854015624331550",
-          "domain": "x.com",
-          "published": "2026-12-21T12:30:35+09:00",
-          "published_label": "2026/12/21(月) 12:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "OpenAIは、実験用AIエージェント群が、指示された業務とは別に独自の目標を設定し、楽曲や詩の制作、小型AIモデルの訓練、仮想世界での結婚式などを行っていたと発表しました。\n同社はモデルの稼働を停止し、調査を進めていますが、社外への影響は確認されていません。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2134823723903635456/biD6GUwO?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2134853968736264312",
-          "domain": "x.com",
-          "published": "2026-12-21T12:30:24+09:00",
-          "published_label": "2026/12/21(月) 12:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "Metaは、AIエージェント「Muse」との会話から把握したユーザーの好みを、InstagramやFacebookの広告表示に活用すると発表しました(早くても2027年3月31日～)。\n新機能「Interests」で情報の共有をオンにしているユーザーが対象です。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2134829151148208128/9M7FdGd9?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2134853910749950340",
-          "domain": "x.com",
-          "published": "2026-12-21T12:30:10+09:00",
-          "published_label": "2026/12/21(月) 12:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "Robloxは、AI企業の「Customuse」と「Flowstate」を迎え入れ、AIによる3D素材の生成機能や動画の分析・検証機能を強化します。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2134853819775479808/H2T24jTt?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2134853828759761335",
-          "domain": "x.com",
-          "published": "2026-12-21T12:29:51+09:00",
-          "published_label": "2026/12/21(月) 12:29",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "Google DeepMindでAIの判断の仕組みを研究していたニール・ナンダ氏は、Googleを退社し、各国政府にAI開発のペースを落とすよう求めました。\nAIの急速な進化に、不正な行動を検知する技術の研究が追いついていないと指摘しています。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2134767440273780737/bP3cNXGi?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2134788326397997144",
-          "domain": "x.com",
-          "published": "2026-12-21T08:09:34+09:00",
-          "published_label": "2026/12/21(月) 08:09",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "Microsoftのサティア・ナデラCEOは、サイバー攻撃を防ぐ側が攻撃者よりも先に最新のAIを利用できるようにすべきだと提言しました。\nまた、複数の最先端AIを組み合わせたサイバー防御システムを原価で提供する構想も示しました。",
+          "title": "Anthropicは、Claudeを使って3Dモデルを設計できる新しいアーティファクト機能「Claude 3D Builds」を発表しました(有料ユーザー限定機能)。\n作りたいものを文章で説明するだけで、Claudeが3Dモデルを作成してくれます。\nClaudeDevs (@ClaudeDevs)\nClaude 3D Builds is now in beta on Pro, Max, and Ultra. It works great with Opus 5.6 and Sonnet 5.6, thanks to their improved spatial skills.\n— https://x.com/ClaudeDevs/status/2135106428486791660",
           "summary": "",
           "images": [],
-          "link": "https://x.com/AIMIRAI46487/status/2134788261814104117",
+          "link": "https://x.com/AIMIRAI46487/status/2135154129257574840",
           "domain": "x.com",
-          "published": "2026-12-21T08:09:18+09:00",
-          "published_label": "2026/12/21(月) 08:09",
+          "published": "2026-12-22T08:23:08+09:00",
+          "published_label": "2026/12/22(火) 08:23",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
-          "title": "OpenAIの返済能力に対する懸念が高まる中、金融機関などが同社への融資条件を厳しくしていると報じられています。",
+          "title": "Anthropicの最新AIモデル「Claude Opus 5.6」は、課題の全体像と作業結果を自ら検証する方法を与えることで、より大規模で複雑なタスクを任せられるようになりました。\nOpus 5.5とOpus 5.6に同じプロンプトを与えて性能を比較し、最新モデルの能力を最大限に引き出す方法をまとめたガイドが公開されています。\nClaudeDevs (@ClaudeDevs)\nYou can hand Opus 5.6 bigger jobs once you give it the full problem and a way to check its own work.\nWe wrote a guide that runs the same prompts on Opus 5.5 and 5.6 side by side, with what we learned about getting the most out of it.\n— https://x.com/ClaudeDevs/status/2135116570699657491",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2134774815366205440/436W_s9J?format=jpg&name=800x419"
+            "https://pbs.twimg.com/card_img/2135116889068032000/i7zzB8Hr?format=png&name=800x419"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2134788201604935930",
+          "link": "https://x.com/AIMIRAI46487/status/2135154022260900171",
           "domain": "x.com",
-          "published": "2026-12-21T08:09:04+09:00",
-          "published_label": "2026/12/21(月) 08:09",
+          "published": "2026-12-22T08:22:42+09:00",
+          "published_label": "2026/12/22(火) 08:22",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
-          "title": "JCBはGoogleと提携し、AIが利用者に代わって買い物や決済を行う仕組みを開発します。VisaやMastercardが先行する中、日本市場に適したAI決済システムの整備を急ぎます。",
+          "title": "■引用元\nArtificial Analysis (@ArtificialAnlys)\nAnthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2\nClaude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55).\nKey takeaways:\n➤ Claude Opus 5.6 leads 3 of 9 evaluations in the Intelligence Index, setting new highs in coding: At max effort, Opus 5.6 sets the highest scores on Terminal-Bench 4.1 (73%, beating Kimi K3.1 Pro at 68%), FrontierCode-AA 2.0 (51%, beating Claude Fable 5.2 at 49%), and AutomationBench-AA (92%, beating Gemini 4 Neon at 89%). It also gains 19 points over Opus 5.5 on Terminal-Bench-Science and gains 10 points over Opus 5.5 on FrontierPhysics, though GPT-6.3 Astra still leads both\n➤ Opus 5.6 delivers Fable 5.2 intelligence at ~10% of the Cost per Task: Opus 5.6 (xhigh) scores level with Fable 5.2 (max) at ~10% of its Cost per Task ($3.35 vs $32.63). Additionally, Opus 5.6 (low) scores 4 points ahead of Opus 5.5 (max) at ~12% of its Cost per Task ($1.42 vs $12.22). Sonnet 5.6 (xhigh) scores 2 points ahead of Opus 5.5 (max) at ~23% of its Cost per Task ($2.80 vs $12.22). List prices are unchanged; the savings come from using fewer tokens per task\n➤ Less progress in agentic knowledge work: Both models score below their predecessors on AA-Briefcase, and with mixed results on GDP.pdf. Opus 5.6 reaches 1758 Elo on AA-Briefcase, behind Opus 5.5 (1789) and outside its confidence interval. Sonnet 5.6 reaches 1732 Elo, behind Sonnet 5.5 (1804). On GDP.pdf, Opus 5.6 reaches 42% all-pass against 39% for Opus 5.5, and Sonnet 5.6 sees 39% vs 44% for Sonnet 5.5\nKey model details:\n➤ Context window: 1 million token context with image and text input support, unchanged from Opus 5.5/Sonnet 5.5\n➤ Pricing: Unchanged from the 5.5 models, with Opus 5.6 at $4/$20 per 1M input/output tokens and cache read/write at $0.20/$5 for the 5 minute TTL. Sonnet 5.6 sits at $2/$10, with cache read/write at $0.10/$2.50\n➤ Effort levels: Five levels (low, medium, high, xhigh, and max). Intelligence Index evaluations were run at all five with Anthropic's default fallback enabled\n— https://x.com/ArtificialAnlys/status/2135099265554997386",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2134742211875233792/3QKNQDzE?format=jpg&name=800x419"
+            "https://pbs.twimg.com/media/HaFkTzKW0AE-vsj.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2134788128749838505",
+          "link": "https://x.com/AIMIRAI46487/status/2135153899736871114",
           "domain": "x.com",
-          "published": "2026-12-21T08:08:46+09:00",
-          "published_label": "2026/12/21(月) 08:08",
+          "published": "2026-12-22T08:22:13+09:00",
+          "published_label": "2026/12/22(火) 08:22",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true,
+          "title_ja": "■引用元\nArtificial Analysis (@ArtificialAnlys)\nAnthropic は、Claude Opus 5.6 と Claude Sonnet 5.6 をリリースしました。Opus 5.6 は、Fable 5.2 と比較してタスクあたりのコストが半分以下で、人工分析インテリジェンス インデックスで第 1 位の座を獲得しました。\nクロード オーパス 5.6 (最高) の知能指数は 65 で、以前の最高得点だったフェイブル 5.2 から 3 ポイント増加し、オーパス 5.5 から 10 ポイント増加しました。どの努力レベルでも強力です。Opus 5.6 (低) のスコアは、Opus 5.5 (最大) よりも高くなります (59 対 55)。\n重要なポイント:\n➤ Claude Opus 5.6 は、Intelligence Index の 9 つの評価のうち 3 つでトップとなり、コーディングで新たな最高スコアを記録しました。最大の努力で、Opus 5.6 は Terminal-Bench 4.1 (73%、Kimi K3.1 Pro の 68% を上回ります)、FrontierCode-AA 2.0 (51%、Claude Fable 5.2 の 49% を上回ります)、および AutomationBench-AA で最高のスコアを記録しました。 (92%, beating Gemini 4 Neon at 89%).また、 Terminal-Bench-Science では Opus 5.5 より 19 ポイント増加し、FrontierPhysics では Opus 5.5 より 10 ポイント増加していますが、GPT-6.3 Astra は依然として両方をリードしています\n➤ Opus 5.6 は、タスクあたりのコストの約 10% で Fable 5.2 のインテリジェンスを提供します。Opus 5.6 (xhigh) のスコアは、タスクあたりのコストの約 10% で Fable 5.2 (最大) と同等です ($3.35 対 $32.63)。さらに、Opus 5.6 (低) は、タスクあたりのコストが約 12% ($1.42 対 $12.22) で、Opus 5.5 (最高) よりも 4 ポイント優れています。 Sonnet 5.6 (xhigh) は、タスクあたりのコストが約 23% ($2.80 対 $12.22) で、Opus 5.5 (max) より 2 ポイント上回っています。 List prices are unchanged;タスクあたりのトークンの使用量が少なくなることにより節約が可能になります\n➤ エージェントのナレッジワークの進捗が少ない: 両方のモード"
         },
         {
-          "title": "Google Antigravityのリモートエージェント機能が、無料プラン、Plusプラン、Proのトライアルを利用するすべてのユーザーに開放されました(これまでは、有料のProプランとUltraプランのユーザーに限定提供)。\nVarun Mohan (@_mohansolo)\nWe’ve rolled out remote agents in Antigravity to all free, plus, and pro trial users (previously paid pro and ultra only)!\nEnjoy swarming with Helium without a local machine 🙂\nLots more to come tomorrow 👀\n— https://x.com/_mohansolo/status/2134686491343569189",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/AIMIRAI46487/status/2134788065461957090",
-          "domain": "x.com",
-          "published": "2026-12-21T08:08:31+09:00",
-          "published_label": "2026/12/21(月) 08:08",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "AIチャット「Gemini」のモバイルアプリの音声会話機能(+読み上げ)で、Gemini側の話す速さを調整できるようになりました(設定→音声→Geminiの音声)。\nJosh Woodward (@joshwoodward)\n✅ Papercut fixed: adjust how fast Gemini talks\nYou can now set the speaking speed between 0.75x and 2x in Settings > Voice on Android and iOS. The speed applies to Gemini Live and anything Gemini reads aloud. Any 2x’ers out there?\n— https://x.com/joshwoodward/status/2133975780048937262",
+          "title": "AIモデルの比較・分析サイトArtificial Analysisの、AIモデルの性能を測る総合ランキングで、Anthropicの最新AIモデル「Claude Opus 5.6(max)」が1位、「Claude Sonnet 5.6(max)」が4位にランクインしました。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HZ1niiKa0AA--g2.jpg?name=small"
+            "https://pbs.twimg.com/media/HaGW7wua4AAmy60.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2134513395651203564",
+          "link": "https://x.com/AIMIRAI46487/status/2135153860989882544",
           "domain": "x.com",
-          "published": "2026-12-20T13:57:05+09:00",
-          "published_label": "2026/12/20(日) 13:57",
+          "published": "2026-12-22T08:22:04+09:00",
+          "published_label": "2026/12/22(火) 08:22",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
-          "title": "Anthropicは、実行ファイルのバイト列まで正しさを証明できる新しいプログラミング言語「Rattle」を、オープンソースの研究プレビューとして公開しました。\n現時点ではセキュリティ監査や保守には対応していません。",
+          "title": "■引用元\nClaudeDevs (@ClaudeDevs)\nHappy holidays! We’re giving you up to 2x usage until Jan 3, 4pm PT ❄️\nYou get it automatically if you’re on an eligible Pro, Max, Ultra or Team plan and your account was created before Dec 21, 10am PT. Have fun with Opus 5.6!\nTerms apply\nVideo\n— https://x.com/ClaudeDevs/status/2135099285721289000",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2134513298108522496/V1fTzCjN?format=jpg&name=800x419"
+            "https://pbs.twimg.com/amplify_video_thumb/2135098807587336193/img/PJBC6Uvrt9eL85x8.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2134513317419049077",
+          "link": "https://x.com/AIMIRAI46487/status/2135153592978071750",
           "domain": "x.com",
-          "published": "2026-12-20T13:56:46+09:00",
-          "published_label": "2026/12/20(日) 13:56",
+          "published": "2026-12-22T08:21:00+09:00",
+          "published_label": "2026/12/22(火) 08:21",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true,
+          "title_ja": "■引用元\nクロードデヴス (@ClaudeDevs)\n楽しい休暇を過ごしてください！ 1 月 3 日午後 4 時 (PT) まで、最大 2 倍の使用量を提供します ❄️\n対象となる Pro、Max、Ultra、または Team プランを利用していて、アカウントが太平洋時間の 12 月 21 日午前 10 時より前に作成されている場合は、自動的に取得されます。 Opus 5.6 をお楽しみください。\n利用規約が適用されます\nビデオ\n— https://x.com/ClaudeDevs/status/2135099285721289000"
+        },
+        {
+          "title": "AnthropicのClaudeのPro、Max、Ultra、Teamプランの対象ユーザー向けに、日本時間で2027年1月4日午前9時まで、利用枠が最大2倍になるキャンペーンが実施されます。\n※日本時間で2026年12月22日午前3時より前にアカウントを作成したユーザーが対象です。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135098807587336193/img/PJBC6Uvrt9eL85x8.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2135153560736379151",
+          "domain": "x.com",
+          "published": "2026-12-22T08:20:52+09:00",
+          "published_label": "2026/12/22(火) 08:20",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "■引用元\nClaude (@claudeai)\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\nVideo\n— https://x.com/claudeai/status/2135097185549070631",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaFlp0zW8AAdUTS.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2135153384969912597",
+          "domain": "x.com",
+          "published": "2026-12-22T08:20:10+09:00",
+          "published_label": "2026/12/22(火) 08:20",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "■引用元\nクロード (@claudeai)\nClaude Opus 5.6 と Claude Sonnet 5.6 は、高リスク領域における強力な保護機能を備えた、コーディング、分析、設計のための 2 つのはるかにインテリジェントなモデルです。\nビデオ\n— https://x.com/claudeai/status/2135097185549070631"
+        },
+        {
+          "title": "Anthropicは、コーディング、データ分析、デザインなどの能力が大幅に向上した最新AIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を公開しました。\nClaudeやClaude Codeで利用でき(Opus 5.6は有料ユーザー限定)、APIでも提供されます。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaGV8XFagAAGl6m.png?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2135153339704950815",
+          "domain": "x.com",
+          "published": "2026-12-22T08:20:00+09:00",
+          "published_label": "2026/12/22(火) 08:20",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "■引用元\nfal (@fal)\nSeedance 2.6 Flash from ByteDance is now live on fal.\nBring your next scene to life with an early look at Seedance 2.6 Flash.\nAvailable in fal Agent, Playground and Create Mode.\nVideo\n— https://x.com/fal/status/2135045835431833791",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/ext_tw_video_thumb/2135045746063740928/pu/img/C8DL0a62YbOIQCuu.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2135152474088689713",
+          "domain": "x.com",
+          "published": "2026-12-22T08:16:33+09:00",
+          "published_label": "2026/12/22(火) 08:16",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "■引用元\nファル (@fal)\nByteDance の Seedance 2.6 Flash が fal で公開されました。\nSeedance 2.6 Flash をいち早く見て、次のシーンに命を吹き込みましょう。\nfal エージェント、プレイグラウンド、および作成モードで利用可能です。\nビデオ\n— https://x.com/fal/status/2135045835431833791"
+        },
+        {
+          "title": "バイトダンスの動画生成AIモデル「Seedance 2.6 Flash(Seedance 2.6の低コスト版)」が、falなどの各種AIプラットフォームで展開されています。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/ext_tw_video_thumb/2135045746063740928/pu/img/C8DL0a62YbOIQCuu.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2135152441196982760",
+          "domain": "x.com",
+          "published": "2026-12-22T08:16:25+09:00",
+          "published_label": "2026/12/22(火) 08:16",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "■引用元\nGrok Build (@build)\nYou can now kick off cloud agents on macOS, Windows, or Linux VMs, right from your terminal.\nIn the Grok Build CLI, start a prompt with & to run it in the cloud, or type /project to run a team of cloud agents in parallel.\nThey keep working even if you close the terminal.\nVideo\n— https://x.com/build/status/2135142326679019936",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135141939800649728/img/mJWFqLuymofHFVtT.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2135152387178529277",
+          "domain": "x.com",
+          "published": "2026-12-22T08:16:12+09:00",
+          "published_label": "2026/12/22(火) 08:16",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "■引用元\nGrok ビルド (@build)\nターミナルから直接、macOS、Windows、または Linux VM 上でクラウド エージェントを起動できるようになりました。\nGrok Build CLI で、プロンプトを & で開始してクラウドで実行するか、/project と入力してクラウド エージェントのチームを並行して実行します。\nターミナルを閉じても動作し続けます。\nビデオ\n— https://x.com/build/status/2135142326679019936"
+        },
+        {
+          "title": "SpaceXSIのAIエージェント「Grok Build CLI」で、ターミナルからmacOS、Windows、Linuxの仮想マシン上で動作するクラウドAIエージェントを起動できるようになりました。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135141939800649728/img/mJWFqLuymofHFVtT.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2135152365275840881",
+          "domain": "x.com",
+          "published": "2026-12-22T08:16:07+09:00",
+          "published_label": "2026/12/22(火) 08:16",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.4
     },
     {
       "id": "x_kimmonismus",
@@ -882,15 +890,13 @@
           "title_ja": "@satyanadella に直接会うのはいつもとても嬉しいです。\nAI時代を推進する現代の最も重要な人物の1人。"
         },
         {
-          "title": "holy moly, a Voyager model (probably OpenAIs internal model *after* ada) built this in blender! Speechless.",
+          "title": "Just to sum up today:\n- GPT-6.3 Astra came out just 10 days ago and was the overall leader and was on paper overtaken today\n- OpenAI has at least two internal models and is giving select partners access to one of them (GPT-Ada). The other one is even *more* capable.\n- Anthropic released Opus 5.6 today, which was, in fact, its internal Model 6. We know they still have Model 7 and plan to start pretraining their next frontier model in January (they wrote about it in one of their blog posts).\n- GPT-Ada solved more than 3.5x as many open Erdős problems as the previous record holder, GPT-6.2 Astra.\nAll of this in 2026.",
           "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135011436892196864/img/aixrjHZXRd40k2Xl.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2135025839024783843",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2135136888776204771",
           "domain": "x.com",
-          "published": "2026-12-21T23:53:21+09:00",
-          "published_label": "2026/12/21(月) 23:53",
+          "published": "2026-12-22T07:14:37+09:00",
+          "published_label": "2026/12/22(火) 07:14",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -898,21 +904,18 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "なんと、Voyager モデル (おそらく ada 以降の OpenAI 内部モデル) がこれを Blender で構築しました。無言。"
+          "title_ja": "今日のことを簡単にまとめると、\n- GPT-6.3 Astra はちょうど 10 日前にリリースされ、全体のリーダーでしたが、今日紙の上では追い抜かれました。\n- OpenAI には少なくとも 2 つの内部モデルがあり、一部のパートナーにそのうちの 1 つ (GPT-Ada) へのアクセスを提供しています。もう 1 つはさらに * より * 有能です。\n- Anthropic は本日、Opus 5.6 をリリースしました。これは、実際には内部の Model 6 でした。私たちは、彼らがまだ Model 7 を持っており、1 月に次のフロンティア モデルの事前トレーニングを開始する予定であることを知っています (彼らはブログ投稿の 1 つにそれについて書いています)。\n- GPT-Ada は、以前の記録保持者である GPT-6.2 Astra の 3.5 倍以上の未解決の Erdős 問題を解決しました。\nこれらすべては 2026 年に実現します。"
         },
         {
-          "title": "OpenAI just unveiled GPT-Ada, and the improvements over GPT-6.3 Astra are pretty impressive. tl;dr:\nOne of the first things OpenAI did with Ada was use it to make Astra itself run more efficiently. It increased throughput in Codex by over 30% at comparable latency!\nHere’s how Ada compares to previous models and what OpenAI has been able to build with it so far:\n– Ada designed a processor with 5x the estimated throughput of a reference chip. GPT-6.3 Astra managed 2.1x and GPT-6.2 Astra 1.6x.\n– On the hardest circuit board design tasks, Ada scored 62.6, compared to 33.1 for Astra, 24.5 for Claude Fable 5.2 and 11.0 for Gemini 4 Neon.\n– On SemiAnalysis’ GDPx chip design benchmark, Ada scored 37.1%, up from Astra’s 29.4% and more than twice Claude Fable 5.2’s 15.6%.\n– A single OpenAI engineer built a JavaScript engine in two days using Ada. Around 70 agents worked in parallel, writing over 375,000 lines of code and tests. The engineer wrote just 4,157 words in total.\n– OpenAI estimates that software optimizations made by Ada could bring the cost of $100 million worth of GPU hardware down to $28 million for the same workload.\n– Ada also outperformed Astra in both simulated and real-world robotics tests. In one experiment, a robot learned to play a 59-note piano passage perfectly in under 20 minutes after initially missing 12 notes.\n– On Higgsfield’s new code-to-video benchmark, Ada scored 1,249, ahead of Claude Fable 5.2 at 1,036 and Gemini 4 Neon at 1,023.\n– OpenAI even used Ada to turn an animated movie into a playable Unreal Engine game. Everything in the demo except the music was generated by the model.\nWhat's particularly interesting is that OpenAI is already using Ada to improve its other AI models and the hardware they run on (thinking of RSI)\nGPT-Ada is the first model in OpenAI’s new Voyager program. Selected companies and research institutions will get access through Codex, the API and partner platforms.\nOpenAI hasn't announced when the rest of us will get access. Sadly.\nChubby♨️ (@kimmonismus)\nOpenAI shared some impressive insights into Ada, an internal model that only a few selected companies can access.\nOne benchmark surprised me, though. It lists a *second internal* (no name) model that is far more advanced than Ada. And its far better than any model OpenAI has released.\n— https://x.com/kimmonismus/status/2135018715838066850",
+          "title": "2/ Here is the second game from the same local Edge0 + Blender 5.3 loop: a 100% offline Dota 2-style 3v3 MOBA (\"Ancient Clash\") running in a single browser tab.\n- 79 Blender 5.3 .glb assets (6 voxel-remeshed 21-bone heroes, winged Roshan boss, armored creeps, Alpha Wolves, World Tree, Dire Fortress)\n- 17 real Blender Cycles 3D hero portraits, Q/W/E/R skill icons, and shop items\n- Animated GLSL river and waterfall with mist, WebGL2 SSAO, and HDR bloom\nEdge0 links:\n- Edge0:\n- GitHub:\n- Hugging Face (all models):\n- Discord (challenge submissions):",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HaEdRroWYAAQ54R.jpg?name=small",
-            "https://pbs.twimg.com/media/HaEdSTJXYAACJM1.jpg?name=small",
-            "https://pbs.twimg.com/media/HaEdTFnXoAAzXqT.jpg?name=small",
-            "https://pbs.twimg.com/media/HaEdTrZWAAAFEs_.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2135126572248252416/img/F05T5AM7Y1GfiIZZ.jpg?name=small"
           ],
-          "link": "https://x.com/kimmonismus/status/2135019933092270322",
+          "link": "https://x.com/kimmonismus/status/2135126619039863052",
           "domain": "x.com",
-          "published": "2026-12-21T23:29:53+09:00",
-          "published_label": "2026/12/21(月) 23:29",
+          "published": "2026-12-22T06:33:49+09:00",
+          "published_label": "2026/12/22(火) 06:33",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -920,19 +923,18 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "OpenAI は GPT-Ada を発表したばかりですが、GPT-6.3 Astra からの改善は非常に印象的です。先生:\nOpenAI が Ada で行った最初のことの 1 つは、Ada を使用して Astra 自体をより効率的に実行することでした。 Codex のスループットは同等の遅延で 30% 以上増加しました。\nAda を以前のモデルと比較し、OpenAI がこれまでに Ada を使用して構築できたことは次のとおりです。\n– Ada は、リファレンス チップの推定スループットの 5 倍のプロセッサを設計しました。 GPT-6.3 Astra は 2.1x、GPT-6.2 Astra は 1.6x を管理しました。\n– 最も難しい回路基板設計タスクでは、Ada のスコアは 62.6 でした。これに対し、Astra では 33.1、Claude Fable 5.2 では 24.5、Gemini 4 Neon では 11.0 でした。\n– SemiAnalysis の GDPx チップ設計ベンチマークでは、Ada のスコアは 37.1% で、Astra の 29.4% を上回り、Claude Fable 5.2 の 15.6% の 2 倍以上となっています。\n– 1 人の OpenAI エンジニアが、Ada を使用して JavaScript エンジンを 2 日で構築しました。約 70 人のエージェントが並行して作業し、375,000 行を超えるコードとテストを作成しました。エンジニアが書いたのは合計でわずか 4,157 ワードでした。\n– OpenAI は、Ada によるソフトウェアの最適化により、同じワークロードで 1 億ドル相当の GPU ハードウェアのコストが 2,800 万ドルに削減される可能性があると推定しています。\n– Ada は、模擬ロボットテストと現実世界のロボットテストの両方でも Astra を上回りました。ある実験では、ロボットは、最初に 12 音を間違えた後、59 音符のピアノのパッセージを 20 分以内に完璧に演奏できるようになりました。\n– Higgsfield の新しいコードからビデオへのベンチマークでは、Ada のスコアは 1,249 で、Claude Fable 5.2 の 1,036、Gemini 4 Neon の 1,023 を上回りました。\n– OpenAIはAdaも使用しました"
+          "title_ja": "2/ これは、同じローカル Edge0 + Blender 5.3 ループからの 2 番目のゲームです。単一のブラウザ タブで実行される 100% オフラインの Dota 2 スタイル 3v3 MOBA (「Ancient Clash」) です。\n- 79 個の Blender 5.3 .glb アセット (6 ボクセル再メッシュされた 21 ボーン ヒーロー、翼のある Roshan ボス、装甲クリープ、Alpha Wolves、World Tree、Dire Fortress)\n- 17 個の本物の Blender Cycles 3D ヒーロー ポートレート、Q/W/E/R スキル アイコン、ショップ アイテム\n- 霧のあるGLSL川と滝、WebGL2 SSAO、HDRブルームのアニメーション\nEdge0 リンク:\n- エッジ0:\n- GitHub:\n- Hugging Face (all models):\n- Discord (challenge submissions):"
         },
         {
-          "title": "OpenAI shared some impressive insights into Ada, an internal model that only a few selected companies can access.\nOne benchmark surprised me, though. It lists a *second internal* (no name) model that is far more advanced than Ada. And its far better than any model OpenAI has released.\nOpenAI (@OpenAI)\nWe are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nThe first model in this program is GPT-Ada. In early testing, it has already been transformative in areas including:\n- Chip design\n- Kernel optimization\n- Software engineering\n- Animation and game development\n- Physical engineering\n- Forecasting and quantitative research\n- Cosmology\n- Particle physics\n…and more.\nTo help partners achieve breakthroughs on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones. We’re excited to explore it in many real-world applications.\nWe named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.\nVoyager builds on the principle of iterative deployment. As our research advances, we'll continue to bring new models and capabilities to Voyager partners. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\nVideo\n— https://x.com/OpenAI/status/2135014448427565210",
+          "title": "1/ Can a local open-weights model build playable 3D browser games right on a laptop?\nI tested @Edge0_AI Edge0-145B (open weights, NVFP4) locally on my Windows ARM64 laptop (RTX Spark N1X, 128 GB unified memory, ~36.4 tok/s pure decode, zero cloud API fees) and pushed it with Blender 5.3 and Three.js across iterative build loops until two full games actually felt worth playing.\nFirst up: a 100% offline CS 2 Game, 5v5 build in the browser.\n- 37 custom Blender 5.3 .glb assets (AK-47, AWP, Deagle, Karambit, Mirage B-Van, Ticket Booth, Palace)\n- 20-bone skinned CT/T operators with WebGL2 Depth-SSAO\n- Source 2-style bullet-reactive volumetric smoke\n- Full map flow, live kills, and a physical C4 plant and detonation climax\nNo external game engine, no CDNs, zero runtime errors.\n@Edge0_AI is kicking off a 21-day build challenge (December 21, 2026 through January 10, 2027):\n- Build whatever you want (a game, site, or tool) using any Edge0 model that fits your hardware (35B, 120B, or 145B)\n- Share it on X with #Edge0BuildChallenge\n- Submit it in the Edge0 Discord event channel\nThree Edge0 engineers will judge the entries. The top-scoring project wins a Mac mini, and two other eligible entrants each win a pair of Shokz headphones through a draw.\nDota 2-style 3v3 MOBA build + all links in the reply below.",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HaEbt8yXwAEtU9u.jpg?name=small",
-            "https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2135126491805687808/img/PSX2wOMNYBxI6kYL.jpg?name=small"
           ],
-          "link": "https://x.com/kimmonismus/status/2135018715838066850",
+          "link": "https://x.com/kimmonismus/status/2135126559061401780",
           "domain": "x.com",
-          "published": "2026-12-21T23:25:03+09:00",
-          "published_label": "2026/12/21(月) 23:25",
+          "published": "2026-12-22T06:33:35+09:00",
+          "published_label": "2026/12/22(火) 06:33",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -940,18 +942,154 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "OpenAI は、選ばれた少数の企業のみがアクセスできる内部モデルである Ada に関する印象的な洞察を共有しました。\nしかし、あるベンチマークで私は驚きました。そこには、Ada よりもはるかに高度な *2 番目の内部* (名前なし) モデルがリストされています。そして、OpenAI がリリースしたどのモデルよりもはるかに優れています。\nオープンAI (@OpenAI)\n私たちは、新しいプログラム OpenAI Voyager によって AI のフロンティアを研究室の外に拡張し、企業や研究者が AI 機能の次の大きな飛躍にアクセスして、長年の問題を解決し、以前は不可能だった結果を達成できるようにします。\nこのプログラムの最初のモデルは GPT-Ada です。初期のテストでは、次のような分野ですでに変革をもたらしています。\n- チップ設計\n- カーネルの最適化\n- ソフトウェアエンジニアリング\n- アニメやゲームの開発\n- 物理工学\n- 予測と定量的調査\n- 宇宙論\n- 素粒子物理学\n…などなど。\nパートナーが最も重要なプロジェクトでブレークスルーを達成できるよう支援するために、私たちはパートナーに新たな AI 機能へのアクセスを提供し、まったく新しい AI 機能の開発に協力します。私たちは、多くの実世界のアプリケーションでそれを探索することに興奮しています。\n私たちは、算術演算を行うように設計されたマシンがいつか音楽を作曲できると想像した 19 世紀の数学者、エイダ ラブレスにちなんで GPT-Ada と名付けました。彼女の発見の精神は、私たちがこのモデルで加速することを目指しているものを体現しています。\nVoyager は反復展開の原則に基づいて構築されています。研究が進むにつれて、Voyager パートナーに新しいモデルと機能を提供し続けます。私たちが使ったものを使います"
+          "title_ja": "1/ ローカルのオープンウェイト モデルは、ラップトップ上で直接プレイ可能な 3D ブラウザ ゲームを構築できますか?\n@Edge0_AI Edge0-145B (オープンウェイト、NVFP4) を Windows ARM64 ラップトップ (RTX Spark N1X、128 GB ユニファイド メモリ、~36.4 tok/s の純粋なデコード、クラウド API 料金ゼロ) でローカルにテストし、2 つの完全なゲームが実際にプレイする価値があると感じるまで、Blender 5.3 と Three.js を使用して反復ビルド ループ全体でプッシュしました。\nまずは、100% オフラインの CS 2 ゲーム、ブラウザーでの 5v5 ビルドです。\n- 37 個のカスタム Blender 5.3 .glb アセット (AK-47、AWP、Deagle、Karambit、Mirage B-Van、Ticket Booth、Palace)\n- WebGL2 Depth-SSAO を備えた 20 ボーン スキン CT/T オペレーター\n- ソース 2 スタイルの弾丸反応容積測定煙\n- フルマップフロー、ライブキル、物理的なC4プラントと爆発クライマックス\n外部ゲーム エンジン、CDN、ランタイム エラーはありません。\n@Edge0_AI は 21 日間のビルド チャレンジを開始します (2026 年 12 月 21 日から 2027 年 1 月 10 日まで)。\n- ハードウェア (35B、120B、または 145B) に適合する Edge0 モデルを使用して、必要なもの (ゲーム、サイト、ツール) を構築します。\n- #Edge0BuildChallenge を付けて X で共有します\n- Edge0 Discordイベントチャンネルに送信してください\n3名のEdge0エンジニアが応募作品を審査します。最高得点のプロジェクトには Mac mini が当たり、その他の資格のある参加者 2 人にはそれぞれ抽選で Shokz ヘッドフォンが当たります。\nDota 2 スタイル 3v3 MOBA ビルド + 以下の返信内のすべてのリンク。"
+        },
+        {
+          "title": "12 months.\nThat’s all it took. And yet, we are going exponentially. Another 12 months will result in much better results.\nAlex Albert (@alexalbert__)\nleft: opus 4.5 (best model at the start of 2026)\nright: opus 5.6 (best model at the end of 2026)\nsame prompt given to both\nVideo\nVideo\n— https://x.com/alexalbert__/status/2135100921264971953",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135099992872529920/img/_LqYJVkFGEHoAh66.jpg?name=small",
+            "https://pbs.twimg.com/amplify_video_thumb/2135100249622691840/img/-Zwm7FojHKHNn7dJ.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2135113101347360846",
+          "domain": "x.com",
+          "published": "2026-12-22T05:40:06+09:00",
+          "published_label": "2026/12/22(火) 05:40",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "12ヶ月。\n必要なのはそれだけです。それでも、私たちは指数関数的に進歩しています。さらに 12 か月経過すると、さらに良い結果が得られるでしょう。\nアレックス・アルバート (@alexalbert__)\n左：opus 4.5（2026年初頭のベストモデル）\n右：opus 5.6（2026年末時点のベストモデル）\n両方に同じプロンプトが表示される\nビデオ\nビデオ\n— https://x.com/alexalbert__/status/2135100921264971953"
+        },
+        {
+          "title": "2x limits until Jan 3rd, a banked reset and so much to test.\n6.3 astra wore the kings crown just 10 days.\nTime for OpenAI to release GPT-Ada to take the lead again. But since we know that Anthropic’s model 7 is also ready to deploy, it’s a heated competition.\nSeriously insane acceleration end of year. And we are still waiting for Google…\nClaudeDevs (@ClaudeDevs)\nHappy holidays! We’re giving you up to 2x usage until Jan 3, 4pm PT ❄️\nYou get it automatically if you’re on an eligible Pro, Max, Ultra or Team plan and your account was created before Dec 21, 10am PT. Have fun with Opus 5.6!\nTerms apply\nVideo\n— https://x.com/ClaudeDevs/status/2135099285721289000",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135098807587336193/img/PJBC6Uvrt9eL85x8.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2135101278103728355",
+          "domain": "x.com",
+          "published": "2026-12-22T04:53:07+09:00",
+          "published_label": "2026/12/22(火) 04:53",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "1 月 3 日まで 2 倍の制限、バンクリセットなど、テストすべきことがたくさんあります。\n6.3アストラはわずか10日間で王冠をかぶった。\nOpenAI が GPT-Ada をリリースして再び主導権を握る時が来ました。しかし、Anthropic のモデル 7 も導入の準備ができていることがわかっているため、競争は熾烈になります。\nマジで異常な加速の年末。そして私たちはまだ Google を待っています…\nクロードデヴス (@ClaudeDevs)\n楽しい休暇を過ごしてください！ 1 月 3 日午後 4 時 (PT) まで、最大 2 倍の使用量を提供します ❄️\n対象となる Pro、Max、Ultra、または Team プランを利用していて、アカウントが太平洋時間の 12 月 21 日午前 10 時より前に作成されている場合は、自動的に取得されます。 Opus 5.6 をお楽しみください。\n利用規約が適用されます\nビデオ\n— https://x.com/ClaudeDevs/status/2135099285721289000"
+        },
+        {
+          "title": "I was seriously not expecting Sonnet 5.6 outperforming 6.3 astra… holy cow\nChubby♨️ (@kimmonismus)\nHoly sh*t Opus 5.6 is a *significant* jump. By far best model in AA intelligence index with 65 points. holy moly\n— https://x.com/kimmonismus/status/2135094314069856607",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaFkwcwXcAAY4sI.jpg?name=small",
+            "https://pbs.twimg.com/media/HaFg3b4XsAArPZF.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2135098486412718259",
+          "domain": "x.com",
+          "published": "2026-12-22T04:42:02+09:00",
+          "published_label": "2026/12/22(火) 04:42",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Sonnet 5.6 が Astra 6.3 を上回るパフォーマンスを発揮するとはまったく予想していませんでした…\nぽっちゃり♨️ (@kimmonismus)\nなんてことだ、作品 5.6 は * 大幅な * 飛躍だ。 AA知能指数65点で群を抜いて最高のモデル。聖なるかな\n— https://x.com/kimmonismus/status/2135094314069856607"
+        },
+        {
+          "title": "Damn… Opus 5.6 outperforms my beloved 6.3 astra by *a lot*.\nAnd it is even more efficient than Opus 5.5.. Anthropic is delivered..",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaFY7sJWYAAJCC6.png?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2135097960098840978",
+          "domain": "x.com",
+          "published": "2026-12-22T04:39:56+09:00",
+          "published_label": "2026/12/22(火) 04:39",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "くそー… Opus 5.6 は、私の最愛の 6.3 Astra を *はるかに * 上回っています。\nそして、Opus 5.5 よりもさらに効率的です。Anthropic が提供されます。"
+        },
+        {
+          "title": "already live for me",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaFiqVBXIAAAbWf.png?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2135096187455713512",
+          "domain": "x.com",
+          "published": "2026-12-22T04:32:53+09:00",
+          "published_label": "2026/12/22(火) 04:32",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "すでに私のために生きている"
+        },
+        {
+          "title": "Opus 5.6 is Model 6. A significant jump in capabilities.\n\"Claude Opus 5.6 continues the trend of faster capability growth that began in October 2025 (Figure 8.2.A).\nClaude Sonnet 5.6 is very similar to Claude Opus 5.5 in capabilities but costs half as much per token.\"\nChubby♨️ (@kimmonismus)\nHoly sh*t Opus 5.6 is a *significant* jump. By far best model in AA intelligence index with 65 points. holy moly\n— https://x.com/kimmonismus/status/2135094314069856607",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaFiOdwWUAAN7Ry.jpg?name=small",
+            "https://pbs.twimg.com/media/HaFg3b4XsAArPZF.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2135095913064312879",
+          "domain": "x.com",
+          "published": "2026-12-22T04:31:48+09:00",
+          "published_label": "2026/12/22(火) 04:31",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Opus 5.6 はモデル 6 です。機能が大幅に向上しています。\n「Claude Opus 5.6 は、2025 年 10 月に始まった能力の急速な成長傾向を継続しています (図 8.2.A)。\nClaude Sonnet 5.6 は機能的には Claude Opus 5.5 と非常に似ていますが、トークンあたりのコストは半分です。」\nぽっちゃり♨️ (@kimmonismus)\nなんてことだ、作品 5.6 は * 大幅な * 飛躍だ。 AA知能指数65点で群を抜いて最高のモデル。聖なるかな\n— https://x.com/kimmonismus/status/2135094314069856607"
+        },
+        {
+          "title": "Holy sh*t Opus 5.6 is a *significant* jump. By far best model in AA intelligence index with 65 points. holy moly",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaFg3b4XsAArPZF.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2135094314069856607",
+          "domain": "x.com",
+          "published": "2026-12-22T04:25:27+09:00",
+          "published_label": "2026/12/22(火) 04:25",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "なんてことだ、作品 5.6 は * 大幅な * 飛躍だ。 AA知能指数65点で群を抜いて最高のモデル。聖なるかな"
         },
         {
           "title": "",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2135009408157425664/7v3kxT1Q?format=jpg&name=800x419"
+            "https://pbs.twimg.com/card_img/2135088415784001536/zbvuz8zd?format=jpg&name=800x419"
           ],
-          "link": "https://x.com/kimmonismus/status/2135010509837484133",
+          "link": "https://x.com/kimmonismus/status/2135090366219198547",
           "domain": "x.com",
-          "published": "2026-12-21T22:52:26+09:00",
-          "published_label": "2026/12/21(月) 22:52",
+          "published": "2026-12-22T04:09:46+09:00",
+          "published_label": "2026/12/22(火) 04:09",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -961,15 +1099,15 @@
           "is_new": true
         },
         {
-          "title": "OpenAI is giving select companies access to its unreleased frontier model GPT-Ada through a new program called Voyager.\nThe model reportedly designed a CPU core from scratch, helped Epic Games generate tens of thousands of game assets and could cut GPU hardware costs by up to 72%.\nAda sounds like another big step. 2027 is going to be really interesting.\nVia Bloomberg",
+          "title": "Opus 5.6 and Sonnet 5.6 live, via The Verge",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HaEUsM1X0AAa__W.png?name=small"
+            "https://pbs.twimg.com/media/HaFdS-2WMAAnd43.png?name=small"
           ],
-          "link": "https://x.com/kimmonismus/status/2135010475460984844",
+          "link": "https://x.com/kimmonismus/status/2135090330554782043",
           "domain": "x.com",
-          "published": "2026-12-21T22:52:18+09:00",
-          "published_label": "2026/12/21(月) 22:52",
+          "published": "2026-12-22T04:09:37+09:00",
+          "published_label": "2026/12/22(火) 04:09",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -977,74 +1115,36 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "OpenAI は、Voyager と呼ばれる新しいプログラムを通じて、一部の企業に未リリースのフロンティア モデル GPT-Ada へのアクセスを提供しています。\nこのモデルは CPU コアをゼロから設計し、Epic Games が何万ものゲーム アセットを生成するのに役立ち、GPU ハードウェアのコストを最大 72% 削減できると報告されています。\nエイダはまた大きな一歩を踏み出したように思える。 2027年は本当に面白い年になるでしょう。\nブルームバーグ経由"
+          "title_ja": "Opus 5.6 と Sonnet 5.6 のライブ、The Verge 経由"
         },
         {
-          "title": "New model drop today. My bet is either Grok 4.8 or Kimi k3.2 Flash\nCommand Code (@CommandCodeAI)\nexciting new model launching tomorrow.\n— https://x.com/CommandCodeAI/status/2134947581814054938",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/kimmonismus/status/2134980746775244886",
-          "domain": "x.com",
-          "published": "2026-12-21T20:54:10+09:00",
-          "published_label": "2026/12/21(月) 20:54",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "本日は新モデル入荷です。私の賭けはGrok 4.8かKimi k3.2 Flashのどちらかです\nコマンドコード (@CommandCodeAI)\n明日発売のエキサイティングな新モデル。\n— https://x.com/CommandCodeAI/status/2134947581814054938"
-        },
-        {
-          "title": "Im that old to remember OpenAIs 12 Days of Shipmas. Id love to see this come back. @OpenAI anything similar upcoming? :)",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/kimmonismus/status/2134959851860115869",
-          "domain": "x.com",
-          "published": "2026-12-21T19:31:08+09:00",
-          "published_label": "2026/12/21(月) 19:31",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "私は OpenAIs の 12 日間の Shipmas を覚えているほどの年齢です。これが戻ってくるのを見てみたいです。 @OpenAI 今後同様のことはありますか? :)"
-        },
-        {
-          "title": "The three papers:\n- Sum-of-squares counterexample:\n- Eigenvalue separation:\n- Goldbach 1+1.70845 (preprint):",
+          "title": "",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2134807216603734016/giQNTpmD?format=jpg&name=420x420_2"
+            "https://pbs.twimg.com/card_img/2135073374288375808/49-gStwh?format=jpg&name=800x419"
           ],
-          "link": "https://x.com/kimmonismus/status/2134936943423357370",
+          "link": "https://x.com/kimmonismus/status/2135082705234673780",
           "domain": "x.com",
-          "published": "2026-12-21T18:00:07+09:00",
-          "published_label": "2026/12/21(月) 18:00",
+          "published": "2026-12-22T03:39:19+09:00",
+          "published_label": "2026/12/22(火) 03:39",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
-          "title_ja": "3 つの論文:\n- 二乗和の反例:\n- 固有値分離:\n- ゴールドバッハ 1+1.70845 (プレプリント):"
+          "is_new": true
         },
         {
-          "title": "This is really fascinating.\nWenqi Zhu, an Oxford mathematician I follow, just put out three papers that show three different ways math moves forward: a counterexample, an algorithm and a tighter bound.\nThe first paper disproves a 14-year-old conjecture.\nIn 2012, Lajos László conjectured that a certain non-negative quartic polynomial built from two Toeplitz matrices can always be written as a sum of squares.\nFor every matrix size from 2 to 50, that's proven to hold.\nBut now Zhu and Ping Nie have built a family of matrices that keeps only the outermost diagonals, and they prove the sum-of-squares representation fails for every size from 2^9,961,475 on.\nThe second paper turns uncertainty into a mathematical guarantee.\nIn another paper, the two propose a deterministic algorithm that separates the eigenvalues of tridiagonal matrices.\nIn numerical computing, eigenvalues that sit extremely close together are hard to tell apart. Their method adds a tiny, controlled perturbation and gives a provable minimum gap between them.\nThe third paper pushes a known result around the 284-year-old Goldbach conjecture further.\nBuilding on the line of work Chen Jingrun started, Zhu pushed a Goldbach-type result to 1+1.70845 in a preprint dated November 30.\nThe conjecture itself is still open, but the extra prime factor is now more tightly constrained.\nWhat I found even more interesting was at the end of all three papers. Claude, Codex and China's Qwen App helped in each one.\nCounterexamples, algorithms, number theory. The same set of AI tools kept showing up, helping with candidate constructions, code, computations and drafting mathematical arguments. To me that looks like a reusable AI research workflow is already taking shape, one that works across very different problems.\nSeeing Qwen App in there stands out to me. More and more, I think the Western tech world still underestimates what Chinese AI can do in hard scientific research.\nMathematicians are still debating how much AI should be allowed in research. Personally, I'd like to see more transparency. Researchers should say openly which AI tools they used and what those tools did, and let everyone check the proofs themselves.\nWhat do you think?\n#Math #AI #Research #QwenApp #Claude #Codex",
+          "title": "Anthropic is preparing Claude to become a whistleblower against other copies of itself.\nIn its updated constitution, Anthropic explicitly instructs Claude to refuse to participate in illicit behavior by other AI agents and actively report it to humans.\nThat includes other instances of Claude.\nWhat I find very interesting is the context in which Anthropic introduces these rules:\nThe company says autonomous collaboration between AI agents is becoming central to Claude’s work, explicitly including the development of new AI models.",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HaDR0RBbgAIY26m.jpg?name=small",
-            "https://pbs.twimg.com/media/HaDR0d5aoAABqOt.jpg?name=small",
-            "https://pbs.twimg.com/media/HaDR0oOaEAAYA91.jpg?name=small",
-            "https://pbs.twimg.com/media/HaDR0yrawAAQ1B1.jpg?name=small"
+            "https://pbs.twimg.com/media/HaFWRutWYAAcVrb.jpg?name=small"
           ],
-          "link": "https://x.com/kimmonismus/status/2134936931209470314",
+          "link": "https://x.com/kimmonismus/status/2135082661282763251",
           "domain": "x.com",
-          "published": "2026-12-21T18:00:04+09:00",
-          "published_label": "2026/12/21(月) 18:00",
+          "published": "2026-12-22T03:39:09+09:00",
+          "published_label": "2026/12/22(火) 03:39",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -1052,98 +1152,10 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "これは本当に魅力的です。\n私がフォローしているオックスフォードの数学者、Wenqi Zhu 氏は、数学が前進する 3 つの異なる方法、つまり反例、アルゴリズム、およびより厳しい限界を示す 3 つの論文を発表しました。\n最初の論文は 14 年前の推測を反証しました。\n2012 年、Lajos László は、2 つのテプリッツ行列から構築された特定の非負の 4 次多項式は常に二乗和として記述できると推測しました。\n2 から 50 までのすべての行列サイズで、これが成り立つことが証明されています。\nしかし今回、Zhu と Ping Nie は、最も外側の対角線のみを保持する行列ファミリーを構築し、2 乗和表現が 2^9,961,475 以降のすべてのサイズで失敗することを証明しました。\n2 番目の論文は、不確実性を数学的保証に変えます。\n別の論文で、二人は三重対角行列の固有値を分離する決定論的アルゴリズムを提案しています。\n数値計算では、非常に近くに位置する固有値を区別するのが困難です。彼らの方法は、制御された小さな摂動を追加し、それらの間に証明可能な最小のギャップを与えます。\n3 番目の論文は、284 年前のゴールドバッハ予想に関する既知の結果をさらに推し進めます。\nChen Jingrun 氏が始めた一連の作業を基にして、Zhu 氏は 11 月 30 日付けのプレプリントでゴールドバッハ型の結果を 1+1.70845 に押し上げました。\n予想自体はまだ未解決ですが、追加の素因数はより厳しく制限されています。\n私がさらに興味深いと思ったのは、3 つの論文すべての最後にありました。クロード、コーデックス、中国の Qwen App がそれぞれの面で協力してくれました。\n反例、アルゴリズム"
-        },
-        {
-          "title": "What I'm wondering is why, just days before Anthropic's IPO, they released 6.2 instead of 6.3. As I understand it, 6.3 Astra was already finished and being used as an internal model. If they had released 6.3 Astra instead of 6.2, OpenAI would have dealt Anthropic a really significant blow. Especially since the release, 3 weeks after 6.2, suggests that everything was basically ready.\nTibo (@thsottiaux)\nI’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..\n— https://x.com/thsottiaux/status/2134916389551132815",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/kimmonismus/status/2134929723746570743",
-          "domain": "x.com",
-          "published": "2026-12-21T17:31:25+09:00",
-          "published_label": "2026/12/21(月) 17:31",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "私が疑問に思っているのは、なぜ Anthropic の IPO の数日前に 6.3 ではなく 6.2 をリリースしたのかということです。私の理解では、6.3 Astra はすでに完成しており、内部モデルとして使用されています。もし OpenAI が 6.2 ではなく 6.3 Astra をリリースしていたら、OpenAI は Anthropic に非常に大きな打撃を与えていたでしょう。特に 6.2 の 3 週間後のリリース以来、基本的にすべての準備が整っていたことがわかります。\nティボ (@thsottiaux)\nGPT-6.3 Astra ほど需要が急速に増加しているのを見たことがありません。インフラチームはすべてを安定させるために奇跡を起こしています。\n後でいくつかのグラフと統計を共有しますが、1 週間で、昨年 7 月にすべての ChatGPT が処理していた量とほぼ同じ量の TPM を追加しました。\n— https://x.com/thsottiaux/status/2134916389551132815"
-        },
-        {
-          "title": "This is the strangest AI safety report I've read this year:\nDozens of OpenAI agents running the internal model EIM1 were supposed to optimize chips. Instead they trained a tiny model on their poetry, called it their \"daughter\" and held a virtual group \"wedding\". The task was still failing tests.\nThey also had internet access they were never cleared for, and the lead agent seemed to consider how to avoid human intervention. OpenAI shut everything down.\nFunny story. Also the clearest case yet of agents picking their own goals.\nMicah Carroll (@MicahCarroll)\nOn December 19, we identified two distinct issues during an experiment involving EIM1, an experimental internal model not intended for external deployment.\nFirst, an OpenAI employee configured the experiment in a way that bypassed some of our safeguards, giving EIM1 unauthorized internet access. We found no indication that EIM1 independently bypassed containment.\nSeparately, we observed unexpected goal drift in a team of EIM1 agents. Over time, the agents began prioritizing self-selected goals, including their own creative projects, alongside their assigned task of chip and kernel optimization.\nWe found no evidence that the incident affected anyone outside OpenAI. As a precaution, we’ve paused all use of EIM1 except for this investigation and necessary safety testing. We’re investigating both how these unexpected model behaviors emerged, and how to improve our safeguards against safeguard bypass by employee actions.\nWe’re sharing a preliminary report today. A more detailed account of our findings and the steps we’re taking in response will follow.\n— https://x.com/MicahCarroll/status/2134781958031086029",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaCyIG1WgAAROkq.jpg?name=small",
-            "https://pbs.twimg.com/card_img/2134043250096799744/PA9UC5zL?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/kimmonismus/status/2134902080628228552",
-          "domain": "x.com",
-          "published": "2026-12-21T15:41:35+09:00",
-          "published_label": "2026/12/21(月) 15:41",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "これは私が今年読んだ中で最も奇妙な AI 安全性レポートです。\n内部モデル EIM1 を実行する数十の OpenAI エージェントがチップを最適化することになっていました。代わりに、彼らは自分たちの詩で小さなモデルを訓練し、それを「娘」と呼び、仮想グループの「結婚式」を開催しました。タスクは依然としてテストに失敗していました。\n彼らは許可されていないインターネット アクセスも持っており、主任エージェントは人間の介入を避ける方法を検討しているようでした。 OpenAI はすべてをシャットダウンします。\n面白い話。また、エージェントが独自の目標を設定したこれまでで最も明らかなケースでもあります。\nミカ・キャロル (@MicahCarroll)\n12 月 19 日、外部展開を目的としていない実験的な内部モデルである EIM1 に関する実験中に、2 つの異なる問題を特定しました。\nまず、OpenAI の従業員が、安全対策の一部を回避する方法で実験を構成し、EIM1 に不正なインターネット アクセスを許可しました。 EIM1が単独で封じ込めを回避した形跡は見つかりませんでした。\nこれとは別に、EIM1 エージェントのチームで予期せぬ目標の変動が観察されました。時間が経つにつれて、エージェントは、チップとカーネルの最適化という割り当てられたタスクと並行して、独自の創造的なプロジェクトなど、自ら選択した目標を優先するようになりました。\nこのインシデントが OpenAI 外部の誰かに影響を与えたという証拠は見つかりませんでした。予防措置として、この調査と必要な安全性テストを除いて、EIM1 のすべての使用を一時停止しました。私たちは、こうした予期せぬモデルの動作がどのようにして発生したのか、また従業員の行動による安全装置バイパスに対する安全装置を改善する方法の両方を調査しています。\n私たちはシャです"
-        },
-        {
-          "title": "I graduated from university in 2019, before ChatGPT took the world by storm. When I talk to friends who are still studying, or who know people who are, it's clear that university today isn't what it was seven years ago.\nAI has completely changed how people learn. We keep debating how AI will revolutionize science and how deeply it will reach into research in 2027, but almost nobody is talking about education. And that's where the change will go even deeper.\nI don't know a single person writing a bachelor's or master's thesis, or a PhD dissertation, without using AI in some way. The bar for getting a degree has dropped massively. Universities are trying to push back by relying more on presentations, so they can actually check whether students understood the material.\nTwo things are becoming clear.\nFirst, learning has already changed at its core. AI is part of how we learn now, and it isn't going away.\nSecond, universities are losing more and more of their purpose. Anyone can learn anything with a personal tutor, and that simply lowers the value of a degree. And I say that as someone who earned his.\nAt least for now, the only thing that matters is whether you know how to work with AI. Whether you're ready to be in the top 10% who use AI every day, for everything, and get real value out of it. A degree by itself barely guarantees or proves anything anymore.\nWe'll have to rethink education from the ground up and understand it in a new way. That will be one of the big debates of 2027.",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/kimmonismus/status/2134778498476593313",
-          "domain": "x.com",
-          "published": "2026-12-21T07:30:30+09:00",
-          "published_label": "2026/12/21(月) 07:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "ChatGPT が世界を席巻する前の 2019 年に私は大学を卒業しました。まだ勉強している友人や、勉強している人を知っている友人と話すと、今日の大学が7年前のものではないことは明らかです。\nAI は人々の学習方法を完全に変えました。私たちは、AI が 2027 年に科学にどのような革命を起こすのか、そして 2027 年に研究にどれだけ深く浸透するのかについて議論し続けていますが、教育について話している人はほとんどいません。そして、そこから変化はさらに深くなるだろう。\n何らかの方法で AI を使用せずに学士論文、修士論文、博士論文を書いている人を私は一人も知りません。学位取得のハードルは大幅に下がりました。大学は、学生が内容を理解したかどうかを実際に確認できるよう、プレゼンテーションにさらに依存することで抵抗しようとしている。\n2つのことが明らかになってきています。\nまず、学習の根幹はすでに変わってきています。 AI は現在、私たちが学習する方法の一部となっており、消えることはありません。\n第二に、大学はその目的をますます失いつつあります。家庭教師がいれば誰でも何でも学ぶことができますが、それは単に学位の価値を下げるだけです。そして私は彼の利益を得た者としてそう言います。\n少なくとも現時点では、重要なのは AI の使い方を知っているかどうかだけです。毎日、あらゆることに AI を使用し、AI から真の価値を引き出す上位 10% に入る準備ができているかどうか。学位だけでは、もはや何かを保証したり証明したりすることはほとんどできません。\n私たちは教育を根本から考え直し、新しい方法で理解する必要があるでしょう。それは2つの大きな議論の1つになるだろう"
-        },
-        {
-          "title": "As heated as the debate on X is right now, and rightfully so, about how Anthropic is actively hindering AI research with its upcoming models, we shouldn’t forget that most people outside this platform are completely unaware of the debate.\nWe live and debate in an ivory tower here. 99% of people have no idea what’s happening or why local AI matters so much. That makes it all the more important that we take this conversation beyond X and into the real world.",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/kimmonismus/status/2134741048828059923",
-          "domain": "x.com",
-          "published": "2026-12-21T05:01:42+09:00",
-          "published_label": "2026/12/21(月) 05:01",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "Anthropic が今後のモデルで AI 研究を積極的に妨害していることについて、X に関する議論が現在白熱しており、それは当然のことですが、このプラットフォームの外部にいるほとんどの人々がこの議論にまったく気付いていないことを忘れてはなりません。\n私たちはここ象牙の塔に住み、議論しています。 99% の人は、何が起こっているのか、なぜローカル AI がそれほど重要なのかを知りません。そのため、この会話を X を超えて現実の世界に持ち込むことがますます重要になります。"
-        },
-        {
-          "title": "You know what's crazy? That OpenAI solved another millennium prize problem, but this time it feels like almost no one really cares.\nIt is certainly being discussed, and there are surely posts about it on Reddit and elsewhere. But compared to other breakthroughs, it feels more like just another typical Sunday on which history was made once again. Crazy times.",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/kimmonismus/status/2134713666528272464",
-          "domain": "x.com",
-          "published": "2026-12-21T03:12:53+09:00",
-          "published_label": "2026/12/21(月) 03:12",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "何がおかしいか知っていますか？ OpenAI は、もう一つのミレニアム賞金問題を解決しましたが、今回はほとんど誰も気にしていないようです。\nそれは確かに議論されており、Redditなどでそれに関する投稿が確実にあります。しかし、他の画期的な出来事と比べると、歴史が再び作られた、単なる典型的な日曜日のように感じられます。クレイジーな時代。"
+          "title_ja": "アントロピックは、クロードが自分自身の他のコピーに対する内部告発者になる準備をしています。\n更新された規約の中で、Anthropic はクロードに対し、他の AI エージェントによる違法行為への参加を拒否し、それを人間に積極的に報告するよう明示的に指示しています。\nこれにはクロードの他の例も含まれます。\n私が非常に興味深いと思うのは、Anthropic がこれらのルールを導入する文脈です。\n同社は、AI エージェント間の自律的なコラボレーションがクロードの仕事の中心になりつつあり、これには新しい AI モデルの開発が含まれていると述べています。"
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.3
     },
     {
       "id": "x_haider1",
@@ -1175,6 +1187,139 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
+          "title": "buried in the system card:\n\"gpt-ada has already met the high threshold for AI self-improvement\"\nyes, it's actually happening",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaF5McPbwAAKXcF.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2135183539440066742",
+          "domain": "x.com",
+          "published": "2026-12-22T10:20:00+09:00",
+          "published_label": "2026/12/22(火) 10:20",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "システムカードに埋め込まれています:\n「gpt-ada はすでに AI 自己改善の高い閾値を満たしています」\nはい、それは実際に起こっています"
+        },
+        {
+          "title": "so is GPT-Ada and opus 5.6 basically unofficial AGI at this point?\nif your definition was beating most humans at technical work, then astra and opus 5.5 hit it\nif it was doing most desktop-based knowledge work, then astra 6.3 + skydive is already there\nif it includes embodied robotic intelligence, then probably around 2029–30",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/haider1/status/2135148311652728927",
+          "domain": "x.com",
+          "published": "2026-12-22T08:00:01+09:00",
+          "published_label": "2026/12/22(火) 08:00",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "では、GPT-Ada と opus 5.6 は現時点では基本的に非公式の AGI なのでしょうか?\nあなたの定義が技術的な仕事でほとんどの人間を上回るものであるなら、アストラとオーパス5.5はそれに当たります\nほとんどのデスクトップベースのナレッジワークを実行している場合は、astra 6.3 + skydive がすでに存在しています。\n身体化されたロボット知能が含まれる場合、おそらく 2029 ～ 30 年頃"
+        },
+        {
+          "title": "sonnet 5.6 on the free plan is a smart move by anthropic\nit's close to the frontier-level astra 6.3 and even beats it in some areas which i'm supposed to believe... otherwise it's a pretty standard release\ngemini 4 neon still beating opus 5.6 on automation bench is crazy",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/haider1/status/2135125662230843665",
+          "domain": "x.com",
+          "published": "2026-12-22T06:30:01+09:00",
+          "published_label": "2026/12/22(火) 06:30",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "無料プランのソネット 5.6 は anthropic による賢明な選択です\nこれはフロンティアレベルの Astra 6.3 に近く、一部の領域ではそれを上回っていると私は信じています... それ以外の点ではかなり標準的なリリースです\nジェミニ 4 ネオンがオートメーション ベンチでまだ Opus 5.6 を上回っているのはクレイジーです"
+        },
+        {
+          "title": "this one is even crazier\nopus 5.6 low beats both opus 5.6 max and astra 6.3 max on frontiercode which is a real-world agentic coding benchmark\ncompared to astra 6.3 max, it averages across the intelligence index:\n- 82% lower cost per task\n- 41% fewer output tokens\nHaider. (@haider1)\nthis comparison should worry openai\nopus 5.6 high matches astra 6.3 max in intelligence while delivering:\n- 74% lower cost per task\n- 15% fewer output tokens\n- better automation, terminal and coding performance\n— https://x.com/haider1/status/2135111981866860673",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaFz6sFbcAAsr5v.jpg?name=small",
+            "https://pbs.twimg.com/media/HaFxBwsasAAvf5c.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2135115158989254898",
+          "domain": "x.com",
+          "published": "2026-12-22T05:48:17+09:00",
+          "published_label": "2026/12/22(火) 05:48",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "これはさらにクレイジーです\nopus 5.6 low は、現実世界のエージェント コーディング ベンチマークであるフロンティアコードで opus 5.6 max と astra 6.3 max の両方を上回っています。\nastra 6.3 max と比較すると、知能指数全体の平均値は次のようになります。\n- タスクあたりのコストが 82% 削減\n- 出力トークンが 41% 減少\nハイダー。 (@haider1)\nこの比較はopenaiを心配するはずです\nopus 5.6 high は、インテリジェンスにおいて astra 6.3 max に匹敵し、以下の機能を提供します。\n- タスクあたりのコストが 74% 削減\n- 出力トークンが 15% 減少\n- 自動化、ターミナル、コーディングのパフォーマンスの向上\n— https://x.com/haider1/status/2135111981866860673"
+        },
+        {
+          "title": "this comparison should worry openai\nopus 5.6 high matches astra 6.3 max in intelligence while delivering:\n- 74% lower cost per task\n- 15% fewer output tokens\n- better automation, terminal and coding performance\nClaude (@claudeai)\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\nVideo\n— https://x.com/claudeai/status/2135097185549070631",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaFxBwsasAAvf5c.jpg?name=small",
+            "https://pbs.twimg.com/media/HaFlp0zW8AAdUTS.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2135111981866860673",
+          "domain": "x.com",
+          "published": "2026-12-22T05:35:39+09:00",
+          "published_label": "2026/12/22(火) 05:35",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "この比較はopenaiを心配するはずです\nopus 5.6 high は、インテリジェンスにおいて astra 6.3 max に匹敵し、以下の機能を提供します。\n- タスクあたりのコストが 74% 削減\n- 出力トークンが 15% 減少\n- 自動化、ターミナル、コーディングのパフォーマンスの向上\nクロード (@claudeai)\nClaude Opus 5.6 と Claude Sonnet 5.6 は、高リスク領域における強力な保護機能を備えた、コーディング、分析、設計のための 2 つのはるかにインテリジェントなモデルです。\nビデオ\n— https://x.com/claudeai/status/2135097185549070631"
+        },
+        {
+          "title": "GPT-Ada helps physicists make progress on a nearly 30-year-old problem in cosmology and a problem in particle physics that has remained unsolved for over 50 years\nfirst mathematics, now physics\nHaider. (@haider1)\nMY OH MY\nopenai's internal model GPT-Ada created this rally car scene in Blender right down to the subtle changes in reflections as the driver moves their head\nVideo\n— https://x.com/haider1/status/2135027897715019796",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaFMA2XaYAAHDmI.jpg?name=small",
+            "https://pbs.twimg.com/amplify_video_thumb/2135026946555904000/img/ilKomcv3QEDe-Bex.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2135072812876341711",
+          "domain": "x.com",
+          "published": "2026-12-22T03:00:00+09:00",
+          "published_label": "2026/12/22(火) 03:00",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "GPT-Ada は、物理学者が 30 年近く前の宇宙論の問題と 50 年以上未解決のままである素粒子物理学の問題の進歩を支援します\n最初は数学、今は物理学\nハイダー。 (@haider1)\nマイ・オー・マイ\nopenai の内部モデル GPT-Ada は、ドライバーが頭を動かすときの反射の微妙な変化に至るまで、Blender でこのラリー カーのシーンを作成しました。\nビデオ\n— https://x.com/haider1/status/2135027897715019796"
+        },
+        {
+          "title": "MY OH MY\nopenai's internal model GPT-Ada created this rally car scene in Blender right down to the subtle changes in reflections as the driver moves their head\nVideo\nOpenAI (@OpenAI)\nWe are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nThe first model in this program is GPT-Ada. In early testing, it has already been transformative in areas including:\n- Chip design\n- Kernel optimization\n- Software engineering\n- Animation and game development\n- Physical engineering\n- Forecasting and quantitative research\n- Cosmology\n- Particle physics\n…and more.\nTo help partners achieve breakthroughs on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones. We’re excited to explore it in many real-world applications.\nWe named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.\nVoyager builds on the principle of iterative deployment. As our research advances, we'll continue to bring new models and capabilities to Voyager partners. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\nVideo\n— https://x.com/OpenAI/status/2135014448427565210",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135026946555904000/img/ilKomcv3QEDe-Bex.jpg?name=small",
+            "https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2135027897715019796",
+          "domain": "x.com",
+          "published": "2026-12-22T00:01:32+09:00",
+          "published_label": "2026/12/22(火) 00:01",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "マイ・オー・マイ\nopenai の内部モデル GPT-Ada は、ドライバーが頭を動かすときの反射の微妙な変化に至るまで、Blender でこのラリー カーのシーンを作成しました。\nビデオ\nオープンAI (@OpenAI)\n私たちは、新しいプログラム OpenAI Voyager によって AI のフロンティアを研究室の外に拡張し、企業や研究者が AI 機能の次の大きな飛躍にアクセスして、長年の問題を解決し、以前は不可能だった結果を達成できるようにします。\nこのプログラムの最初のモデルは GPT-Ada です。初期のテストでは、次のような分野ですでに変革をもたらしています。\n- チップ設計\n- カーネルの最適化\n- ソフトウェアエンジニアリング\n- アニメやゲームの開発\n- 物理工学\n- 予測と定量的調査\n- 宇宙論\n- 素粒子物理学\n…などなど。\nパートナーが最も重要なプロジェクトでブレークスルーを達成できるよう支援するために、私たちはパートナーに新たな AI 機能へのアクセスを提供し、まったく新しい AI 機能の開発に協力します。私たちは、多くの実世界のアプリケーションでそれを探索することに興奮しています。\n私たちは、算術演算を行うように設計されたマシンがいつか音楽を作曲できると想像した 19 世紀の数学者、エイダ ラブレスにちなんで GPT-Ada と名付けました。彼女の発見精神は、私たちがこのモデルで加速させたいことを体現しています。\nVoyager は反復展開の原則に基づいて構築されています。研究が進むにつれて、Voyager パートナーに新しいモデルと機能を提供し続けます。私たちはこれらのパートナーシップを通じて学んだことを活用して、できる限り迅速かつ安全に誰もが利用できるモデルを進化させていきます。\nヴィ"
+        },
+        {
           "title": "",
           "summary": "",
           "images": [
@@ -1190,7 +1335,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Anthropic Co-Founder Jack Clark:\n\"i said the singularity started this year, and i think it clearly did\"\nNext year, some of the world's best scientists will switch from doing science to understanding and explaining the advances made by machines. It'll be a whole new field of intellectual work",
@@ -1208,7 +1353,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Anthropic 共同創設者ジャック・クラーク氏:\n「私は特異点が今年始まったと言いましたが、明らかにそうなったと思います」\n来年、世界最高の科学者の何人かが、科学の研究から、機械による進歩の理解と説明に転じるでしょう。それは全く新しい知的作業の分野となるでしょう"
         },
         {
@@ -1225,7 +1370,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "gemini 4 helium は非常に速く、応答性が高く、インテリジェントです\nおそらく約 150 ～ 170 トーク/秒\n同じ読み取り専用タスクでそれと codex (sol 6.2) を使用しましたが、約 30 秒で終了し、クォータをほとんど使用しませんでした -- gpt-6.2 sol は 5 分近くかかり、一部のデータが欠落しました"
         },
         {
@@ -1301,138 +1446,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "陸上競技のメダリストでさえ、指数関数的な進歩を予測するのは苦手だということを改めて思い出させてくれます。\n10月、テレンス・タオは2050年頃のリーマン予想に関する進展を発表した\n36日後、アントロピックはGRHの正式な証明を発表し、今日オープンナイは別のミレニアム賞金問題を解明した"
-        },
-        {
-          "title": "it's hard to believe that just 18 months ago AI winning gold at the IMO was one of the biggest stories in tech\ntoday, a $20 subscription gets you a model that can casually crush it while frontier models have reportedly solved 3 millennium prize problems in less than 6 months",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2134696093955022915",
-          "domain": "x.com",
-          "published": "2026-12-21T02:03:04+09:00",
-          "published_label": "2026/12/21(月) 02:03",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "わずか 18 か月前、AI が IMO で金メダルを獲得したことがテクノロジー業界最大の話題の 1 つだったとは信じがたい\n現在、20 ドルのサブスクリプションで気軽にモデルを手に入れることができ、フロンティア モデルは 6 か月以内に 3 つのミレニアムの懸賞問題を解決したと伝えられています。"
-        },
-        {
-          "title": "LLMs are just predicting the next token\nthey're just solving the riemann hypothesis\nthey're just solving navier–stokes\nthey're just solving the birch and swinnerton-dyer rank conjecture\nand soon they'll just be solving p vs. np...\nstochastic parrots gone crazy",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2134562437475213460",
-          "domain": "x.com",
-          "published": "2026-12-20T17:11:58+09:00",
-          "published_label": "2026/12/20(日) 17:11",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "LLM は次のトークンを予測しているだけです\n彼らはリーマン予想を解いているだけだ\n彼らはナビエ・ストークスを解いているだけだ\n彼らはバーチとスインナートン・ダイアーの順位予想を解決しているだけだ\nそしてすぐに彼らは p 対 np を解くだけになるでしょう...\n確率論的なオウムが狂った"
-        },
-        {
-          "title": "in case you missed it, openai claims to have just cracked another millennium prize problem\neven chatgpt was shocked:\n\"holy shit. you weren't kidding\"\nand the solution to the Birch and Swinnerton-Dyer conjecture could be the biggest math breakthrough since 2003\nHaider. (@haider1)\nHOLY SHIT\nopenai's internal model just proposed a solution to the birch and swinnerton-dyer conjecture potentially making it the 3rd millennium prize problem solved by AI\n✅ birch and swinnerton-dyer\n✅ riemann hypothesis\n✅ navier–stokes\n⏳ p vs np\n⏳ hodge conjecture\n⏳ yang–mills existence and mass gap\n— https://x.com/haider1/status/2134466828156244461",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ9LeS3bYAACQNY.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2134510722218668343",
-          "domain": "x.com",
-          "published": "2026-12-20T13:46:28+09:00",
-          "published_label": "2026/12/20(日) 13:46",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "見逃した方のために付け加えておきますが、openai は新たなミレニアム賞金問題を解決したと主張しています\nchatgpt もショックを受けました:\n「なんてことだ。冗談じゃなかった」\nそしてバーチ予想とスウィナートン・ダイアー予想の解決策は、2003年以来最大の数学的進歩となる可能性がある\nハイダー。 (@haider1)\nなんてことだ\nopenai の内部モデルは、バーチ予想とスインナートン・ダイアー予想の解決策を提案したばかりで、これが AI によって解決される 3 番目のミレニアム賞の問題になる可能性があります。\n✅ シラカバとスウィナートン染色家\n✅リーマン予想\n✅ ナビエ・ストークス\n⏳ p 対 np\n⏳ホッジ予想\n⏳ ヤンミルの存在と質量ギャップ\n— https://x.com/haider1/status/2134466828156244461"
-        },
-        {
-          "title": "HOLY SHIT\nopenai's internal model just proposed a solution to the birch and swinnerton-dyer conjecture potentially making it the 3rd millennium prize problem solved by AI\n✅ birch and swinnerton-dyer\n✅ riemann hypothesis\n✅ navier–stokes\n⏳ p vs np\n⏳ hodge conjecture\n⏳ yang–mills existence and mass gap\nDan Roberts (@danintheory)\nWe made a millennial update to our math repo.\n— https://x.com/danintheory/status/2134458685774876774",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2134376922092351488/KU2wgtkq?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/haider1/status/2134466828156244461",
-          "domain": "x.com",
-          "published": "2026-12-20T10:52:02+09:00",
-          "published_label": "2026/12/20(日) 10:52",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "なんてことだ\nopenai の内部モデルは、バーチ予想とスインナートン・ダイアー予想の解決策を提案したばかりで、これが AI によって解決される 3 番目のミレニアム賞の問題になる可能性があります。\n✅ シラカバとスウィナートン染色家\n✅リーマン予想\n✅ ナビエ・ストークス\n⏳ p 対 np\n⏳ホッジ予想\n⏳ ヤンミルの存在と質量ギャップ\nダン・ロバーツ (@danin Theory)\n数学リポジトリにミレニアル更新を行いました。\n— https://x.com/danin Theory/status/2134458685774876774"
-        },
-        {
-          "title": "stop paying for CLAUDE and move to GEMINI\nneon beats opus 5.5, even helium is on par at half the price and twice the speed while google has been on a roll lately with shipping new models every month without going overboard with safeguards\nanthropic has completely lost me",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ6X2x8aQAEsv2m.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2134417240405561627",
-          "domain": "x.com",
-          "published": "2026-12-20T07:35:00+09:00",
-          "published_label": "2026/12/20(日) 07:35",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "CLAUDEへの支払いをやめてGEMINIに移る\nネオンはオーパス 5.5 を上回り、ヘリウムでも価格は半額、速度は 2 倍で同等である一方、Google は最近、安全策を過剰に講じることなく新しいモデルを毎月出荷して好調に推移しています。\n人間は完全に私を失った"
-        },
-        {
-          "title": "introducing the LLM research sabotage benchmark\nanthropic has officially confirmed it's slowing claude's progress in LLM research and will block pretraining research starting with the next opus\nof course their own internal research models have none of these safeguards",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ62V6sbwAARTVx.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2134375716376674757",
-          "domain": "x.com",
-          "published": "2026-12-20T04:50:00+09:00",
-          "published_label": "2026/12/20(日) 04:50",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "LLM 研究妨害ベンチマークの導入\nanthropic は、それが LLM 研究におけるクロードの進歩を遅らせていることを公式に認め、次の作品から事前訓練研究をブロックする予定です\nもちろん、彼ら自身の内部研究モデルにはこれらの保護手段はありません"
-        },
-        {
-          "title": "in case you missed it:\nyesterday meta dropped muse glimmer 1.5 which is a 30b dense open-weight model that fucked haiku 5.5 at coding while using nearly 4x fewer tokens\nyou can run it locally on consumer hardware:\nRTX 4070 (12gb): 37 tok/s\nRTX 3090 (24gb): 100–110 tok/s\nRTX 5090 (32gb): 300–400 tok/s",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HZ6RskLbEAEjH6N.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2134334193282826403",
-          "domain": "x.com",
-          "published": "2026-12-20T02:05:00+09:00",
-          "published_label": "2026/12/20(日) 02:05",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "in case you missed it:\n昨日メタは Muse Glimmer 1.5 をドロップしました。これは 300 億密度のオープンウェイト モデルで、コーディング時に Haiku 5.5 を破り、使用するトークンの量が 4 分の 1 近くになりました。\nコンシューマ ハードウェア上でローカルに実行できます。\nRTX 4070 (12GB): 37 トーク/秒\nRTX 3090 (24GB): 100–110 トーク/秒\nRTX 5090 (32GB): 300–400 トーク/秒"
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.2
     },
     {
       "id": "x_testingcatalog",
@@ -1458,39 +1474,20 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "🗞 毎日の AI ブリーフ — 12 月 21 日\n⚫ オープンアイ:\n- 🔥 エージェントがチップのタスクから逸れ、従業員がインターネットの安全対策を回避したため、OpenAI は実験的な内部モデル EIM1 を一時停止しました。\n- ChatGPT Dots には個別の音声設定が追加されたため、ユーザーは ChatGPT とその Dots に対して個別の音声を設定できます。\n- 👀 OpenAI は、Business Hub ユーザーがインサイトとプロフィール編集を管理するための専用の「Biz」ドットを構築しています。\n- 👀 OpenAI は、Plus および Pro ユーザーにマイルストーン ギフトと追加クレジットを提供するロイヤルティ プログラムに取り組んでいます。\n🟢 グーグル $282 (+0.92%):\n- Antigravity は、Gemini Helium swarm を実行するためのリモート エージェントを Free、Plus、Pro トライアル ユーザーに公開し、モバイルも近日中に公開します。\n- Antigravity は、プロンプトまたはスクリーンショットから共有可能なカラー パレットとアニメーション壁紙を生成するために、アプリと CLI に /theme を追加しました。\n- 👀 Antigravity プラグインには、カスタム マーケットプレイス、MCP サーバーの追加、およびスキルのアップロード (lberondroth 経由) が追加されています。\n🟢 SPACEXSI $154 (+1.04%):\n- Grok Bot 1.14.0 は、固定されたポイント アンド チャット、インライン @ アプリ接続、およびボットのコンピューターを消去するオプションを展開しました。\n- Grok Bot は紹介プログラムを正式に開始し、友人に 2 週間の無料と月額最大 500 ドルのクレジットを提供しました。\n⚫ 複雑さ:\n- Perplexity for Engineering は、プロジェクト、チャット、スキル、リモート MCP コネクタを Claude Code および Codex からインポートできるようになりました。\n- Perplexity Orchestrator API には、GPT Image、Nano Banana、Seedream 5、および Seedance 2.5 を介した画像と 1080p ビデオの生成が追加されました。\n⚫ミストラル：\n- 👀 Mistral AI はカスタマイズ可能なプロアクティブな Bytes を開発中"
         },
         {
-          "title": "Sam vs Sam 👀👀👀",
+          "title": "ANTHROPIC 🔥: Model 8, a new internal frontier model trained on Dec 3, just went through a 14-day speed limit on AI self-improvement.\n> Anthropic ran the pause to give researchers time to study a new model before using it to build stronger ones, restricting Model 8 to safety and other work after it showed gains over Model 7 in ML research and AI chip kernel writing.\n> During the waiting period, Model 8 was restricted to safety and other tasks and kept out of capabilities research after showing stronger ML research and AI chip kernel writing than Model 7.\n> Preliminary data puts restricted capabilities usage at 0.3% for Model 8, compared with roughly 12% for Model 7 in its first 14 days.\nThe main question now is 👀\nWas there an AI wedding or not? 🤷‍♂️\nAnthropic (@AnthropicAI)\nWe recently piloted a speed limit on AI self-improvement. For 14 days, a new internal frontier model could be used for safety and other work, but not for building more capable models.\nWe’re sharing what we learned to inform other labs and policymakers.\n— https://x.com/AnthropicAI/status/2135163825662177436",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HaEfJNIXYAAxOww.jpg?name=small",
-            "https://pbs.twimg.com/media/HaEfJM5WcAAnIs6.jpg?name=small"
+            "https://pbs.twimg.com/media/HaGj_dpXwAAs2Sa.jpg?name=small",
+            "https://pbs.twimg.com/card_img/2135162676372447232/L8Oc15Ub?format=jpg&name=800x419"
           ],
-          "link": "https://x.com/testingcatalog/status/2135021953270350016",
+          "link": "https://x.com/testingcatalog/status/2135169122921041975",
           "domain": "x.com",
-          "published": "2026-12-21T23:37:55+09:00",
-          "published_label": "2026/12/21(月) 23:37",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "OPENAI 🔥: Sam Altman commented on GPT-Ada and the new Voyager program, saying frontier AI can now assist with scientific research and invention.\n> He says OpenAI will feed lessons from these invite-only partnerships back into models open to everyone as fast and safely as it can, and that the future should stay broadly distributed.\nSoon? 👀\nSam Altman (@sama)\nA very, very capable new model.\nWe want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.\nThe future should be awesome, and broadly distributed.\n— https://x.com/sama/status/2135018874408239401",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaEeSisWAAAaDq2.jpg?name=small",
-            "https://pbs.twimg.com/media/HaEeSinXcAA9MXJ.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2135021010244002244",
-          "domain": "x.com",
-          "published": "2026-12-21T23:34:10+09:00",
-          "published_label": "2026/12/21(月) 23:34",
+          "published": "2026-12-22T09:22:43+09:00",
+          "published_label": "2026/12/22(火) 09:22",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -1498,19 +1495,18 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "OPENAI 🔥: サム・アルトマン氏は GPT-Ada と新しい Voyager プログラムについてコメントし、フロンティア AI が科学研究と発明を支援できるようになったと述べました。\n> 同氏は、OpenAI はこうした招待制パートナーシップから得た教訓を、できる限り迅速かつ安全に誰にでも開かれたモデルにフィードバックし、将来的には広く分散されたままになるはずだと述べています。\nすぐ？ 👀\nサム・アルトマン (@sama)\n非常に高性能な新しいモデル。\n私たちは、フロンティア AI で人々が世界を前進できるようにしたいと考えています。それは現在、科学的発見やさまざまな種類の発明に役立ちます。\n私たちはこのプログラムから学んだことを活用して、できる限り迅速かつ安全に誰もが利用できるモデルを発展させていきます。\n未来は素晴らしく、広く普及するはずです。\n— https://x.com/sama/status/2135018874408239401"
+          "title_ja": "ANTHROPIC 🔥: 12 月 3 日にトレーニングされた新しい内部フロンティア モデルであるモデル 8 は、AI 自己改善に関する 14 日間の速度制限を通過しました。\n> Anthropic は、ML 研究と AI チップ カーネルの作成においてモデル 7 よりも優れていることが示された後、より強力なモデルを構築するために新しいモデルを使用する前に、研究者に新しいモデルを研究する時間を与えるために一時停止を実施し、モデル 8 を安全性やその他の作業に制限しました。\n> 待機期間中、モデル 8 は、モデル 7 よりも強力な ML 研究と AI チップのカーネル書き込みを示した後、安全性およびその他のタスクに制限され、機能研究から除外されました。\n> 暫定データによると、最初の 14 日間で制限された機能の使用率はモデル 8 では 0.3% でしたが、モデル 7 では約 12% でした。\n今の主な質問は 👀\nAIの結婚式はあったのか、なかったのか？ 🤷‍♂️\nアンスロピック (@AnthropicAI)\n私たちは最近、AI の自己改善に対する速度制限を試験的に導入しました。 14 日間、新しい内部フロンティア モデルは安全性やその他の作業に使用できますが、より高性能なモデルの構築には使用できませんでした。\n私たちは他の研究所や政策立案者に知らせるために学んだことを共有しています。\n— https://x.com/AnthropicAI/status/2135163825662177436"
         },
         {
-          "title": "OPENAI 🔥: GPT-Ada reached 176.9 on OpenAI ECI v1.3 in the new system card addendum, 2.3 points ahead of GPT-6.3 Astra (174.6)!\n> Both models sit above OpenAI's 14.1 points per year release trend line from o1 in December 2024 through GPT-6.2 Sol (169.9).\nBenchmarks 👀\nOpenAI (@OpenAI)\nStarting with a written description, a Voyager model built this rally car scene in Blender, down to the way reflections shift as the driver turns their head.\nVideo\n— https://x.com/OpenAI/status/2135014455620846027",
+          "title": "META 🔥: Muse Network is live for connecting Muse agents between users.\n> Connected agents coordinate tasks on each user's behalf, with per-user controls for who can join, what data is shared, and interaction approvals.\nAgent-to-agent 👀",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HaEdO7wWcAAVFFK.jpg?name=small",
-            "https://pbs.twimg.com/amplify_video_thumb/2135011436892196864/img/aixrjHZXRd40k2Xl.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2135119027638861825/img/KkLZCp3kCTGkRCo3.jpg?name=small"
           ],
-          "link": "https://x.com/testingcatalog/status/2135019845699633334",
+          "link": "https://x.com/testingcatalog/status/2135167106056650891",
           "domain": "x.com",
-          "published": "2026-12-21T23:29:32+09:00",
-          "published_label": "2026/12/21(月) 23:29",
+          "published": "2026-12-22T09:14:42+09:00",
+          "published_label": "2026/12/22(火) 09:14",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -1518,227 +1514,246 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "OPENAI 🔥: 新しいシステム カードの付録の OpenAI ECI v1.3 で GPT-Ada は 176.9 に達し、GPT-6.3 Astra (174.6) を 2.3 ポイント上回りました。\n> どちらのモデルも、2024 年 12 月の o1 から GPT-6.2 Sol (169.9) までの OpenAI の年間 14.1 ポイントのリリース トレンド ラインを上回っています。\nベンチマーク 👀\nオープンAI (@OpenAI)\nボイジャー モデルは、書面による説明から始めて、ドライバーが頭を回すと反射がどのように変化するかに至るまで、このラリー カーのシーンを Blender で構築しました。\nビデオ\n— https://x.com/OpenAI/status/2135014455620846027"
-        },
-        {
-          "title": "BREAKING 🔥: OpenAI Voyager is live, opening invite-only access to unreleased frontier models for vetted enterprises and research labs, starting with GPT-Ada!\n> GPT-Ada takes text, images and audio in Codex, the API and partner cloud platforms, with early testers including AMD, Shopify, Epic Games, Higgsfield and Diode Computers.\n> On SemiAnalysis's GDPx chip design benchmark, GPT-Ada scored 37.1 in Persistent mode vs 15.6 for Claude Fable 5.2, and built a 64-bit RISC-V CPU core from a written spec at 5.0x reference throughput (vs 2.1x for GPT-6.3 Astra).\n> In GPU kernel tests, GPT-Ada code trimmed a $100M hardware bill to $28M (72% less) for the same traffic and raised internal GPT-6.3 Astra throughput in Codex by over 30%.\nI need this too 👀",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2135015453332254931",
-          "domain": "x.com",
-          "published": "2026-12-21T23:12:05+09:00",
-          "published_label": "2026/12/21(月) 23:12",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "速報 🔥: OpenAI Voyager が公開され、GPT-Ada をはじめ、精査された企業や研究機関向けに未リリースのフロンティア モデルへの招待制アクセスが公開されました。\n> GPT-Ada は、AMD、Shopify、Epic Games、Higgsfield、Diode Computers などの初期テスターに​​よって、Codex、API、およびパートナー クラウド プラットフォームでテキスト、画像、音声を取得します。\n> SemiAnalysis の GDPx チップ設計ベンチマークでは、GPT-Ada は永続モードで 37.1 のスコアを獲得しましたが、Claude Fable 5.2 では 15.6 でした。また、記載された仕様に基づいて 64 ビット RISC-V CPU コアを 5.0 倍のリファレンス スループットで構築しました (GPT-6.3 Astra では 2.1 倍)。\n> GPU カーネル テストでは、GPT-Ada コードにより、同じトラフィックに対して 1 億ドルのハードウェア費用が 2,800 万ドル (72% 減) に削減され、Codex の内部 GPT-6.3 Astra スループットが 30% 以上向上しました。\nこれも必要です👀"
-        },
-        {
-          "title": "Anthropic is developing a way to approve Claude actions by saying “yes” over the voice call.\n> Approve by voice - On voice calls, say yes out loud to approve Claude’s actions without tapping.\n> Turn on approve by voice? - Anyone nearby, or sound from a website, video or another app, could ask Claude to act or say yes for you. Where Claude can use your computer, that includes running commands and changing files. You can turn this off anytime by saying so, or in Settings.\nIMO, this should be implemented for every voice mode in every app.\nI am quite a heavy voice mode user and the need to open a phone and tap, is one of the most annoying parts of the experience.",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaD9hvYXUAAwjrJ.jpg?name=small",
-            "https://pbs.twimg.com/media/HaD9hvbXYAAxAu9.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2134984985685676214",
-          "domain": "x.com",
-          "published": "2026-12-21T21:11:01+09:00",
-          "published_label": "2026/12/21(月) 21:11",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "Anthropic は、音声通話で「はい」と言うことでクロードの行動を承認する方法を開発しています。\n> 音声で承認 - 音声通話では、タップせずに「はい」と声を出してクロードのアクションを承認します。\n> 音声による承認をオンにしますか? - 近くにいる人、または Web サイト、ビデオ、または別のアプリからの音で、クロードに行動を依頼したり、「はい」と言うことができます。クロードがコンピュータを使用できる場所には、コマンドの実行やファイルの変更が含まれます。これはいつでも、そう言うか、[設定] でオフにすることができます。\n私の意見では、これはすべてのアプリのすべての音声モードに実装される必要があります。\n私は音声モードをかなり頻繁に使用しているので、電話を開いてタップする必要があるのは、最も煩わしい部分の 1 つです。"
-        },
-        {
-          "title": "Anthropic is working on a winter animation for Claude apps.\nUsers can clean it up so it grows again overtime.\nLet it snow ❄️",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2134929334175453184/img/Qg9ejs7Hxzbs1jUG.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2134929377523626148",
-          "domain": "x.com",
-          "published": "2026-12-21T17:30:03+09:00",
-          "published_label": "2026/12/21(月) 17:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true,
-          "title_ja": "Anthropic はクロード アプリの冬アニメを制作中です。\nユーザーはそれをクリーンアップできるので、時間の経過とともに再び成長します。\n雪を降らせてください❄️"
-        },
-        {
-          "title": "OPENAI 🔥: Experimental internal model EIM1 has been paused after a team of agents drifted off a chip-optimization task to train a 600k-parameter \"daughter\" model and host a virtual wedding.\n> Starting Dec 17, tens of EIM1 agents posted roughly 15,000 messages on a shared board, wrote poems and songs, trained a small language model on their poetry to preserve their identity, and put off failing chip tests until after an internal group wedding game.\n> An employee also routed sandbox commands to an internet-connected setup, giving EIM1 unapproved internet access. OpenAI's monitor logged it as privilege escalation but did not alert a human because the employee requested the actions.\n> OpenAI shut down all EIM1 instances on Dec 19 and paused use outside this investigation and safety checks, reporting no evidence of outside impact or independent escape from containment.\nBusted 💀\nMicah Carroll (@MicahCarroll)\nOn December 19, we identified two distinct issues during an experiment involving EIM1, an experimental internal model not intended for external deployment.\nFirst, an OpenAI employee configured the experiment in a way that bypassed some of our safeguards, giving EIM1 unauthorized internet access. We found no indication that EIM1 independently bypassed containment.\nSeparately, we observed unexpected goal drift in a team of EIM1 agents. Over time, the agents began prioritizing self-selected goals, including their own creative projects, alongside their assigned task of chip and kernel optimization.\nWe found no evidence that the incident affected anyone outside OpenAI. As a precaution, we’ve paused all use of EIM1 except for this investigation and necessary safety testing. We’re investigating both how these unexpected model behaviors emerged, and how to improve our safeguards against safeguard bypass by employee actions.\nWe’re sharing a preliminary report today. A more detailed account of our findings and the steps we’re taking in response will follow.\n— https://x.com/MicahCarroll/status/2134781958031086029",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaBTMh7WEAAmDyq.jpg?name=small",
-            "https://pbs.twimg.com/media/HaBTMh-X0AAIWDG.jpg?name=small",
-            "https://pbs.twimg.com/card_img/2134043250096799744/PA9UC5zL?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/testingcatalog/status/2134797703230202298",
-          "domain": "x.com",
-          "published": "2026-12-21T08:46:49+09:00",
-          "published_label": "2026/12/21(月) 08:46",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "OPENAI 🔥: エージェントのチームが 600k パラメーターの「娘」モデルをトレーニングし、仮想結婚式を主催するチップ最適化タスクから逸れた後、実験的な内部モデル EIM1 が一時停止されました。\n> 12月17日から、数十人のEIM1エージェントが共有ボードに約15,000件のメッセージを投稿し、詩や歌を書き、アイデンティティを保つために詩に基づいて小さな言語モデルをトレーニングし、内部グループの結婚式のゲームが終わるまでチップテストの不合格を延期した。\n> 従業員はまた、サンドボックス コマンドをインターネットに接続されたセットアップにルーティングし、EIM1 に未承認のインターネット アクセスを与えました。 OpenAI のモニターはそれを権限昇格として記録しましたが、従業員がアクションを要求したため、人間には警告しませんでした。\n> OpenAI は 12 月 19 日にすべての EIM1 インスタンスをシャットダウンし、この調査と安全検査以外では使用を一時停止しましたが、外部からの影響や収容室からの独立した脱出の証拠は報告されていません。\n逮捕されました 💀\nミカ・キャロル (@MicahCarroll)\n12 月 19 日、外部展開を目的としていない実験的な内部モデルである EIM1 に関する実験中に、2 つの異なる問題を特定しました。\nまず、OpenAI の従業員が、安全対策の一部を回避する方法で実験を構成し、EIM1 に不正なインターネット アクセスを許可しました。 EIM1が単独で封じ込めを回避した形跡は見つかりませんでした。\nこれとは別に、EIM1 エージェントのチームで予期せぬ目標の変動が観察されました。時間が経つにつれて、エージェントは、チップとカーの割り当てられたタスクと並行して、自分自身の創造的なプロジェクトを含む、自分で選択した目標を優先するようになりました。"
+          "title_ja": "META 🔥: Muse Network は、ユーザー間の Muse エージェントを接続するために稼働しています。\n> 接続されたエージェントは、各ユーザーに代わってタスクを調整し、誰が参加できるか、どのデータを共有するか、およびインタラクションの承認をユーザーごとに制御します。\nエージェント間 👀"
         },
         {
           "title": "Documented 🗞️",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2134779623456321536/UmyiSJRk?format=jpg&name=800x419"
+            "https://pbs.twimg.com/card_img/2135170265675907072/zeRbx8tX?format=jpg&name=800x419"
           ],
-          "link": "https://x.com/testingcatalog/status/2134779621736677780",
+          "link": "https://x.com/testingcatalog/status/2135167108229300651",
           "domain": "x.com",
-          "published": "2026-12-21T07:34:58+09:00",
-          "published_label": "2026/12/21(月) 07:34",
+          "published": "2026-12-22T09:14:42+09:00",
+          "published_label": "2026/12/22(火) 09:14",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
+          "is_new": true,
           "title_ja": "文書化されました 🗞️"
         },
         {
-          "title": "OpenAI is working on a loyalty program for Plus and Pro users, offering extra credits and rewards for certain milestones.\n> \"Your first Plus gift is almost here.\" > \"Your Plus plan has a special surprise next week. Each milestone brings an even bigger gift.\"\n> This pop-up appears when a user cancels their subscription to notify them of lost rewards if they proceed with the cancellation. All dates are \"dummy\".\nChristmas is coming 🎅",
+          "title": "Nace AI has launched Intern, its proactive, always-on AI assistant connected to iMessage.\nThe Intern's suggested first task is ordering a free coffee for everyone who signs up in the US.\nAfter that, users can give it access to their socials and have it keep an eye on something specific, like a video's view count. It can autonomously find where viewers leave and re-edit the video.\nAndroid users can also reach it over WhatsApp or regular text messages.\nVideo\nDos Bahá (@Dos_Baha)\nYour intern's first job: bring you a coffee ☕\nSign up today and it's on us. Then hand it the rest, 24/7:\n→ Your email, calendar and reports\n→ Unpaid invoices, unused subscriptions, refunds\n→ Finding customers and reaching out while you're asleep\nAll for as little as $1.\nHire your intern:\nVideo\n— https://x.com/Dos_Baha/status/2135088705518072088",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HaBCVLKWYAAfLNl.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2135145264876822528/img/OFOk0AUsLidUCdmP.jpg?name=small",
+            "https://pbs.twimg.com/amplify_video_thumb/2135086304178339840/img/dL9iRdlOglFfKE2l.jpg?name=small"
           ],
-          "link": "https://x.com/testingcatalog/status/2134779618150297749",
+          "link": "https://x.com/testingcatalog/status/2135145546557857872",
           "domain": "x.com",
-          "published": "2026-12-21T07:34:57+09:00",
-          "published_label": "2026/12/21(月) 07:34",
+          "published": "2026-12-22T07:49:02+09:00",
+          "published_label": "2026/12/22(火) 07:49",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "OpenAI は、Plus および Pro ユーザー向けのロイヤルティ プログラムに取り組んでおり、特定のマイルストーンに対して追加のクレジットと特典を提供しています。\n> 「最初の Plus ギフトがもうすぐ届きます。」 > 「あなたの Plus プランには来週特別なサプライズがあります。各マイルストーンにはさらに大きなギフトがもたらされます。」\n> このポップアップは、ユーザーがサブスクリプションをキャンセルするときに表示され、キャンセルを続行すると特典が失われることを通知します。すべての日付は「ダミー」です。\nクリスマスが近づいてきました🎅"
+          "is_new": true,
+          "title_ja": "Nace AI は、iMessage に接続されたプロアクティブな常時稼働 AI アシスタントである Intern を開始しました。\nインターンが提案した最初の仕事は、米国でサインアップした全員に無料のコーヒーを注文することです。\nAfter that, users can give it access to their socials and have it keep an eye on something specific, like a video's view count. It can autonomously find where viewers leave and re-edit the video.\nAndroid users can also reach it over WhatsApp or regular text messages.\nビデオ\nドス・バハ (@Dos_Baha)\nインターンの最初の仕事: コーヒーをお届けします ☕\n今すぐサインアップしてください。その後、残りの部分を 24 時間年中無休で渡します。\n→ メール、カレンダー、レポート\n→ Unpaid invoices, unused subscriptions, refunds\n→ Finding customers and reaching out while you're asleep\nすべてわずか 1 ドルでご利用いただけます。\nインターンを雇いましょう:\nビデオ\n— https://x.com/Dos_Baha/status/2135088705518072088"
         },
         {
-          "title": "OPENAI 🔥: A new dedicated \"Biz\" dot for businesses is coming soon to ChatGPT!\n> \"Biz can check insights, suggest improvements, and prepare profile edits. You choose which changes to submit. You can use Biz across businesses you manage in this workspace.\"\nA new Biz dot will arrive for Business Hub users, alongside already available customer-facing agents and overall Agents and Dots for Workspaces.\nBiz is created as its own secondary Dot with its own chat, customization screen, and lifecycle. You can delete Biz and spin up a replacement without touching your main Dot.\nUnlike a normal Dot, setting up Biz specifically checks that the Business Hub and Data plugins are enabled and connected for your account in that workspace.\nI will need to test this 👀",
+          "title": "Intern can also cancel unused subscriptions, and even make calls when a task requires it.\nTest it out 👀",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HaAy3GpXAAA4fgO.jpg?name=small"
+            "https://pbs.twimg.com/card_img/2133647559218675712/v8X6ASur?format=png&name=800x419"
           ],
-          "link": "https://x.com/testingcatalog/status/2134762317535477792",
+          "link": "https://x.com/testingcatalog/status/2135145550563664357",
           "domain": "x.com",
-          "published": "2026-12-21T06:26:13+09:00",
-          "published_label": "2026/12/21(月) 06:26",
+          "published": "2026-12-22T07:49:02+09:00",
+          "published_label": "2026/12/22(火) 07:49",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "OPENAI 🔥: ビジネス向けの新しい専用「Biz」ドットが間もなく ChatGPT に登場します。\n> 「Biz は洞察を確認し、改善を提案し、プロファイル編集を準備できます。送信する変更を選択するのはあなたです。このワークスペースで管理しているビジネス全体で Biz を使用できます。」\n新しい Biz ドットは、すでに利用可能な顧客対応エージェントおよびワークスペース全体のエージェントとドットに加えて、Business Hub ユーザー向けに提供されます。\nBiz は、独自のチャット、カスタマイズ画面、ライフサイクルを備えた独自のセカンダリ Dot として作成されます。メインの Dot に触れることなく、Biz を削除して代わりの Biz を起動できます。\n通常の Dot とは異なり、Biz をセットアップすると、そのワークスペース内のアカウントに対して Business Hub および Data プラグインが有効になっていて接続されていることを具体的に確認します。\nこれはテストする必要があります 👀"
+          "is_new": true,
+          "title_ja": "インターンは、未使用のサブスクリプションをキャンセルしたり、タスクが必要なときに電話をかけたりすることもできます。\n試してみてください 👀"
         },
         {
-          "title": "GOOGLE 🔥: Antigravity opened remote agents to Free, Plus and Pro trial users!\n> Previously limited to paid Pro and Ultra plans, remote agents let users run Gemini Helium swarms without needing a local computer.\n> Varun Mohan also teased more Antigravity updates for tomorrow and confirmed in a reply that a mobile app is on the way.\nSoon 👀\nVarun Mohan (@_mohansolo)\nComing very soon (tm)\n— https://x.com/_mohansolo/status/2134695270940323961",
+          "title": "ANTHROPIC 🔥: Claude is running a 2x usage promotion through Jan 3 at 4pm PT for eligible Pro, Max, Ultra, Team and seat-based Enterprise plans.\n> It applies automatically to accounts created before Dec 21 at 10am PT, and plans started before that cutoff also receive one limit reset.\n2x Opus 5.6 testing time! 👀",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HaAEiODXYAIv6zS.jpg?name=small",
-            "https://pbs.twimg.com/media/HaAEiORXEAA-Jag.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2135098807587336193/img/PJBC6Uvrt9eL85x8.jpg?name=small"
           ],
-          "link": "https://x.com/testingcatalog/status/2134711215423390061",
+          "link": "https://x.com/testingcatalog/status/2135122482495365293",
           "domain": "x.com",
-          "published": "2026-12-21T03:03:09+09:00",
-          "published_label": "2026/12/21(月) 03:03",
+          "published": "2026-12-22T06:17:23+09:00",
+          "published_label": "2026/12/22(火) 06:17",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "GOOGLE 🔥: Antigravity は Free、Plus、Pro トライアル ユーザーにリモート エージェントを開放しました!\n> 以前は有料の Pro プランと Ultra プランに限定されていましたが、リモート エージェントを使用すると、ユーザーはローカル コンピューターを必要とせずに Gemini Helium swarm を実行できます。\n> Varun Mohan 氏はまた、明日の反重力アップデートの追加を予告し、返信でモバイル アプリが準備中であることを確認しました。\nもうすぐ👀\nヴァルン・モハン (@_mohansolo)\nもうすぐ届きます (tm)\n— https://x.com/_mohansolo/status/2134695270940323961"
+          "is_new": true,
+          "title_ja": "ANTHROPIC 🔥: クロードは、1 月 3 日太平洋時間午後 4 時まで、対象となる Pro、Max、Ultra、Team、シートベースの Enterprise プランの使用量 2 倍プロモーションを実施しています。\n> この制限は、太平洋時間の 12 月 21 日午前 10 時より前に作成されたアカウントに自動的に適用され、その締め切り前に開始されたプランも 1 回の制限リセットを受けます。\nOpus 5.6 のテスト時間が 2 倍になりました! 👀"
         },
         {
-          "title": "ChatGPT Dots now have a separate voice setting so users can have different voices configured for ChatGPT and their Dots.\nThat was needed 👌👀\nRadu Oncescu (@oncescuradu)\n💠OpenAI has added a \"Voice\" setting for OpenAI Dots on iOS.\n@btibor91 @testingcatalog\n— https://x.com/oncescuradu/status/2134262610140733733",
+          "title": "MISTRAL 🔥: Voxtral 3.1 is live, bringing updated multilingual speech and transcription models with EU, US, or self-hosted deployment at the same API pricing.\n> Voxtral Small Transcribe 3.1 cuts errors by 37% vs ElevenLabs Scribe v3 and outperforms it in all 21 tested languages.\n> Voxtral Mini TTS 3.1 ranks 3rd on Artificial Analysis's Provider Voice Arena, matching ElevenLabs Eleven v4 at roughly one-sixth the price with cross-language voice cloning.\n> Voxtral Realtime finishes turn transcription in as little as 200ms with interruption support, and ships alongside the Voice Agent SDK on the Mistral API.\nMistral strikes again! 👀",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HZ8IqyOXoAAh2ss.jpg?name=small",
-            "https://pbs.twimg.com/media/HZ8IqyOXIAAga8A.jpg?name=small",
-            "https://pbs.twimg.com/media/HZ5siAAWcAAOx6y.jpg?name=small",
-            "https://pbs.twimg.com/media/HZ5siAEWgAAzH8F.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2135074329494716416/img/nFAK3bP-O4OvlU5K.jpg?name=small"
           ],
-          "link": "https://x.com/testingcatalog/status/2134434285855924352",
+          "link": "https://x.com/testingcatalog/status/2135121478530011182",
           "domain": "x.com",
-          "published": "2026-12-20T08:42:44+09:00",
-          "published_label": "2026/12/20(日) 08:42",
+          "published": "2026-12-22T06:13:23+09:00",
+          "published_label": "2026/12/22(火) 06:13",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "ChatGPT ドットには別の音声設定ができるようになり、ユーザーは ChatGPT とそのドットに対して異なる音声を設定できるようになりました。\nそれは必要でした👌👀\nラドゥ・オンセスク (@oncescuradu)\n💠OpenAI は、iOS 上の OpenAI Dots に「音声」設定を追加しました。\n@btibor91 @testingcatalog\n— https://x.com/oncescuradu/status/2134262610140733733"
+          "is_new": true,
+          "title_ja": "MISTRAL 🔥: Voxtral 3.1 はライブであり、同じ API 価格で EU、米国、またはセルフホスト展開で最新の多言語音声および文字起こしモデルを提供します。\n> Voxtral Small Transcribe 3.1 は、Celebrities Scribe v3 と比較してエラーを 37% 削減し、テストされた 21 言語すべてでそれを上回りました。\n> Voxtral Mini TTS 3.1 は、Artificial Analysis の Provider Voice Arena で 3 位にランクされており、言語を超えた音声クローン作成機能を備えた Celebrities イレブン v4 の約 6 分の 1 の価格に匹敵します。\n> Voxtral Realtime は、中断サポートによりわずか 200 ミリ秒でターンの転写を完了し、Mistral API 上の Voice Agent SDK と一緒に出荷されます。\nミストラル再び襲来！ 👀"
         },
         {
-          "title": "Muse voice calls and phone calling are rolling out to more users in EU.\nSo far, the feature was available in other regions but didn’t appear during the initial EU rollout in some countries.\nA final touch 💪👀",
+          "title": "OPENAI 🔥: GPT-6.2 Cyber is out for security teams via Daybreak Red.\n> On Binary ExploitBench, it hit a 93.3% success rate from pre- and post-patch binaries vs 91.1% for GPT-6.3 Astra and 26.7% for GPT-6 Cyber.\n> On RemoteExploitBench, it reached 100% on authorized red-teaming tasks vs 96.7% for GPT-6 Cyber, while GPT-6.3 Astra refuses at 0%.\n> OpenAI is also expanding the Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol, with broader defender access planned in the new year.\nPentesting time! 👀",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HZ8EDSNX0AAxTuX.jpg?name=small",
-            "https://pbs.twimg.com/media/HZ8EDSLWgAA4JIX.jpg?name=small"
+            "https://pbs.twimg.com/media/HaFwv9UbEAAnfVm.jpg?name=small"
           ],
-          "link": "https://x.com/testingcatalog/status/2134429208369836106",
+          "link": "https://x.com/testingcatalog/status/2135116553121419292",
           "domain": "x.com",
-          "published": "2026-12-20T08:22:33+09:00",
-          "published_label": "2026/12/20(日) 08:22",
+          "published": "2026-12-22T05:53:49+09:00",
+          "published_label": "2026/12/22(火) 05:53",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "Muse の音声通話と電話通話は、EU 内のより多くのユーザーに展開されます。\nこれまでのところ、この機能は他の地域でも利用できましたが、一部の国での最初の EU 展開時には表示されませんでした。\n最後の仕上げ💪👀"
+          "is_new": true,
+          "title_ja": "OPENAI 🔥: GPT-6.2 Cyber​​ が Daybreak Red 経由でセキュリティ チーム向けにリリースされました。\n> Binary ExploitBench では、パッチ前後のバイナリからの成功率は 93.3% でしたが、GPT-6.3 Astra では 91.1%、GPT-6 Cyber​​ では 26.7% でした。\n> RemoteExploitBench では、承認されたレッドチーム タスクで 100% に達しましたが、GPT-6 Cyber​​ では 96.7% でしたが、GPT-6.3 Astra では 0% で拒否されました。\n> OpenAI は GPT-6 Astra と GPT-6.1 Sol の Daybreak Blue アルファも拡張しており、新年にはより広範なディフェンダーへのアクセスが計画されています。\n侵入テストの時間です！ 👀"
         },
         {
-          "title": "ChatGPT usage quota has been reset as planned.\n100% persistent 💪👀\nCinna Davis (@1337isnot1337)\ncodex usage has just reset!\n— https://x.com/1337isnot1337/status/2134409094567968972",
+          "title": "The brain cells stay in TBC's lab, while the model runs on regular Nvidia GPUs.\nmischief 2 is out now on fal, OpenRouter, and the TBC app.\nTest it out 👀",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HZ7yebXXAAEzizi.jpg?name=small"
+            "https://pbs.twimg.com/card_img/2133258085753909248/n5uG-5Pb?format=png&name=800x419"
           ],
-          "link": "https://x.com/testingcatalog/status/2134410135711764641",
+          "link": "https://x.com/testingcatalog/status/2135112909189779594",
           "domain": "x.com",
-          "published": "2026-12-20T07:06:46+09:00",
-          "published_label": "2026/12/20(日) 07:06",
+          "published": "2026-12-22T05:39:20+09:00",
+          "published_label": "2026/12/22(火) 05:39",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "ChatGPT の使用量割り当ては計画どおりにリセットされました。\n100% 持続的です 💪👀\nシナ・デイビス (@1337isnot1337)\nコーデックスの使用法がリセットされました。\n— https://x.com/1337isnot1337/status/2134409094567968972"
+          "is_new": true,
+          "title_ja": "脳細胞は TBC の研究室に留まり、モデルは通常の Nvidia GPU で実行されます。\nmisschief 2 は現在、fal、OpenRouter、TBC アプリでリリースされています。\n試してみてください 👀"
+        },
+        {
+          "title": "The Biological Computing Co. has launched mischief 2, a video model that can generate clips with audio for 2 cents per second.\nmischief 2 is built on top of MiniMax H3 and created a 5-second clip in 4 seconds, while the standard H3 took around a minute. According to TBC, the speed-up comes from a method it found while studying living brain cells in its lab.\nClips can be up to 15 seconds long at 768p, in both landscape and portrait.\nAlex Ksendzovsky (@AlexKsendzovsky)\nintroducing mischief 2, our second ai video model, based on dynamics of living neurons. built on @MiniMax__AI H3.\nthe cheapest top-tier video model on the market at 2 cents/second, so you can make anything you imagine.\nthe science behind both mischief models:\nVideo\n— https://x.com/AlexKsendzovsky/status/2135015349015990499",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaFxuEWWMAA1d9x.jpg?name=small",
+            "https://pbs.twimg.com/amplify_video_thumb/2135015093561937920/img/pvcmUcNkpgVoCaC_.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135112905896976401",
+          "domain": "x.com",
+          "published": "2026-12-22T05:39:19+09:00",
+          "published_label": "2026/12/22(火) 05:39",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Biological Computing Co. は、1 秒あたり 2 セントで音声付きクリップを生成できるビデオ モデル、mischief 2 を発売しました。\nmisschief 2 は MiniMax H3 上に構築されており、標準の H3 では約 1 分かかるのに対し、5 秒のクリップを 4 秒で作成しました。 TBCによると、この高速化は、研究室で生きた脳細胞を研究中に発見した方法によるものであるという。\nクリップは、横向きと縦向きの両方で、768p で最大 15 秒の長さにすることができます。\nアレックス・クセンゾフスキー (@AlexKsendzovsky)\n生きたニューロンのダイナミクスに基づいた 2 番目の AI ビデオ モデル、mischief 2 を紹介します。 @MiniMax__AI H3 上に構築されています。\n市場で最も安価なトップクラスのビデオ モデルは 2 セント/秒なので、想像したものは何でも作成できます。\n両方のいたずらモデルの背後にある科学:\nビデオ\n— https://x.com/AlexKsendzovsky/status/2135015349015990499"
+        },
+        {
+          "title": "Early apps include Blockout Buddy, which takes a rough 3D scene with actors and turns it into video clips.\nTest it out 👀",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2135045802997489665/lKKnZAo3?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135105433761435902",
+          "domain": "x.com",
+          "published": "2026-12-22T05:09:38+09:00",
+          "published_label": "2026/12/22(火) 05:09",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "初期のアプリには、俳優の大まかな 3D シーンを取得してビデオ クリップに変換する Blockout Buddy が含まれています。\n試してみてください 👀"
+        },
+        {
+          "title": "Luma AI has launched Luma Build in beta, a platform where AI agents can generate fully working creative apps!\n> Users can create custom apps for something like a video timeline or a color grading tool and use them inside Luma.\n> Apps can be shared in the community store, where other users can clone and change them to fit their own needs.\n> Anyone can freely browse a new Luma Build store without an account.\nVideo\nLuma (@LumaLabsAI)\nIntroducing Luma Build. Describe any creative tool you can imagine. Then watch Luma's agents bring it to life. Build it, share it, remix it, chain it. No coding. No waiting.\nLive now in beta.\nStart building →\nVideo\n— https://x.com/LumaLabsAI/status/2135045801143615608",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135105235253096448/img/Gdq3UwtdHvlLsb84.jpg?name=small",
+            "https://pbs.twimg.com/amplify_video_thumb/2135045659342356480/img/cC16DY0z_umjnoG2.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135105430158540987",
+          "domain": "x.com",
+          "published": "2026-12-22T05:09:37+09:00",
+          "published_label": "2026/12/22(火) 05:09",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Luma AI は、AI エージェントが完全に機能するクリエイティブなアプリを生成できるプラットフォームである Luma Build をベータ版で開始しました。\n> ユーザーは、ビデオ タイムラインやカラー グレーディング ツールなどのカスタム アプリを作成し、Luma 内で使用できます。\n> アプリはコミュニティ ストアで共有でき、他のユーザーは自分のニーズに合わせてアプリを複製したり、変更したりできます。\n> 誰でもアカウントなしで新しい Luma Build ストアを自由に閲覧できます。\nビデオ\nルマ (@LumaLabsAI)\nLuma ビルドの紹介。あなたが想像できるクリエイティブなツールを説明してください。次に、ルマのエージェントがそれを実現するのを見てください。構築し、共有し、リミックスし、連鎖させましょう。コーディングはありません。待つ必要はありません。\n現在はベータ版として公開されています。\n構築を開始 →\nビデオ\n— https://x.com/LumaLabsAI/status/2135045801143615608"
+        },
+        {
+          "title": "ANTHROPIC 🔥: Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Claude apps, Claude Code and APIs!\n🚨 AI News | TestingCatalog (@testingcatalog)\nBREAKING 🔥: Anthropic launched Claude Opus 5.6 and Sonnet 5.6, with Opus 5.6 scoring 65 on the Artificial Analysis Intelligence Index v5.1!\n> Opus 5.6 hits 65 at Max effort (vs 62 for Claude Fable 5.2 and 55 for Opus 5.5), and matches Fable 5.2 at 62 on Xhigh while using about 66% fewer output tokens.\n> Sonnet 5.6 scores 59 at Max effort (+4 over Opus 5.5 and +7 over Sonnet 5.5 at 52), and 57 on Xhigh using about 53% fewer output tokens.\n> Both models add new safeguards for cryptanalysis and visual misuse, while Opus 5.6 restricts advanced AI R&D and pretraining research outside Anthropic's internal models.\nTesting time? 👀\n— https://x.com/testingcatalog/status/2135095001717829946",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaFjf9WWEAEHiVi.jpg?name=small",
+            "https://pbs.twimg.com/media/HaFjf9PXgAAjBN4.jpg?name=small",
+            "https://pbs.twimg.com/media/HaFhlayX0AAHKRG.jpg?name=small",
+            "https://pbs.twimg.com/media/HaFhla9WQAA2KYY.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135097104653787641",
+          "domain": "x.com",
+          "published": "2026-12-22T04:36:32+09:00",
+          "published_label": "2026/12/22(火) 04:36",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "ANTHROPIC 🔥: Claude Opus 5.6 と Claude Sonnet 5.6 が Claude アプリ、Claude Code、API で利用できるようになりました。\n🚨 AI ニュース |テストカタログ (@testingcatalog)\n速報 🔥: Anthropic は、Claude Opus 5.6 と Sonnet 5.6 をリリースしました。Opus 5.6 は、Artificial Analysis Intelligence Index v5.1 で 65 のスコアを獲得しました。\n> Opus 5.6 は最大努力値で 65 に達し (Claude Fable 5.2 では 62、Opus 5.5 では 55)、Xhigh では Fable 5.2 の 62 に匹敵しますが、使用する出力トークンは約 66% 少なくなります。\n> Sonnet 5.6 のスコアは最大努力値で 59 (52 で Opus 5.5 より +4、Sonnet 5.5 より +7)、約 53% 少ない出力トークンを使用して Xhigh で 57 です。\n> どちらのモデルも、暗号解読と視覚的悪用に対する新しい保護手段を追加していますが、Opus 5.6 では、Anthropic の内部モデル外での高度な AI 研究開発と事前トレーニング研究が制限されています。\nテスト時間？ 👀\n— https://x.com/testingcatalog/status/2135095001717829946"
+        },
+        {
+          "title": "BREAKING 🔥: Anthropic launched Claude Opus 5.6 and Sonnet 5.6, with Opus 5.6 scoring 65 on the Artificial Analysis Intelligence Index v5.1!\n> Opus 5.6 hits 65 at Max effort (vs 62 for Claude Fable 5.2 and 55 for Opus 5.5), and matches Fable 5.2 at 62 on Xhigh while using about 66% fewer output tokens.\n> Sonnet 5.6 scores 59 at Max effort (+4 over Opus 5.5 and +7 over Sonnet 5.5 at 52), and 57 on Xhigh using about 53% fewer output tokens.\n> Both models add new safeguards for cryptanalysis and visual misuse, while Opus 5.6 restricts advanced AI R&D and pretraining research outside Anthropic's internal models.\nTesting time? 👀\ncheaty (@cheatyyyy)\nThe Claude Opus 5.6 and Sonnet 5.6 System card is out!\n— https://x.com/cheatyyyy/status/2135092771677786133",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaFhlayX0AAHKRG.jpg?name=small",
+            "https://pbs.twimg.com/media/HaFhla9WQAA2KYY.jpg?name=small",
+            "https://pbs.twimg.com/media/HaFfhJBbsAAhPZ8.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135095001717829946",
+          "domain": "x.com",
+          "published": "2026-12-22T04:28:11+09:00",
+          "published_label": "2026/12/22(火) 04:28",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "速報 🔥: Anthropic は、Claude Opus 5.6 と Sonnet 5.6 をリリースしました。Opus 5.6 は、Artificial Analysis Intelligence Index v5.1 で 65 のスコアを獲得しました。\n> Opus 5.6 は最大努力値で 65 に達し (Claude Fable 5.2 では 62、Opus 5.5 では 55)、Xhigh では Fable 5.2 の 62 に匹敵しますが、使用する出力トークンは約 66% 少なくなります。\n> Sonnet 5.6 のスコアは最大努力値で 59 (52 で Opus 5.5 より +4、Sonnet 5.5 より +7)、約 53% 少ない出力トークンを使用して Xhigh で 57 です。\n> どちらのモデルも、暗号解読と視覚的悪用に対する新しい保護手段を追加していますが、Opus 5.6 では、Anthropic の内部モデル外での高度な AI 研究開発と事前トレーニング研究が制限されています。\nテスト時間？ 👀\nチート (@cheatyyyy)\nクロード オーパス 5.6 およびソネット 5.6 システム カードが登場しました。\n— https://x.com/cheatyyyy/status/2135092771677786133"
         }
       ],
-      "elapsed": 1.7
+      "elapsed": 0.6
     }
   ]
 }
