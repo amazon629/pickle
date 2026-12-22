@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T20:27:19+09:00",
-  "generated_at_label": "2026/12/22 20:27 JST",
+  "generated_at": "2026-12-23T04:14:53+09:00",
+  "generated_at_label": "2026/12/23 04:14 JST",
   "title": "SNS・広告代理店 ニュース監視",
-  "total": 189,
+  "total": 190,
   "sources": [
     {
       "id": "sns_01",
@@ -95,7 +95,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.1
+      "elapsed": 0.0
     },
     {
       "id": "sns_02",
@@ -137,7 +137,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "電通デジタルの子会社、電通デジタルアンカーがGYOKUのクリエイティブ制作事業等の事業譲渡契約を締結",
@@ -185,7 +185,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         }
       ],
       "elapsed": 0.1
@@ -200,22 +200,6 @@
       "via": "https://news.google.com/rss/search?q=%22%E3%82%BB%E3%83%97%E3%83%86%E3%83%BC%E3%83%8B%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 5,
       "items": [
-        {
-          "title": "メディアハウスホールディングス、採用・集客支援のさらなる強化に向けセプテーニグループに参画",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YNV9lMnpRcGRHR0RKSGR5TV9BdGtvMHF1Z2ZWdUE3dGdrZDJOa3RkT3E1QVZNR1BoTWtKa3Z0WUstUHZEU2o4OHJzVFh2MUFwSFF4Rw?oc=5",
-          "domain": "zaikei.co.jp",
-          "published": "2026-12-19T12:37:13+09:00",
-          "published_label": "2026/12/19(土) 12:37",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
         {
           "title": "セプテーニ・ホールディングスの保有銘柄一覧",
           "summary": "",
@@ -278,10 +262,26 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
+          "is_new": false
+        },
+        {
+          "title": "前場コメント No.5 ＧＡＴＥＣＨ、楽天Ｇ、青山財産、パワーエックス、セプテーニＨＤ、デジタルグ(トレーダーズ・ウェブ)",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVk1zN0NXWXcyeVFiSGJWcnlpRzk0TFZfWHdKR0tuOW1JcllwNDJTWDNkTGFsNS0yTjNJWG0xM2JHejBFeHdENnFKLWJfejdaNHZQVTZnVHVpZXhlT19UZVgtdWpSMy03MlBwYzhGSzJTZXp0YTdOUzlvanFQd0o2a1BZbzg3cTA?oc=5",
+          "domain": "finance.yahoo.co.jp",
+          "published": "2026-12-11T11:32:08+09:00",
+          "published_label": "2026/12/11(金) 11:32",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
           "is_new": true
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.1
     },
     {
       "id": "sns_04",
@@ -297,8 +297,8 @@
           "title": "ナハト、インフルエンサーやタレント・ストリーマーまで幅広く支援する新プロダクション「株式会社Bati（バティ）」を本格始動",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CNHg4akYyUVlpeC1Ed19XcTlvZ3VOdndOekhiQzBOVzhwYmVKMTNkVldBbUxsM09qUXBZUDFpUmRXOXBMamxNT2Q2QnA1LW1DWnp5c051aGp3LVI5U2ltTDlhSldvRVZXQzBn?oc=5",
-          "domain": "prtimes.com",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OX3NRWmlqeUNrZ0M2VlNiR3g4ZjdQMjJ0UzN6dEpnaDl5SEhZaWZmc3Bici1oZnR1S1VqRmhkV2lvbXJQZk9TZTJVMURLN0tDeEZhTlFEYlo2ZVNKWl9QRW5tTVN6ZmVjOUE?oc=5",
+          "domain": "prtimes.jp",
           "published": "2026-12-15T13:00:02+09:00",
           "published_label": "2026/12/15(火) 13:00",
           "badge": "JP",
@@ -307,7 +307,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
           "title": "ナハト、クリエイター支援のグループ会社Batiを本格始動",
@@ -323,7 +323,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "株式会社ナハトと一般社団法人佐賀県文化観光連盟、SNSの運用強化！ 集客・観光消費額増において協働",
@@ -374,7 +374,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.1
     },
     {
       "id": "sns_05",
@@ -448,7 +448,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "【株式会社ブリーチ】SmartNewsの認定代理店制度「SmartNews Ads パートナー プログラム」においてGold パートナーに認定 ２年連続パートナー認定",
@@ -464,10 +464,10 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         }
       ],
-      "elapsed": 0.1
+      "elapsed": 0.0
     },
     {
       "id": "sns_06",
@@ -560,7 +560,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.1
     },
     {
       "id": "sns_07",
@@ -573,13 +573,13 @@
       "count": 5,
       "items": [
         {
-          "title": "博報堂ＤＹコーポレートイニシアティブ、「CIO 50 Awards & Conference Japan 2026」にて「審査員特別賞」を受賞",
+          "title": "博報堂、Yoyogi Animation Groupとエンタメ新会社「HYERA」を設立",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yQUtvNS1nN2JLR1AtV1pTcU5qZGRkZGxib0pBRGVybGk0WmZTVmkxc1NXNEppQ25vUHZ1SGVtSFVzQ1VPRjQwenBIM0lxbGJOVGdfa2NVLU9IR0VnT3MtcXUzWHBkak50TXpGMDZaaUlWSG8xbFZGSFR1VQ?oc=5",
-          "domain": "news.nicovideo.jp",
-          "published": "2026-12-22T18:18:46+09:00",
-          "published_label": "2026/12/22(火) 18:18",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjOHJndDR1SWdhX01ISWwyWC1jclc3Wmt1aEVkZU9IN0QzSWs1NkpxMUJOZkM1dTMxZzM5MHZjR0JyaXJ2ZDZURlZvN240UQ?oc=5",
+          "domain": "rtbsquare.work",
+          "published": "2026-12-22T22:33:54+09:00",
+          "published_label": "2026/12/22(火) 22:33",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
@@ -602,7 +602,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "博報堂、Yoyogi Animation Groupとエンタメ新会社 IPでマーケ支援",
@@ -618,7 +618,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "博報堂とREVISIO、テレビCM注視度とWebCVを掛け合わせた新指標「Attention-CVスコア」を開発",
@@ -634,7 +634,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "「ちゃんとしない贅沢」「正解のない体験」…2026年ヒットモノの正体とは？博報堂買物研究所が読み解く“4つのトレンド”と話題作を一挙解説 | 【公式】モノマックス（MonoMax）｜付録、カバン、時計、家電、カップ麺などの情報を詳しく解説！",
@@ -650,10 +650,10 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.7
     },
     {
       "id": "sns_08",
@@ -746,7 +746,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.6
     },
     {
       "id": "sns_09",
@@ -839,7 +839,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.1
     },
     {
       "id": "sns_10",
@@ -958,7 +958,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "CARTA ZEROが2026年のSNSアップデート資料を公開",
@@ -1025,7 +1025,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.2
     },
     {
       "id": "sns_12",
@@ -1118,7 +1118,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.6
     },
     {
       "id": "sns_13",
@@ -1147,11 +1147,11 @@
           "is_new": false
         },
         {
-          "title": "toridoriグループのトリドリ IS、Voosterとの吸収合併完了に関するお知らせ～開発・販売の一体化により『Vooster』の事業拡大を加速",
+          "title": "toridoriグループのトリドリ IS、Voosterとの吸収合併完了に関するお知らせ～開発・販売の一体化により『Vooster』の事業拡大を加速～",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81S0ZGbXc2WXZMdEw4RUFJeGNhc0RVODBIc255RFRMY3JGa25WTkJjd083NHUwZF9GLUdxNDhlOGhzb3IzaTI3d2x3RW9pSjY0T1FpSUpDU0tOTkJPd3JIOWgtYw?oc=5",
-          "domain": "news.livedoor.com",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TNW80c3V6bWFGT3RBMTlQemI0bF9kYXFtNGM1NVBQTWp2NC1XSE9kVGFadEhYUzRsc2k0T1hXSFJXYlktSmt0NmlkUUZFT201SENWcTdQUnRETkFrcmpYTXNGYmFGSEhVWlE?oc=5",
+          "domain": "prtimes.jp",
           "published": "2026-12-01T17:00:00+09:00",
           "published_label": "2026/12/1(火) 17:00",
           "badge": "JP",
@@ -1160,14 +1160,14 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
           "title": "【10万人達成】インフルエンサー必携『toridori base』が登録ユーザー10万人を突破！記念として11月から1ヶ月間の特別キャンペーンを実施〜豊富な案件でインフルエンサーの活躍の場を提供〜 | 株式会社トリドリのプレスリリース",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rcUdlbGlWcTRxWWU0OXpqN0VxUGxJVDN4dXpmejJaQ2N2RldxZ3VlZDlDMk1JZy1ZOHY2UkJCY0FhVWtWNm1Yd29yQkRtbUFZQzNoY3RRalJsRWsyS0toa3lmN2NyUFlNclE?oc=5",
-          "domain": "prtimes.jp",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91QmJhV3k0OFBXMjFybm1MV1VRWTNIS1EtWEJUdGJkUnhCT2xBZ2lkMkF6d3IzZ0NNRTFJOURSb2JsMGVhSHU5TlE0WE1xUGh1ZC04bDNiRWxvOFFHdktab0VHR3hxTUpRRGs0?oc=5",
+          "domain": "prtimes.com",
           "published": "2026-11-18T17:00:00+09:00",
           "published_label": "2026/11/18(水) 17:00",
           "badge": "JP",
@@ -1176,7 +1176,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
           "title": "(株)トリドリ【9337】：決算情報",
@@ -1211,7 +1211,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.7
     },
     {
       "id": "sns_14",
@@ -1237,7 +1237,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "サイバー・バズ[7069]：法定事後開示書類（合併）（株式会社Men’s B.P.） 2026年12月22日(適時開示) ：日経会社情報DIGITAL",
@@ -1253,7 +1253,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "サイバー・バズ（7069）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
@@ -1301,10 +1301,10 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.8
     },
     {
       "id": "sns_15",
@@ -1490,7 +1490,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.8
     },
     {
       "id": "sns_17",
@@ -1510,22 +1510,6 @@
           "domain": "zaikei.co.jp",
           "published": "2026-12-19T11:58:25+09:00",
           "published_label": "2026/12/19(土) 11:58",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "Meta社Agency Partnerが最新の考え方を解説、CyberACE..（株式会社CyberACE(サイバーエース) プレスリリース）",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VMFMxVXBFazg2WVBSQ2lJbmk0TWR4WmlmMkNPZnJHaUlEQWE0WHJDeWpRM2xCLVFTOEpQLWVEVmhlOF9WN1V6d0FYMkhkWG9rQmhYeA?oc=5",
-          "domain": "zaikei.co.jp",
-          "published": "2026-12-18T18:14:22+09:00",
-          "published_label": "2026/12/18(金) 18:14",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
@@ -1581,6 +1565,22 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "Meta社Agency Partnerが最新の考え方を解説、CyberACEは「効果おまかせAI」による24時間運用の成果を人の運用との比較データで公開",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93QlNzMGxBTlhodmhjeW1DVjhiX1lrNHk0Q3lQQ1RFN2s1TjBTMzhRSV9FamhwRW5YNWYwR1hEMGVHUlZaS1VsbkRZN0loQ2VyS2pfNG96TzItTWxOOXV1VUF2SnVsUUI5VFpV?oc=5",
+          "domain": "prtimes.com",
+          "published": "2026-11-18T17:00:00+09:00",
+          "published_label": "2026/11/18(水) 17:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
       "elapsed": 0.2
@@ -1750,7 +1750,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "株式会社Natee、秋田市と「地域活性化起業人」の協定を締結",
@@ -1769,7 +1769,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.7
     },
     {
       "id": "sns_20",
@@ -1795,7 +1795,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "国内No.1※のPRコミュニケーションカンパニー・ベクトル、「大学生最強営業王決定戦」に参加",
@@ -1846,20 +1846,20 @@
           "is_new": false
         },
         {
-          "title": "スペースデータとベクトルが資本提携 防衛・市場向け発信を強化",
+          "title": "空間知能技術を活用する株式会社スペースデータとPRを起点としたコミュニケーション支援を展開する株式会社ベクトルが資本業務提携を締結",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85c05rQmpiVDkyU1F4Ukg5elNLNllSXzFyUGlRdGN5M0k3NXpnb1BrbzZuVEhabXRhUjdiZDk0dFlCTVU3Wk5iQVpsa19mNE1RUEYyMWpxeW8xV0x6VUZv?oc=5",
-          "domain": "plus-web3.com",
-          "published": "2026-11-12T17:00:00+09:00",
-          "published_label": "2026/11/12(木) 17:00",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mcFA1THg3STJ2UEhDaDJocFNXd0FvU1FaVy1oVHpOTEJsRi12WU5CYjhldDNSUVgwUGNVY0tvencwcTh1VkgyU043Y292YlE?oc=5",
+          "domain": "startuplog.com",
+          "published": "2026-11-10T17:00:00+09:00",
+          "published_label": "2026/11/10(火) 17:00",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         }
       ],
       "elapsed": 0.2
@@ -1888,13 +1888,13 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
-          "title": "TikTok Shop、日本法人のまま米国出店可能に―TikTok for Businessが2026年11月末開始 1枚目の写真・画像",
+          "title": "TikTok Shop、日本法人のまま米国出店可能に―TikTok for Businessが2026年11月末開始 2枚目の写真・画像",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DRVZHWjBnZ3JueklnUGJ2eGprQWFIeDRocW54N2JuMW84M2VPb0RzYTg3WkI0MUtHR2E3aEQyRnlsUWY5a1hLclppbE5xakZ0U2VJOGpQd3dHZlN2RjV2ZUhOdG9udV9zeUMtbF9VQkEzWlhWaVhn?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9namtfYkxEUW00WDltSjAzbTRTcjRiUjZFdDFHcDRvWVJGVjJMdVNrOFNGd2tQTWhvT2E1Vk54YXJ4a19Rdm0xNkpKN0UxUkNwdldZZU9PZHltWG5KaDIwT2ZkMHlsN2twUXNJQmVDQUpydFFkZU5v?oc=5",
           "domain": "gamebusiness.jp",
           "published": "2026-12-22T09:45:02+09:00",
           "published_label": "2026/12/22(火) 09:45",
@@ -1955,7 +1955,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.7
     },
     {
       "id": "sns_22",
@@ -1967,6 +1967,22 @@
       "via": "https://news.google.com/rss/search?q=%22BitStar%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 5,
       "items": [
+        {
+          "title": "【リチカ×BitStar共催ウェビナー】SNS運用はショート動画が鍵！TikTok・Instagramリール・YouTubeショートをすべて解説！【9/6開催】",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ySmlaYmhvTDJpRWtOZlB0TG5DdGdYUXI0WnJlQlBxeVlSXzBfQ0xmSTcxZC1YMUhGRF9QZXQtTmF2MUF3dm5Icm5FbWtFVnhYV0E5Q1hHbHNzSjV1RmlPbjBjODBxTU9jMkJnUGtzcw?oc=5",
+          "domain": "prtimes.com",
+          "published": "2026-12-22T14:59:23+09:00",
+          "published_label": "2026/12/22(火) 14:59",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
         {
           "title": "2026年PR動画再生数、YouTube首位はAmazon／インスタではP&G【BitStar調査】",
           "summary": "",
@@ -2029,23 +2045,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "【画像】BitStarが2026年のSNS動向を分析した「インフルエンサーパワーランキング」を発表 7/12",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRYlNZY09UQVl5Zy1ybmliVUt0eHZVQkFFTThsNnpDbm8yYlNndktPM2ZiNHRBRFY5M291ZHVoVzlTU1ptVHFTWFVDU1RjbGhxY3JYUzNZRUo0ZGstaldDNFJ0S184R0dET0RVRjYtUExDRzMzVW1j?oc=5",
-          "domain": "news.livedoor.com",
-          "published": "2026-12-21T10:00:31+09:00",
-          "published_label": "2026/12/21(月) 10:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
+          "is_new": false
         }
       ],
       "elapsed": 0.2
@@ -2138,10 +2138,10 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.6
     },
     {
       "id": "sns_24",
@@ -2231,7 +2231,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         }
       ],
       "elapsed": 0.2
@@ -2327,7 +2327,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.3
     },
     {
       "id": "sns_26",
@@ -2339,6 +2339,22 @@
       "via": "https://news.google.com/rss/search?q=%22%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEDYM%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 5,
       "items": [
+        {
+          "title": "株式会社DYM、JICDAQの広告品質認証2種類を取得",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QVzlXckcyeWxVY0taX3h2MDZEdVE2ekdrTmozNzJKNWFXdUNJWUF6M20wNmV0MElsamtNWjVDWFB5LWM3cWc0?oc=5",
+          "domain": "news.dellows.jp",
+          "published": "2026-12-22T19:05:07+09:00",
+          "published_label": "2026/12/22(火) 19:05",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
         {
           "title": "24歳で起業、中途採用だけで10年。上場企業ネオマーケティングの社長が「新卒採用」に踏み切った理由と、1期生から生まれた営業部長（株式会社DYM）",
           "summary": "",
@@ -2391,26 +2407,10 @@
           "title": "株式会社Start Up Marketing、株式会社DYM発のプロダンスチーム「DYM MESSENGERS」とスポンサー契約を締結！150社超のスポンサー企業と共にダンスシーンを応援",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IVlBiUy1ORHVVOGdaU1ptdzBIVmFWOVRxUFhKSFFUdkNKRHBReko1b2JYaUdfQjZJQ0NqNWowbVlaODF1U3RlN0lndkNzd2FiVGs5blpROXBMbmdfSENuR3VOUXZIeXA3QVZZLVdEbWNYaUxaT3lSbQ?oc=5",
-          "domain": "rbbtoday.com",
-          "published": "2026-12-17T05:40:02+09:00",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FTmVBcFcxVGVzVndWUjNRRDJtcjFWUkNLd0xKcDZrTlBHVm1LVnh4UUR3cGMzbUtCTDBaNW1wMmlCamg2ZFpTUUJrc0JRdEpVZVFBRUctazlKVnlkQmhnRVNvdzNrbGFqOEZuR1J1dmYzUQ?oc=5",
+          "domain": "news.infoseek.co.jp",
+          "published": "2026-12-17T05:40:00+09:00",
           "published_label": "2026/12/17(木) 05:40",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "ミーツカンパニースカウト（旧：DYMスカウト）、キャリアアドバイザーから求人スカウトが届くアプリ内機能「エージェント機能」の提供を開始",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ra2UyZ0NBaVg3N0lLRmtGNXFHT003YTVHQmNObVAwYmJQdmdmdUpBWEFwdGhIcFZ1VWNZbXVyMlNBMW5faXFyZ1Z1cTJYbGE2YW5YNlN3bXRKUTFIeXFjUG1paS1GWm9CZ1liMDk0Qnl4WjVSZVY0bWJXc0s?oc=5",
-          "domain": "news.livedoor.com",
-          "published": "2026-12-04T17:00:00+09:00",
-          "published_label": "2026/12/4(金) 17:00",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
@@ -2440,22 +2440,6 @@
           "domain": "septeni-holdings.co.jp",
           "published": "2026-12-22T10:04:29+09:00",
           "published_label": "2026/12/22(火) 10:04",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "メディアハウスホールディングス、採用・集客支援のさらなる強化に向けセプテーニグループに参画",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YNV9lMnpRcGRHR0RKSGR5TV9BdGtvMHF1Z2ZWdUE3dGdrZDJOa3RkT3E1QVZNR1BoTWtKa3Z0WUstUHZEU2o4OHJzVFh2MUFwSFF4Rw?oc=5",
-          "domain": "zaikei.co.jp",
-          "published": "2026-12-19T12:37:13+09:00",
-          "published_label": "2026/12/19(土) 12:37",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
@@ -2511,6 +2495,22 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "セプテーニHDがメディアハウスHDを子会社化｜取得価額約108億円・11月4日に譲渡実行",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUTVpSjJMdWpHQW1lbENKZ2gzSTdlY0g1ODRiVUtTTTdEa29BM3ZhZkJrXzc1V2dkUHBYT1JnZjVKOU1ETDNKVnZHRUdnVzdla3ViS0t6UlUxTDM3clpyZUZKRHpRZjlsNzlXbjJfUHJRbC1Wc0EtZ19WYkl0S0hESA?oc=5",
+          "domain": "ma.raxus.inc",
+          "published": "2026-11-06T17:00:00+09:00",
+          "published_label": "2026/11/6(金) 17:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
       "elapsed": 0.4
@@ -2606,7 +2606,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.4
     },
     {
       "id": "sns_29",
@@ -2635,6 +2635,22 @@
           "is_new": false
         },
         {
+          "title": "トランスコスモス、15拠点目となるオフショアセンター「BPOセンター大慶」を設立",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tbnZ4OEVaRk1sdFlPSHlUYXlaZXBZRmxENTlxR0s3N21nSEFxVU5LRlhNY2VnZlVXek1HZW1JM2pxakVhMUc1WVY1WHpZMDFPNXRsUGxSVlhsQi1RZFpOUmUwdTluRWJUUUNJ?oc=5",
+          "domain": "prtimes.com",
+          "published": "2026-12-22T08:20:49+09:00",
+          "published_label": "2026/12/22(火) 08:20",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "トランスコスモス、金融業界のGEO対策を扱うオンラインセミナーを1月14日開催",
           "summary": "",
           "images": [],
@@ -2642,6 +2658,22 @@
           "domain": "news.dellows.jp",
           "published": "2026-12-21T18:45:34+09:00",
           "published_label": "2026/12/21(月) 18:45",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": false
+        },
+        {
+          "title": "トランスコスモス、ハンガリーにおいて「2026年HRマネージャー・オブ・ザ・イヤー」第1位を獲得",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yQy1CUnRvSFpkSkxfcGUwUVE0a3pUdFI3OVlYUzFKd1FPeVFMX0duN3plUlRKRjNuM1BEeUlxNm1LUHMyV05qWndnZ2NFMWY1NVlwVA?oc=5",
+          "domain": "news.nicovideo.jp",
+          "published": "2026-12-21T16:15:18+09:00",
+          "published_label": "2026/12/21(月) 16:15",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
@@ -2665,41 +2697,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "トランスコスモス、ハンガリーにおいて「2026年HRマネージャー・オブ・ザ・イヤー」第1位を獲得",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WYVlUS3RaanotUkt6WUFqWUUyalJQWW5hMktNU19yUWo5Nlk5TkNJeW83aVhqOHhNZFVxVmRDR2JkaEh2V0Z0aGUxZVplR0JUZVNFZUFzUmJoT0RvMHhtblpqSWhxemtIQjZz?oc=5",
-          "domain": "prtimes.com",
-          "published": "2026-12-21T11:00:02+09:00",
-          "published_label": "2026/12/21(月) 11:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "トランスコスモス、ハンガリーのHR賞で中堅企業部門1位",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1wMlN2VHg3WkkyM25JczdYaHA3ZzljSmw4RE9rRjhwQWxJMnB6ZF9SN3RMdHBtRTNJaWhTQlI4YXVBem42QTBj?oc=5",
-          "domain": "news.dellows.jp",
-          "published": "2026-12-21T11:00:02+09:00",
-          "published_label": "2026/12/21(月) 11:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 0.1
+      "elapsed": 0.2
     },
     {
       "id": "sns_30",
@@ -2792,7 +2792,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.3
     },
     {
       "id": "sns_31",
@@ -2804,22 +2804,6 @@
       "via": "https://news.google.com/rss/search?q=%22%E3%83%94%E3%82%A2%E3%83%A9%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 5,
       "items": [
-        {
-          "title": "新時代の営業を提案するEmooove、株式会社ピアラ様への導入事例を公開。テ..（株式会社Emooove プレスリリース）",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IMXJkSmdlRWM0NlE1SjFyTGJndEprY3g5Z3pTNGZOdDZUYnhHR2pNQ3lYczYya1BZR3BmRHZrT2JxUFlPX2Q1OHgzSHFyX1JHNGtYMA?oc=5",
-          "domain": "zaikei.co.jp",
-          "published": "2026-12-22T05:57:02+09:00",
-          "published_label": "2026/12/22(火) 05:57",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
         {
           "title": "7044 ピアラ",
           "summary": "",
@@ -2883,9 +2867,25 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "ピアラ、広告の炎上リスクをＡＩで事前診断、子会社が「アドスキャン」提供開始",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZRkpXUGx4akhJNHliS2RYX3N4dnRpZWxRVU5aVUk3R1ZfUDU5c08xdUNJZ0EtQTlOQmlYU01VaDEwVW9mMG11ZmxLaThFUUN4VVg1cg?oc=5",
+          "domain": "kabu-ir.com",
+          "published": "2026-12-07T14:44:31+09:00",
+          "published_label": "2026/12/7(月) 14:44",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.3
     },
     {
       "id": "sns_32",
@@ -2901,10 +2901,10 @@
           "title": "オプト、StackAdaptの公式MCPを国内の広告会社として初めて広告運用に導入",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Wc0RsZXNGcDFtc1BXcEpvUkY0SE9BUFhXMG5KQmQyUi1tdXhYU0haOXA4UDVoUGUwV0V1TXFxWkFSZmZ0NmJyOGFicU0tdFljOFh6bmNOUGc0OEI5RDdwYlNrZDZmWWxjOHg5SUZrYVlTdw?oc=5",
-          "domain": "news.infoseek.co.jp",
-          "published": "2026-12-22T10:00:24+09:00",
-          "published_label": "2026/12/22(火) 10:00",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91blh3ZDA3WWJrZFNuNlRERUZlclhJTGJOYkVOaDBXNWtiWXlUT01jWjBsNkptTHgtZ0xOQ3EtMG11TEc3MGM4OEU1a2hRcTVKWWt4Q1owYnRGRkJjcENjVHZuUQ?oc=5",
+          "domain": "hachioji.keizai.biz",
+          "published": "2026-12-22T12:48:17+09:00",
+          "published_label": "2026/12/22(火) 12:48",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
@@ -2943,14 +2943,14 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "オプト、マーケティングの専門人材に必要なときに必要な分だけ頼める「スポットマーケティングサービス」の提供を開始",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PTjVGQTFHRERQLWs0bHVRS3ItZERESktJZ2JnWjhIaTZaQ0NEb1pYRUwtUlNSa3NPeUFkRTZtd1QxdXRZNjFaSDdRNjFOUHQxdHBXUm5nY2JsaENRUDNLOTVWWFNNLUJnRFE?oc=5",
-          "domain": "prtimes.jp",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VSUdmSHdBNmJwYjhTTmVKaUp3bHkzOVRHT29hdUpHUXYyTlluY3l1SWNZVXZ6S2Q3LTdGSFRoTmgxdXRXS3NfVUpIbHowZC1jWXNIcFc0eU9tSWEwVHUwMHR5NVNETUZBYzJr?oc=5",
+          "domain": "prtimes.com",
           "published": "2026-11-26T17:00:00+09:00",
           "published_label": "2026/11/26(木) 17:00",
           "badge": "JP",
@@ -2959,7 +2959,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
           "title": "博報堂DYHD、国内マーケティング事業の再編検討 大広・読広・オプトを統合へ",
@@ -2978,7 +2978,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.3
     },
     {
       "id": "sns_33",
@@ -3164,7 +3164,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.6
     },
     {
       "id": "sns_35",
@@ -3180,8 +3180,8 @@
           "title": "地方の食品メーカーを起点に、TikTok Shopで販路が広がる──約10か月でKASHIKA支援先の累計取引額が1億円を突破",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMM2o4cXFYSi1IYnZPenlreXNTTFJLZERxZHlHYk13bXphZDFjenN0ZFdQRk51MGYwY3BFTG1jNUJzaXVNRHA1bERtMF81VENaeTMwTGlacWxfdjlTQ3ZSbGZQSVlZcm0zaWc?oc=5",
-          "domain": "prtimes.jp",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqQUVEUjc5dmF3VlVSenNnSVlZWHFEOTJNRmsxUVN3YWtsLWpBb00tM1pfYk1kRkQycmMzc251Mmh5THNreDVqaXgxZE9pS1ZBcmV1Rjc4SGlsNi11Zi04UjZFZHdvaE1PRnpz?oc=5",
+          "domain": "prtimes.com",
           "published": "2026-12-15T17:45:58+09:00",
           "published_label": "2026/12/15(火) 17:45",
           "badge": "JP",
@@ -3190,7 +3190,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
           "title": "KASHIKA、川畑のTikTok Shop受注・出荷後業務にAIを導入。7日間2,786件・売上793万円の直販運営を支援",
@@ -3257,7 +3257,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.6
     },
     {
       "id": "sns_36",
@@ -3267,7 +3267,7 @@
       "status": "ok",
       "error": null,
       "via": "https://news.google.com/rss/search?q=%22CATS%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%22&hl=ja&gl=JP&ceid=JP:ja",
-      "count": 4,
+      "count": 5,
       "items": [
         {
           "title": "ジーニー[6562]：法定事後開示書類（合併）（CATS株式会社） 2026年10月22日(適時開示) ：日経会社情報DIGITAL",
@@ -3332,6 +3332,22 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "猫の悩み第1位「猫の抜け毛」問題のための猫の毛がつきづらいTシャツ先行販売開始 | All for Cats株式会社のプレスリリース",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fUkxQRDBncmE0X3ZldUtDSm9wZlFsLVRDcXdiOFNtbWUzNGFLMDhLOWRYSk1tU1lvSDRZdXFzQXF4NENDc3hydEtsaldVWkpRc2R3U0NLaG4yYWZOa2ktZ0dTTlQ1VURJQ1E?oc=5",
+          "domain": "prtimes.jp",
+          "published": "2022-05-18T16:00:00+09:00",
+          "published_label": "2022/5/18(水) 16:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
       "elapsed": 0.1
@@ -3520,7 +3536,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.3
     }
   ]
 }
