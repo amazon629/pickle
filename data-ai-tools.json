@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T00:46:35+09:00",
-  "generated_at_label": "2026/12/24 00:46 JST",
+  "generated_at": "2026-12-24T06:17:54+09:00",
+  "generated_at_label": "2026/12/24 06:17 JST",
   "title": "AI新着 監視ボード",
   "total": 90,
   "sources": [
@@ -32,6 +32,80 @@
           "title_ja": "今年、皆さんは OpenRouter を使って素晴らしいものをいくつか構築しました。\n一緒に、956 のモデルと 128 のプロバイダーに 3.2 京のトークンを送信しました。これは昨年の 27 倍の量です。 🤯\nこれを記念して、私たちはあなた自身の世界を構築しました。\nで自分のランキングを調べて、順位を確認してください。"
         },
         {
+          "title": "2/ Free endpoints:\n- Inworld TTS-2 Realtime\n- Inworld TTS-2 Flash Realtime\n- Inworld STT-1.5 Realtime\nSee more:\nRealtime Docs:",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2135482238003552256/-K4dMrXj?format=png&name=800x419"
+          ],
+          "link": "https://x.com/OpenRouter/status/2135830331593011663",
+          "domain": "x.com",
+          "published": "2026-12-24T05:10:07+09:00",
+          "published_label": "2026/12/24(木) 05:10",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "2/ 無料のエンドポイント:\n- インワールド TTS-2 リアルタイム\n- インワールド TTS-2 フラッシュ リアルタイム\n- インワールド STT-1.5 リアルタイム\nもっと見る:\nリアルタイムドキュメント:"
+        },
+        {
+          "title": "1/ Realtime speech from @inworld is 100% free on OpenRouter until December 31: TTS-2, TTS-2 Flash, and STT-1.5.\n- 500+ languages & dialects on TTS-2\n- Natural-language delivery direction & expressive non-verbals\n- As low as 50ms first audio on Flash + streaming STT-1.5",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135830303046516736/img/HLpUWI_YDs24BE3T.jpg?name=small"
+          ],
+          "link": "https://x.com/OpenRouter/status/2135830319697899806",
+          "domain": "x.com",
+          "published": "2026-12-24T05:10:04+09:00",
+          "published_label": "2026/12/24(木) 05:10",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "1/ @inworld からのリアルタイム音声は、12 月 31 日まで OpenRouter で完全に無料です: TTS-2、TTS-2 Flash、および STT-1.5。\n- TTS-2 の 500 以上の言語と方言\n- 自然言語による配信指示と非言語表現\n- Flash + ストリーミング STT-1.5 での最初のオーディオはわずか 50 ミリ秒"
+        },
+        {
+          "title": "This demo was built in Swift with Ori Code and the OpenRouter MCP.\nIt keeps one WebSocket open to OpenRouter’s Realtime API, sends a screenshot every second plus a live mic stream, and the model talks back over the same connection.",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/OpenRouter/status/2135796664715911325",
+          "domain": "x.com",
+          "published": "2026-12-24T02:56:20+09:00",
+          "published_label": "2026/12/24(木) 02:56",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "このデモは、Ori Code と OpenRouter MCP を使用して Swift で構築されました。\n1 つの WebSocket を OpenRouter の Realtime API に対して開いたままにし、毎秒スクリーンショットとライブ マイク ストリームを送信し、モデルは同じ接続を介して会話を返します。"
+        },
+        {
+          "title": "Watch Gemini Live Duplex 1 play GeoGuessr live with @jjacky on OpenRouter’s Realtime API.\nIt got within 2.5 miles of a rural road in Japan by reading the trees, roofs and road signs.\nHere’s how we built it:",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135796547145396224/img/R0HWCX1UFD8yusAs.jpg?name=small"
+          ],
+          "link": "https://x.com/OpenRouter/status/2135796652879552550",
+          "domain": "x.com",
+          "published": "2026-12-24T02:56:17+09:00",
+          "published_label": "2026/12/24(木) 02:56",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Gemini Live Duplex 1 が OpenRouter の Realtime API で @jjacky と GeoGuessr をライブでプレイする様子をご覧ください。\n木々、屋根、道路標識を読むと、日本の田舎道から4マイル以内に到達しました。\n構築方法は次のとおりです。"
+        },
+        {
           "title": "Article\nHow to make movies with Claude and OpenRouter",
           "summary": "",
           "images": [
@@ -47,7 +121,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "記事\nClaude と OpenRouter を使ってムービーを作成する方法"
         },
         {
@@ -218,86 +292,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "多くのベンチマークは xhigh 推論レベルで新しいモデルを比較しますが、ほとんどのユーザーは xhigh に触れることはありません。\n主要なクローズドウェイト モデル全体のリクエストの大部分は、xhigh および max より下のエフォート レベルに流れます。"
-        },
-        {
-          "title": "Congrats @earendilworks team! Proud to be powering inference on Radius.\nEarendil (@earendilworks)\nToday Earendil is proud to be announcing Pi Roam (public alpha) and our seed round.\n— https://x.com/earendilworks/status/2135060165267197980",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2135059938627944448/HvCULbFd?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/OpenRouter/status/2135416348033634773",
-          "domain": "x.com",
-          "published": "2026-12-23T01:45:06+09:00",
-          "published_label": "2026/12/23(水) 01:45",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "@earendilworks チーム、おめでとうございます! Radius で推論を強化できることを誇りに思います。\nエレンディル (@earendilworks)\n本日、Earendil は Pi Roam (パブリック アルファ) とシード ラウンドを発表できることを誇りに思います。\n— https://x.com/earendilworks/status/2135060165267197980"
-        },
-        {
-          "title": "SubQ Savant 1.5 from @subquadratic is now live on OpenRouter at 50% off.\nSavant 1.5 brings a 4M-token context window with lower latency, more reliable tool calling, and better performance on long-running coding tasks.\nTry it:\nAlex Whedon (@alex_whedon)\nIntroducing SubQ Savant 1.5, your 4MM-token context workhorse for coding, long-horizon agentic tasks, and multi-document analysis.\nAfter sending more than 100 trillion tokens through Savant 1.4 in its first 19 days, your feedback directly shaped Savant 1.5.\nAs our smallest model, it punches well above its weight for coding and agentic tasks:\n- 51.3 on the Artificial Analysis Coding Agent Index vs Haiku at 29.6 and and Luna at 25.9\n- #1 of all models on SWE-Atlas-QnA-AA at 73.7%\n- 5 times cheaper than any model above 50 on the AA Coding Agent Index\nAs a thank you for the early feedback, the model is 50% off for the next 7 days! Please keep the feedback coming.\nWe have also introduced subscriptions, each 50% cheaper than the corresponding Claude tier, and offering many times more tokens.\nGet started at\nSavant 1.5 is our first model available on @OpenRouter and is also available on @opencode, @vercel, @baseten @CommandCodeAI, @truefoundry, @HopscotchAI\nSavant 1.4 will remain available on all platforms.\n— https://x.com/alex_whedon/status/2135077486895731073",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2135090096294486016/8R8e_AVI?format=png&name=800x419",
-            "https://pbs.twimg.com/media/HaFFVJKW0AAPlnS.jpg?name=small"
-          ],
-          "link": "https://x.com/OpenRouter/status/2135128609803411524",
-          "domain": "x.com",
-          "published": "2026-12-22T06:41:44+09:00",
-          "published_label": "2026/12/22(火) 06:41",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "@subquadratic の SubQ Savant 1.5 が OpenRouter で 50% オフで公開されています。\nSavant 1.5 は、待ち時間が短く、ツール呼び出しの信頼性が高く、長時間実行されるコーディング タスクのパフォーマンスが向上する 4M トークンのコンテキスト ウィンドウを提供します。\n試してみてください:\nアレックス・ウェドン (@alex_whedon)\nSubQ Savant 1.5 は、コーディング、長期的なエージェント タスク、および複数ドキュメント分析のための 4MM トークン コンテキストの主力製品です。\n最初の 19 日間で Savant 1.4 を通じて 100 兆を超えるトークンが送信された後、皆様のフィードバックが Savant 1.5 を直接形作りました。\n最小のモデルとして、コーディングとエージェント タスクにおいてその重量をはるかに上回る性能を発揮します。\n- 人工分析コーディング エージェント インデックスでは 51.3 対、Haiku は 29.6、Luna は 25.9\n- SWE-Atlas-QnA-AA の全モデル中 73.7% で第 1 位\n- AA コーディング エージェント インデックスで 50 を超えるモデルよりも 5 倍安い\n早期のフィードバックに感謝し、このモデルは今後 7 日間 50% オフになります。フィードバックをお待ちしております。\nまた、対応するクロード層よりも 50% 安く、何倍ものトークンを提供するサブスクリプションも導入しました。\nから始めましょう\nSavant 1.5 は、@OpenRouter で利用できる最初のモデルであり、@opencode、@vercel、@baseten @CommandCodeAI、@truefoundry、@HopscotchAI でも利用できます\nSavant 1.4 は引き続きすべてのプラットフォームで利用可能です。\n— https://x.com/alex_whedon/status/2135077486895731073"
-        },
-        {
-          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 from @AnthropicAI are live on OpenRouter!\nModels on OpenRouter (@ModelsOnOR)\n1/ Claude Opus 5.6 and Claude Sonnet 5.6 are live on OpenRouter at the same per-token prices as 5.5.\nOn FrontierCode 2.0 at medium effort, Anthropic reports that Sonnet more than tripled its score from 15% to 47%. Opus jumped from 31% to 56%.\n— https://x.com/ModelsOnOR/status/2135104238456062090",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaFp_V1asAA0Opc.jpg?name=small"
-          ],
-          "link": "https://x.com/OpenRouter/status/2135106567611822242",
-          "domain": "x.com",
-          "published": "2026-12-22T05:14:08+09:00",
-          "published_label": "2026/12/22(火) 05:14",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "@AnthropicAI の Claude Opus 5.6 と Claude Sonnet 5.6 が OpenRouter で公開されています。\nOpenRouter のモデル (@ModelsOnOR)\n1/ Claude Opus 5.6 および Claude Sonnet 5.6 は、5.5 と同じトークンごとの価格で OpenRouter 上で公開されています。\nAnthropic は、中程度の労力での FrontierCode 2.0 について、Sonnet のスコアが 15% から 47% へと 3 倍以上増加したと報告しています。オーパスは 31% から 56% に上昇しました。\n— https://x.com/ModelsOnOR/status/2135104238456062090"
-        },
-        {
-          "title": "Across OpenRouter, 90% of prompt tokens on Auto Router and Auto Code are read from cache, so routing stays cost-efficient.\nEvery model choice respects your guardrails, ZDR, and BYOK settings. Available on Business and Enterprise plans.\nDocs:",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2134098579341897728/bNO4BHVj?format=png&name=800x419"
-          ],
-          "link": "https://x.com/OpenRouter/status/2135095495827791963",
-          "domain": "x.com",
-          "published": "2026-12-22T04:30:09+09:00",
-          "published_label": "2026/12/22(火) 04:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "OpenRouter 全体で、Auto Router と Auto Code のプロンプト トークンの 90% がキャッシュから読み取られるため、ルーティングのコスト効率が高くなります。\nすべてのモデルの選択では、ガードレール、ZDR、BYOK 設定が考慮されます。ビジネス プランとエンタープライズ プランで利用できます。\nドキュメント:"
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.1
     },
     {
       "id": "x_opencode",
@@ -310,23 +307,21 @@
       "count": 15,
       "items": [
         {
-          "title": "in OpenCode v2.6.6 (building now) we made the sidebar a lot better",
+          "title": "ahead of flipping OpenCode to using code mode by default we wrote up what it is and what we built to support it",
           "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2134520051633942528/img/263ViGvkAG5v4bjO.jpg?name=small"
-          ],
-          "link": "https://x.com/opencode/status/2134520605877604531",
+          "images": [],
+          "link": "https://x.com/opencode/status/2135839794999496852",
           "domain": "x.com",
-          "published": "2026-12-20T14:25:44+09:00",
-          "published_label": "2026/12/20(日) 14:25",
+          "published": "2026-12-24T05:47:43+09:00",
+          "published_label": "2026/12/24(木) 05:47",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": true,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "OpenCode v2.6.6 (現在構築中) では、サイドバーを大幅に改善しました"
+          "is_new": true,
+          "title_ja": "OpenCode をデフォルトでコード モードを使用するように切り替える前に、OpenCode とは何か、またそれをサポートするために何を構築したかを書きました。"
         },
         {
           "title": "Kimi K3.2 Flash is now available in OpenCode Go",
@@ -378,6 +373,25 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "OpenCode Goでも利用可能になりました\nオープンコード (@opencode)\nKim K3.1 Pro Fast と GLM-5.3 Fast が OpenCode API で利用可能になりました\n— https://x.com/opencode/status/2134193080353837127"
+        },
+        {
+          "title": "in OpenCode v2.6.6 (building now) we made the sidebar a lot better",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2134520051633942528/img/263ViGvkAG5v4bjO.jpg?name=small"
+          ],
+          "link": "https://x.com/opencode/status/2134520605877604531",
+          "domain": "x.com",
+          "published": "2026-12-20T14:25:44+09:00",
+          "published_label": "2026/12/20(日) 14:25",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": false,
+          "title_ja": "OpenCode v2.6.6 (現在構築中) では、サイドバーを大幅に改善しました"
         },
         {
           "title": "Kimi K3.1 Pro Fast and GLM-5.3 Fast are now available in OpenCode API",
@@ -555,26 +569,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "DeepSeek Flash Ultra Fast が OpenCode API で利用可能になりました\nどれくらい速いか見てください"
-        },
-        {
-          "title": "Muse Ember 1.1 from Meta is now available in OpenCode.\nA lightweight model built for agentic coding tasks. Free until midnight December 15",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/opencode/status/2130354508513657010",
-          "domain": "x.com",
-          "published": "2026-12-09T02:31:09+09:00",
-          "published_label": "2026/12/9(水) 02:31",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "MetaのMuse Ember 1.1がOpenCodeで利用可能になりました。\nエージェント型コーディングタスク向けに構築された軽量モデル。12月15日深夜0時まで無料"
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.1
     },
     {
       "id": "x_aimirai46487",
@@ -602,7 +599,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "■引用元\nIdeogram (@ideogram_ai)\nIntroducing Ideogram 4.6 Layerize: the most precise image layerization.\nUnlike existing methods, we built Layerize to scale creative production: fast, affordable, best reconstruction, clean backgrounds, and editable text.\nNow in the Ideogram App, API, and launch partners.\nVideo\n— https://x.com/ideogram_ai/status/2135427900052475940",
@@ -620,7 +617,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "■引用元\nイデオグラム (@ideogram_ai)\nIdeogram 4.6 Layerize の紹介: 最も正確な画像レイヤー化。\n既存の方法とは異なり、私たちはクリエイティブな制作をスケールするために Layerize を構築しました。高速、手頃な価格、最良の再構築、きれいな背景、編集可能なテキストです。\n現在、Ideogram アプリ、API、およびローンチパートナーが提供されています。\nビデオ\n— https://x.com/ideogram_ai/status/2135427900052475940"
         },
         {
@@ -639,7 +636,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "■引用元\nFigure (@Figure_robot)\nToday we're introducing The Loop.\nIt's the largest research facility of its kind for real-world reinforcement learning at fleet scale.\nTo build a truly general-purpose humanoid, robots need interact with the physical world, and learn from experience, the same way humans do.\nInside The Loop, 400 F.03 robots run fully autonomously on an everyday household task. Every 5 minutes, the whole fleet uploads its successes and failures. We fine-tune our largest models on that data and push the updated policy back to all 400 robots over the air.\nIf we find the right recipe for 400 robots in one building, it may be the right recipe for 400 robots in 400 homes. And eventually, millions.\nVideo\n— https://x.com/Figure_robot/status/2135405145169047564",
@@ -657,7 +654,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "■引用元\nフィギュア (@Figure_robot)\n今日はザ・ループを紹介します。\nこれは、フリート規模で現実世界の強化学習を行うこの種の研究施設としては最大です。\n真に汎用的なヒューマノイドを構築するには、ロボットも人間と同じように物理世界と対話し、経験から学習する必要があります。\nThe Loop 内では、400 台の F.03 ロボットが完全に自律的に動作し、日常の家事を行っています。 5 分ごとに、フリート全体が成功と失敗をアップロードします。そのデータに基づいて最大のモデルを微調整し、更新されたポリシーを 400 台のロボットすべてに無線でプッシュします。\n1 つの建物にある 400 台のロボットに適したレシピが見つかったら、それは 400 軒の家庭にある 400 台のロボットに適したレシピになる可能性があります。そして最終的には数百万人に。\nビデオ\n— https://x.com/Figure_robot/status/2135405145169047564"
         },
         {
@@ -676,7 +673,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "■引用元\nClaude (@claudeai)\nClaude 3D Builds is now in beta. Describe an object, try it out in a simulation, then print it or build it yourself. Here’s what people are already making:\nA winged unicorn toy. Push it along, and the gears make its legs trot and its wings flap.\nVideo\nVideo\n— https://x.com/claudeai/status/2135497794446372898",
@@ -695,7 +692,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "■引用元\nクロード (@claudeai)\nClaude 3D Builds は現在ベータ版です。オブジェクトを説明し、シミュレーションで試してから、印刷するか自分で構築します。人々がすでに作っているものは次のとおりです。\n翼のあるユニコーンのおもちゃ。それを押し進めると、歯車が脚を小走りにし、翼を羽ばたかせます。\nビデオ\nビデオ\n— https://x.com/claudeai/status/2135497794446372898"
         },
         {
@@ -714,7 +711,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "■引用元\nCognition (@cognition)\nDevin is now on iOS ⛷️\nDevin runs on its own computer, so it keeps working when you:\n▪️ Close your laptop\n▪️ Lose service\n▪️ Drop into a black diamond\nVideo\n— https://x.com/cognition/status/2135408967232991441",
@@ -732,7 +729,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "■引用元\n認知 (@cognition)\nDevin が iOS に登場しました ⛷️\nDevin は独自のコンピューター上で実行されるため、次の場合でも動作し続けます。\n▪️ラップトップを閉じます\n▪️サービスを失う\n▪️黒いダイヤモンドに落とし込む\nビデオ\n— https://x.com/cognition/status/2135408967232991441"
         },
         {
@@ -751,7 +748,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Meta(Facebook Japan)は、AIエージェント「Muse」が、freee、HIS、一休.com、NEWT、アソビュー！、STORES、TimeTreeの7社のサービスと新たに連携すると発表しました。\nコネクター機能を通じて、Museから各サービスを利用できるようになります。",
@@ -769,7 +766,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Googleは、日本の映像制作やゲーム、芸術分野における生成AIの活用事例と、クリエイターの権利保護に向けた取り組みを公開しました。\nTBSでは、ドラマ・映画シリーズ「VIVANT」の制作に動画生成AI「Veo」などを活用しています。",
@@ -787,7 +784,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "経済産業省は、製造業や介護、災害対応、原発の廃炉などでのフィジカルAIの活用に向け、AI基盤モデルの開発に2027年度予算で8577億円を充てる方針を明らかにしました。",
@@ -805,7 +802,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "音楽ナタリーは、読者投票企画でAIエージェントによる代理投票が疑われる回答を確認したとして、AIによる投票を禁止すると発表しました。",
@@ -823,7 +820,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Googleの検索分析ツール「Google Search Console」がMCPに対応し、Webサイトへの検索流入の分析をAI(ChatGPTやClaude)に任せられるようになりました。",
@@ -841,7 +838,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "HeyGenは、AIエージェントに動画制作専用のコンピューターを提供する「HeyGen Computer」を発表しました。\nChatGPTのプラグインなどで提供されます(※ドラえもん動画の権利周りが気になります)。\nHeyGen (@HeyGen)\ngive your agent a computer custom-built to make videos\nintroducing HeyGen Computer. it comes with:\n1. the world's leading models incl HeyGen's + HyperFrames in one place\n2. the lowest price in the market for Seedance 2.6\n3. a file system that keeps your work\n4. a memory of your preferences that grows with use\nconnect ChatGPT, Claude or any AI agent:\nVideo\n— https://x.com/HeyGen/status/2135423369830961229",
@@ -859,10 +856,10 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.2
     },
     {
       "id": "x_kimmonismus",
@@ -894,6 +891,63 @@
           "title_ja": "@satyanadella に直接会うのはいつもとても嬉しいです。\nAI時代を推進する現代の最も重要な人物の1人。"
         },
         {
+          "title": "Exactly 12 months ago our best models were Gemini 3 Pro, GPT-5.2 and Opus 4.5\nNow GPT-Ada is (probably) the best model and even has sound output. All in 12 months.",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135793098194407424/img/Cu2oSami-LetTpY2.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2135836405548880103",
+          "domain": "x.com",
+          "published": "2026-12-24T05:34:15+09:00",
+          "published_label": "2026/12/24(木) 05:34",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "ちょうど 12 か月前、当社の最高のモデルは Gemini 3 Pro、GPT-5.2、Opus 4.5 でした。\n現在、GPT-Ada は (おそらく) 最高のモデルであり、サウンド出力も備えています。すべて12か月以内です。"
+        },
+        {
+          "title": "GPT-Ada still ahead of Opus 5.6. we know that OpenAI has an even more capable model after Ada. So it’s now Anthropic’s model 7 vs OpenAIs experimental internal model.",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaPsWXaaMAAeRlS.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2135812425828237816",
+          "domain": "x.com",
+          "published": "2026-12-24T03:58:58+09:00",
+          "published_label": "2026/12/24(木) 03:58",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "GPT-Ada は Opus 5.6 よりもまだ先です。 OpenAI には Ada の後にさらに高性能なモデルがあることがわかっています。つまり、Anthropic のモデル 7 と OpenAI の実験的な内部モデルの比較になります。"
+        },
+        {
+          "title": "Since the first Sora clips in 2024 I haven’t been so impressed. GPT-Ada is going to be the game changer for 3D and game design that opus 4.5 and Claude Code were für software development. Insane.\nOpenAI (@OpenAI)\nWhat you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\nVideo\n— https://x.com/OpenAI/status/2135793003688288338",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135792941818134528/img/gFjYsEa3wAd_AzUA.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2135801940844183823",
+          "domain": "x.com",
+          "published": "2026-12-24T03:17:18+09:00",
+          "published_label": "2026/12/24(木) 03:17",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "2024 年の最初の Sora クリップ以来、私はそれほど感銘を受けていません。 GPT-Ada は、Opus 4.5 と Claude Code がソフトウェア開発で使用した 3D とゲーム デザインの変革者となるでしょう。非常識な。\nオープンAI (@OpenAI)\nこれから見ようとしているものは、人間とボイジャー モデルの 1 つである GPT-Ada との間で共同で作成されました。\nビデオ\n— https://x.com/OpenAI/status/2135793003688288338"
+        },
+        {
           "title": "Reading @bshlgrs substack right now. And its stunning how much better Ahtropics internal Model 7 is, even without any reasoning. Read that carefully:\n\"-Get full marks on every problem of the December 2026 Putnam.\nDisprove a conjecture that human mathematicians only resolved in November.\n-Given the relevant parts of a popular text editor’s code, write a working multi-step exploit that escaped the editor’s sandbox, in 40 out of 40 tries.\n-Read a sentence or two from an alignment evaluation, with no other context, and say what is being tested\"\nAll that at no-CoT. And after yesterdays METR report from inside Anthropic I honestly cant imagine any longer how 2027 will unfold.",
           "summary": "",
           "images": [
@@ -909,7 +963,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "現在 @bshlgrs サブスタックを読んでいます。そして、たとえ理屈抜きでも、Ahtropics 内部モデル 7 がどれほど優れているかは驚くべきことです。それを注意深く読んでください:\n\" - 2026 年 12 月のパトナムのすべての問題で満点を獲得してください。\n人間の数学者が 11 月になって初めて解決した推測を反証します。\n- 一般的なテキスト エディターのコードの関連部分を考慮して、40 回の試行のうち 40 回でエディターのサンドボックスを回避できる、機能するマルチステップ エクスプロイトを作成します。\n- 他の文脈を含めずに、アライメント評価から 1 ～ 2 文を読み、何がテストされているかを述べます。」\nこれらすべてをCoTなしで実行できます。そして昨日のアンスロピック内部からのMETRの報告を受けて、正直、2027年がどのように展開するのか、もう想像できません。"
         },
         {
@@ -929,7 +983,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "GLM-5.4 が Huggingface にアップロードされました。誰でも使えるループトランス:) よりオープンなモデルはいつでも大歓迎です!\n(Inkling 2 Mini もループトランスであることは知っています ;)\nリー・ジシュアン (@ZixuanLi_)\nGLM-5.4 は現在オープンソースです。ループトランスフォーマーを探索する時間です。\n— https://x.com/ZixuanLi_/status/2135739729090117838"
         },
         {
@@ -948,7 +1002,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "ジェミニ4ネオン2を発見！ Neon は今でも私が日常的に使用しているモデルの 1 つです。したがって、Google がこの勢いを維持し、最前線に留まるために新しいバージョンをリリースするのは当然のことです。\n現在の新モデルのリリースのスピードは本当に異常です。でも、私はそれに全力で取り組んでいます！\n統計ワイヤー (@StatsWire)\nGoogle はすでに Gemini 4 Neon 2 に取り組んでいますか?\n私たちのモデル トラッカーは、12 月 18 日に Google Cloud で興味深い識別子を発見しました。\n「ジェミニ-4-ネオン-2-qcd」\n9,000 を超える過去のクォータ スナップショットを分析した結果、同等の Carbon 2、Argon 2、Hydrogen 2 識別子は見つかりませんでした。\n興味深いことに、Melvin Johnson 氏も、今日の a16z インタビューで Neon のさらなる改善について話しました。\n両者の関係はまだ確認されていません。\nこれは更新された Neon チェックポイントでしょうか、それともまったく新しいモデルでしょうか?\n— https://x.com/StatsWire/status/2135576298965872901"
         },
         {
@@ -965,7 +1019,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "私の for you フィードは、バイブコード化されたゲームでいっぱいです。そして率直に言って、それらのほとんどは十分に優れているので、試してみることにします。\n私たちが目撃しているのは、創造性の爆発です。ゲーム デザインの糸口は 0 に近づきます。誰もがプロンプトを介して独自のゲームを作成し、デザインできるようになります。\n来年には、桁違いに多くのゲームが Steam やその他のプラットフォームにアップロードされるでしょう。 2026 年初頭にバイブコード化されたゲームがどのように見えたかを覚えているなら、これは本当に素晴らしいことです。そして今では、完全に機能し、見栄えの良いゲームが完成し、数日以内にプレイできるようになりました。\n知性の爆発に加えて、私たちは創造性の爆発を目撃するでしょう。大好きです。"
         },
         {
@@ -986,7 +1040,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Axios の報告によると、セキュリティリーダーたちは、今日私たち全員が使用している暗号化を置き換えるまでに 6 か月もかからない可能性に対して準備を進めているとのことです。 「OpenAI と Anthropic は、スケジュールを数年前から 2027 年前半に繰り上げました。」\nアクシオスの報告によると、彼らの多くはまだ何年も生きられると思っていたという。次に、北京の清華大学の博士研究員である Kaiyi Zhang 氏は、GPT-6.3 Astra を使用して、その背後にある数学を攻撃する新しい方法を見つけました。そのうちの 1 つは、暗号トランザクション、プライベート メッセージ、ソフトウェア アップデートを保護する楕円曲線暗号をターゲットとしています。\n年末を前にすべてが激化します。\nアクシオス (@axios)\nスクープ: 新しい AI の画期的な進歩により、暗号化の生存時計が短縮されました\n— https://x.com/axios/status/2135683380792463721"
         },
         {
@@ -1006,7 +1060,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "もう一つの非常に興味深い分析。この開発と軌道が続けば、MacBook Pro の 48GB RAM で Fable-5 のようなモデルをローカルで実行できるようになります。\n寓話5、ローカル。 API はなく、エネルギーコストのみです。\nエポックAI (@EpochAIResearch)\n@avery_yen の完全なデータ インサイトと方法論を読んでください。\n— https://x.com/EpochAIResearch/status/2135477140661637135"
         },
         {
@@ -1025,7 +1079,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "神様、私はこうした画期的な進歩が大好きです。足が麻痺した 7 人の人々が、脊椎に埋め込まれたインプラントのおかげで、再び足を動かすことができるようになりました。そのうちの1人は39年間麻痺していた。\nトレーニングを始める前から、参加者全員に効果がありました。インプラントは損傷箇所の下の脊髄に微弱な電流を送ります。この電流だけでは筋肉を動かすことはできませんが、電流のスイッチが入っている間、脳の信号が再び脚に届きます。 PNASの研究によると、81%はテストされた6つの脚関節のうち少なくとも4つを動かすことができた。\n医師たちは、これほど重傷を負った人は二度と足を動かすことはないだろうと考えていました。どうやら脳と足の間の配線の一部がずっと残っていたようだ。\n「生涯麻痺」という診断名は、やがて消えることになると思います。 2027 年が始まる前に。大好きです！"
         },
         {
@@ -1103,65 +1157,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "私たちの多くは、Blender や Three.js などのツールを使用して、Claude Opus 5.6 または GPT-6.3 Astra を使用してゲームを構築する実験をすでに行っています。\nしかし、GPT-Ada、特に Unreal Engine との組み合わせで私が見ているものは、まったく異なるレベルにあります。\n2027 年は AI を活用したゲーム デザインの年となるでしょう。\nゲームを想像するだけで、見た目や感触を正確に説明でき、わずか数時間後にはプレイ可能なバージョンが完成するという段階に、私たちは信じられないほど近づいていると心から思います。\n私たちはいつも、「GTA 6」が完全に人間によって開発された最後の GTA になるかもしれないと冗談半分で言っていました。\nしかし、物事が途方もなく速く進んでいることを考えると、その冗談には真実があるかもしれないと思い始めています。\nGTA 7 が登場する頃には、私たち全員が自分のバージョンの GTA 7 をプロンプトできるようになるかもしれません。\nGPT-Ada は非常に誇大宣伝されました。年末までにリリースしてくれることを願っています。\nオープンAI (@OpenAI)\nGPT-Ada はゲーム開発において世界クラスです。\nわずか 2 週間で、OpenAI Voyager プログラムの最初のモデルである GPT-Ada を使用して 2 つのゲームを構築しました。\nプロトタイピングの迅速化により、開発者は創造的なアイデアを並行して検討する時間を増やすことができます。\nビデオ\n— https://x.com/OpenAI/status/2135495906405532006"
-        },
-        {
-          "title": "AI agents changed coding first. I think law is next.\n@qatindex and the team at @IndexLawHQ just demonstrated a real-time legal model that can turn a spoken description of an invention into patent drawings while you’re still talking to your lawyer on the call. It can also generate incorporation paperwork from a conversation about your company.\nWhat I find particularly interesting is how quickly these real-time capabilities are making their way into specialised fields.\nI expect we’ll see something similar in medicine, engineering and architecture very soon.\nQuddus Pativada (@qatindex)\nwe're experimenting skydive for legal\nintroducing mike-realtime-1, our interface for the first AI-native client experience\na real-time AI agent that listens, reasons and executes complex legal work in parallel with a conversation between multiple people; like a client and a lawyer.\nour ambition is to compress weeks of legal work into a single phone call. It is legal AI’s first experiment in multiplayer, full-duplex experiences\nhere's what that'll look like:\nVideo\n— https://x.com/qatindex/status/2135486511915163840",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/ext_tw_video_thumb/2135486477341446144/pu/img/efd3R11imMpWnQqd.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2135494961789600117",
-          "domain": "x.com",
-          "published": "2026-12-23T06:57:29+09:00",
-          "published_label": "2026/12/23(水) 06:57",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "AI エージェントが最初にコーディングを変更しました。次は法律だと思います。\n@qatindex と @IndexLawHQ のチームは、電話で弁護士と話している間に発明の口頭説明を特許図面に変換できるリアルタイムの法的モデルをデモンストレーションしました。会社に関する会話から設立書類を生成することもできます。\n私が特に興味深いと思うのは、これらのリアルタイム機能が専門分野に急速に浸透していることです。\n近いうちに、医学、工学、建築でも同様のことが起こると思います。\nクドゥス・パティバダ (@qatindex)\n私たちは合法的なスカイダイビングを実験しています\n初の AI ネイティブ クライアント エクスペリエンスのためのインターフェイス、mike-realtime-1 の紹介\n複数の人々の間の会話と並行して、複雑な法的業務を聞き、推論し、実行するリアルタイム AI エージェント。クライアントと弁護士のように。\n私たちの目標は、数週間にわたる法務業務を 1 回の電話に圧縮することです。これは、マルチプレイヤー、全二重エクスペリエンスにおけるリーガル AI の最初の実験です\nそれは次のようになります:\nビデオ\n— https://x.com/qatindex/status/2135486511915163840"
-        },
-        {
-          "title": "",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2135458153881862144/yzMtU_jZ?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/kimmonismus/status/2135477763255746871",
-          "domain": "x.com",
-          "published": "2026-12-23T05:49:08+09:00",
-          "published_label": "2026/12/23(水) 05:49",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "More coming: Anthropic just published cryptography research authored by Claude.\n- Bitcoin: Claude analyzed a proposed quantum-resistant upgrade and suggested improvements.\n- Zcash: Claude developed 12 experimental post-quantum blockchain designs.\nClaude calls Zcash \"perhaps the most sophisticated cryptography ever deployed.\"\nRepo is just 1 hour old.",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaK9aDmWoAAMt8L.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2135477725343133816",
-          "domain": "x.com",
-          "published": "2026-12-23T05:48:59+09:00",
-          "published_label": "2026/12/23(水) 05:48",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "さらに今後の予定: Anthropic は、Claude が執筆した暗号研究を公開しました。\n- ビットコイン: クロードは提案された量子耐性アップグレードを分析し、改善を提案しました。\n- Zcash: クロードは 12 の実験的なポスト量子ブロックチェーン設計を開発しました。\nクロード氏は、Zcash を「おそらくこれまでに導入された中で最も洗練された暗号」と呼んでいます。\nリポジトリはまだ 1 時間しか経っていません。"
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.1
     },
     {
       "id": "x_haider1",
@@ -1193,6 +1191,44 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
+          "title": "some of the projects from @whitecircle competition are genuinely impressive:\nopenai's gpt-oss-20b was fine-tuned to help people communicate by typing with their eyes\ngemma 4 was trained to control robotic arms using python which improved its reaching success rate from 5.3% to 61.8%\nqwen 3.5-4b was trained to locate lesions in brain mri scans using python tools\nWhite Circle (@whitecircle)\nWe're excited to announce the winners of our Halo Competition!\nSee all the winners here:\nThank you to all our partners for the tracks, compute and credits! @OpenAI @GoogleDeepMind @MistralAI @thinkymachines @Meta @modal @baseten @daytonaio @huggingface @OpenRouter @Lovable @tavilyai @linkuphq @firecrawl @nebiustf @nvidia @awscloud\nAnd thank you to everyone who took part or applied. We hope to see you all again next time!\nVideo\n— https://x.com/whitecircle/status/2135803666317603012",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135803585367527425/img/9ufSuMpTdbcQC9Av.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2135815404669047189",
+          "domain": "x.com",
+          "published": "2026-12-24T04:10:48+09:00",
+          "published_label": "2026/12/24(木) 04:10",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "@whitecircle コンペティションのプロジェクトのいくつかは本当に印象的です。\nopenai の gpt-oss-20b は、人々が目で入力してコミュニケーションできるように微調整されました\ngemma 4 は Python を使用してロボット アームを制御するようにトレーニングされ、到達成功率が 5.3% から 61.8% に向上しました。\nqwen 3.5-4b は、Python ツールを使用して脳の MRI スキャンで病変を特定するようにトレーニングされました\nホワイトサークル (@whitecircle)\nHalo コンペティションの勝者を発表できることを楽しみにしています。\nすべての受賞者はこちらでご覧いただけます:\nトラック、コンピューティング、クレジットを提供してくださったすべてのパートナーに感謝します。 @OpenAI @GoogleDeepMind @MistralAI @thinkymachines @Meta @modal @baseten @daytonaio @huggingface @OpenRouter @Lovable @tavilyai @linkuphq @firecrawl @nebiustf @nvidia @awscloud\nそして参加してくださった皆様、応募してくださった皆様、ありがとうございました。次回また皆様にお会いできることを楽しみにしています！\nビデオ\n— https://x.com/whitecircle/status/2135803666317603012"
+        },
+        {
+          "title": "wikipedia now acknowledges that the Riemann Hypothesis was proved with the assistance of AI in 2026\nimagine telling someone this a year ago.",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaPdvOsbMAAZS9X.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2135795460766077263",
+          "domain": "x.com",
+          "published": "2026-12-24T02:51:33+09:00",
+          "published_label": "2026/12/24(木) 02:51",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "ウィキペディアは現在、リーマン予想が 2026 年に AI の助けで証明されたことを認めています\n1年前に誰かにこれを話したところを想像してみてください。"
+        },
+        {
           "title": "anthropic's lead in internal models is massively overhyped\nopus 5.6 (model 6) matches 6.3 astra on ECI but lags GPT-Ada. openai already has an internal model outperforming Ada which can potentially match or exceed model 7\ni guess both labs are either on par internally or anthropic is 2 weeks ahead",
           "summary": "",
           "images": [
@@ -1208,7 +1244,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "内部モデルにおける anthropic のリードは非常に誇張されています\nopus 5.6 (モデル 6) は ECI の 6.3 astra と一致しますが、GPT-Ada よりも遅れています。 openai には、Ada を上回るパフォーマンスの内部モデルがすでにあり、モデル 7 と同等かそれを超える可能性があります。\nどちらの研究室も内部的には同等か、Anthropic が 2 週間進んでいるかのどちらかだと思います"
         },
         {
@@ -1225,7 +1261,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "astra 6.3 はおそらく、より「一般的な」モデルです\n音声とビデオ入力は大きな利点であり、寓話、オーパス、さらには一部のオープンウェイト モデルよりも安価で高速でありながら、3D および視覚タスクで大幅にリードし、最先端の数学ではるかに優れた能力を発揮します。\nジェミニはビッグ 3 の中で唯一 3D で遅れている"
         },
         {
@@ -1408,49 +1444,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "無料プランのソネット 5.6 は anthropic による賢明な選択です\nこれはフロンティアレベルの Astra 6.3 に近く、一部の領域ではそれを上回っていると私は信じています... それ以外の点ではかなり標準的なリリースです\nジェミニ 4 ネオンがオートメーション ベンチでまだ Opus 5.6 を上回っているのはクレイジーです"
-        },
-        {
-          "title": "this one is even crazier\nopus 5.6 low beats both opus 5.6 max and astra 6.3 max on frontiercode which is a real-world agentic coding benchmark\ncompared to astra 6.3 max, it averages across the intelligence index:\n- 82% lower cost per task\n- 41% fewer output tokens\nHaider. (@haider1)\nthis comparison should worry openai\nopus 5.6 high matches astra 6.3 max in intelligence while delivering:\n- 74% lower cost per task\n- 15% fewer output tokens\n- better automation, terminal and coding performance\n— https://x.com/haider1/status/2135111981866860673",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaFz6sFbcAAsr5v.jpg?name=small",
-            "https://pbs.twimg.com/media/HaFxBwsasAAvf5c.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2135115158989254898",
-          "domain": "x.com",
-          "published": "2026-12-22T05:48:17+09:00",
-          "published_label": "2026/12/22(火) 05:48",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "これはさらにクレイジーです\nopus 5.6 low は、現実世界のエージェント コーディング ベンチマークであるフロンティアコードで opus 5.6 max と astra 6.3 max の両方を上回っています。\nastra 6.3 max と比較すると、知能指数全体の平均値は次のようになります。\n- タスクあたりのコストが 82% 削減\n- 出力トークンが 41% 減少\nハイダー。 (@haider1)\nこの比較はopenaiを心配するはずです\nopus 5.6 high は、インテリジェンスにおいて astra 6.3 max に匹敵し、以下の機能を提供します。\n- タスクあたりのコストが 74% 削減\n- 出力トークンが 15% 減少\n- 自動化、ターミナル、コーディングのパフォーマンスの向上\n— https://x.com/haider1/status/2135111981866860673"
-        },
-        {
-          "title": "this comparison should worry openai\nopus 5.6 high matches astra 6.3 max in intelligence while delivering:\n- 74% lower cost per task\n- 15% fewer output tokens\n- better automation, terminal and coding performance\nClaude (@claudeai)\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\nVideo\n— https://x.com/claudeai/status/2135097185549070631",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaFxBwsasAAvf5c.jpg?name=small",
-            "https://pbs.twimg.com/media/HaFlp0zW8AAdUTS.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2135111981866860673",
-          "domain": "x.com",
-          "published": "2026-12-22T05:35:39+09:00",
-          "published_label": "2026/12/22(火) 05:35",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "この比較はopenaiを心配するはずです\nopus 5.6 high は、インテリジェンスにおいて astra 6.3 max に匹敵し、以下の機能を提供します。\n- タスクあたりのコストが 74% 削減\n- 出力トークンが 15% 減少\n- 自動化、ターミナル、コーディングのパフォーマンスの向上\nクロード (@claudeai)\nClaude Opus 5.6 と Claude Sonnet 5.6 は、高リスク領域における強力な保護機能を備えた、コーディング、分析、設計のための 2 つのはるかにインテリジェントなモデルです。\nビデオ\n— https://x.com/claudeai/status/2135097185549070631"
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.2
     },
     {
       "id": "x_testingcatalog",
@@ -1476,8 +1472,123 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "🗞 毎日の AI ブリーフ — 12 月 23 日\n⚫ オープンアイ:\n- OpenAI Dots は、Mac 上でライブ会議の文字起こし、通話中のプライベートな質問に答え、アクション アイテムを開始できるようになりました。\n- ChatGPT for Financial Services は、Company Screeners、再構築された申告検索、および Office アドインを備えた GPT-6.3 Astra にアップグレードされました。\n- OpenAI は現在、内部推論研究のために承認された安全性ケースを要求しており、IM2 と呼ばれる未リリースのモデルを公開しました。\n- OpenAI Codex CLI 0.180.0 では、実行およびレビューで推論エフォートを設定するための --effort フラグが追加されました。\n- 👀 ChatGPT Business には、ワークスペース トレーニング データのクレジットとして毎週 1 シートあたり 5 ドルを支払う隠れたオプトインがあります。\n- 👀 OpenAI は、ユーザーが Dots を複数の個人メール アドレスに接続できるように取り組んでいます。\n🔴 アントロピック $138 (−7.17%):\n- Claude と Claude Duet は、米国の Mac と iOS で保存された Web サイト ログインのベータ版を展開しています。\n- クロード アーティファクトは、すべてのプランにわたって Web およびデスクトップでのカメラとマイクへのアクセスをサポートするようになりました。\n- Anthropic は、クロードが出力や時間制限を過ぎても続行できるように、メッセージ API で再開可能なメッセージを開始しました。\n- クロード プロジェクトは、Pro、Max、Ultra プランのベータ版で相互にメッセージを送信できるようになりました。\n🔴 SPACEXSI $150 (−0.94%):\n- Grok Bot は、iOS アプリ経由で友人と直接チャットやグループ チャットを行うために iMessage で利用できるようになりました。\n- Grok Bot は、1 月 4 日まで、すべての個別プランの週ごとの使用制限を 2 倍にしました。\n- 👀 Grok Bot は、通話中にあなたを認識できるように、Zoom、Teams、Meet、および X アカウントのリンクに取り組んでいます (nima_owji 経由)。\n- 👀 Grok ボットはスノーフレーク ボット、グループ チャット メッセージ リンクに取り組んでいます"
+        },
+        {
+          "title": "ANTHROPIC 🔥: Claude Code Projects can now message each other on Pro, Max and Ultra plans.\n> Each project keeps separate context, so users can ask Claude to query another project and return the answer to the active chat.\n> Claude previews the first outgoing message before sending, and messaging can be turned off per project in settings.\nIMO, Projects should have been Bots from the beginning.",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135828359309672448/img/GkTIcG5gXDeL6FKG.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135830251640938948",
+          "domain": "x.com",
+          "published": "2026-12-24T05:09:48+09:00",
+          "published_label": "2026/12/24(木) 05:09",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "ANTHROPIC 🔥: クロード コード プロジェクトは、Pro、Max、Ultra プランで相互にメッセージを送信できるようになりました。\n> 各プロジェクトは個別のコンテキストを保持するため、ユーザーはクロードに別のプロジェクトをクエリし、アクティブなチャットに回答を返すように依頼できます。\n> クロードは送信前に最初の送信メッセージをプレビューします。メッセージングは​​設定でプロジェクトごとにオフにできます。\nIMO、プロジェクトは最初からボットであるべきでした。"
+        },
+        {
+          "title": "Documented 🗞️",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2135803173260660736/OA8cD0sF?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135803130906566768",
+          "domain": "x.com",
+          "published": "2026-12-24T03:22:02+09:00",
+          "published_label": "2026/12/24(木) 03:22",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "文書化されました 🗞️"
+        },
+        {
+          "title": "SPACEXSI 🔥: Grok Bot now supports proactive task checks, web page change tracking and expanded phone calling.\n> Proactive task checks: scans connected tools for pending work and asks users before taking action.\n> Expanded phone calls: covers all 50 US states, Canada and the UK, including booking reservations, waiting on hold and dialing with a user's own number.\n> Web page tracking: monitors any URL for changes like price drops, restocks or open appointment slots.\nI need phone calls in Germany 👀",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaPW3YUWgAE9xsu.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135799827585716620",
+          "domain": "x.com",
+          "published": "2026-12-24T03:08:54+09:00",
+          "published_label": "2026/12/24(木) 03:08",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "SPACEXSI 🔥: Grok Bot は、プロアクティブなタスク チェック、Web ページの変更追跡、拡張された電話通話をサポートするようになりました。\n> プロアクティブなタスク チェック: 接続されているツールをスキャンして保留中の作業がないか確認し、アクションを起こす前にユーザーに質問します。\n> 電話通話の拡張: 米国 50 州すべて、カナダ、英国をカバーし、予約、保留、ユーザー独自の番号でのダイヤルを含みます。\n> Web ページ追跡: 値下げ、再入荷、予約枠の空きなどの変更がないか URL を監視します。\nドイツに電話が必要です 👀"
+        },
+        {
+          "title": "SPACEXSI 🔥: Linear Bots support was spotted in development for Grok Bot.\n> Listed under Channels next to Slack and Microsoft Teams, it gives each team-published Bot its own Linear app and @ handle so teammates can assign issues or mention it in comments.\nTask management across my 20 bots is one of the top issues that I wish to have solved. We need a solution for personal bots as well.\nLooks like I need Linear now 👀",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaPTkdfWEAAgU0u.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135783644790972727",
+          "domain": "x.com",
+          "published": "2026-12-24T02:04:36+09:00",
+          "published_label": "2026/12/24(木) 02:04",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "SPACEXSI 🔥: Linear Bots のサポートが Grok Bot の開発中に発見されました。\n> Slack と Microsoft Teams の隣のチャネルの下にリストされ、各チーム公開ボットに独自の Linear アプリと @ ハンドルが与えられるため、チームメイトは問題を割り当てたり、コメントで言及したりできます。\n20 台のボット全体のタスク管理は、私が解決したい最大の問題の 1 つです。個人のボットに対するソリューションも必要です。\n今はリニアが必要なようです 👀"
+        },
+        {
+          "title": "Google is working on account activity stats along with a dedicated /stats command.\n> Activity metrics include sessions, active days, current and best streaks, token usage, and cached-token percentage.\n> A contribution-style heatmap and daily bars, with sessions/tokens switching and the ability to inspect individual days or selected periods.\n> Build rhythm - activity by hour and weekday, peak working periods, top workspace, and longest work runs.\n> Breakdowns: activity grouped by models, surfaces, and workflows.\nSoon 👀",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaPRHHAWMAAU3AA.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135780580981940399",
+          "domain": "x.com",
+          "published": "2026-12-24T01:52:26+09:00",
+          "published_label": "2026/12/24(木) 01:52",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Google は、専用の /stats コマンドとともにアカウント アクティビティの統計に取り組んでいます。\n> アクティビティ指標には、セッション、アクティブな日数、現在および最高の連続記録、トークンの使用状況、およびキャッシュされたトークンの割合が含まれます。\n> セッション/トークンの切り替えと、個々の日または選択した期間を検査する機能を備えたコントリビューション スタイルのヒートマップと日次バー。\n> リズムの構築 - 時間別、平日別のアクティビティ、ピーク作業時間帯、トップワークスペース、最長作業時間。\n> 内訳: モデル、サーフェス、ワークフローごとにグループ化されたアクティビティ。\nもうすぐ👀"
+        },
+        {
+          "title": "Google is preparing a free holiday usage reset for Antigravity!\nThe biggest challenge now is to utilise all the resets and free quotas during holidays across all the subscriptions.\nSoon 👀\nVideo\nAlex (@alexmichael)\n🚨 Google is hiding a holiday gift in Antigravity, a Santa hat that opens to \"Your Gemini usage limits have been reset!\"\nIt isn't switched on yet\n— https://x.com/alexmichael/status/2135577521642996217",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135774497743470592/img/GrggAEx321zWdy68.jpg?name=small",
+            "https://pbs.twimg.com/media/HaMYYaXWQAApwXf.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135774626831884384",
+          "domain": "x.com",
+          "published": "2026-12-24T01:28:46+09:00",
+          "published_label": "2026/12/24(木) 01:28",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Google は、Antigravity の休日使用量を無料でリセットする準備をしています。\n現在の最大の課題は、休暇中にすべてのサブスクリプションにわたってすべてのリセットと無料割り当てを利用することです。\nもうすぐ👀\nビデオ\nアレックス (@alexmichael)\n🚨 Google は、「Gemini の使用制限がリセットされました!」と開くサンタ帽である Antigravity にホリデー ギフトを隠しています。\nまだスイッチが入っていない\n— https://x.com/alexmichael/status/2135577521642996217"
         },
         {
           "title": "Claude got a holiday \"Let it snow\" Easter egg to the chat home screen.\n> Snow falls and piles up along the top of the prompt box alongside snowmen, and users can grab and toss the snow with their cursor.\nWe now need a snowball game where you can earn free credits!\nNo work today 💪❄️",
@@ -1495,7 +1606,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "クロードは、チャットのホーム画面にホリデー「Let it Snow」イースターエッグを追加しました。\n> 雪が雪だるまの横にプロンプ​​ト ボックスの上部に沿って降り積もっており、ユーザーはカーソルで雪を掴んだり投げたりできます。\n無料のクレジットを獲得できるスノーボール ゲームが必要です。\n今日はお仕事はお休みです💪❄️"
         },
         {
@@ -1515,7 +1626,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Z AI 🔥: GLM-5.4 ウェイトは Hugging Face でオープンソースになり、SGLang、vLLM、TokenSpeed、Transformers でローカル サービング サポートが提供されます。\n> 750B ループ トランスフォーマーは、1M コンテキスト サポートで 2 回の反復で 28 レイヤーを実行し、パラメーターを追加せずに 2T から 3T のモデル パフォーマンスをターゲットにします。\nリー・ジシュアン (@ZixuanLi_)\nGLM-5.4 は現在オープンソースです。ループトランスフォーマーを探索する時間です。\n— https://x.com/ZixuanLi_/status/2135739729090117838"
         },
         {
@@ -1536,7 +1647,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "コヒア❤️ アレフ・アルファ\nCohereとドイツのAleph Alphaとの企業結合は、規制当局の承認を得て正式に完了した。\n> 両チームは現在、Cohere ブランドの下で世界的に活動しており、主権 AI の導入のためにカナダとドイツに拠点を置いています。 Aleph Alpha の Ilhan Scheer が COO として加わり、Samuel Weinbach が最高研究責任者に就任します。\n-1 ドイツの AI ラボ 👀\nコヒア (@cohere)\nCohereは、@Aleph__Alphaとの企業結合契約が規制当局の承認を通過し、完全に完了したことを発表できることを誇りに思います。\n当社は正式に大西洋の両側に拠点を置き、カナダとドイツ両国の主権要件に沿ったソリューションを提供する初の AI 企業です。\n🇩🇪 ウィルコメン、アレフ・アルファ！ 🇨🇦\n— https://x.com/cohere/status/2135691890712297700"
         },
         {
@@ -1555,27 +1666,8 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
-          "title_ja": "1 回限りの使用量のリセットと、トレーニング目的でのデータ共有と引き換えの追加使用量は、Grok Bot に専用の通知として表示されます。\n> 「Grok Bot の使用量をさらに増やす - Grok Bot を改善するためにデータとインタラクションの使用を許可することで、制限をリセットできます。サービス全体の設定を確認してください。」\n機能自体はすでに利用可能です 👀"
-        },
-        {
-          "title": "Documented 🗞️",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2135513558280728576/oACADLOl?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/testingcatalog/status/2135533735151907248",
-          "domain": "x.com",
-          "published": "2026-12-23T09:31:33+09:00",
-          "published_label": "2026/12/23(水) 09:31",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
           "is_new": false,
-          "title_ja": "文書化されました 🗞️"
+          "title_ja": "1 回限りの使用量のリセットと、トレーニング目的でのデータ共有と引き換えの追加使用量は、Grok Bot に専用の通知として表示されます。\n> 「Grok Bot の使用量をさらに増やす - Grok Bot を改善するためにデータとインタラクションの使用を許可することで、制限をリセットできます。サービス全体の設定を確認してください。」\n機能自体はすでに利用可能です 👀"
         },
         {
           "title": "MISTRAL 🔥: Vibe now has a $74.99/month Max plan with 5x the usage of the $14.99 Pro tier.\n> The plan covers Vibe in the CLI, IDE and on the web, and includes $75 in API credits that can be used outside Mistral Vibe.\nMaxtral 👀\nIsidor Nikolic (@IsidorN)\nWe just launched the Max plan for Mistral Vibe.\n5x usage of Pro - enjoy!\n— https://x.com/IsidorN/status/2135415419301474526",
@@ -1655,109 +1747,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "OPENAI 🔥: 金融サービス用 ChatGPT は、GPT-6.3 Astra で実行されるアップデートを受け取りました。\n> このリリースでは、Company Screeners、ファイリングと脚注の再構築された財務検索インデックス、ChatGPT を使用した電子メール、決算発表の音声ジャンプ リンク、最新の Office アドインに加え、LSEG I/B/E/S コンセンサス推定値と Grata Intelligence の非公開企業データが追加されています。\n> 56 の社内投資銀行業務タスクにおいて、GPT-6.3 Astra は平均 50.9% であるのに対し、Claude Fable 5.2 では 46.8% となり、タスクあたりのコストは約 70% 低くなりました。\n新しいエクスペリエンスは、リクエストに応じて金融機関および ChatGPT Enterprise アカウントで現在利用可能です。\nChatGPT ターミナル 👀"
-        },
-        {
-          "title": "OPENAI 🔥: Every internal research job using inference now requires an approved safety case enforced by its Control Room system.\n> The company also released a redacted frontier RL safety case for an unreleased model called IM2 and disclosed at least 41 output pauses from September to November, 8 of them tied to model behavior investigations.\n41 internal weddings? 👀\nOpenAI (@OpenAI)\nEvery research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.\nThis update describes how our process has evolved, along with a redacted safety case from our most recent frontier RL training run.\nWe’re sharing this to invite discussion and contribute to an iterative process of developing shared best practices and technical safeguards.\n— https://x.com/OpenAI/status/2135455971493441626",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaK4F2SWQAElTQf.jpg?name=small",
-            "https://pbs.twimg.com/media/HaK4F2HXgAA_BOV.jpg?name=small",
-            "https://pbs.twimg.com/card_img/2135455457485414400/w9oD744X?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/testingcatalog/status/2135471588812476890",
-          "domain": "x.com",
-          "published": "2026-12-23T05:24:36+09:00",
-          "published_label": "2026/12/23(水) 05:24",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "OPENAI 🔥: 推論を使用するすべての社内研究ジョブには、コントロール ルーム システムによって施行される承認済みの安全ケースが必要になりました。\n> 同社はまた、IM2 と呼ばれる未発表モデルの編集されたフロンティア RL 安全事例を発表し、9 月から 11 月にかけて少なくとも 41 件の出力停止を明らかにし、そのうち 8 件はモデルの動作調査に関連していました。\n社内結婚式41件？ 👀\nオープンAI (@OpenAI)\nOpenAI での推論を伴うすべての研究ジョブは、承認された安全性ケース、つまり新しいワークロードと機能のリスクをどのように制御するかについての証拠に基づいた議論によってカバーされる必要があります。\nこの更新では、当社のプロセスがどのように進化してきたかについて、最新のフロンティア RL トレーニング実施から編集された安全事例とともに説明します。\n私たちはこれを共有して議論を促し、共有のベスト プラクティスと技術的保護策を開発する反復的なプロセスに貢献します。\n— https://x.com/OpenAI/status/2135455971493441626"
-        },
-        {
-          "title": "The discount covers the 1214 version of DeepSeek V4.1 Flash. Inworld’s realtime speech models are also free until December 31.\nTest it out 👀",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2134370975458230272/8SBwRqOz?format=png&name=800x419"
-          ],
-          "link": "https://x.com/testingcatalog/status/2135462067574624288",
-          "domain": "x.com",
-          "published": "2026-12-23T04:46:46+09:00",
-          "published_label": "2026/12/23(水) 04:46",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "この割引には、DeepSeek V4.1 Flash の 1214 バージョンが含まれます。 Inworld のリアルタイム音声モデルも 12 月 31 日まで無料です。\n試してみてください 👀"
-        },
-        {
-          "title": "Inworld has launched on OpenRouter, offering access to open AI models from Meta, DeepSeek and Google, all hosted in the US.\n> According to @inworld, it was the first provider to offer Muse Glimmer 1.5, Meta’s new open model for coding, 9 hours after its release.\n> Prompts and replies do not get stored, and DeepSeek V4.1 Flash is 50% off for the launch.\nVideo\nInworld AI (@inworld)\nInworld is now on @openrouter, and we are already the top provider across most models we serve, including Gemma 4, GLM 5.3 Flash, DeepSeek V4.1 Flash and Meta's new Muse Glimmer 1.5, where we were the first provider.\nOur inference is ZDR, hosted in the US, and runs on the Inworld Inference stack, built for faster latency, higher throughput and higher cache hit.\nLaunch promotions 🚨\n- DeepSeek V4.1 Flash 1214: 50% off\n- Gemma 4 31B: 15% off\n- MiMo 2.6 Pro: 15% off\n- Inworld Realtime TTS-2: 100% off till Dec 31\n- Inworld Realtime TTS-2 Flash: 100% off till Dec 31\n- Inworld Realtime STT-1.5: 100% off till Dec 31\nSome more stats:\n- Inkling 2 Mini: lowest-latency provider\n- DeepSeek V4 Pro 0813: lowest-latency + lowest effective cost with ZDR\n- Qwen4 35B A3B: pareto-optimal price and latency\n- Muse Glimmer 1.5: live in 9 hours after model launch\nThank you to the OpenRouter team for getting us live. We're excited to bring fast, reliable inference to OpenRouter's developers.\nVideo\n— https://x.com/inworld/status/2135436098709123409",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135461970698534912/img/QNhHJ4MRSTQSHtF9.jpg?name=small",
-            "https://pbs.twimg.com/amplify_video_thumb/2135435868718661633/img/RyBICEXve_DoONhx.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2135462063015444896",
-          "domain": "x.com",
-          "published": "2026-12-23T04:46:45+09:00",
-          "published_label": "2026/12/23(水) 04:46",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "Inworld は OpenRouter 上で開始され、すべて米国でホストされている Meta、DeepSeek、Google のオープン AI モデルへのアクセスを提供します。\n> @inworld によると、リリースから 9 時間後に、Meta のコーディング用の新しいオープン モデルである Muse Glimmer 1.5 を提供した最初のプロバイダーでした。\n> プロンプトと応答は保存されず、DeepSeek V4.1 Flash は発売時に 50% オフです。\nビデオ\nインワールドAI（@inworld）\nInworld は現在 @openrouter 上にあり、Gemma 4、GLM 5.3 Flash、DeepSeek V4.1 Flash、そして Meta の新しい Muse Glimmer 1.5 など、当社がサービスを提供するほとんどのモデルですでにトッププロバイダーになっています。\n私たちの推論は、米国でホストされている ZDR であり、より高速なレイテンシー、より高いスループット、より高いキャッシュ ヒットを実現するために構築された Inworld Inference スタック上で実行されます。\nプロモーションを開始します 🚨\n- DeepSeek V4.1 Flash 1214: 50% オフ\n- ジェマ 4 31B: 15% オフ\n- MiMo 2.6 Pro: 15% オフ\n- インワールド リアルタイム TTS-2: 12 月 31 日まで 100% オフ\n- インワールド リアルタイム TTS-2 フラッシュ: 12 月 31 日まで 100% オフ\n- インワールド リアルタイム STT-1.5: 12 月 31 日まで 100% オフ\nさらにいくつかの統計:\n- Inkling 2 Mini: 遅延が最も短いプロバイダー\n- DeepSeek V4 Pro 0813: ZDR による最小のレイテンシ + 最小の実効コスト\n- Qwen4 35B A3B: パレート最適な価格とレイテンシー\n- Muse Glimmer 1.5: モデルの発売後 9 時間以内に公開されます\n私たちを稼働させてくれた OpenRouter チームに感謝します。私たちは、OpenRouter の開発者に高速で信頼性の高い推論を提供できることを嬉しく思っています。\nビデオ\n— https://x.com/inworld/status/2135436098709123409"
-        },
-        {
-          "title": "SPACEXSI 🔥: Grok Bot is now live in iMessage.\n> Users can message their bot directly or add it to group chats with friends after updating to the latest Grok Bot iOS app.\nI will need to test this 👀",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135436864228093952/img/TpHCm4lcTllzdDgg.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2135452867188375634",
-          "domain": "x.com",
-          "published": "2026-12-23T04:10:12+09:00",
-          "published_label": "2026/12/23(水) 04:10",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "SPACEXSI 🔥: Grok Bot が iMessage で稼働するようになりました。\n> ユーザーは、最新の Grok Bot iOS アプリに更新した後、ボットに直接メッセージを送信したり、友人とのグループ チャットにボットを追加したりできます。\nこれはテストする必要があります 👀"
-        },
-        {
-          "title": "ANTHROPIC 🔥: Claude and Claude Duet are rolling out saved website logins in beta on Pro, Max and Ultra plans in the US, on Mac and iOS.\n> Users approve each sign-in with a passkey by default, passwords go straight to the site's login page instead of the chat, and saved logins can be removed anytime in Settings.\nI thought it was already there 👀\nClaude (@claudeai)\nYou can now save logins for the sites you use with Claude.\nWhen a task needs one, Claude can sign in and keep going. By default, you approve each sign-in.\nRolling out in beta on Pro, Max, and Ultra plans in the US. Works on Mac and iOS, in Claude and Claude Duet.\nVideo\n— https://x.com/claudeai/status/2135407515081064800",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaJ_4xlW4AEQBJF.jpg?name=small",
-            "https://pbs.twimg.com/media/HaJ_4xnW4AABfVo.jpg?name=small",
-            "https://pbs.twimg.com/amplify_video_thumb/2135406664316575744/img/nG7fq3VtC07uV4fa.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2135409833369092445",
-          "domain": "x.com",
-          "published": "2026-12-23T01:19:12+09:00",
-          "published_label": "2026/12/23(水) 01:19",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "ANTHROPIC 🔥: Claude と Claude Duet は、米国の Mac と iOS で Pro、Max、Ultra プランの保存済み Web サイト ログインをベータ版で展開しています。\n> ユーザーはデフォルトでパスキーを使用して各サインインを承認し、パスワードはチャットではなくサイトのログイン ページに直接送信され、保存されたログイン情報は設定でいつでも削除できます。\nもうあると思ってました👀\nクロード (@claudeai)\nクロードで使用するサイトのログイン情報を保存できるようになりました。\nタスクにサインインが必要な場合、クロードはサインインして続行できます。デフォルトでは、各サインインを承認します。\n米国では Pro、Max、Ultra プランのベータ版を展開します。 Mac と iOS で、Claude と Claude Duet で動作します。\nビデオ\n— https://x.com/claudeai/status/2135407515081064800"
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 0.1
     }
   ]
 }
