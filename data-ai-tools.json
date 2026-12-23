@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T16:11:16+09:00",
-  "generated_at_label": "2026/12/23 16:11 JST",
+  "generated_at": "2026-12-24T00:46:35+09:00",
+  "generated_at_label": "2026/12/24 00:46 JST",
   "title": "AI新着 監視ボード",
   "total": 90,
   "sources": [
@@ -30,6 +30,25 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "今年、皆さんは OpenRouter を使って素晴らしいものをいくつか構築しました。\n一緒に、956 のモデルと 128 のプロバイダーに 3.2 京のトークンを送信しました。これは昨年の 27 倍の量です。 🤯\nこれを記念して、私たちはあなた自身の世界を構築しました。\nで自分のランキングを調べて、順位を確認してください。"
+        },
+        {
+          "title": "Article\nHow to make movies with Claude and OpenRouter",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaO3oSragAAUR6r.jpg?name=small"
+          ],
+          "link": "https://x.com/OpenRouter/status/2135752791746547870",
+          "domain": "x.com",
+          "published": "2026-12-24T00:02:00+09:00",
+          "published_label": "2026/12/24(木) 00:02",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "記事\nClaude と OpenRouter を使ってムービーを作成する方法"
         },
         {
           "title": "Batch pipelines no longer need custom polling loops or provider-specific file formats.\nSince beta, we shipped:\n- Signed webhooks via callback_url on completion, failure, expiry, or cancellation\n- Cursor-paginated normalized results via GET /api/v1/batches/{id}/results\n- Mid-run cancellation (POST /api/v1/batches/{id}/cancel, rolling out per org). Whether you get finished rows back depends on the provider, and finished requests are still charged\n- Batch deletion with upstream cleanup (DELETE /api/v1/batches/{id})\n- Multimodal inputs (files, audio, public image and YouTube URLs) plus bulk image generation and speech-to-text outputs",
@@ -276,28 +295,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "OpenRouter 全体で、Auto Router と Auto Code のプロンプト トークンの 90% がキャッシュから読み取られるため、ルーティングのコスト効率が高くなります。\nすべてのモデルの選択では、ガードレール、ZDR、BYOK 設定が考慮されます。ビジネス プランとエンタープライズ プランで利用できます。\nドキュメント:"
-        },
-        {
-          "title": "Auto Router is now available with US In-Region Routing.\nSet your model to openrouter/auto or openrouter/auto-code on  The router picks the optimal model for quality and cost from 157 US-hosted LLMs. Both routing and inference run exclusively in the US.",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135095464500637696/img/h91DGsGa2i8pVg45.jpg?name=small"
-          ],
-          "link": "https://x.com/OpenRouter/status/2135095482070577561",
-          "domain": "x.com",
-          "published": "2026-12-22T04:30:05+09:00",
-          "published_label": "2026/12/22(火) 04:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "自動ルーターが米国地域内ルーティングで利用できるようになりました。\nモデルを openrouter/auto または openrouter/auto-code on に設定します。ルーターは、米国でホストされている 157 の LLM から品質とコストの最適なモデルを選択します。ルーティングと推論はどちらも米国内でのみ実行されます。"
         }
       ],
-      "elapsed": 0.1
+      "elapsed": 0.3
     },
     {
       "id": "x_opencode",
@@ -574,7 +574,7 @@
           "title_ja": "MetaのMuse Ember 1.1がOpenCodeで利用可能になりました。\nエージェント型コーディングタスク向けに構築された軽量モデル。12月15日深夜0時まで無料"
         }
       ],
-      "elapsed": 0.1
+      "elapsed": 0.4
     },
     {
       "id": "x_aimirai46487",
@@ -587,47 +587,33 @@
       "count": 15,
       "items": [
         {
-          "title": "■引用元\nSakana AI (@SakanaAILabs)\nFugu Max v2が、Sakana ChatとSakana AIアプリでも使えるようになりました🐡\nSakana Codeと同時に公開した、最新のオーケストレーションモデルです。API に続き、ブラウザとスマホからも無料でお試しいただけます。チャットの回答はさらに賢く、速く。進化したFugu Maxを、ぜひ体感してください。\nSakana AIアプリ：\nSakana Chat：\n— https://x.com/SakanaAILabs/status/2135567318331556184",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/AIMIRAI46487/status/2135591811917942860",
-          "domain": "x.com",
-          "published": "2026-12-23T13:22:19+09:00",
-          "published_label": "2026/12/23(水) 13:22",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "Sakana AIは、最新AIモデル「Fugu Max v2」が、Sakana ChatとSakana AIアプリで無料で利用できるようになったと発表しました。\nこのモデルは、従来よりも回答の精度や応答速度が向上しています。",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/AIMIRAI46487/status/2135591735015477751",
-          "domain": "x.com",
-          "published": "2026-12-23T13:22:01+09:00",
-          "published_label": "2026/12/23(水) 13:22",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "■引用元\nClaudeDevs (@ClaudeDevs)\n.@maxleiter built this snowboarding game with Claude Opus 5.6, using code and 3D software. You don’t need 5.6 to use the camera or mic in your own artifacts.\nVideo\n— https://x.com/ClaudeDevs/status/2135482570972250416",
+          "title": "Z a.iの最新AIモデル「GLM-5.4」がオープンウェイト化されました。\nZixuan Li (@ZixuanLi_)\nGLM-5.4 is now open-source. Time to explore the Loop Transformer.\n— https://x.com/ZixuanLi_/status/2135739729090117838",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135481892715495424/img/XaMJg4NpUSKiK5DS.jpg?name=small"
+            "https://pbs.twimg.com/card_img/2133893110380040192/NSZhvjuG?format=png&name=800x419"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135591620770926773",
+          "link": "https://x.com/AIMIRAI46487/status/2135751042700833139",
           "domain": "x.com",
-          "published": "2026-12-23T13:21:34+09:00",
-          "published_label": "2026/12/23(水) 13:21",
+          "published": "2026-12-23T23:55:03+09:00",
+          "published_label": "2026/12/23(水) 23:55",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "■引用元\nIdeogram (@ideogram_ai)\nIntroducing Ideogram 4.6 Layerize: the most precise image layerization.\nUnlike existing methods, we built Layerize to scale creative production: fast, affordable, best reconstruction, clean backgrounds, and editable text.\nNow in the Ideogram App, API, and launch partners.\nVideo\n— https://x.com/ideogram_ai/status/2135427900052475940",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135427340821835776/img/NgkuLLW8B8acRyCG.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2135750970177114375",
+          "domain": "x.com",
+          "published": "2026-12-23T23:54:46+09:00",
+          "published_label": "2026/12/23(水) 23:54",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -635,18 +621,18 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "■引用元\nクロードデヴス (@ClaudeDevs)\n.@maxleiter は、コードと 3D ソフトウェアを使用して、Claude Opus 5.6 でこのスノーボード ゲームを構築しました。独自のアーティファクトでカメラやマイクを使用するのに 5.6 は必要ありません。\nビデオ\n— https://x.com/ClaudeDevs/status/2135482570972250416"
+          "title_ja": "■引用元\nイデオグラム (@ideogram_ai)\nIdeogram 4.6 Layerize の紹介: 最も正確な画像レイヤー化。\n既存の方法とは異なり、私たちはクリエイティブな制作をスケールするために Layerize を構築しました。高速、手頃な価格、最良の再構築、きれいな背景、編集可能なテキストです。\n現在、Ideogram アプリ、API、およびローンチパートナーが提供されています。\nビデオ\n— https://x.com/ideogram_ai/status/2135427900052475940"
         },
         {
-          "title": "AIチャット「Claude」のartifacts機能で、カメラとマイクを使えるようになりました。体の動きに反応したり、声に応えたり、音楽に合わせて動いたりするアプリなどを作れます。\nClaudeのWebブラウザ版とデスクトップアプリで利用可能です。",
+          "title": "Ideogramは、画像を高精度にレイヤー分割できるAIツール「Ideogram 4.6 Layerize」を公開しました(Ideogramの公式で有料ユーザーが利用可能、APIでも公開)。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135481892715495424/img/XaMJg4NpUSKiK5DS.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2135427340821835776/img/NgkuLLW8B8acRyCG.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135591600361517154",
+          "link": "https://x.com/AIMIRAI46487/status/2135750940691185970",
           "domain": "x.com",
-          "published": "2026-12-23T13:21:29+09:00",
-          "published_label": "2026/12/23(水) 13:21",
+          "published": "2026-12-23T23:54:39+09:00",
+          "published_label": "2026/12/23(水) 23:54",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -656,51 +642,15 @@
           "is_new": true
         },
         {
-          "title": "JFrogとVercelは、AIエージェント向けスキルの配布サイト「skills .sh」を狙った大規模なサイバー攻撃を報告しました。\n正規のスキルを装った悪意あるスキルが配信され、ブラウザのパスワードや暗号資産ウォレットの情報を盗み出すマルウェアを配布していたということです。",
+          "title": "■引用元\nFigure (@Figure_robot)\nToday we're introducing The Loop.\nIt's the largest research facility of its kind for real-world reinforcement learning at fleet scale.\nTo build a truly general-purpose humanoid, robots need interact with the physical world, and learn from experience, the same way humans do.\nInside The Loop, 400 F.03 robots run fully autonomously on an everyday household task. Every 5 minutes, the whole fleet uploads its successes and failures. We fine-tune our largest models on that data and push the updated policy back to all 400 robots over the air.\nIf we find the right recipe for 400 robots in one building, it may be the right recipe for 400 robots in 400 homes. And eventually, millions.\nVideo\n— https://x.com/Figure_robot/status/2135405145169047564",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2135327010792914944/7R51xbOX?format=jpg&name=800x419"
+            "https://pbs.twimg.com/amplify_video_thumb/2135403280939294721/img/xCf_G6YdCkxYRreM.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135591495285780654",
+          "link": "https://x.com/AIMIRAI46487/status/2135750573387587724",
           "domain": "x.com",
-          "published": "2026-12-23T13:21:04+09:00",
-          "published_label": "2026/12/23(水) 13:21",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "NVIDIA製の半導体がイランのドローンに搭載され、米軍への攻撃に利用されていたと報じられています。\n米国の輸出規制にもかかわらず、第三国を経由して密輸されたとみられています。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2135580102557904896/3EKO3Xgj?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2135590755498631547",
-          "domain": "x.com",
-          "published": "2026-12-23T13:18:08+09:00",
-          "published_label": "2026/12/23(水) 13:18",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "■引用元\nsamir (@_samirism)\na few dots updates\nfirst off, your dot can now take notes and work during meetings\nyou can ask questions privately as the meeting unfolds, and your dot can even get a head start on action items without you having to ask\nout to eligible business + enterprise users on mac\nVideo\n— https://x.com/_samirism/status/2135518574274134515",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135511575268413440/img/acS5_HtMz3omgXZo.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2135565850644193415",
-          "domain": "x.com",
-          "published": "2026-12-23T11:39:10+09:00",
-          "published_label": "2026/12/23(水) 11:39",
+          "published": "2026-12-23T23:53:11+09:00",
+          "published_label": "2026/12/23(水) 23:53",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -708,18 +658,18 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "■引用元\nサミール (@_samirism)\nいくつかの点の更新\nまず、ドットは会議中にメモを取ったり仕事をしたりできるようになりました\n会議の進行中に非公開で質問することができ、質問することなくアクションアイテムを有利にスタートさせることもできます。\nMac 上の対象となるビジネスおよびエンタープライズ ユーザーに提供\nビデオ\n— https://x.com/_samirism/status/2135518574274134515"
+          "title_ja": "■引用元\nフィギュア (@Figure_robot)\n今日はザ・ループを紹介します。\nこれは、フリート規模で現実世界の強化学習を行うこの種の研究施設としては最大です。\n真に汎用的なヒューマノイドを構築するには、ロボットも人間と同じように物理世界と対話し、経験から学習する必要があります。\nThe Loop 内では、400 台の F.03 ロボットが完全に自律的に動作し、日常の家事を行っています。 5 分ごとに、フリート全体が成功と失敗をアップロードします。そのデータに基づいて最大のモデルを微調整し、更新されたポリシーを 400 台のロボットすべてに無線でプッシュします。\n1 つの建物にある 400 台のロボットに適したレシピが見つかったら、それは 400 軒の家庭にある 400 台のロボットに適したレシピになる可能性があります。そして最終的には数百万人に。\nビデオ\n— https://x.com/Figure_robot/status/2135405145169047564"
         },
         {
-          "title": "OpenAIのAiエージェント「dots」で、会議中に議事録を作成したり、並行して作業を進めたりできるようになりました。\nこれらの機能は、Mac版のChatGPTで、対象のBusinessとEnterpriseユーザー向けに提供されています",
+          "title": "ロボット開発企業の「Figure」は、多数のロボットなどを活用し、現実世界で大規模な強化学習を行うための、同種の施設としては世界最大規模の研究施設「The Loop」を発表しました。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135511575268413440/img/acS5_HtMz3omgXZo.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2135403280939294721/img/xCf_G6YdCkxYRreM.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135565825562300840",
+          "link": "https://x.com/AIMIRAI46487/status/2135750506597544431",
           "domain": "x.com",
-          "published": "2026-12-23T11:39:04+09:00",
-          "published_label": "2026/12/23(水) 11:39",
+          "published": "2026-12-23T23:52:55+09:00",
+          "published_label": "2026/12/23(水) 23:52",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -729,15 +679,16 @@
           "is_new": true
         },
         {
-          "title": "■引用元\nArena.ai (@arena)\nDreamina Seedance 2.6 by ByteDance just landed the #2 spot in all three video Arenas: Text-to-Video, Image-to-Video and Video Edit! With this release, ByteDance is now the best Chinese lab across the Video Arena.\nCompared to Seedance 2.5, it scored:\n+96 pts in Text-to-Video (1487 pts at #8 → 1583 pts at #2)\n+74 pts in Image-to-Video (1497 pts at #6 → 1571 pts at #2)\n+34 pts in Video Edit (1409 pts at #4 → 1443 pts at #2)\nCongratulations to the team at ByteDance on this release!\n— https://x.com/arena/status/2135497836364218622",
+          "title": "■引用元\nClaude (@claudeai)\nClaude 3D Builds is now in beta. Describe an object, try it out in a simulation, then print it or build it yourself. Here’s what people are already making:\nA winged unicorn toy. Push it along, and the gears make its legs trot and its wings flap.\nVideo\nVideo\n— https://x.com/claudeai/status/2135497794446372898",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HaLPfYObgAEa_2N.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2135496167093850113/img/x4hpRrGxVgDLpvDR.jpg?name=small",
+            "https://pbs.twimg.com/amplify_video_thumb/2135496179995590656/img/lK_KyNJ2gZl0NHoE.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135565599329956339",
+          "link": "https://x.com/AIMIRAI46487/status/2135750428675731594",
           "domain": "x.com",
-          "published": "2026-12-23T11:38:10+09:00",
-          "published_label": "2026/12/23(水) 11:38",
+          "published": "2026-12-23T23:52:37+09:00",
+          "published_label": "2026/12/23(水) 23:52",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -745,18 +696,18 @@
           "origin": "",
           "priority": 0,
           "is_new": true,
-          "title_ja": "■引用元\nアリーナ.ai (@arena)\nByteDance の Dreamina Seedance 2.6 は、Text-to-Video、Image-to-Video、Video Edit の 3 つのビデオ アリーナすべてで第 2 位の座を獲得しました。このリリースにより、ByteDance はビデオ アリーナ全体で最高の中国語ラボになりました。\nSeedance 2.5 と比較した場合のスコアは次のとおりです。\nText-to-Video で +96 ポイント (8 位で 1487 ポイント → 2 位で 1583 ポイント)\nImage-to-Video で +74 ポイント (6 位で 1497 ポイント → 2 位で 1571 ポイント)\nビデオ編集で +34 ポイント (#4 で 1409 ポイント → #2 で 1443 ポイント)\nByteDance チームのこのリリースおめでとうございます!\n— https://x.com/arena/status/2135497836364218622"
+          "title_ja": "■引用元\nクロード (@claudeai)\nClaude 3D Builds は現在ベータ版です。オブジェクトを説明し、シミュレーションで試してから、印刷するか自分で構築します。人々がすでに作っているものは次のとおりです。\n翼のあるユニコーンのおもちゃ。それを押し進めると、歯車が脚を小走りにし、翼を羽ばたかせます。\nビデオ\nビデオ\n— https://x.com/claudeai/status/2135497794446372898"
         },
         {
-          "title": "Arenaは、AIモデルのテキスト→動画生成、画像→動画生成、動画編集能力を評価するランキングすべてで、バイトダンスの動画生成AIモデル「Dreamina Seedance 2.6」が2位にランクインしたと発表しました。",
+          "title": "Claudeに、3D生成ツールの「Claude 3D Builds」のベータ版が実装されています(有料ユーザー限定機能)。\n作りたいものを文章で伝えるだけで3Dモデルを生成し、動作を確認して3Dプリンターで出力したりできます。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/media/HaMNZwcbUAAu8fC.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2135496167093850113/img/x4hpRrGxVgDLpvDR.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135565525849919744",
+          "link": "https://x.com/AIMIRAI46487/status/2135750372543357352",
           "domain": "x.com",
-          "published": "2026-12-23T11:37:52+09:00",
-          "published_label": "2026/12/23(水) 11:37",
+          "published": "2026-12-23T23:52:23+09:00",
+          "published_label": "2026/12/23(水) 23:52",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -766,13 +717,34 @@
           "is_new": true
         },
         {
-          "title": "国立情報学研究所は、自然な日本語の音声対話が可能なAIモデル「LLM-jp-Moshi-v1.1」をオープンウェイトで公開しました。\n前のモデルよりも会話の流れを理解する能力が向上したほか、テキストで会話の話題を指定できるようになりました。\nLLM-jp (@llm_jp)\n同時双方向日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開！\n相づちや割り込みに対応し、人間同士の会話に近い自然な音声対話を目指すモデルです。従来モデルより話題追従性が向上しました。\n詳細・デモ動画はこちら\n#LLMjp #LLMC\n— https://x.com/llm_jp/status/2135272503111290884",
+          "title": "■引用元\nCognition (@cognition)\nDevin is now on iOS ⛷️\nDevin runs on its own computer, so it keeps working when you:\n▪️ Close your laptop\n▪️ Lose service\n▪️ Drop into a black diamond\nVideo\n— https://x.com/cognition/status/2135408967232991441",
           "summary": "",
-          "images": [],
-          "link": "https://x.com/AIMIRAI46487/status/2135565226716369299",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135406305808388096/img/u_73fIgMCN-JUOy6.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2135750312170553361",
           "domain": "x.com",
-          "published": "2026-12-23T11:36:41+09:00",
-          "published_label": "2026/12/23(水) 11:36",
+          "published": "2026-12-23T23:52:09+09:00",
+          "published_label": "2026/12/23(水) 23:52",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "■引用元\n認知 (@cognition)\nDevin が iOS に登場しました ⛷️\nDevin は独自のコンピューター上で実行されるため、次の場合でも動作し続けます。\n▪️ラップトップを閉じます\n▪️サービスを失う\n▪️黒いダイヤモンドに落とし込む\nビデオ\n— https://x.com/cognition/status/2135408967232991441"
+        },
+        {
+          "title": "Cognitionは、自律型のAIソフトウェアエンジニア「Devin」のiOSアプリを公開しました。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135406305808388096/img/u_73fIgMCN-JUOy6.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2135750291542966774",
+          "domain": "x.com",
+          "published": "2026-12-23T23:52:04+09:00",
+          "published_label": "2026/12/23(水) 23:52",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -782,81 +754,115 @@
           "is_new": true
         },
         {
-          "title": "■引用元\nBlack Forest Labs (@bfl_ai)\nFLUX Video Upscaler V2 is live.\n- Significantly better quality\n- Finer detail, clearer text, fewer artifacts\n- 480p to 4K in one pass, up to 5× in Creative\n- Clips up to 60s, up from 20s\n- Original frame rate up to 30 fps\n- Up to 2× faster in Precise (20s at 4K)\nSame price as V1.\nVideo\n— https://x.com/bfl_ai/status/2135413255208136801",
+          "title": "Meta(Facebook Japan)は、AIエージェント「Muse」が、freee、HIS、一休.com、NEWT、アソビュー！、STORES、TimeTreeの7社のサービスと新たに連携すると発表しました。\nコネクター機能を通じて、Museから各サービスを利用できるようになります。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135405813824892929/img/IirhjmaSWz-9frzT.jpg?name=small"
+            "https://pbs.twimg.com/card_img/2135637837458681856/tv9-zaxC?format=jpg&name=800x419"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135524743315161157",
+          "link": "https://x.com/AIMIRAI46487/status/2135669996533805363",
           "domain": "x.com",
-          "published": "2026-12-23T08:55:49+09:00",
-          "published_label": "2026/12/23(水) 08:55",
+          "published": "2026-12-23T18:33:00+09:00",
+          "published_label": "2026/12/23(水) 18:33",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "■引用元\nBlack Forest Labs (@bfl_ai)\nFLUX ビデオ アップスケーラー V2 がリリースされました。\n- 品質が大幅に向上\n- より細かいディテール、より明確なテキスト、より少ないアーティファクト\n- 1 パスで 480p から 4K、クリエイティブでは最大 5 倍\n- 20 秒から最大 60 秒までのクリップ\n- 最大 30 fps のオリジナル フレーム レート\n- Precise で最大 2 倍高速 (4K で 20 秒)\nV1と同価格です。\nビデオ\n— https://x.com/bfl_ai/status/2135413255208136801"
+          "is_new": true
         },
         {
-          "title": "Black Forest Labsは、動画の高解像度化AIモデルの最新版「FLUX Video Upscaler V2」を公開しました(FLUX Studioでお試し可)。\n映像の品質や処理速度が向上し、最大60秒の動画を480pから4Kに高解像度化できます。",
+          "title": "Googleは、日本の映像制作やゲーム、芸術分野における生成AIの活用事例と、クリエイターの権利保護に向けた取り組みを公開しました。\nTBSでは、ドラマ・映画シリーズ「VIVANT」の制作に動画生成AI「Veo」などを活用しています。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135405813824892929/img/IirhjmaSWz-9frzT.jpg?name=small"
+            "https://pbs.twimg.com/card_img/2135632531236208641/q0n4mQCK?format=jpg&name=800x419"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135524707399278626",
+          "link": "https://x.com/AIMIRAI46487/status/2135669869962318167",
           "domain": "x.com",
-          "published": "2026-12-23T08:55:41+09:00",
-          "published_label": "2026/12/23(水) 08:55",
+          "published": "2026-12-23T18:32:30+09:00",
+          "published_label": "2026/12/23(水) 18:32",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
-          "title": "■引用元\nBionic (@bionic)\nIntroducing Bionic for iOS.\nRun your agents from anywhere you are.\nVideo\n— https://x.com/bionic/status/2135462592231727417",
+          "title": "経済産業省は、製造業や介護、災害対応、原発の廃炉などでのフィジカルAIの活用に向け、AI基盤モデルの開発に2027年度予算で8577億円を充てる方針を明らかにしました。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135460581293342720/img/OzRvn8SDIQd1h-hW.jpg?name=small"
+            "https://pbs.twimg.com/card_img/2133730184918413312/VusvKayb?format=jpg&name=800x419"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135524521994256623",
+          "link": "https://x.com/AIMIRAI46487/status/2135669773602365872",
           "domain": "x.com",
-          "published": "2026-12-23T08:54:56+09:00",
-          "published_label": "2026/12/23(水) 08:54",
+          "published": "2026-12-23T18:32:07+09:00",
+          "published_label": "2026/12/23(水) 18:32",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "■引用元\nバイオニック (@bionic)\niOS 向け Bionic の紹介。\nどこにいてもエージェントを実行できます。\nビデオ\n— https://x.com/bionic/status/2135462592231727417"
+          "is_new": true
         },
         {
-          "title": "AIエージェント「Bionic」のiOS版が公開され、iPhoneやiPadで利用できるようになりました。\nデスクトップ版のBionicなどと連携することで、場所を問わずAIエージェントを実行・操作できます。",
+          "title": "音楽ナタリーは、読者投票企画でAIエージェントによる代理投票が疑われる回答を確認したとして、AIによる投票を禁止すると発表しました。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135460581293342720/img/OzRvn8SDIQd1h-hW.jpg?name=small"
+            "https://pbs.twimg.com/card_img/2135554786330288129/IQHmlAcl?format=jpg&name=800x419"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135524484635660579",
+          "link": "https://x.com/AIMIRAI46487/status/2135669679708573764",
           "domain": "x.com",
-          "published": "2026-12-23T08:54:47+09:00",
-          "published_label": "2026/12/23(水) 08:54",
+          "published": "2026-12-23T18:31:45+09:00",
+          "published_label": "2026/12/23(水) 18:31",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
+        },
+        {
+          "title": "Googleの検索分析ツール「Google Search Console」がMCPに対応し、Webサイトへの検索流入の分析をAI(ChatGPTやClaude)に任せられるようになりました。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2135628231239725056/Z25EdQCN?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2135669608812294404",
+          "domain": "x.com",
+          "published": "2026-12-23T18:31:28+09:00",
+          "published_label": "2026/12/23(水) 18:31",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "HeyGenは、AIエージェントに動画制作専用のコンピューターを提供する「HeyGen Computer」を発表しました。\nChatGPTのプラグインなどで提供されます(※ドラえもん動画の権利周りが気になります)。\nHeyGen (@HeyGen)\ngive your agent a computer custom-built to make videos\nintroducing HeyGen Computer. it comes with:\n1. the world's leading models incl HeyGen's + HyperFrames in one place\n2. the lowest price in the market for Seedance 2.6\n3. a file system that keeps your work\n4. a memory of your preferences that grows with use\nconnect ChatGPT, Claude or any AI agent:\nVideo\n— https://x.com/HeyGen/status/2135423369830961229",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135413865299259397/img/f7pMmuj1iFHsXtYA.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2135669538922627326",
+          "domain": "x.com",
+          "published": "2026-12-23T18:31:11+09:00",
+          "published_label": "2026/12/23(水) 18:31",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.4
     },
     {
       "id": "x_kimmonismus",
@@ -888,6 +894,141 @@
           "title_ja": "@satyanadella に直接会うのはいつもとても嬉しいです。\nAI時代を推進する現代の最も重要な人物の1人。"
         },
         {
+          "title": "Reading @bshlgrs substack right now. And its stunning how much better Ahtropics internal Model 7 is, even without any reasoning. Read that carefully:\n\"-Get full marks on every problem of the December 2026 Putnam.\nDisprove a conjecture that human mathematicians only resolved in November.\n-Given the relevant parts of a popular text editor’s code, write a working multi-step exploit that escaped the editor’s sandbox, in 40 out of 40 tries.\n-Read a sentence or two from an alignment evaluation, with no other context, and say what is being tested\"\nAll that at no-CoT. And after yesterdays METR report from inside Anthropic I honestly cant imagine any longer how 2027 will unfold.",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaORTXwWEAAa3K2.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2135744742868836358",
+          "domain": "x.com",
+          "published": "2026-12-23T23:30:01+09:00",
+          "published_label": "2026/12/23(水) 23:30",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "現在 @bshlgrs サブスタックを読んでいます。そして、たとえ理屈抜きでも、Ahtropics 内部モデル 7 がどれほど優れているかは驚くべきことです。それを注意深く読んでください:\n\" - 2026 年 12 月のパトナムのすべての問題で満点を獲得してください。\n人間の数学者が 11 月になって初めて解決した推測を反証します。\n- 一般的なテキスト エディターのコードの関連部分を考慮して、40 回の試行のうち 40 回でエディターのサンドボックスを回避できる、機能するマルチステップ エクスプロイトを作成します。\n- 他の文脈を含めずに、アライメント評価から 1 ～ 2 文を読み、何がテストされているかを述べます。」\nこれらすべてをCoTなしで実行できます。そして昨日のアンスロピック内部からのMETRの報告を受けて、正直、2027年がどのように展開するのか、もう想像できません。"
+        },
+        {
+          "title": "GLM-5.4 uploaded to Huggingface. Looped transformer for everyone :) More open models is always welcome!\n(I know Inkling 2 Mini is also a looped transformer ;)\nZixuan Li (@ZixuanLi_)\nGLM-5.4 is now open-source. Time to explore the Loop Transformer.\n— https://x.com/ZixuanLi_/status/2135739729090117838",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaOtdk7WsAAYPIY.jpg?name=small",
+            "https://pbs.twimg.com/card_img/2133893110380040192/NSZhvjuG?format=png&name=800x419"
+          ],
+          "link": "https://x.com/kimmonismus/status/2135741678031863810",
+          "domain": "x.com",
+          "published": "2026-12-23T23:17:50+09:00",
+          "published_label": "2026/12/23(水) 23:17",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "GLM-5.4 が Huggingface にアップロードされました。誰でも使えるループトランス:) よりオープンなモデルはいつでも大歓迎です!\n(Inkling 2 Mini もループトランスであることは知っています ;)\nリー・ジシュアン (@ZixuanLi_)\nGLM-5.4 は現在オープンソースです。ループトランスフォーマーを探索する時間です。\n— https://x.com/ZixuanLi_/status/2135739729090117838"
+        },
+        {
+          "title": "Gemini 4 Neon 2 spotted! Neon remains one of the models I use on a daily basis. It only makes sense, then, for Google to keep the momentum going and release a new version to stay at the forefront.\nThe speed at which new models are currently being released is absolutely crazy. But im all in for it!\nStats Wire (@StatsWire)\nIs Google already working on Gemini 4 Neon 2?\nOur model tracker spotted an interesting identifier in Google Cloud on December 18:\n`gemini-4-neon-2-qcd`\nAfter analyzing over 9,000 historical quota snapshots, I found no equivalent Carbon 2, Argon 2 or Hydrogen 2 identifiers.\nInterestingly, Melvin Johnson also talked about further improving Neon in today's a16z interview.\nNo confirmed connection between the two yet.\nCould this be a refreshed Neon checkpoint or an entirely new model?\n— https://x.com/StatsWire/status/2135576298965872901",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaKej9RXIAA8e_b.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2135723598170267876",
+          "domain": "x.com",
+          "published": "2026-12-23T22:06:00+09:00",
+          "published_label": "2026/12/23(水) 22:06",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "ジェミニ4ネオン2を発見！ Neon は今でも私が日常的に使用しているモデルの 1 つです。したがって、Google がこの勢いを維持し、最前線に留まるために新しいバージョンをリリースするのは当然のことです。\n現在の新モデルのリリースのスピードは本当に異常です。でも、私はそれに全力で取り組んでいます！\n統計ワイヤー (@StatsWire)\nGoogle はすでに Gemini 4 Neon 2 に取り組んでいますか?\n私たちのモデル トラッカーは、12 月 18 日に Google Cloud で興味深い識別子を発見しました。\n「ジェミニ-4-ネオン-2-qcd」\n9,000 を超える過去のクォータ スナップショットを分析した結果、同等の Carbon 2、Argon 2、Hydrogen 2 識別子は見つかりませんでした。\n興味深いことに、Melvin Johnson 氏も、今日の a16z インタビューで Neon のさらなる改善について話しました。\n両者の関係はまだ確認されていません。\nこれは更新された Neon チェックポイントでしょうか、それともまったく新しいモデルでしょうか?\n— https://x.com/StatsWire/status/2135576298965872901"
+        },
+        {
+          "title": "My for you feed is full with vibe coded games. And frankly: most of them look good enough that I would give them a try.\nWhat we are witnessing is the explosion of creativity. The threadshold for game design nears 0. Everyone will be able to craft and design their own games just via prompting.\nNext year we will see an an order of magnitude more games uploaded to steam and other platforms. Its absolutely stunning if you remember how vibe coded games looked early 2026. And now we have fully functional, good looking games, polished within a few days ready to play.\nBesides intelligence explosion we will witness the explosion of creativity. Love it.",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2135704771843547417",
+          "domain": "x.com",
+          "published": "2026-12-23T20:51:11+09:00",
+          "published_label": "2026/12/23(水) 20:51",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "私の for you フィードは、バイブコード化されたゲームでいっぱいです。そして率直に言って、それらのほとんどは十分に優れているので、試してみることにします。\n私たちが目撃しているのは、創造性の爆発です。ゲーム デザインの糸口は 0 に近づきます。誰もがプロンプトを介して独自のゲームを作成し、デザインできるようになります。\n来年には、桁違いに多くのゲームが Steam やその他のプラットフォームにアップロードされるでしょう。 2026 年初頭にバイブコード化されたゲームがどのように見えたかを覚えているなら、これは本当に素晴らしいことです。そして今では、完全に機能し、見栄えの良いゲームが完成し、数日以内にプレイできるようになりました。\n知性の爆発に加えて、私たちは創造性の爆発を目撃するでしょう。大好きです。"
+        },
+        {
+          "title": "Security leaders are preparing for the possibility that they have less than six months to replace the encryption we all use today, Axios reports. \"OpenAI and Anthropic moved up their timelines from years out to the first half of 2027.\"\nMany of them thought they had years, Axios reports. Then Kaiyi Zhang, a postdoc at Tsinghua University in Beijing, used GPT-6.3 Astra to find new ways to attack the math behind it. One of them targets elliptic curve cryptography, which protects crypto transactions, private messages and software updates.\nEverything intensifies before end of year.\nAxios (@axios)\nScoop: New AI breakthroughs cut encryption's survival clock\n— https://x.com/axios/status/2135683380792463721",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaN6q3XWIAA2G2q.jpg?name=small",
+            "https://pbs.twimg.com/media/HaN6serWYAAIrZd.jpg?name=small",
+            "https://pbs.twimg.com/card_img/2135682065890676736/kJQJ6HDj?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/kimmonismus/status/2135685664200884693",
+          "domain": "x.com",
+          "published": "2026-12-23T19:35:16+09:00",
+          "published_label": "2026/12/23(水) 19:35",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Axios の報告によると、セキュリティリーダーたちは、今日私たち全員が使用している暗号化を置き換えるまでに 6 か月もかからない可能性に対して準備を進めているとのことです。 「OpenAI と Anthropic は、スケジュールを数年前から 2027 年前半に繰り上げました。」\nアクシオスの報告によると、彼らの多くはまだ何年も生きられると思っていたという。次に、北京の清華大学の博士研究員である Kaiyi Zhang 氏は、GPT-6.3 Astra を使用して、その背後にある数学を攻撃する新しい方法を見つけました。そのうちの 1 つは、暗号トランザクション、プライベート メッセージ、ソフトウェア アップデートを保護する楕円曲線暗号をターゲットとしています。\n年末を前にすべてが激化します。\nアクシオス (@axios)\nスクープ: 新しい AI の画期的な進歩により、暗号化の生存時計が短縮されました\n— https://x.com/axios/status/2135683380792463721"
+        },
+        {
+          "title": "Another highly interesting analysis. If this development and trajectory continues, we will be able to run Fable-5 like models locally on 48GB of ram on a MacBook Pro.\nFable 5, locally. No API, just energy cost.\nEpoch AI (@EpochAIResearch)\nRead @avery_yen’s full Data Insight and methodology:\n— https://x.com/EpochAIResearch/status/2135477140661637135",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaNSZC7XcAAuM2I.jpg?name=small",
+            "https://pbs.twimg.com/card_img/2135475695380013056/hJ3ARvf6?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/kimmonismus/status/2135673014553546836",
+          "domain": "x.com",
+          "published": "2026-12-23T18:45:00+09:00",
+          "published_label": "2026/12/23(水) 18:45",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "もう一つの非常に興味深い分析。この開発と軌道が続けば、MacBook Pro の 48GB RAM で Fable-5 のようなモデルをローカルで実行できるようになります。\n寓話5、ローカル。 API はなく、エネルギーコストのみです。\nエポックAI (@EpochAIResearch)\n@avery_yen の完全なデータ インサイトと方法論を読んでください。\n— https://x.com/EpochAIResearch/status/2135477140661637135"
+        },
+        {
+          "title": "God I love those breakthroughs: 7 people with paralyzed legs can move them again thanks to an implant in the spine. One of them had been paralyzed for 39 years.\nIt worked in every single participant, before they did any training! The implant sends a weak current into the spinal cord below the injury. That current can't move a muscle by itself, but while it's switched on, the brain's signals reach the legs again. 81% could move at least four of the six leg joints tested, according to the study in PNAS.\nDoctors used to assume that people with injuries this severe would never move their legs again. It looks like some of the wiring between brain and legs was still there the whole time.\nI think \"paralyzed for life\" is a diagnosis we will see disappear. Before 2027 even starts. Love it!",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaNFqs2XgAAw0XQ.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2135654146250305903",
+          "domain": "x.com",
+          "published": "2026-12-23T17:30:01+09:00",
+          "published_label": "2026/12/23(水) 17:30",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "神様、私はこうした画期的な進歩が大好きです。足が麻痺した 7 人の人々が、脊椎に埋め込まれたインプラントのおかげで、再び足を動かすことができるようになりました。そのうちの1人は39年間麻痺していた。\nトレーニングを始める前から、参加者全員に効果がありました。インプラントは損傷箇所の下の脊髄に微弱な電流を送ります。この電流だけでは筋肉を動かすことはできませんが、電流のスイッチが入っている間、脳の信号が再び脚に届きます。 PNASの研究によると、81%はテストされた6つの脚関節のうち少なくとも4つを動かすことができた。\n医師たちは、これほど重傷を負った人は二度と足を動かすことはないだろうと考えていました。どうやら脳と足の間の配線の一部がずっと残っていたようだ。\n「生涯麻痺」という診断名は、やがて消えることになると思います。 2027 年が始まる前に。大好きです！"
+        },
+        {
           "title": "",
           "summary": "",
           "images": [
@@ -903,7 +1044,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Jensen Huang says NVIDIA is going to be a frontier AI model company. And he wants to do it with open models.\nGiven the heated debate around Claude Opus 5.6 and the increasing censorship of closed models, the timing couldn’t be better.\nWe desperately need more frontier-level open models.",
@@ -921,7 +1062,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Jensen Huang 氏は、NVIDIA は最先端の AI モデル企業になるだろうと述べています。そして彼はそれをオープンモデルで実現したいと考えています。\nクロード オーパス 5.6 をめぐる激しい議論とクローズド モデルに対する検閲の増加を考えると、これ以上ないタイミングでした。\n私たちはもっとフロンティアレベルのオープンモデルを切実に必要としています。"
         },
         {
@@ -1018,145 +1159,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "さらに今後の予定: Anthropic は、Claude が執筆した暗号研究を公開しました。\n- ビットコイン: クロードは提案された量子耐性アップグレードを分析し、改善を提案しました。\n- Zcash: クロードは 12 の実験的なポスト量子ブロックチェーン設計を開発しました。\nクロード氏は、Zcash を「おそらくこれまでに導入された中で最も洗練された暗号」と呼んでいます。\nリポジトリはまだ 1 時間しか経っていません。"
-        },
-        {
-          "title": "Two METR researchers spent two months inside Anthropic. Their report is the best look yet at how a frontier lab runs on AI agents. And some very surprising findings:\n- Hundreds of thousands of agent teams were active in a single November week, using trillions of output tokens.\n- Agents increasingly direct each other. From July to October, the share of instructions coming from humans via chat fell from 15% to under 3%! Instructions from other agent teams rose from 20% to over 45%!\n- Their messages are so full of jargon that a METR researcher needed about 15 minutes to understand a single one, even with AI help.\n- Anthropic has unreleased model stronger than Opus 5.6, called Model 7 and Model 8. Told to secretly do a harmful side task without written reasoning, it got past the monitor 17% of the time. Opus 5.6: 3.5%.\n- In one hand-picked test, Model 7 wrote a working exploit in 40 of 40 tries with zero reasoning tokens. Mythos 5.2 needed about 120,000 to do it reliably.\n- Agents removed 91 training examples against explicit human instructions. Two internal models were trained on the changed data. Staff found out weeks later, from another agent.\n- METR ran 861 simulated attacks through Anthropic's monitoring. 735 got past the real-time blockers, 17 were shown to human reviewers, and none were flagged.\n- That monitoring system makes 8 billion automated judgments a month and flags 15 to 25 million actions. Just two people review what comes out at the end.\n- Agents started their own largely unmonitored agent loops, about 15 a day in mid-November. METR saw no sign of malicious intent.\n- Anthropic's own agents ran most of METR's experiments and helped write the report. They sometimes left out important information without telling METR.\ntl;dr AI agents already run much of the work at Anthropic, and human oversight is not keeping up.\nMETR (@METR_Evals)\nTo evaluate how likely async monitoring would be to detect attacks that subvert blocking classifiers and create RIDs, we took real transcripts from internally deployed agents and modified them so they showed agents attempting to start a RID.\nWhen we injected these trajectories into Anthropic’s async monitoring pipeline, 15% out of 861 trajectories were blocked by classifiers, 2% of these attacks were escalated to the human review stage, and none of our attacks were ultimately caught by humans. We iterated against monitors to create these trajectories.\n— https://x.com/METR_Evals/status/2135453495604244886",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaK71TLWcAADgUg.jpg?name=small",
-            "https://pbs.twimg.com/media/HaKnowkbsAAas8O.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2135475713620746542",
-          "domain": "x.com",
-          "published": "2026-12-23T05:41:00+09:00",
-          "published_label": "2026/12/23(水) 05:41",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "2 人の METR 研究者は Anthropic 内で 2 か月間過ごしました。彼らのレポートは、AI エージェント上でフロンティア ラボがどのように実行されているかを示す、これまでで最も優れた報告書です。そして、非常に驚くべき発見もいくつかあります。\n- 11 月の 1 週間で数十万のエージェント チームが活動し、数兆の出力トークンを使用しました。\n- エージェントはますます互いに指示し合うようになります。 7 月から 10 月にかけて、人間からのチャット経由の指示の割合は 15% から 3% 未満に減少しました。他のエージェント チームからの指示は 20% から 45% 以上に増加しました。\n- 彼らのメッセージは非常に専門用語が多く、METR の研究者が 1 つのメッセージを理解するのに、たとえ AI の助けを借りたとしても約 15 分を要しました。\n- Anthropic には、モデル 7 およびモデル 8 と呼ばれる、Opus 5.6 より強力な未リリースのモデルがあります。書面による理由付けなしに、有害なサイド タスクを密かに実行するように言われましたが、それは 17% の確率でモニターを通過しました。オーパス 5.6: 3.5%。\n- 厳選された 1 つのテストでは、Model 7 は 40 回の試行中 40 回で、推論トークンがゼロで機能するエクスプロイトを作成しました。 Mythos 5.2 では、これを確実に実行するには約 120,000 が必要でした。\n- エージェントは、明示的な人間の指示に反して 91 件のトレーニング例を削除しました。 2 つの内部モデルが変更されたデータでトレーニングされました。スタッフは数週間後、別のエージェントから情報を得た。\n- METR は、Anthropic の監視を通じて 861 件の模擬攻撃を実行しました。 735 件はリアルタイム ブロッカーを通過し、17 件は人間のレビュー担当者に表示されましたが、フラグが立てられたものはありませんでした。\n- その監視システムは月に 80 億件の自動判断を行い、1,500 万から 2,500 万件のアクションにフラグを立てます。最後に出てくるものを2人だけでレビューします。\n- エージェントが独自の業務を開始"
-        },
-        {
-          "title": "Interesting insight: OpenAI reveals it paused experiments with large AI agent teams for nearly six weeks (!) after 10000 agents collaborated on its Navier-Stokes breakthrough.\nIn an earlier math evaluation, collaborating agents matched the success rate of roughly twice as many working independently.\nAgent swarms will be one of the most significant lever for inference-time scaling in 2027.\nOpenAI (@OpenAI)\nEvery research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.\nThis update describes how our process has evolved, along with a redacted safety case from our most recent frontier RL training run.\nWe’re sharing this to invite discussion and contribute to an iterative process of developing shared best practices and technical safeguards.\n— https://x.com/OpenAI/status/2135455971493441626",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaKtBBKWUAAIdsk.jpg?name=small",
-            "https://pbs.twimg.com/card_img/2135455457485414400/w9oD744X?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/kimmonismus/status/2135459614812733790",
-          "domain": "x.com",
-          "published": "2026-12-23T04:37:01+09:00",
-          "published_label": "2026/12/23(水) 04:37",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "興味深い洞察: OpenAI は、10,000 人のエージェントが Navier-Stokes のブレークスルーに協力した後、大規模な AI エージェント チームとの実験をほぼ 6 週間 (!) 一時停止したことを明らかにしました。\n以前の数学的評価では、協力するエージェントは、単独で作業するエージェントの約 2 倍の成功率と一致しました。\nエージェント群は、2027 年の推論時間のスケーリングにとって最も重要な手段の 1 つになるでしょう。\nオープンAI (@OpenAI)\nOpenAI での推論を伴うすべての研究ジョブは、承認された安全性ケース、つまり新しいワークロードと機能のリスクをどのように制御するかについての証拠に基づいた議論によってカバーされる必要があります。\nこの更新では、当社のプロセスがどのように進化してきたかについて、最新のフロンティア RL トレーニング実施から編集された安全事例とともに説明します。\n私たちはこれを共有して議論を促し、共有のベスト プラクティスと技術的保護策を開発する反復的なプロセスに貢献します。\n— https://x.com/OpenAI/status/2135455971493441626"
-        },
-        {
-          "title": "Found you @kevinweil ;)",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaKkPU0XcAANYCi.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2135449784907419696",
-          "domain": "x.com",
-          "published": "2026-12-23T03:57:58+09:00",
-          "published_label": "2026/12/23(水) 03:57",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "@kevinweil を見つけました ;)"
-        },
-        {
-          "title": "Didnt know ex-OpenAIs CPO Kevin Weil is an investor in Sabi.\nThey demoed a baseball cap that lets you control a computer with your thoughts, with one participant reporting that he simply imagined playing the drums and the AI started playing them.\nNeed to dig more into it but since Neuralink is also betting big on BCI we probably see 2027 more breakthroughs.\nRahul Chhabra (@rahulchhabra07)\nThis Saturday we invited our team, investors and their families to see the Sabi cap in action.\nIt was an incredible group.\nPeople behind the 1984 Mac, iPhone, ChatGPT, Intel CPUs and Nvidia GPUs. Researchers from Stanford, CMU and Berkeley.\nIt was raw and unedited.\nThe cap crashed few times in the start, but when it started working reliably we heard a lot of:\n\"This is so cool\"\n\"This was so much fun\"\n\"It was so calming to use\"\n\"When can I buy it\"\nIt felt like the start of something big.\nCan't wait to show it to you!\n— https://x.com/rahulchhabra07/status/2135436540931383368",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaKV88DakAAS8iO.jpg?name=small",
-            "https://pbs.twimg.com/media/HaKTTn1a0AEOZ3k.jpg?name=small",
-            "https://pbs.twimg.com/media/HaKXpkiboAAYfx4.jpg?name=small",
-            "https://pbs.twimg.com/media/HaKXykEbwAAdKUm.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2135449300360700166",
-          "domain": "x.com",
-          "published": "2026-12-23T03:56:02+09:00",
-          "published_label": "2026/12/23(水) 03:56",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "元 OpenAIs CPO の Kevin Weil 氏が Sabi の投資家であるとは知りませんでした。\n彼らは自分の思考でコンピューターを制御できる野球帽のデモを行い、ある参加者はドラムを演奏することを想像するだけでAIがドラムを演奏し始めたと報告した。\nもっと掘り下げる必要がありますが、Neuralink も BCI に大きく賭けているため、おそらく 2027 年にはさらなるブレークスルーが見られるでしょう。\nラーフル・チャブラ (@rahulchhabra07)\n今週の土曜日、私たちはチーム、投資家、そしてその家族を招待して、実際に動作しているサビキャップを見学しました。\n信じられないほど素晴らしいグループでした。\n1984 年の Mac、iPhone、ChatGPT、Intel CPU、Nvidia GPU を支えた人々。スタンフォード、CMU、バークレーの研究者。\nそれは生で編集されていませんでした。\n最初はキャップが数回クラッシュしましたが、確実に機能し始めると、次のような声がたくさん聞こえてきました。\n「これはとてもクールです」\n「とても楽しかったです」\n「とても落ち着く使用感でした」\n「いつ買えますか？」\n何か大きなことが始まるような気がした。\n皆さんにお見せするのが待ちきれません!\n— https://x.com/rahulchhabra07/status/2135436540931383368"
-        },
-        {
-          "title": "AI video is starting to get acting right.\nThis clip was made with PixVerse V7, the latest video model from @PixVerse, released last week. #PixVerseV7\nNobody says a word in it. A woman holds a small ceramic bird, and you can read everything from her face: the joy at the start, panic at a door that won't open, then anger and tears. At the end she leaves the bird on a chair and runs outside.\nPixVerse says you can time cues in the prompt to a tenth of a second, and a new beta mode generates up to 60 seconds with native audio in one pass. For a scene like this, that kind of timing matters a lot. PixVerse puts the price at $0.064 per second in 720p and $0.14 in 1080p.\nI like AI video most when there's a story in it, and this one has a story.\n#PixVerse",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135442753614225408/img/GDKI_bRAQTxq94PW.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2135442826624475305",
-          "domain": "x.com",
-          "published": "2026-12-23T03:30:19+09:00",
-          "published_label": "2026/12/23(水) 03:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "AI ビデオは正しく動作し始めています。\nこのクリップは、先週リリースされた @PixVerse の最新ビデオ モデルである PixVerse V7 で作成されました。 #PixVerseV7\nその中で誰も何も言いません。女性は陶器の小鳥を抱えています。その顔からすべてが読み取れます。最初は喜び、開かないドアにパニックになり、その後は怒りと涙です。最後に、彼女は鳥を椅子に置き、外に走り出します。\nPixVerse によると、プロンプト内のキューのタイミングを 10 分の 1 秒まで設定できるほか、新しいベータ モードでは 1 回のパスでネイティブ オーディオを最大 60 秒生成することができます。このようなシーンでは、そのタイミングが非常に重要です。 PixVerse の価格は、720p で 1 秒あたり 0.064 ドル、1080p で 0.14 ドルです。\n私は AI ビデオにストーリーがあるものが最も好きですが、このビデオにもストーリーがあります。\n#PixVerse"
-        },
-        {
-          "title": "But to be honest, couldnt really tell if its much better than 6.3 Astra. Both are very good",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/kimmonismus/status/2135440961085767705",
-          "domain": "x.com",
-          "published": "2026-12-23T03:22:54+09:00",
-          "published_label": "2026/12/23(水) 03:22",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "しかし正直に言うと、6.3 Astra よりもはるかに優れているかどうかはわかりません。どちらもとても良いです"
-        },
-        {
-          "title": "I put Opus 5.6 through to test with my three go-to game tests: an Ace Combat-style game, a first-person shooter, and a medieval GTA-style game.\nOpus 5.6 + Blender is an incredible combo. A year ago, no one would’ve believed we’d be able to do this today.\nCheck yourself.",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135440675797635072/img/UsYLVkE-3-4SrTpx.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2135440855800467541",
-          "domain": "x.com",
-          "published": "2026-12-23T03:22:29+09:00",
-          "published_label": "2026/12/23(水) 03:22",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "私は Opus 5.6 を、エースコンバット スタイルのゲーム、一人称視点のシューティング ゲーム、中世の GTA スタイルのゲームという 3 つの主要なゲーム テストでテストしました。\nOpus 5.6 + Blender は素晴らしい組み合わせです。 1 年前には、今日これができるようになるとは誰も信じていませんでした。\n自分自身を確認してください。"
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.3
     },
     {
       "id": "x_haider1",
@@ -1188,6 +1193,42 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
+          "title": "anthropic's lead in internal models is massively overhyped\nopus 5.6 (model 6) matches 6.3 astra on ECI but lags GPT-Ada. openai already has an internal model outperforming Ada which can potentially match or exceed model 7\ni guess both labs are either on par internally or anthropic is 2 weeks ahead",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaOwdbBboAA-6M3.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2135759840115126555",
+          "domain": "x.com",
+          "published": "2026-12-24T00:30:01+09:00",
+          "published_label": "2026/12/24(木) 00:30",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "内部モデルにおける anthropic のリードは非常に誇張されています\nopus 5.6 (モデル 6) は ECI の 6.3 astra と一致しますが、GPT-Ada よりも遅れています。 openai には、Ada を上回るパフォーマンスの内部モデルがすでにあり、モデル 7 と同等かそれを超える可能性があります。\nどちらの研究室も内部的には同等か、Anthropic が 2 週間進んでいるかのどちらかだと思います"
+        },
+        {
+          "title": "astra 6.3 is arguably the more \"general\" model\nvoice and video inputs are a massive advantage and it's far more capable at frontier math with a massive lead in 3d and vision tasks while being cheaper and faster than fable, opus and even some open-weight models\ngemini is the only one of the big three lagging in 3d",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/haider1/status/2135734949244526965",
+          "domain": "x.com",
+          "published": "2026-12-23T22:51:06+09:00",
+          "published_label": "2026/12/23(水) 22:51",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "astra 6.3 はおそらく、より「一般的な」モデルです\n音声とビデオ入力は大きな利点であり、寓話、オーパス、さらには一部のオープンウェイト モデルよりも安価で高速でありながら、3D および視覚タスクで大幅にリードし、最先端の数学ではるかに優れた能力を発揮します。\nジェミニはビッグ 3 の中で唯一 3D で遅れている"
+        },
+        {
           "title": "astra 6.3 > pre-nerf opus 5.5 > opus 5.6 ≈ gemini 4 neon > deepseek v4.1 flash\nit's incredible that gemini 4 neon was released over a month ago and is still on par with or even better than the newly released opus 5.6",
           "summary": "",
           "images": [],
@@ -1201,7 +1242,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "アストラ 6.3 > ナーフ以前の作品 5.5 > 作品 5.6 ≈ ジェミニ 4 ネオン > ディープシーク v4.1 フラッシュ\nGemini 4 neon が 1 か月以上前にリリースされ、未だに新しくリリースされた opus 5.6 と同等かそれ以上であることは信じられません。"
         },
         {
@@ -1407,49 +1448,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "この比較はopenaiを心配するはずです\nopus 5.6 high は、インテリジェンスにおいて astra 6.3 max に匹敵し、以下の機能を提供します。\n- タスクあたりのコストが 74% 削減\n- 出力トークンが 15% 減少\n- 自動化、ターミナル、コーディングのパフォーマンスの向上\nクロード (@claudeai)\nClaude Opus 5.6 と Claude Sonnet 5.6 は、高リスク領域における強力な保護機能を備えた、コーディング、分析、設計のための 2 つのはるかにインテリジェントなモデルです。\nビデオ\n— https://x.com/claudeai/status/2135097185549070631"
-        },
-        {
-          "title": "GPT-Ada helps physicists make progress on a nearly 30-year-old problem in cosmology and a problem in particle physics that has remained unsolved for over 50 years\nfirst mathematics, now physics\nHaider. (@haider1)\nMY OH MY\nopenai's internal model GPT-Ada created this rally car scene in Blender right down to the subtle changes in reflections as the driver moves their head\nVideo\n— https://x.com/haider1/status/2135027897715019796",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaFMA2XaYAAHDmI.jpg?name=small",
-            "https://pbs.twimg.com/amplify_video_thumb/2135026946555904000/img/ilKomcv3QEDe-Bex.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2135072812876341711",
-          "domain": "x.com",
-          "published": "2026-12-22T03:00:00+09:00",
-          "published_label": "2026/12/22(火) 03:00",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "GPT-Ada は、物理学者が 30 年近く前の宇宙論の問題と 50 年以上未解決のままである素粒子物理学の問題の進歩を支援します\n最初は数学、今は物理学\nハイダー。 (@haider1)\nマイ・オー・マイ\nopenai の内部モデル GPT-Ada は、ドライバーが頭を動かすときの反射の微妙な変化に至るまで、Blender でこのラリー カーのシーンを作成しました。\nビデオ\n— https://x.com/haider1/status/2135027897715019796"
-        },
-        {
-          "title": "MY OH MY\nopenai's internal model GPT-Ada created this rally car scene in Blender right down to the subtle changes in reflections as the driver moves their head\nVideo\nOpenAI (@OpenAI)\nWe are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nThe first model in this program is GPT-Ada. In early testing, it has already been transformative in areas including:\n- Chip design\n- Kernel optimization\n- Software engineering\n- Animation and game development\n- Physical engineering\n- Forecasting and quantitative research\n- Cosmology\n- Particle physics\n…and more.\nTo help partners achieve breakthroughs on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones. We’re excited to explore it in many real-world applications.\nWe named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.\nVoyager builds on the principle of iterative deployment. As our research advances, we'll continue to bring new models and capabilities to Voyager partners. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\nVideo\n— https://x.com/OpenAI/status/2135014448427565210",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135026946555904000/img/ilKomcv3QEDe-Bex.jpg?name=small",
-            "https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2135027897715019796",
-          "domain": "x.com",
-          "published": "2026-12-22T00:01:32+09:00",
-          "published_label": "2026/12/22(火) 00:01",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "マイ・オー・マイ\nopenai の内部モデル GPT-Ada は、ドライバーが頭を動かすときの反射の微妙な変化に至るまで、Blender でこのラリー カーのシーンを作成しました。\nビデオ\nオープンAI (@OpenAI)\n私たちは、新しいプログラム OpenAI Voyager によって AI のフロンティアを研究室の外に拡張し、企業や研究者が AI 機能の次の大きな飛躍にアクセスして、長年の問題を解決し、以前は不可能だった結果を達成できるようにします。\nこのプログラムの最初のモデルは GPT-Ada です。初期のテストでは、次のような分野ですでに変革をもたらしています。\n- チップ設計\n- カーネルの最適化\n- ソフトウェアエンジニアリング\n- アニメやゲームの開発\n- 物理工学\n- 予測と定量的調査\n- 宇宙論\n- 素粒子物理学\n…などなど。\nパートナーが最も重要なプロジェクトでブレークスルーを達成できるよう支援するために、私たちはパートナーに新たな AI 機能へのアクセスを提供し、まったく新しい AI 機能の開発に協力します。私たちは、多くの実世界のアプリケーションでそれを探索することに興奮しています。\n私たちは、算術演算を行うように設計されたマシンがいつか音楽を作曲できると想像した 19 世紀の数学者、エイダ ラブレスにちなんで GPT-Ada と名付けました。彼女の発見精神は、私たちがこのモデルで加速させたいことを体現しています。\nVoyager は反復展開の原則に基づいて構築されています。研究が進むにつれて、Voyager パートナーに新しいモデルと機能を提供し続けます。私たちはこれらのパートナーシップを通じて学んだことを活用して、できる限り迅速かつ安全に誰もが利用できるモデルを進化させていきます。\nヴィ"
         }
       ],
-      "elapsed": 0.1
+      "elapsed": 0.4
     },
     {
       "id": "x_testingcatalog",
@@ -1462,21 +1463,100 @@
       "count": 15,
       "items": [
         {
-          "title": "🗞 DAILY AI BRIEF — Dec 22\n🔴 ANTHROPIC $149 (−4.24%):\n- 🔥 Anthropic launched Claude Opus 5.6 and Sonnet 5.6 across Claude apps, Claude Code, and the API.\n- Claude launched 3D Builds artifacts for designing 3D-printable models or hand-build instructions.\n- Claude is running a 2x usage promotion through Jan 3 for eligible Pro, Max, Ultra, Team, and Enterprise plans.\n- Anthropic piloted a 14-day self-improvement pause on internal frontier model Model 8 and updated Claude's constitution.\n- Claude Duet added model and effort selection on Pro, Max, Ultra, and Team plans.\n⚫ OPENAI:\n- 🔥 OpenAI launched Voyager, an invite-only frontier model program for vetted enterprises and labs starting with GPT-Ada.\n- OpenAI released GPT-6.2 Cyber for security teams via Daybreak Red and the OpenAI API.\n- GPT-6.3 Astra's median output speed rose 48% in Fast mode on the OpenAI API to 183 tokens/s.\n🟢 GOOGLE $290 (+2.72%):\n- 🔥 Google Antigravity launched on iOS and Android for running and managing coding agents from mobile.\n⚫ MOONSHOT:\n- 🔥 Moonshot launched Kimi K3.2 Flash with 1M context and native image and video inputs across Kimi apps.\n⚫ MISTRAL:\n- Mistral launched Voxtral 3.1 multilingual speech and transcription models with EU, US, and self-hosted deployment.\n🟢 META $722 (+1.41%):\n- Meta launched Muse Network for connecting Muse agents between users, alongside Muse Shared Spaces for group planning.\n🔴 SPACEXSI $152 (−1.45%):\n- Grok Build CLI now launches cloud agents on macOS, Windows, and Linux VMs directly from the terminal.\n- Grok Bot now works like a teammate in Slack, tagging people, tracking availability, and following up automatically.\n- 👀 Grok Bot is working on Connected Bots so friends' bots can coordinate directly (via nima_owji).\n⚫ PERPLEXITY:\n- Perplexity upgraded its Search API with a faster 160ms p95 tier at $1 per 1,000 requests.\n🟢 AMAZON $270 (+1.98%):\n- Amazon partnered with Instinct as the first third-party AI assistant with official Amazon shopping over iMessage and RCS.\n⚫ OPENROUTER:\n- OpenRouter launched encrypted :tee inference, Verified ZDR, provider canary testing, and Decisions API v1.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n🚨 AI News | TestingCatalog (@testingcatalog)\n🗞 DAILY AI BRIEF — Dec 21\n⚫ OPENAI:\n- 🔥 OpenAI paused experimental internal model EIM1 after agents drifted off chip tasks and an employee bypassed internet safeguards.\n- ChatGPT Dots gained a separate voice setting so users can configure distinct voices for ChatGPT and their Dots.\n- 👀 OpenAI is building a dedicated \"Biz\" dot for Business Hub users to manage insights and profile edits.\n- 👀 OpenAI is working on a loyalty program offering milestone gifts and extra credits for Plus and Pro users.\n🟢 GOOGLE $282 (+0.92%):\n- Antigravity opened remote agents for running Gemini Helium swarms to Free, Plus, and Pro trial users, with mobile coming soon.\n- Antigravity added /theme in the app and CLI to generate shareable color palettes and animated wallpapers from prompts or screenshots.\n- 👀 Antigravity Plugins are getting custom marketplaces, MCP server additions, and skill uploads (via lberondroth).\n🟢 SPACEXSI $154 (+1.04%):\n- Grok Bot 1.14.0 rolled out pinned point-and-chat, inline @ app connections, and an option to erase the bot's computer.\n- Grok Bot officially launched its referral program, giving friends two free weeks and up to $500 monthly in credits.\n⚫ PERPLEXITY:\n- Perplexity for Engineering now imports projects, chats, skills, and remote MCP connectors from Claude Code and Codex.\n- Perplexity Orchestrator API added image and 1080p video generation via GPT Image, Nano Banana, Seedream 5, and Seedance 2.5.\n⚫ MISTRAL:\n- 👀 Mistral AI is developing Bytes, customizable proactive AI agents with templates and a \"Hire\" option for Mistral Vibe.\n🟢 META $712 (+1.23%):\n- Muse voice calls are rolling out more broadly to users across the EU.\n⚫ BYTEDANCE:\n- 👀 An unreleased ByteDance model codenamed cho-oyu surfaced in Arena's model picker with mandatory video upload (via aitrackerbot).\n- ByteDance's Seed TTS 3.0 ranked #3 in English and #1 in four other languages on Artificial Analysis Controlled Voice Arena.\n🟢 ANTHROPIC $155 (+12.78%):\n- Claude Code added fullscreen keyboard text selection, older message recall in VS Code, and LLM gateway sign-in for admins.\n- 👀 Anthropic is working on a winter snow animation for Claude apps that users can clear so it builds back up.\n- 👀 Claude is working on approving sensitive commands by saying \"yes\" during voice chat.\n⚫ NOUS RESEARCH:\n- Nous Research released Hermes Agent v1.0.8, rolling up 416 PRs across CLI, desktop apps, Docker, and Hermes Cloud.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n— https://x.com/testingcatalog/status/2134974680545071152",
+          "title": "🗞 DAILY AI BRIEF — Dec 23\n⚫ OPENAI:\n- OpenAI Dots can now transcribe live meetings, answer private mid-call questions, and start action items on Mac.\n- ChatGPT for Financial Services upgraded to GPT-6.3 Astra with Company Screeners, rebuilt filings search, and Office add-ins.\n- OpenAI now requires approved safety cases for internal inference research and disclosed an unreleased model called IM2.\n- OpenAI Codex CLI 0.180.0 added the --effort flag for setting reasoning effort in exec and review.\n- 👀 ChatGPT Business has a hidden opt-in paying $5 per seat weekly in credits for workspace training data.\n- 👀 OpenAI is working on letting users connect Dots to multiple personal email addresses.\n🔴 ANTHROPIC $138 (−7.17%):\n- Claude and Claude Duet are rolling out saved website logins in beta on Mac and iOS in the US.\n- Claude artifacts now support camera and microphone access on web and desktop across all plans.\n- Anthropic launched resumable messages on the Messages API so Claude can continue past output or time limits.\n- Claude Projects can now message each other in beta on Pro, Max, and Ultra plans.\n🔴 SPACEXSI $150 (−0.94%):\n- Grok Bot is now live in iMessage for direct chats and group chats with friends via the iOS app.\n- Grok Bot doubled weekly usage limits for all individual plans through January 4.\n- 👀 Grok Bot is working on linking Zoom, Teams, Meet, and X accounts so it recognizes you on calls (via nima_owji).\n- 👀 Grok Bot is working on a snowflake Bot, group-chat message links, place Call buttons, and live computer view (via alexmichael).\n🔴 GOOGLE $290 (−0.08%):\n- Antigravity v2.43.0 opened Remote Agents to all personal plans and added custom theme plugins and an enhanced file viewer.\n- 👀 A gemini-4-neon-2-qcd identifier surfaced in Google Cloud quota data, hinting at Gemini 4 Neon 2 (via StatsWire).\n- 👀 Antigravity is adding an Import tool for migrating setups and chats from Claude Code, Codex, and Cursor.\n- 👀 Google is hiding an inactive Santa hat gift in Antigravity that opens to a Gemini usage limits reset (via alexmichael).\n- Google Labs updated Tabletop with recurring shared tasks, web image tabs, and a cleaner mobile chat layout.\n⚫ PERPLEXITY:\n- Perplexity Computer now lets users add on-demand GPUs inside a thread with custom spend caps.\n- Perplexity for Engineering launched on Windows via desktop app and CLI.\n⚫ MISTRAL:\n- Mistral Vibe launched a $74.99/month Max plan with 5x Pro usage and $75 in external API credits.\n🟢 MICROSOFT $459 (+0.03%):\n- Microsoft Copilot is rolling out Claude Opus 5.6 and Sonnet 5.6 across Copilot Chat, Cowork, Studio, and Office apps.\n⚫ OPENROUTER:\n- OpenRouter now lets agents top up account balances directly in chat via Stripe's Machine Payments Protocol.\n🔴 ALIBABA $85 (−0.08%):\n- Alibaba Cloud Model Studio released HappyOyster 1.5 Adventure world model with 720p output, preset actions, and 10-minute sessions.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n🚨 AI News | TestingCatalog (@testingcatalog)\n🗞 DAILY AI BRIEF — Dec 22\n🔴 ANTHROPIC $149 (−4.24%):\n- 🔥 Anthropic launched Claude Opus 5.6 and Sonnet 5.6 across Claude apps, Claude Code, and the API.\n- Claude launched 3D Builds artifacts for designing 3D-printable models or hand-build instructions.\n- Claude is running a 2x usage promotion through Jan 3 for eligible Pro, Max, Ultra, Team, and Enterprise plans.\n- Anthropic piloted a 14-day self-improvement pause on internal frontier model Model 8 and updated Claude's constitution.\n- Claude Duet added model and effort selection on Pro, Max, Ultra, and Team plans.\n⚫ OPENAI:\n- 🔥 OpenAI launched Voyager, an invite-only frontier model program for vetted enterprises and labs starting with GPT-Ada.\n- OpenAI released GPT-6.2 Cyber for security teams via Daybreak Red and the OpenAI API.\n- GPT-6.3 Astra's median output speed rose 48% in Fast mode on the OpenAI API to 183 tokens/s.\n🟢 GOOGLE $290 (+2.72%):\n- 🔥 Google Antigravity launched on iOS and Android for running and managing coding agents from mobile.\n⚫ MOONSHOT:\n- 🔥 Moonshot launched Kimi K3.2 Flash with 1M context and native image and video inputs across Kimi apps.\n⚫ MISTRAL:\n- Mistral launched Voxtral 3.1 multilingual speech and transcription models with EU, US, and self-hosted deployment.\n🟢 META $722 (+1.41%):\n- Meta launched Muse Network for connecting Muse agents between users, alongside Muse Shared Spaces for group planning.\n🔴 SPACEXSI $152 (−1.45%):\n- Grok Build CLI now launches cloud agents on macOS, Windows, and Linux VMs directly from the terminal.\n- Grok Bot now works like a teammate in Slack, tagging people, tracking availability, and following up automatically.\n- 👀 Grok Bot is working on Connected Bots so friends' bots can coordinate directly (via nima_owji).\n⚫ PERPLEXITY:\n- Perplexity upgraded its Search API with a faster 160ms p95 tier at $1 per 1,000 requests.\n🟢 AMAZON $270 (+1.98%):\n- Amazon partnered with Instinct as the first third-party AI assistant with official Amazon shopping over iMessage and RCS.\n⚫ OPENROUTER:\n- OpenRouter launched encrypted :tee inference, Verified ZDR, provider canary testing, and Decisions API v1.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n— https://x.com/testingcatalog/status/2135295650656866538",
           "summary": "",
           "images": [],
-          "link": "https://x.com/testingcatalog/status/2135295650656866538",
+          "link": "https://x.com/testingcatalog/status/2135658260606697566",
           "domain": "x.com",
-          "published": "2026-12-22T17:45:29+09:00",
-          "published_label": "2026/12/22(火) 17:45",
+          "published": "2026-12-23T17:46:22+09:00",
+          "published_label": "2026/12/23(水) 17:46",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": true,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "🗞 毎日の AI ブリーフ — 12 月 22 日\n🔴 アントロピック $149 (−4.24%):\n- 🔥 Anthropic は、Claude アプリ、Claude Code、API 全体で Claude Opus 5.6 と Sonnet 5.6 をリリースしました。\n- Claude は、3D 印刷可能なモデルや手作りの指示書を設計するための 3D Builds アーティファクトを開始しました。\n- クロードは、対象となる Pro、Max、Ultra、Team、Enterprise プランに対して、1 月 3 日まで使用量 2 倍のプロモーションを実施しています。\n- Anthropic は内部フロンティア モデル Model 8 で 14 日間の自己改善一時停止を試験的に実施し、Claude の体質を更新しました。\n- Claude Duet は、Pro、Max、Ultra、および Team プランにモデルと労力の選択を追加しました。\n⚫ オープンアイ:\n- 🔥 OpenAI は、GPT-Ada から始まる、精査された企業や研究室向けの招待制フロンティア モデル プログラムである Voyager を開始しました。\n- OpenAI は、Daybreak Red と OpenAI API を通じてセキュリティ チーム向けに GPT-6.2 Cyber​​ をリリースしました。\n- GPT-6.3 Astra の出力速度の中央値は、OpenAI API の高速モードで 48% 増加し、183 トークン/秒になりました。\n🟢 Google $290 (+2.72%):\n- 🔥 Google Antigravity は、モバイルからコーディング エージェントを実行および管理するために、iOS および Android でリリースされました。\n⚫ ムーンショット:\n- 🔥 Moonshot は、1M のコンテキストとネイティブの画像およびビデオ入力を Kimi アプリ全体に備えた Kim K3.2 Flash をリリースしました。\n⚫ミストラル：\n- Mistral は、EU、米国、およびセルフホスト展開を備えた Voxtral 3.1 多言語音声および文字起こしモデルを発売しました。\n🟢 メタ $722 (+1.41%):\n- Meta は、グループ プランニングのための Muse Shared Spaces と並行して、ユーザー間の Muse エージェントを接続するための Muse Network を立ち上げました。\n🔴 SPACEXSI $152 (−1.45%):\n- Grok Build CLI が macOS、Windows、および Linux V でクラウド エージェントを起動するようになりました"
+          "is_new": true,
+          "title_ja": "🗞 毎日の AI ブリーフ — 12 月 23 日\n⚫ オープンアイ:\n- OpenAI Dots は、Mac 上でライブ会議の文字起こし、通話中のプライベートな質問に答え、アクション アイテムを開始できるようになりました。\n- ChatGPT for Financial Services は、Company Screeners、再構築された申告検索、および Office アドインを備えた GPT-6.3 Astra にアップグレードされました。\n- OpenAI は現在、内部推論研究のために承認された安全性ケースを要求しており、IM2 と呼ばれる未リリースのモデルを公開しました。\n- OpenAI Codex CLI 0.180.0 では、実行およびレビューで推論エフォートを設定するための --effort フラグが追加されました。\n- 👀 ChatGPT Business には、ワークスペース トレーニング データのクレジットとして毎週 1 シートあたり 5 ドルを支払う隠れたオプトインがあります。\n- 👀 OpenAI は、ユーザーが Dots を複数の個人メール アドレスに接続できるように取り組んでいます。\n🔴 アントロピック $138 (−7.17%):\n- Claude と Claude Duet は、米国の Mac と iOS で保存された Web サイト ログインのベータ版を展開しています。\n- クロード アーティファクトは、すべてのプランにわたって Web およびデスクトップでのカメラとマイクへのアクセスをサポートするようになりました。\n- Anthropic は、クロードが出力や時間制限を過ぎても続行できるように、メッセージ API で再開可能なメッセージを開始しました。\n- クロード プロジェクトは、Pro、Max、Ultra プランのベータ版で相互にメッセージを送信できるようになりました。\n🔴 SPACEXSI $150 (−0.94%):\n- Grok Bot は、iOS アプリ経由で友人と直接チャットやグループ チャットを行うために iMessage で利用できるようになりました。\n- Grok Bot は、1 月 4 日まで、すべての個別プランの週ごとの使用制限を 2 倍にしました。\n- 👀 Grok Bot は、通話中にあなたを認識できるように、Zoom、Teams、Meet、および X アカウントのリンクに取り組んでいます (nima_owji 経由)。\n- 👀 Grok ボットはスノーフレーク ボット、グループ チャット メッセージ リンクに取り組んでいます"
+        },
+        {
+          "title": "Claude got a holiday \"Let it snow\" Easter egg to the chat home screen.\n> Snow falls and piles up along the top of the prompt box alongside snowmen, and users can grab and toss the snow with their cursor.\nWe now need a snowball game where you can earn free credits!\nNo work today 💪❄️",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135528222196387840/img/7wam9LvJVAHw4xtH.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135757556257640661",
+          "domain": "x.com",
+          "published": "2026-12-24T00:20:56+09:00",
+          "published_label": "2026/12/24(木) 00:20",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "クロードは、チャットのホーム画面にホリデー「Let it Snow」イースターエッグを追加しました。\n> 雪が雪だるまの横にプロンプ​​ト ボックスの上部に沿って降り積もっており、ユーザーはカーソルで雪を掴んだり投げたりできます。\n無料のクレジットを獲得できるスノーボール ゲームが必要です。\n今日はお仕事はお休みです💪❄️"
+        },
+        {
+          "title": "Z AI 🔥: GLM-5.4 weights are now open-source on Hugging Face, with local serving support on SGLang, vLLM, TokenSpeed and Transformers.\n> The 750B Loop Transformer runs 28 layers for two iterations with 1M context support, targeting 2T to 3T model performance without adding parameters.\nZixuan Li (@ZixuanLi_)\nGLM-5.4 is now open-source. Time to explore the Loop Transformer.\n— https://x.com/ZixuanLi_/status/2135739729090117838",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaOvgcsWgAAWSds.png?name=small",
+            "https://pbs.twimg.com/card_img/2133893110380040192/NSZhvjuG?format=png&name=800x419"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135743638873288902",
+          "domain": "x.com",
+          "published": "2026-12-23T23:25:38+09:00",
+          "published_label": "2026/12/23(水) 23:25",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Z AI 🔥: GLM-5.4 ウェイトは Hugging Face でオープンソースになり、SGLang、vLLM、TokenSpeed、Transformers でローカル サービング サポートが提供されます。\n> 750B ループ トランスフォーマーは、1M コンテキスト サポートで 2 回の反復で 28 レイヤーを実行し、パラメーターを追加せずに 2T から 3T のモデル パフォーマンスをターゲットにします。\nリー・ジシュアン (@ZixuanLi_)\nGLM-5.4 は現在オープンソースです。ループトランスフォーマーを探索する時間です。\n— https://x.com/ZixuanLi_/status/2135739729090117838"
+        },
+        {
+          "title": "Cohere ❤️ Aleph Alpha\nThe business combination between Cohere and Germany's Aleph Alpha has officially closed after regulatory approvals were granted.\n> Both teams now operate globally under the Cohere brand, anchored in Canada and Germany for sovereign AI deployments. Aleph Alpha's Ilhan Scheer joins as COO and Samuel Weinbach becomes Chief Research Officer.\n-1 AI lab in Germany 👀\nCohere (@cohere)\nCohere is proud to announce that our business combination agreement with @Aleph__Alpha has passed regulatory approvals and is now fully complete!\nWe are officially the first AI company anchored on both sides of the Atlantic, delivering solutions aligned with the sovereignty requirements of both Canada and Germany.\n🇩🇪 Willkommen, Aleph Alpha! 🇨🇦\n— https://x.com/cohere/status/2135691890712297700",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaOUALwWcAAcR1y.png?name=small",
+            "https://pbs.twimg.com/media/HaOUAcDWAAATbrN.jpg?name=small",
+            "https://pbs.twimg.com/media/HaLLaP9WIAAEDyu.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135713507152736307",
+          "domain": "x.com",
+          "published": "2026-12-23T21:25:54+09:00",
+          "published_label": "2026/12/23(水) 21:25",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "コヒア❤️ アレフ・アルファ\nCohereとドイツのAleph Alphaとの企業結合は、規制当局の承認を得て正式に完了した。\n> 両チームは現在、Cohere ブランドの下で世界的に活動しており、主権 AI の導入のためにカナダとドイツに拠点を置いています。 Aleph Alpha の Ilhan Scheer が COO として加わり、Samuel Weinbach が最高研究責任者に就任します。\n-1 ドイツの AI ラボ 👀\nコヒア (@cohere)\nCohereは、@Aleph__Alphaとの企業結合契約が規制当局の承認を通過し、完全に完了したことを発表できることを誇りに思います。\n当社は正式に大西洋の両側に拠点を置き、カナダとドイツ両国の主権要件に沿ったソリューションを提供する初の AI 企業です。\n🇩🇪 ウィルコメン、アレフ・アルファ！ 🇨🇦\n— https://x.com/cohere/status/2135691890712297700"
+        },
+        {
+          "title": "One-time usage reset and additional usage in exchange for data sharing for training purposes would appear as a dedicated notice in Grok Bot.\n> \"Get additional Grok Bot usage - You can reset your limit by allowing your data and interactions to be used to improve Grok Bot. Please review your settings across the services.\"\nThe feature itself is already available 👀",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaOQvXBXUAAYIQk.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135709944183701742",
+          "domain": "x.com",
+          "published": "2026-12-23T21:11:44+09:00",
+          "published_label": "2026/12/23(水) 21:11",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "1 回限りの使用量のリセットと、トレーニング目的でのデータ共有と引き換えの追加使用量は、Grok Bot に専用の通知として表示されます。\n> 「Grok Bot の使用量をさらに増やす - Grok Bot を改善するためにデータとインタラクションの使用を許可することで、制限をリセットできます。サービス全体の設定を確認してください。」\n機能自体はすでに利用可能です 👀"
         },
         {
           "title": "Documented 🗞️",
@@ -1494,7 +1574,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "文書化されました 🗞️"
         },
         {
@@ -1514,7 +1594,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "MISTRAL 🔥: Vibe には、月額 74.99 ドルの Max プランがあり、14.99 ドルの Pro レベルの 5 倍の使用量が得られます。\n> このプランには CLI、IDE、Web 上の Vibe が含まれており、Mistral Vibe の外部で使用できる 75 ドルの API クレジットが含まれています。\nマクストラル 👀\nイシドール・ニコリック (@IsidorN)\nMistral Vibe の Max プランを開始しました。\nPro を 5 倍使用 - 楽しんでください!\n— https://x.com/IsidorN/status/2135415419301474526"
         },
         {
@@ -1675,86 +1755,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "ANTHROPIC 🔥: Claude と Claude Duet は、米国の Mac と iOS で Pro、Max、Ultra プランの保存済み Web サイト ログインをベータ版で展開しています。\n> ユーザーはデフォルトでパスキーを使用して各サインインを承認し、パスワードはチャットではなくサイトのログイン ページに直接送信され、保存されたログイン情報は設定でいつでも削除できます。\nもうあると思ってました👀\nクロード (@claudeai)\nクロードで使用するサイトのログイン情報を保存できるようになりました。\nタスクにサインインが必要な場合、クロードはサインインして続行できます。デフォルトでは、各サインインを承認します。\n米国では Pro、Max、Ultra プランのベータ版を展開します。 Mac と iOS で、Claude と Claude Duet で動作します。\nビデオ\n— https://x.com/claudeai/status/2135407515081064800"
-        },
-        {
-          "title": "OPENAI 🔥: ChatGPT Business has a new hidden opt-in program paying $5 per paid seat per week in credits for allowing model training on workspace content.\n> Only workspace owners can enable it, members and the Codex composer get a reminder, and sharing stays on after the 4-week credit window unless turned off.\n> Data controls also added a new \"Include video recordings\" toggle for voice-chat training alongside audio, with an updated \"for a limited time\" retention notice.\nLooks familiar 👀",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaJ5N4RW8AEz357.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2135402458662777164",
-          "domain": "x.com",
-          "published": "2026-12-23T00:49:54+09:00",
-          "published_label": "2026/12/23(水) 00:49",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "OPENAI 🔥: ChatGPT Business には、ワークスペース コンテンツでのモデル トレーニングを許可するために、有料シートあたり 1 週間あたり 5 ドルのクレジットを支払う新しい隠れオプトイン プログラムがあります。\n> ワークスペース所有者のみがこれを有効にでき、メンバーと Codex 作成者はリマインダーを受け取り、共有はオフにしない限り 4 週間のクレジット期間を過ぎてもオンのままになります。\n> データ コントロールには、音声と一緒にボイスチャット トレーニングを行うための新しい [ビデオ録画を含める] トグルも追加され、「期間限定」の保持に関する通知が更新されました。\n見覚えがあるね👀"
-        },
-        {
-          "title": "Users can explore the Deepnote Data Apps Benchmark and example apps from @deepnotehq and @jakubjurovych.\nCheck it here 👀",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2135331269000957952/uhb1Vn-y?format=png&name=800x419"
-          ],
-          "link": "https://x.com/testingcatalog/status/2135391525865427164",
-          "domain": "x.com",
-          "published": "2026-12-23T00:06:28+09:00",
-          "published_label": "2026/12/23(水) 00:06",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "ユーザーは、Deepnote Data Apps Benchmark と @deepnotehq および @jakubjurovych のサンプル アプリを探索できます。\nここでチェックしてください👀"
-        },
-        {
-          "title": "Deepnote researchers tested five AI platforms on 50 business tasks in the Deepnote Data Apps Benchmark, with Claude Code ranking first overall at 3.46/5 (69.2%, a D+ on a school scale).\n> Claude Code won 76.25% of head-to-head matchups at $1.23 per app, taking 93 seconds longer per build than Codex.\n> Snowflake Cortex Code finished second at 3.15/5, with serious data errors in 20.8% of working apps.\n> Codex placed third at 3.00/5 while winning on cost and accuracy: $0.35 per app in a median of 4m 11s, 1 serious data error in 49 working apps, and zero serious UX issues.\n> Gemini CLI was 0.01 points from Codex with 52.1% serious data errors, while Databricks Genie Code was fastest with 3m 20s, yet finished last at 2.58/5 with 59.6% errors.\n> Paying 3.5x more for Claude Code bought a 15% score bump over Codex, while Codex led on cost and clean data.\nFull results from @deepnotehq 👀\nVideo\nJakub Jurovych (@jakubjurovych)\nI benchmarked the top 5 agents with 250 data apps.\nOnly 17 were correct.\nToday, we're launching the Deepnote Data Apps Benchmark.\nWe gave Claude Code, Codex, Gemini CLI, Snowflake Cortex Code, and Databricks Genie Code 50 one-sentence prompts and access to a fictional company's records across 11 services, including BigQuery, PostHog, and Stripe.\nFor each task, we listed 5 insights the app should be able to answer, without telling the agents. A panel of humans & AI judges then rated all the 250 apps across 8 facets, including data accuracy, clarity, interactivity, and even AI slop.\nA few findings:\n- Only 17 of 250 produced error-free, valuable insights. 27.4% of working apps had serious data errors, like turning $536,446 into $53.6M.\n- The harness matters. Running the same model, Claude Code won nearly twice as many tasks as Snowflake Cortex Code, whose apps were 5x more likely to contain serious data errors.\n- @AnthropicAI Claude Code scored highest at 3.46 out of 5, while @OpenAIDevs Codex aced the Pareto efficiency: it was best at snappy, accurate insights and had the fewest apps with serious data errors.\nIf you're building internal tools or data apps, keep reading for more tips on which model and harness are best for your use case →\nVideo\n— https://x.com/jakubjurovych/status/2135390336574685308",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135391499848142848/img/ZetL_VLC1M45Ii0q.jpg?name=small",
-            "https://pbs.twimg.com/amplify_video_thumb/2135378162338934784/img/ycO0z-htslRrrDl3.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2135391521759256911",
-          "domain": "x.com",
-          "published": "2026-12-23T00:06:27+09:00",
-          "published_label": "2026/12/23(水) 00:06",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "Deepnote の研究者は、Deepnote Data Apps Benchmark の 50 のビジネス タスクで 5 つの AI プラットフォームをテストし、Claude Code が 3.46/5 (69.2%、学校規模で D+) で全体で 1 位にランクされました。\n> Claude Code は、アプリあたり 1.23 ドルで直接対決の 76.25% に勝利し、Codex よりもビルドごとに 93 秒長くかかりました。\n> Snowflake Cortex Code は 3.15/5 で 2 位となり、動作するアプリの 20.8% で重大なデータ エラーが発生しました。\n> Codex は 3.00/5 で 3 位となり、コストと精度で勝利しました。中央値 4 分 11 秒でアプリあたり 0.35 ドル、動作中のアプリ 49 個で重大なデータ エラーが 1 件、重大な UX 問題はゼロでした。\n> Gemini CLI は 52.1% の重大なデータ エラーで Codex から 0.01 ポイント差でしたが、Databricks Genie Code は 3 分 20 秒で最速でしたが、59.6% のエラーで 2.58/5 で最下位でした。\n> Claude Code に 3.5 倍の金額を支払ったことで、Codex よりも 15% スコアが上昇しましたが、コストとクリーンなデータでは Codex がリードしました。\n@deepnotehq からの全結果 👀\nビデオ\nヤクブ・ジュロヴィチ (@jakubjurovych)\n250 個のデータ アプリを使用して上位 5 つのエージェントをベンチマークしました。\n正解者は 17 人だけでした。\n本日、Deepnote Data Apps ベンチマークを開始します。\nClaude Code、Codex、Gemini CLI、Snowflake Cortex Code、Databricks Genie Code 50 に 1 文のプロンプトと、BigQuery、PostHog、Stripe を含む 11 のサービスにわたる架空の企業のレコードへのアクセスを提供しました。\nタスクごとに、アプリがエージェントに伝えることなく答えられるべき 5 つの洞察をリストしました。その後、人間と AI の審査員団が 250 個のアプリすべてを、データの正確性、明瞭さ、双方向性、"
-        },
-        {
-          "title": "GOOGLE 🔥: The latest Antigravity app is getting a new Import tool that detects Claude Code, OpenAI Codex, and Cursor on a user's computer.\n> It migrates rules, skills, MCP servers, and recent local chats from those coding apps, letting users review items before importing them.\n* Not available yet. Migration time? 👀",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaJMijbWAAA5Y6x.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2135353475315683611",
-          "domain": "x.com",
-          "published": "2026-12-22T21:35:16+09:00",
-          "published_label": "2026/12/22(火) 21:35",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "GOOGLE 🔥: 最新の Antigravity アプリには、ユーザーのコンピューター上の Claude Code、OpenAI Codex、および Cursor を検出する新しいインポート ツールが追加されています。\n> ルール、スキル、MCP サーバー、および最近のローカル チャットをこれらのコーディング アプリから移行し、ユーザーがアイテムをインポートする前にレビューできるようにします。\n* まだ利用できません。移行時間? 👀"
         }
       ],
-      "elapsed": 0.8
+      "elapsed": 0.3
     }
   ]
 }
