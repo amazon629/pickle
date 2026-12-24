@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T06:17:54+09:00",
-  "generated_at_label": "2026/12/24 06:17 JST",
+  "generated_at": "2026-12-24T11:30:41+09:00",
+  "generated_at_label": "2026/12/24 11:30 JST",
   "title": "AI新着 監視ボード",
   "total": 90,
   "sources": [
@@ -32,6 +32,23 @@
           "title_ja": "今年、皆さんは OpenRouter を使って素晴らしいものをいくつか構築しました。\n一緒に、956 のモデルと 128 のプロバイダーに 3.2 京のトークンを送信しました。これは昨年の 27 倍の量です。 🤯\nこれを記念して、私たちはあなた自身の世界を構築しました。\nで自分のランキングを調べて、順位を確認してください。"
         },
         {
+          "title": "You might not need longer, more complex prompts.\nYou might just need to give your agent access to more models.\nKenny Rogers (@KenTheRogers)\nYou're overcomplicating your prompts.\nHere are 6 examples of an extremely simple prompt and the result with vanilla Opus 5.6 on the left vs Opus 5.6 + @OpenRouter MCP on the right.\nThe MCP version has one extra line: \"make the best version you can using all the tools and models at your disposal\"\nYou might not need long-winded prompts, you might just need to give your agent access to the full spectrum of model intelligence.\n— https://x.com/KenTheRogers/status/2135854158859411793",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/OpenRouter/status/2135871070876172646",
+          "domain": "x.com",
+          "published": "2026-12-24T07:52:00+09:00",
+          "published_label": "2026/12/24(木) 07:52",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "長くて複雑なプロンプトは必要ないかもしれません。\nエージェントにさらに多くのモデルへのアクセスを許可する必要があるかもしれません。\nケニー・ロジャース (@KenTheRogers)\nプロンプトが複雑になりすぎています。\nここでは、非常に単純なプロンプトの 6 つの例と、左側がバニラの Opus 5.6、右側が Opus 5.6 + @OpenRouter MCP の結果です。\nMCP バージョンには、「自由に使えるすべてのツールとモデルを使用して、可能な限り最高のバージョンを作成してください」という追加の行が 1 つあります。\n長いプロンプトは必要なく、エージェントにモデル インテリジェンスの全範囲へのアクセスを許可するだけでよい場合があります。\n— https://x.com/KenTheRogers/status/2135854158859411793"
+        },
+        {
           "title": "2/ Free endpoints:\n- Inworld TTS-2 Realtime\n- Inworld TTS-2 Flash Realtime\n- Inworld STT-1.5 Realtime\nSee more:\nRealtime Docs:",
           "summary": "",
           "images": [
@@ -47,7 +64,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "2/ 無料のエンドポイント:\n- インワールド TTS-2 リアルタイム\n- インワールド TTS-2 フラッシュ リアルタイム\n- インワールド STT-1.5 リアルタイム\nもっと見る:\nリアルタイムドキュメント:"
         },
         {
@@ -66,7 +83,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "1/ @inworld からのリアルタイム音声は、12 月 31 日まで OpenRouter で完全に無料です: TTS-2、TTS-2 Flash、および STT-1.5。\n- TTS-2 の 500 以上の言語と方言\n- 自然言語による配信指示と非言語表現\n- Flash + ストリーミング STT-1.5 での最初のオーディオはわずか 50 ミリ秒"
         },
         {
@@ -83,7 +100,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "このデモは、Ori Code と OpenRouter MCP を使用して Swift で構築されました。\n1 つの WebSocket を OpenRouter の Realtime API に対して開いたままにし、毎秒スクリーンショットとライブ マイク ストリームを送信し、モデルは同じ接続を介して会話を返します。"
         },
         {
@@ -102,7 +119,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Gemini Live Duplex 1 が OpenRouter の Realtime API で @jjacky と GeoGuessr をライブでプレイする様子をご覧ください。\n木々、屋根、道路標識を読むと、日本の田舎道から4マイル以内に到達しました。\n構築方法は次のとおりです。"
         },
         {
@@ -164,7 +181,7 @@
           "title": "",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2133322569688457216/_i_a5CZa?format=png&name=800x419"
+            "https://pbs.twimg.com/card_img/2135859295568744448/eLtIq5Xc?format=png&name=800x419"
           ],
           "link": "https://x.com/OpenRouter/status/2135502745620930922",
           "domain": "x.com",
@@ -273,25 +290,6 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "チャットを終了せずに、エージェントに OpenRouter 残高を補充するよう依頼できるようになりました。\nOUSD、その他のステーブルコイン、またはカードで支払います。\n@tempo および @stripe の Machine Payments Protocol (MPP) を利用しています。\n試してみてください:\nストライプ (@ストライプ)\n新規: エージェントが Machine Payments プロトコルを介して @OpenRouter クレジットを即座に購入できるようにします。 @tempo、他のステーブルコイン、またはカードの OUSD で支払います。\nビデオ\n— https://x.com/ストライプ/status/2135422588256231710"
-        },
-        {
-          "title": "Many benchmarks compare new models at the xhigh reasoning level - but most users never touch xhigh.\nThe vast majority of requests across the leading closed-weight models flow to effort levels below xhigh and max.",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaKHPf4bsAEyEeQ.jpg?name=small"
-          ],
-          "link": "https://x.com/OpenRouter/status/2135417884537164045",
-          "domain": "x.com",
-          "published": "2026-12-23T01:51:12+09:00",
-          "published_label": "2026/12/23(水) 01:51",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "多くのベンチマークは xhigh 推論レベルで新しいモデルを比較しますが、ほとんどのユーザーは xhigh に触れることはありません。\n主要なクローズドウェイト モデル全体のリクエストの大部分は、xhigh および max より下のエフォート レベルに流れます。"
         }
       ],
       "elapsed": 0.1
@@ -309,7 +307,9 @@
         {
           "title": "ahead of flipping OpenCode to using code mode by default we wrote up what it is and what we built to support it",
           "summary": "",
-          "images": [],
+          "images": [
+            "https://pbs.twimg.com/card_img/2135850449026568193/5dmQoZ8G?format=jpg&name=800x419"
+          ],
           "link": "https://x.com/opencode/status/2135839794999496852",
           "domain": "x.com",
           "published": "2026-12-24T05:47:43+09:00",
@@ -320,8 +320,27 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "OpenCode をデフォルトでコード モードを使用するように切り替える前に、OpenCode とは何か、またそれをサポートするために何を構築したかを書きました。"
+        },
+        {
+          "title": "SubQ Savant 1.4 and 1.5 are now available in OpenCode Go\n106T tokens and 144.7K users during the promo period",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaQyU-zbcAA3Xfk.png?name=small"
+          ],
+          "link": "https://x.com/opencode/status/2135888736705753373",
+          "domain": "x.com",
+          "published": "2026-12-24T09:02:12+09:00",
+          "published_label": "2026/12/24(木) 09:02",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "SubQ Savant 1.4 および 1.5 が OpenCode Go で利用可能になりました\nプロモーション期間中、106T トークンと 144.7K ユーザー"
         },
         {
           "title": "Kimi K3.2 Flash is now available in OpenCode Go",
@@ -550,25 +569,6 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "OpenCode で Google Ultra プランを正式に使用できるようになりました\nこれにより、Gemini Neon、Hydrogen、Carbon、Flash にアクセスできるようになります"
-        },
-        {
-          "title": "DeepSeek Flash Ultra Fast is now available in OpenCode API\nlook how fast it is",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2130716775490756608/img/e3srpa-AaJahS_Va.jpg?name=small"
-          ],
-          "link": "https://x.com/opencode/status/2130716914465042700",
-          "domain": "x.com",
-          "published": "2026-12-10T02:31:13+09:00",
-          "published_label": "2026/12/10(木) 02:31",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "DeepSeek Flash Ultra Fast が OpenCode API で利用可能になりました\nどれくらい速いか見てください"
         }
       ],
       "elapsed": 0.1
@@ -584,282 +584,273 @@
       "count": 15,
       "items": [
         {
-          "title": "Z a.iの最新AIモデル「GLM-5.4」がオープンウェイト化されました。\nZixuan Li (@ZixuanLi_)\nGLM-5.4 is now open-source. Time to explore the Loop Transformer.\n— https://x.com/ZixuanLi_/status/2135739729090117838",
+          "title": "韓国の半導体大手SKハイニックスは、2027年にファンドを通じてAI・半導体分野に100億ドル(約1兆6100億円)を投資する方針を明らかにしました。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2133893110380040192/NSZhvjuG?format=png&name=800x419"
+            "https://pbs.twimg.com/card_img/2135884188763189248/6o0Ovcoh?format=jpg&name=800x419"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135751042700833139",
+          "link": "https://x.com/AIMIRAI46487/status/2135922219557745009",
           "domain": "x.com",
-          "published": "2026-12-23T23:55:03+09:00",
-          "published_label": "2026/12/23(水) 23:55",
+          "published": "2026-12-24T11:15:15+09:00",
+          "published_label": "2026/12/24(木) 11:15",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
-          "title": "■引用元\nIdeogram (@ideogram_ai)\nIntroducing Ideogram 4.6 Layerize: the most precise image layerization.\nUnlike existing methods, we built Layerize to scale creative production: fast, affordable, best reconstruction, clean backgrounds, and editable text.\nNow in the Ideogram App, API, and launch partners.\nVideo\n— https://x.com/ideogram_ai/status/2135427900052475940",
+          "title": "■参考\nAnthropic (@AnthropicAI)\nOur aim is to keep AI from improving itself faster than humans can understand and control it.\nThat requires careful measurement and public transparency, so we’re also publishing updated data on how AI is changing research at Anthropic.\n— https://x.com/AnthropicAI/status/2135163826941436372",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135427340821835776/img/NgkuLLW8B8acRyCG.jpg?name=small"
+            "https://pbs.twimg.com/card_img/2135316670772035584/KRh70aF2?format=jpg&name=800x419"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135750970177114375",
+          "link": "https://x.com/AIMIRAI46487/status/2135922154025926854",
           "domain": "x.com",
-          "published": "2026-12-23T23:54:46+09:00",
-          "published_label": "2026/12/23(水) 23:54",
+          "published": "2026-12-24T11:14:59+09:00",
+          "published_label": "2026/12/24(木) 11:14",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "■引用元\nイデオグラム (@ideogram_ai)\nIdeogram 4.6 Layerize の紹介: 最も正確な画像レイヤー化。\n既存の方法とは異なり、私たちはクリエイティブな制作をスケールするために Layerize を構築しました。高速、手頃な価格、最良の再構築、きれいな背景、編集可能なテキストです。\n現在、Ideogram アプリ、API、およびローンチパートナーが提供されています。\nビデオ\n— https://x.com/ideogram_ai/status/2135427900052475940"
+          "is_new": true,
+          "title_ja": "■参考\nAnthropic (@AnthropicAI)\n私たちの目的は、人間が理解して制御できるよりも早く AI 自体が改善されるのを防ぐことです。\nそれには慎重な測定と国民への透明性が必要であるため、AI が Anthropic の研究をどのように変えているかに関する最新データも公開しています。\n— https://x.com/AnthropicAI/status/2135163826941436372"
         },
         {
-          "title": "Ideogramは、画像を高精度にレイヤー分割できるAIツール「Ideogram 4.6 Layerize」を公開しました(Ideogramの公式で有料ユーザーが利用可能、APIでも公開)。",
+          "title": "Anthropicは、社内のAI研究開発において、作業の大半をAIに任せ、人間が監督する業務の割合が、2月の1％未満から11月下旬には51％に達したと発表しました。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135427340821835776/img/NgkuLLW8B8acRyCG.jpg?name=small"
+            "https://pbs.twimg.com/card_img/2135886911478657024/aNjP3ocX?format=jpg&name=800x419"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135750940691185970",
+          "link": "https://x.com/AIMIRAI46487/status/2135922135097106904",
           "domain": "x.com",
-          "published": "2026-12-23T23:54:39+09:00",
-          "published_label": "2026/12/23(水) 23:54",
+          "published": "2026-12-24T11:14:55+09:00",
+          "published_label": "2026/12/24(木) 11:14",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
-          "title": "■引用元\nFigure (@Figure_robot)\nToday we're introducing The Loop.\nIt's the largest research facility of its kind for real-world reinforcement learning at fleet scale.\nTo build a truly general-purpose humanoid, robots need interact with the physical world, and learn from experience, the same way humans do.\nInside The Loop, 400 F.03 robots run fully autonomously on an everyday household task. Every 5 minutes, the whole fleet uploads its successes and failures. We fine-tune our largest models on that data and push the updated policy back to all 400 robots over the air.\nIf we find the right recipe for 400 robots in one building, it may be the right recipe for 400 robots in 400 homes. And eventually, millions.\nVideo\n— https://x.com/Figure_robot/status/2135405145169047564",
+          "title": "■参考\nSam Altman (@sama)\nThis is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\nTo be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI. On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases.\nThe American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world. In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate. That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.\nHere are our principles:\n1. Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.\n2. It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them (this could include a general measure of model intelligence, a measurement of specific capabilities, confidence in the model’s alignment, and security of data centers). It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators.\n3. Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases). We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work.\n4. We firmly believe that a national framework is better than a state-by-state approach. In the absence of a federal framework to engage with and given the importance of this moment, we will continue to engage with California and other states to develop workable approaches that respect federal authority over key sectors of the U.S. economy and matters of national security.\n5. Eventually, this federal agency should lead the development of international standards to promote safety, security, and the broad benefits of superintelligence.\n— https://x.com/sama/status/2135841878721589325",
           "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135403280939294721/img/xCf_G6YdCkxYRreM.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2135750573387587724",
+          "images": [],
+          "link": "https://x.com/AIMIRAI46487/status/2135922062413926698",
           "domain": "x.com",
-          "published": "2026-12-23T23:53:11+09:00",
-          "published_label": "2026/12/23(水) 23:53",
+          "published": "2026-12-24T11:14:37+09:00",
+          "published_label": "2026/12/24(木) 11:14",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "■引用元\nフィギュア (@Figure_robot)\n今日はザ・ループを紹介します。\nこれは、フリート規模で現実世界の強化学習を行うこの種の研究施設としては最大です。\n真に汎用的なヒューマノイドを構築するには、ロボットも人間と同じように物理世界と対話し、経験から学習する必要があります。\nThe Loop 内では、400 台の F.03 ロボットが完全に自律的に動作し、日常の家事を行っています。 5 分ごとに、フリート全体が成功と失敗をアップロードします。そのデータに基づいて最大のモデルを微調整し、更新されたポリシーを 400 台のロボットすべてに無線でプッシュします。\n1 つの建物にある 400 台のロボットに適したレシピが見つかったら、それは 400 軒の家庭にある 400 台のロボットに適したレシピになる可能性があります。そして最終的には数百万人に。\nビデオ\n— https://x.com/Figure_robot/status/2135405145169047564"
+          "is_new": true,
+          "title_ja": "■参考\nSam Altman (@sama)\n今は AI にとって緊急の瞬間です。モデルは現在、いくつかの重要な点で人間よりも賢くなっており、これは連邦政府の注意を必要とする質的変化です。\n明確にしておきますが、OpenAI の安全性への取り組みは、政府が AI を規制するかどうか、またはどのように規制するかには依存しません。私たちは独自の取り組みで、安全性とセキュリティに重点を置くために能力向上の速度を大幅に遅らせてきました。OpenAI および業界全体で、ますますインテリジェントなモデルを推進できるかどうかは、主に安全ケースに対する信頼に依存している、というのが私たちの見解です。\nスーパーインテリジェンスが世界に登場するにつれて、アメリカ国民と私たちの業界全体が連邦政府からの明確な指示から恩恵を受けることになるでしょう。特に、安全基準を共有すれば、最前線での意思決定とリスク管理の指針となり、エコシステムがどのように機能するかについての予測可能性が高まります。だからこそ私たちは、AI が引き起こす可能性のある深刻な危害から人々を保護すること、そしてどこにいても人々がそのテクノロジーとその恩恵に十分にアクセスできるようにすることという二重の任務を負う連邦政府機関を提案しているのです。\n私たちの原則は次のとおりです。\n1. このような機関は、最先端の AI システムを開発している少数の企業のみに焦点を当て、壊滅的な危害を引き起こす可能性があるシステムのみに焦点を当てるべきです。\n2. 最も強力な AI システムに共通の機能制限を設定し、それを超えて前進するための安全ケース要件を設定する必要があります (これには、以下が含まれる可能性があります)。"
         },
         {
-          "title": "ロボット開発企業の「Figure」は、多数のロボットなどを活用し、現実世界で大規模な強化学習を行うための、同種の施設としては世界最大規模の研究施設「The Loop」を発表しました。",
+          "title": "OpenAIのサム・アルトマンCEOは、将来的に人間の知能を基準としてAIの能力に上限を設ける必要があるとの考えを示しました。\nまた、最先端AIの開発を監督する専門機関を米政府内に設置するよう提案しました。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135403280939294721/img/xCf_G6YdCkxYRreM.jpg?name=small"
+            "https://pbs.twimg.com/card_img/2135899569527427072/II_cySj-?format=jpg&name=800x419"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135750506597544431",
+          "link": "https://x.com/AIMIRAI46487/status/2135922041471774950",
           "domain": "x.com",
-          "published": "2026-12-23T23:52:55+09:00",
-          "published_label": "2026/12/23(水) 23:52",
+          "published": "2026-12-24T11:14:32+09:00",
+          "published_label": "2026/12/24(木) 11:14",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
-          "title": "■引用元\nClaude (@claudeai)\nClaude 3D Builds is now in beta. Describe an object, try it out in a simulation, then print it or build it yourself. Here’s what people are already making:\nA winged unicorn toy. Push it along, and the gears make its legs trot and its wings flap.\nVideo\nVideo\n— https://x.com/claudeai/status/2135497794446372898",
+          "title": "■引用元\nOpenAI Developers (@OpenAIDevs)\nWe’ve improved sound generation in ChatGPT and Codex.\nGenerate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.\nHeadphones on 🔊\nVideo\n— https://x.com/OpenAIDevs/status/2135893530501685493",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135496167093850113/img/x4hpRrGxVgDLpvDR.jpg?name=small",
-            "https://pbs.twimg.com/amplify_video_thumb/2135496179995590656/img/lK_KyNJ2gZl0NHoE.jpg?name=small"
+            "https://pbs.twimg.com/media/HaRL_QOWsAAOuEq.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135750428675731594",
+          "link": "https://x.com/AIMIRAI46487/status/2135921938744983680",
           "domain": "x.com",
-          "published": "2026-12-23T23:52:37+09:00",
-          "published_label": "2026/12/23(水) 23:52",
+          "published": "2026-12-24T11:14:08+09:00",
+          "published_label": "2026/12/24(木) 11:14",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "■引用元\nクロード (@claudeai)\nClaude 3D Builds は現在ベータ版です。オブジェクトを説明し、シミュレーションで試してから、印刷するか自分で構築します。人々がすでに作っているものは次のとおりです。\n翼のあるユニコーンのおもちゃ。それを押し進めると、歯車が脚を小走りにし、翼を羽ばたかせます。\nビデオ\nビデオ\n— https://x.com/claudeai/status/2135497794446372898"
+          "is_new": true,
+          "title_ja": "■引用元\nOpenAI 開発者 (@OpenAIDevs)\nChatGPT と Codex でのサウンド生成を改善しました。\nゲーム、ビデオ、ワールド向けに、リアルなオーディオ エフェクト、アンビエンス、楽器音楽、スピーチを高忠実度ステレオで生成し、重ね合わせます。\nヘッドフォンオン🔊\nビデオ\n— https://x.com/OpenAIDevs/status/2135893530501685493"
         },
         {
-          "title": "Claudeに、3D生成ツールの「Claude 3D Builds」のベータ版が実装されています(有料ユーザー限定機能)。\n作りたいものを文章で伝えるだけで3Dモデルを生成し、動作を確認して3Dプリンターで出力したりできます。",
+          "title": "OpenAIは、ChatGPTとCodexの音声生成機能を強化したと発表しました(有料ユーザーが利用可)。\nゲームや動画等を作る際に、リアルな効果音、環境音、楽器による音楽、声などを高音質のステレオで生成し、組み合わせることができるようになりました。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135496167093850113/img/x4hpRrGxVgDLpvDR.jpg?name=small"
+            "https://pbs.twimg.com/media/HaRL_QOWsAAOuEq.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135750372543357352",
+          "link": "https://x.com/AIMIRAI46487/status/2135921856553336835",
           "domain": "x.com",
-          "published": "2026-12-23T23:52:23+09:00",
-          "published_label": "2026/12/23(水) 23:52",
+          "published": "2026-12-24T11:13:48+09:00",
+          "published_label": "2026/12/24(木) 11:13",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
-          "title": "■引用元\nCognition (@cognition)\nDevin is now on iOS ⛷️\nDevin runs on its own computer, so it keeps working when you:\n▪️ Close your laptop\n▪️ Lose service\n▪️ Drop into a black diamond\nVideo\n— https://x.com/cognition/status/2135408967232991441",
+          "title": "SpaceXSIのAIエージェント「Grok Build」で、クラウドエージェントが、作業の途中で別のリポジトリを取り込んだり、新たなコンピュータ上でサブエージェントを起動したりできるようになりました。\nGrok Build (@build)\nCloud agents can now pull in other repos mid-task and start subagents on new target machines.\nStart work in one repo. When the work requires another, your agent can clone it in or spin up a subagent on its own machine.\n— https://x.com/build/status/2135786803621687596",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135406305808388096/img/u_73fIgMCN-JUOy6.jpg?name=small"
+            "https://pbs.twimg.com/media/HaPUJm2XUAAdiWt.png?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135750312170553361",
+          "link": "https://x.com/AIMIRAI46487/status/2135921736084517214",
           "domain": "x.com",
-          "published": "2026-12-23T23:52:09+09:00",
-          "published_label": "2026/12/23(水) 23:52",
+          "published": "2026-12-24T11:13:20+09:00",
+          "published_label": "2026/12/24(木) 11:13",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "■引用元\n認知 (@cognition)\nDevin が iOS に登場しました ⛷️\nDevin は独自のコンピューター上で実行されるため、次の場合でも動作し続けます。\n▪️ラップトップを閉じます\n▪️サービスを失う\n▪️黒いダイヤモンドに落とし込む\nビデオ\n— https://x.com/cognition/status/2135408967232991441"
+          "is_new": true
         },
         {
-          "title": "Cognitionは、自律型のAIソフトウェアエンジニア「Devin」のiOSアプリを公開しました。",
+          "title": "■引用元\nCognition (@cognition)\nHappy holidays from Devin 🦦🎄\nToday we’re offering free Devin for ChatGPT users: connect your ChatGPT account and get up to a Devin Max plan's worth of usage, powered by GPT models.\n→ 30 days of usage from when you redeem\n→ Redeem by Jan 3\nLink below!\n— https://x.com/cognition/status/2135827449904861296",
           "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135406305808388096/img/u_73fIgMCN-JUOy6.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2135750291542966774",
+          "images": [],
+          "link": "https://x.com/AIMIRAI46487/status/2135921688026177947",
           "domain": "x.com",
-          "published": "2026-12-23T23:52:04+09:00",
-          "published_label": "2026/12/23(水) 23:52",
+          "published": "2026-12-24T11:13:08+09:00",
+          "published_label": "2026/12/24(木) 11:13",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true,
+          "title_ja": "■引用元\nCognition (@cognition)\nデビンからハッピーホリデー🦦🎄\n本日、ChatGPT ユーザー向けに無料の Devin を提供します。ChatGPT アカウントに接続すると、GPT モデルを活用した Devin Max プラン相当の使用量を取得できます。\n→引き換えから30日間使用可能\n→ Redeem by Jan 3\nLink below!\n— https://x.com/cognition/status/2135827449904861296"
         },
         {
-          "title": "Meta(Facebook Japan)は、AIエージェント「Muse」が、freee、HIS、一休.com、NEWT、アソビュー！、STORES、TimeTreeの7社のサービスと新たに連携すると発表しました。\nコネクター機能を通じて、Museから各サービスを利用できるようになります。",
+          "title": "Cognitionは、ChatGPTアカウントを連携することで、GPTモデルを搭載した「Devin」を、(ChatGPTの利用枠を使って)最大で(Devinの)Maxプラン相当の利用量まで使えるようになったと発表しました。\n利用できる期間は特典受け取りから30日間です(受け取り期限あり)。",
           "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2135637837458681856/tv9-zaxC?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2135669996533805363",
+          "images": [],
+          "link": "https://x.com/AIMIRAI46487/status/2135921665226023000",
           "domain": "x.com",
-          "published": "2026-12-23T18:33:00+09:00",
-          "published_label": "2026/12/23(水) 18:33",
+          "published": "2026-12-24T11:13:03+09:00",
+          "published_label": "2026/12/24(木) 11:13",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
-          "title": "Googleは、日本の映像制作やゲーム、芸術分野における生成AIの活用事例と、クリエイターの権利保護に向けた取り組みを公開しました。\nTBSでは、ドラマ・映画シリーズ「VIVANT」の制作に動画生成AI「Veo」などを活用しています。",
+          "title": "■引用元\nArtificial Analysis (@ArtificialAnlys)\nKling 4.5 Preview is the new leading video model, taking #1 in both Text to Video and Image to Video\nIts lead is clearest in Image to Video, where it sits well ahead of PixVerse V7. Text to Video is a closer race, with Muse Video 2 (720p) just behind\nAt $14.76 per minute, Kling 4.5 Preview is more expensive than comparable models such as PixVerse V7 or Muse Video, but it still costs less than half as much as Dreamina Seedance 2.5 at $34.12\nIt can generate up to 45 seconds of video in a single pass, with dialogue, music, sound effects and two-channel stereo\nThe preview supports Text to Video and Image to Video only, and is available now to Kling AI subscribers, and through third party API providers\nCongratulations to @Kling_ai on the release!\nSee below for our analysis 🧵\n— https://x.com/ArtificialAnlys/status/2135801064142385334",
           "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2135632531236208641/q0n4mQCK?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2135669869962318167",
+          "images": [],
+          "link": "https://x.com/AIMIRAI46487/status/2135878227830952349",
           "domain": "x.com",
-          "published": "2026-12-23T18:32:30+09:00",
-          "published_label": "2026/12/23(水) 18:32",
+          "published": "2026-12-24T08:20:26+09:00",
+          "published_label": "2026/12/24(木) 08:20",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true,
+          "title_ja": "■引用元\n人工分析 (@ArtificialAnlys)\nKling 4.5 Preview は、Text to Video と Image to Video の両方で第 1 位を獲得した、新しい主要なビデオ モデルです。\nその優位性は Image to Video で最も明確であり、PixVerse V7 を大きく上回っています。 Text to Video は接戦であり、Muse Video 2 (720p) がすぐ後ろにいます。\nKling 4.5 Preview は 1 分あたり 14.76 ドルで、PixVerse V7 や Muse Video などの同等のモデルよりも高価ですが、それでも Dreamina Seedance 2.5 の 34.12 ドルの半分以下です。\nダイアログ、音楽、効果音、2 チャンネル ステレオを含む、1 回のパスで最大 45 秒のビデオを生成できます。\nプレビューはテキストからビデオへの変換と画像からビデオへの変換のみをサポートしており、Kling AI サブスクライバーおよびサードパーティ API プロバイダーを通じて利用できるようになりました。\n@Kling_ai のリリースおめでとうございます!\n私たちの分析については以下をご覧ください 🧵\n— https://x.com/ArtificialAnlys/status/2135801064142385334"
         },
         {
-          "title": "経済産業省は、製造業や介護、災害対応、原発の廃炉などでのフィジカルAIの活用に向け、AI基盤モデルの開発に2027年度予算で8577億円を充てる方針を明らかにしました。",
+          "title": "AIモデルの比較・分析サイトArtificial Analysisの、AIモデルのテキスト→動画生成と画像→動画生成能力を測るランキングで、Kling AIの動画生成AIモデル「Kling 4.5 Preview」が1位にランクインしました。",
           "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2133730184918413312/VusvKayb?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2135669773602365872",
+          "images": [],
+          "link": "https://x.com/AIMIRAI46487/status/2135878171258163631",
           "domain": "x.com",
-          "published": "2026-12-23T18:32:07+09:00",
-          "published_label": "2026/12/23(水) 18:32",
+          "published": "2026-12-24T08:20:13+09:00",
+          "published_label": "2026/12/24(木) 08:20",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
-          "title": "音楽ナタリーは、読者投票企画でAIエージェントによる代理投票が疑われる回答を確認したとして、AIによる投票を禁止すると発表しました。",
+          "title": "SpaceXSIのAIエージェント「Grok Bot」の自律性が向上し、連携している外部ツールの情報を確認して必要な作業を自ら見つけ、ユーザーの承認を得てから実行するようになりました。\nGrok Bot (@bot)\nA few quality-of-life updates to Grok Bot.\nBot is now even more proactive. It looks across your connected tools, finds work to take on for you, and asks before it acts.\n— https://x.com/bot/status/2135787538702860373",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2135554786330288129/IQHmlAcl?format=jpg&name=800x419"
+            "https://pbs.twimg.com/media/HaPW3YUWgAE9xsu.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135669679708573764",
+          "link": "https://x.com/AIMIRAI46487/status/2135878094586277982",
           "domain": "x.com",
-          "published": "2026-12-23T18:31:45+09:00",
-          "published_label": "2026/12/23(水) 18:31",
+          "published": "2026-12-24T08:19:55+09:00",
+          "published_label": "2026/12/24(木) 08:19",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
-          "title": "Googleの検索分析ツール「Google Search Console」がMCPに対応し、Webサイトへの検索流入の分析をAI(ChatGPTやClaude)に任せられるようになりました。",
+          "title": "■引用元\nClaudeDevs (@ClaudeDevs)\nClaude Code Projects can now message each other.\nEach project has its own context, so when you need something from another one, just ask Claude. It’ll message that project and bring the answer back to your chat.\nAvailable on Pro, Max and Ultra.\nVideo\n— https://x.com/ClaudeDevs/status/2135828462955081861",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2135628231239725056/Z25EdQCN?format=jpg&name=800x419"
+            "https://pbs.twimg.com/amplify_video_thumb/2135828359309672448/img/GkTIcG5gXDeL6FKG.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135669608812294404",
+          "link": "https://x.com/AIMIRAI46487/status/2135878033848545682",
           "domain": "x.com",
-          "published": "2026-12-23T18:31:28+09:00",
-          "published_label": "2026/12/23(水) 18:31",
+          "published": "2026-12-24T08:19:40+09:00",
+          "published_label": "2026/12/24(木) 08:19",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true,
+          "title_ja": "■引用元\nクロードデヴス (@ClaudeDevs)\nクロード コード プロジェクトは相互にメッセージを送信できるようになりました。\n各プロジェクトには独自のコンテキストがあるため、別のプロジェクトから何かが必要な場合は、クロードに問い合わせてください。そのプロジェクトにメッセージを送り、チャットに答えを返します。\nPro、Max、Ultra で利用可能です。\nビデオ\n— https://x.com/ClaudeDevs/status/2135828462955081861"
         },
         {
-          "title": "HeyGenは、AIエージェントに動画制作専用のコンピューターを提供する「HeyGen Computer」を発表しました。\nChatGPTのプラグインなどで提供されます(※ドラえもん動画の権利周りが気になります)。\nHeyGen (@HeyGen)\ngive your agent a computer custom-built to make videos\nintroducing HeyGen Computer. it comes with:\n1. the world's leading models incl HeyGen's + HyperFrames in one place\n2. the lowest price in the market for Seedance 2.6\n3. a file system that keeps your work\n4. a memory of your preferences that grows with use\nconnect ChatGPT, Claude or any AI agent:\nVideo\n— https://x.com/HeyGen/status/2135423369830961229",
+          "title": "Claude Codeのプロジェクト同士が情報をやり取りできるようになりました。Claudeに指示するだけで、別のプロジェクトから必要な情報を取得できます(Pro、Max、Ultraプランで利用可)。",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135413865299259397/img/f7pMmuj1iFHsXtYA.jpg?name=small"
+            "https://pbs.twimg.com/amplify_video_thumb/2135828359309672448/img/GkTIcG5gXDeL6FKG.jpg?name=small"
           ],
-          "link": "https://x.com/AIMIRAI46487/status/2135669538922627326",
+          "link": "https://x.com/AIMIRAI46487/status/2135878003515416854",
           "domain": "x.com",
-          "published": "2026-12-23T18:31:11+09:00",
-          "published_label": "2026/12/23(水) 18:31",
+          "published": "2026-12-24T08:19:33+09:00",
+          "published_label": "2026/12/24(木) 08:19",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.1
     },
     {
       "id": "x_kimmonismus",
@@ -891,6 +882,42 @@
           "title_ja": "@satyanadella に直接会うのはいつもとても嬉しいです。\nAI時代を推進する現代の最も重要な人物の1人。"
         },
         {
+          "title": "Opus 5.6 is a fantastic model. No doubt. But you know what? just from pure vibe and daily usage, I still somehow use still as much 6.3 Astra as before. I just love it. OpenAI brought so much magic and good feel back with this model, its insane.\n6.3 mid or high reasoning is pure joy and I love it. (but again: Opus 5.6 is great as well)",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2135852698633171113",
+          "domain": "x.com",
+          "published": "2026-12-24T06:39:00+09:00",
+          "published_label": "2026/12/24(木) 06:39",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Opus 5.6は素晴らしいモデルです。間違いない。でも、知っていますか？純粋な雰囲気と毎日の使用法から、私は今でも何とか以前と同じくらい 6.3 Astra を使用しています。ただ大好きなんです。 OpenAI は、このモデルに非常に多くの魔法と優れた感触をもたらしました。これは非常識です。\n6.3 中以上の推論は純粋に楽しくて、大好きです。 (でも繰り返しますが、Opus 5.6 も素晴らしいです)"
+        },
+        {
+          "title": "OpenAI startet to substantially slowed down the rate of capability improvements for upcoming models.\nSo the big slow down begins.\nSam Altman (@sama)\nThis is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\nTo be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI. On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases.\nThe American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world. In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate. That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.\nHere are our principles:\n1. Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.\n2. It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them (this could include a general measure of model intelligence, a measurement of specific capabilities, confidence in the model’s alignment, and security of data centers). It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators.\n3. Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases). We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work.\n4. We firmly believe that a national framework is better than a state-by-state approach. In the absence of a federal framework to engage with and given the importance of this moment, we will continue to engage with California and other states to develop workable approaches that respect federal authority over key sectors of the U.S. economy and matters of national security.\n5. Eventually, this federal agency should lead the development of international standards to promote safety, security, and the broad benefits of superintelligence.\n— https://x.com/sama/status/2135841878721589325",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaQQheMXoAA1504.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2135850296035119574",
+          "domain": "x.com",
+          "published": "2026-12-24T06:29:27+09:00",
+          "published_label": "2026/12/24(木) 06:29",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "OpenAI の開始により、今後のモデルの機能改善の速度が大幅に低下しました。\nしたがって、大きな減速が始まります。\nサム・アルトマン (@sama)\n今は AI にとって緊急の瞬間です。モデルは現在、いくつかの重要な点で人間よりも賢くなっており、これは連邦政府の注意を必要とする質的変化です。\n明確にしておきますが、OpenAI の安全性への取り組みは、政府が AI を規制するかどうか、またはどのように規制するかには依存しません。私たちは独自の取り組みで、安全性とセキュリティに重点を置くために能力向上の速度を大幅に遅らせてきました。OpenAI および業界全体で、ますますインテリジェントなモデルを推進できるかどうかは、主に安全ケースに対する信頼に依存している、というのが私たちの見解です。\nスーパーインテリジェンスが世界に登場するにつれて、アメリカ国民と私たちの業界全体が連邦政府からの明確な指示から恩恵を受けることになるでしょう。特に、安全基準を共有すれば、最前線での意思決定とリスク管理の指針となり、エコシステムがどのように機能するかについての予測可能性が高まります。だからこそ私たちは、AI が引き起こす可能性のある深刻な危害から人々を保護すること、そしてどこにいても人々がそのテクノロジーとその恩恵に十分にアクセスできるようにすることという二重の任務を負う連邦政府機関を提案しているのです。\n私たちの原則は次のとおりです。\n1. このような機関は、最先端の AI システムを開発している少数の企業のみに焦点を当て、壊滅的な危害を引き起こす可能性があるシステムのみに焦点を当てるべきです。\n2. 共通に設定する必要があります"
+        },
+        {
           "title": "Exactly 12 months ago our best models were Gemini 3 Pro, GPT-5.2 and Opus 4.5\nNow GPT-Ada is (probably) the best model and even has sound output. All in 12 months.",
           "summary": "",
           "images": [
@@ -906,7 +933,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "ちょうど 12 か月前、当社の最高のモデルは Gemini 3 Pro、GPT-5.2、Opus 4.5 でした。\n現在、GPT-Ada は (おそらく) 最高のモデルであり、サウンド出力も備えています。すべて12か月以内です。"
         },
         {
@@ -925,7 +952,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "GPT-Ada は Opus 5.6 よりもまだ先です。 OpenAI には Ada の後にさらに高性能なモデルがあることがわかっています。つまり、Anthropic のモデル 7 と OpenAI の実験的な内部モデルの比較になります。"
         },
         {
@@ -944,7 +971,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "2024 年の最初の Sora クリップ以来、私はそれほど感銘を受けていません。 GPT-Ada は、Opus 4.5 と Claude Code がソフトウェア開発で使用した 3D とゲーム デザインの変革者となるでしょう。非常識な。\nオープンAI (@OpenAI)\nこれから見ようとしているものは、人間とボイジャー モデルの 1 つである GPT-Ada との間で共同で作成されました。\nビデオ\n— https://x.com/OpenAI/status/2135793003688288338"
         },
         {
@@ -1118,45 +1145,6 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "Jensen Huang 氏は、NVIDIA は最先端の AI モデル企業になるだろうと述べています。そして彼はそれをオープンモデルで実現したいと考えています。\nクロード オーパス 5.6 をめぐる激しい議論とクローズド モデルに対する検閲の増加を考えると、これ以上ないタイミングでした。\n私たちはもっとフロンティアレベルのオープンモデルを切実に必要としています。"
-        },
-        {
-          "title": "Characterai got millions of people talking to AI characters. Vivix wants you to watch them reach for things in their room and do what you ask.\nA1.2 from @VivixLabs_HQ is a real-time interactive character model. In this clip, Mia opens her desk drawer, pulls out a CD and reaches over to switch on the radio, each time right after someone asks her to.\nShe also does a lot more than a talking head would. She stretches, claps on cue and goes from laughing to crying. The sound comes from the same model as the picture, generated live, so there's no separate text-to-speech voice driving the lips. Vivix says no other live avatar model does all three of these in real time.\nVivix just opened a private beta for A1.2. You can sign up here:\nVideo\nVivix.AI (@VivixLabs_HQ)\nVivix A1.2 is now open for private preview.\nMost live avatar models stop at a talking head. We built a character-centric interactive model that actually lives inside the scene:\n→ Full-body action & rich microexpressions\n→ Real-time interaction with objects & surroundings\n→ Native audio-video generation, instead of TTS\n→ Full-duplex interaction, interrupt anytime\n→ 1080p with camera control & VFX\nApply now via the above link and start building with 100,000 free credits (~200 dollars)\nVideo\n— https://x.com/VivixLabs_HQ/status/2135396256805523833",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135518251161677824/img/aHiuR-s4GfPPKi9L.jpg?name=small",
-            "https://pbs.twimg.com/amplify_video_thumb/2135382594951020544/img/IzWhCFEXQGCDpTbG.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2135518296774766837",
-          "domain": "x.com",
-          "published": "2026-12-23T08:30:12+09:00",
-          "published_label": "2026/12/23(水) 08:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "Characterai により、何百万人もの人々が AI キャラクターと会話するようになりました。 Vivix は、子供たちが部屋にあるものに手を伸ばしたり、要求に応じたりするのを見てもらいたいと考えています。\n@VivixLabs_HQ の A1.2 は、リアルタイムのインタラクティブなキャラクター モデルです。このクリップでは、ミアは誰かに頼まれた直後に、机の引き出しを開け、CD を取り出し、ラジオのスイッチを入れるために手を伸ばします。\n彼女はまた、しゃべる頭よりもはるかに多くのことを行います。彼女はストレッチをし、合図に手をたたき、笑いから泣きに変わります。サウンドは画像と同じモデルから生成され、ライブで生成されるため、唇を駆動する個別のテキスト読み上げ音声はありません。 Vivix によれば、これら 3 つすべてをリアルタイムで実行するライブ アバター モデルは他にありません。\nVivix は A1.2 のプライベート ベータ版をオープンしました。ここからサインアップできます:\nビデオ\nVivix.AI (@VivixLabs_HQ)\nVivix A1.2 は現在、プライベート プレビュー向けに公開されています。\nほとんどのライブアバターモデルはトーキングヘッドで止まります。実際にシーン内に存在するキャラクター中心のインタラクティブ モデルを構築しました。\n→ 全身アクション＆豊かな微表情\n→ オブジェクトや周囲とのリアルタイムのインタラクション\n→ TTS の代わりにネイティブ オーディオビデオを生成\n→ 全二重通信、いつでも中断可能\n→ 1080p カメラ制御と VFX\n上記のリンクから今すぐ申し込み、100,000 の無料クレジット (約 200 ドル) で構築を始めましょう\nビデオ\n— https://x.com/VivixLabs_HQ/status/2135396256805523833"
-        },
-        {
-          "title": "A lot of us have already experimented with building games using Claude Opus 5.6 or GPT-6.3 Astra, working with tools like Blender and Three.js.\nBut what I’m seeing with GPT-Ada, especially in combination with Unreal Engine, is on a completely different level.\n2027 will be the year of AI-powered game design.\nI genuinely think we’re getting incredibly close to the point where you can simply imagine a game, describe exactly how you want it to look and feel, and have a playable version of it just a few hours later.\nWe’ve always half-joked that GTA 6 might be the last GTA developed entirely by humans.\nBut given how ridiculously fast things are moving, I’m starting to think there might be some truth to that joke.\nBy the time GTA 7 comes around, we might all be able to prompt our own version of it.\nSuper duper hyped for GPT-Ada. Hope they release it before end of year.\nOpenAI (@OpenAI)\nGPT-Ada is world-class at game development.\nIn just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program.\nFaster prototyping allows developers to have more time to explore their creative ideas in parallel.\nVideo\n— https://x.com/OpenAI/status/2135495906405532006",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135495825954590720/img/frd4OACiDQ9Ka_JL.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2135502680902787240",
-          "domain": "x.com",
-          "published": "2026-12-23T07:28:09+09:00",
-          "published_label": "2026/12/23(水) 07:28",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "私たちの多くは、Blender や Three.js などのツールを使用して、Claude Opus 5.6 または GPT-6.3 Astra を使用してゲームを構築する実験をすでに行っています。\nしかし、GPT-Ada、特に Unreal Engine との組み合わせで私が見ているものは、まったく異なるレベルにあります。\n2027 年は AI を活用したゲーム デザインの年となるでしょう。\nゲームを想像するだけで、見た目や感触を正確に説明でき、わずか数時間後にはプレイ可能なバージョンが完成するという段階に、私たちは信じられないほど近づいていると心から思います。\n私たちはいつも、「GTA 6」が完全に人間によって開発された最後の GTA になるかもしれないと冗談半分で言っていました。\nしかし、物事が途方もなく速く進んでいることを考えると、その冗談には真実があるかもしれないと思い始めています。\nGTA 7 が登場する頃には、私たち全員が自分のバージョンの GTA 7 をプロンプトできるようになるかもしれません。\nGPT-Ada は非常に誇大宣伝されました。年末までにリリースしてくれることを願っています。\nオープンAI (@OpenAI)\nGPT-Ada はゲーム開発において世界クラスです。\nわずか 2 週間で、OpenAI Voyager プログラムの最初のモデルである GPT-Ada を使用して 2 つのゲームを構築しました。\nプロトタイピングの迅速化により、開発者は創造的なアイデアを並行して検討する時間を増やすことができます。\nビデオ\n— https://x.com/OpenAI/status/2135495906405532006"
         }
       ],
       "elapsed": 0.1
@@ -1191,6 +1179,61 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
+          "title": "well, that settles it\ngpt-6.3 astra was the last frontier launch of the year and opus 5.6 hasn't made much of a dent\nmid-dec to mid-jan is a bad time to ship anything since customers and engineers are out of the office and it's hard to build hype when everyone's getting ready for christmas",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/haider1/status/2135919640337322240",
+          "domain": "x.com",
+          "published": "2026-12-24T11:05:00+09:00",
+          "published_label": "2026/12/24(木) 11:05",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "まあ、それで解決です\ngpt-6.3 astra は今年最後のフロンティアのローンチでしたが、opus 5.6 は大きな影響を与えていません\n12 月中旬から 1 月中旬は、顧客やエンジニアがオフィスにいないため、何かを出荷するには悪い時期であり、誰もがクリスマスの準備をしているときに誇大宣伝を行うのは困難です"
+        },
+        {
+          "title": "gpt-Ada has an ECI of 177\ngpt-6.3 astra has an ECI of 175\nso it seems Ada is essentially the upcoming gpt-6.4 or 6.5 astra model, and openai did mention that Ada isn't their strongest model and that they have another internal model beyond it",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaPl20DbIAAaNm9.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2135878116119625869",
+          "domain": "x.com",
+          "published": "2026-12-24T08:20:00+09:00",
+          "published_label": "2026/12/24(木) 08:20",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "gpt-Ada の ECI は 177 です\ngpt-6.3 アストラの ECI は 175\nしたがって、Ada は本質的に次期 gpt-6.4 または 6.5 astra モデルであるようです。openai は、Ada が最強のモデルではなく、それを超える別の内部モデルがあると述べました"
+        },
+        {
+          "title": "HOT TAKE: GTA 6 will probably be the last GTA built the traditional way given what 6.3 astra and gpt-ada can already do\nnobody's going to wait another 15 years for GTA 7 when some kid can build his own version in a week with a leaked gpt or claude api key",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135786243036229633/img/KIVqvw95NLMFRWX-.jpg?name=small"
+          ],
+          "link": "https://x.com/haider1/status/2135835334344667274",
+          "domain": "x.com",
+          "published": "2026-12-24T05:30:00+09:00",
+          "published_label": "2026/12/24(木) 05:30",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "要点: 6.3 astra と gpt-ada がすでにできることを考えると、GTA 6 はおそらく従来の方法で構築された最後の GTA になるでしょう\n漏洩した gpt キーやクロード API キーを使って 1 週間で自分のバージョンをビルドできる子供がいるなら、GTA 7 をあと 15 年も待つ人はいないでしょう。"
+        },
+        {
           "title": "some of the projects from @whitecircle competition are genuinely impressive:\nopenai's gpt-oss-20b was fine-tuned to help people communicate by typing with their eyes\ngemma 4 was trained to control robotic arms using python which improved its reaching success rate from 5.3% to 61.8%\nqwen 3.5-4b was trained to locate lesions in brain mri scans using python tools\nWhite Circle (@whitecircle)\nWe're excited to announce the winners of our Halo Competition!\nSee all the winners here:\nThank you to all our partners for the tracks, compute and credits! @OpenAI @GoogleDeepMind @MistralAI @thinkymachines @Meta @modal @baseten @daytonaio @huggingface @OpenRouter @Lovable @tavilyai @linkuphq @firecrawl @nebiustf @nvidia @awscloud\nAnd thank you to everyone who took part or applied. We hope to see you all again next time!\nVideo\n— https://x.com/whitecircle/status/2135803666317603012",
           "summary": "",
           "images": [
@@ -1206,7 +1249,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "@whitecircle コンペティションのプロジェクトのいくつかは本当に印象的です。\nopenai の gpt-oss-20b は、人々が目で入力してコミュニケーションできるように微調整されました\ngemma 4 は Python を使用してロボット アームを制御するようにトレーニングされ、到達成功率が 5.3% から 61.8% に向上しました。\nqwen 3.5-4b は、Python ツールを使用して脳の MRI スキャンで病変を特定するようにトレーニングされました\nホワイトサークル (@whitecircle)\nHalo コンペティションの勝者を発表できることを楽しみにしています。\nすべての受賞者はこちらでご覧いただけます:\nトラック、コンピューティング、クレジットを提供してくださったすべてのパートナーに感謝します。 @OpenAI @GoogleDeepMind @MistralAI @thinkymachines @Meta @modal @baseten @daytonaio @huggingface @OpenRouter @Lovable @tavilyai @linkuphq @firecrawl @nebiustf @nvidia @awscloud\nそして参加してくださった皆様、応募してくださった皆様、ありがとうございました。次回また皆様にお会いできることを楽しみにしています！\nビデオ\n— https://x.com/whitecircle/status/2135803666317603012"
         },
         {
@@ -1225,7 +1268,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "ウィキペディアは現在、リーマン予想が 2026 年に AI の助けで証明されたことを認めています\n1年前に誰かにこれを話したところを想像してみてください。"
         },
         {
@@ -1393,57 +1436,6 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "anthropic は作品 5.6 で本当に驚異的な仕事をしました\n彼らはロボトミー化前の作品 5.5 を採用し、より多くの制限とガードレールを追加し、どういうわけかこれが世代の飛躍であると皆に納得させました\n人はどれほど恩知らずになれるでしょうか？"
-        },
-        {
-          "title": "openai in the last 10 days:\ndec 11 – gpt-6.3 astra\ndec 14 – skydive\ndec 18 – gpt-live-1.2 with full-duplex video\ndec 19 – birch and swinnerton-dyer millennium prize problem reportedly solved\ndec 21 – gpt-ada and gpt-6.2 cyber\nwtf is going on over there?",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2135223813637824876",
-          "domain": "x.com",
-          "published": "2026-12-22T13:00:02+09:00",
-          "published_label": "2026/12/22(火) 13:00",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "過去 10 日間のオープンナイ:\n12 月 11 日 – gpt-6.3 アストラ\n12月14日 – スカイダイビング\n12 月 18 日 – 全二重ビデオを備えた gpt-live-1.2\n12月19日 – バーチとスウィナートン・ダイアーのミレニアム賞問題が解決したと報告\n12 月 21 日 – gpt-ada および gpt-6.2 cyber\nなんとあそこで何が起こっているのですか？"
-        },
-        {
-          "title": "so is GPT-Ada and opus 5.6 basically unofficial AGI at this point?\nif your definition was beating most humans at technical work, then astra and opus 5.5 hit it\nif it was doing most desktop-based knowledge work, then astra 6.3 + skydive is already there\nif it includes embodied robotic intelligence, then probably around 2029–30",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2135148311652728927",
-          "domain": "x.com",
-          "published": "2026-12-22T08:00:01+09:00",
-          "published_label": "2026/12/22(火) 08:00",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "では、GPT-Ada と opus 5.6 は現時点では基本的に非公式の AGI なのでしょうか?\nあなたの定義が技術的な仕事でほとんどの人間を上回るものであるなら、アストラとオーパス5.5はそれに当たります\nほとんどのデスクトップベースのナレッジワークを実行している場合は、astra 6.3 + skydive がすでに存在しています。\n身体化されたロボット知能が含まれる場合、おそらく 2029 ～ 30 年頃"
-        },
-        {
-          "title": "sonnet 5.6 on the free plan is a smart move by anthropic\nit's close to the frontier-level astra 6.3 and even beats it in some areas which i'm supposed to believe... otherwise it's a pretty standard release\ngemini 4 neon still beating opus 5.6 on automation bench is crazy",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2135125662230843665",
-          "domain": "x.com",
-          "published": "2026-12-22T06:30:01+09:00",
-          "published_label": "2026/12/22(火) 06:30",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "無料プランのソネット 5.6 は anthropic による賢明な選択です\nこれはフロンティアレベルの Astra 6.3 に近く、一部の領域ではそれを上回っていると私は信じています... それ以外の点ではかなり標準的なリリースです\nジェミニ 4 ネオンがオートメーション ベンチでまだ Opus 5.6 を上回っているのはクレイジーです"
         }
       ],
       "elapsed": 0.2
@@ -1476,6 +1468,64 @@
           "title_ja": "🗞 毎日の AI ブリーフ — 12 月 23 日\n⚫ オープンアイ:\n- OpenAI Dots は、Mac 上でライブ会議の文字起こし、通話中のプライベートな質問に答え、アクション アイテムを開始できるようになりました。\n- ChatGPT for Financial Services は、Company Screeners、再構築された申告検索、および Office アドインを備えた GPT-6.3 Astra にアップグレードされました。\n- OpenAI は現在、内部推論研究のために承認された安全性ケースを要求しており、IM2 と呼ばれる未リリースのモデルを公開しました。\n- OpenAI Codex CLI 0.180.0 では、実行およびレビューで推論エフォートを設定するための --effort フラグが追加されました。\n- 👀 ChatGPT Business には、ワークスペース トレーニング データのクレジットとして毎週 1 シートあたり 5 ドルを支払う隠れたオプトインがあります。\n- 👀 OpenAI は、ユーザーが Dots を複数の個人メール アドレスに接続できるように取り組んでいます。\n🔴 アントロピック $138 (−7.17%):\n- Claude と Claude Duet は、米国の Mac と iOS で保存された Web サイト ログインのベータ版を展開しています。\n- クロード アーティファクトは、すべてのプランにわたって Web およびデスクトップでのカメラとマイクへのアクセスをサポートするようになりました。\n- Anthropic は、クロードが出力や時間制限を過ぎても続行できるように、メッセージ API で再開可能なメッセージを開始しました。\n- クロード プロジェクトは、Pro、Max、Ultra プランのベータ版で相互にメッセージを送信できるようになりました。\n🔴 SPACEXSI $150 (−0.94%):\n- Grok Bot は、iOS アプリ経由で友人と直接チャットやグループ チャットを行うために iMessage で利用できるようになりました。\n- Grok Bot は、1 月 4 日まで、すべての個別プランの週ごとの使用制限を 2 倍にしました。\n- 👀 Grok Bot は、通話中にあなたを認識できるように、Zoom、Teams、Meet、および X アカウントのリンクに取り組んでいます (nima_owji 経由)。\n- 👀 Grok ボットはスノーフレーク ボット、グループ チャット メッセージ リンクに取り組んでいます"
         },
         {
+          "title": "OPENAI 🔥: ChatGPT and Codex now have upgraded stereo sound generation.\n> Users can create and layer sound effects, ambience, instrumental music, and speech for games, videos, and interactive worlds.\nSound checking time! 👀",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaQ4KiOXIAAfUtv.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135894781964570740",
+          "domain": "x.com",
+          "published": "2026-12-24T09:26:13+09:00",
+          "published_label": "2026/12/24(木) 09:26",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "OPENAI 🔥: ChatGPT と Codex のステレオ サウンド生成がアップグレードされました。\n> ユーザーは、ゲーム、ビデオ、インタラクティブな世界のサウンドエフェクト、アンビエンス、楽器音楽、スピーチを作成し、レイヤー化できます。\nサウンドチェックタイム！ 👀"
+        },
+        {
+          "title": "BREAKING 🔥: VoxelBench v2 is now live!\nHistorically, SVG image quality has been used to quickly compare model capabilities and performance.\nModel creativity, thinking depth, world knowledge, and attention to detail are all qualities you can quickly assess based on SVG output.\nYet, SVGs are almost saturated. VoxelBench was built with the future in mind and started shining more and more with the latest frontier models.\nOne of my favorite and unbiased benchmarks 👀",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaQXxe-WgAAUYPc.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135863024707670123",
+          "domain": "x.com",
+          "published": "2026-12-24T07:20:02+09:00",
+          "published_label": "2026/12/24(木) 07:20",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "速報 🔥: VoxelBench v2 が公開されました!\n歴史的に、SVG 画質はモデルの機能とパフォーマンスを迅速に比較するために使用されてきました。\nモデルの創造性、思考の深さ、世界の知識、細部へのこだわりはすべて、SVG 出力に基づいてすぐに評価できる品質です。\nしかし、SVG はほぼ飽和状態です。 VoxelBench は未来を念頭に置いて構築され、最新のフロンティア モデルでますます輝き始めました。\n私のお気に入りの公平なベンチマークの 1 つ 👀"
+        },
+        {
+          "title": "OPENAI 🔥: Sam Altman is proposing a U.S. federal AI agency to regulate frontier labs, saying the company has already slowed capability growth on its own to focus on safety.\n> The agency would oversee only the small group of companies building the most advanced models, limited to systems capable of causing catastrophic harm.\n> It would set shared capability thresholds, require safety cases to advance, inspect lab development, and eventually cap AI intelligence relative to humans.\n> Altman favors a single national framework over state-by-state rules, while still engaging California and other states for now, with the agency later leading global standards.\nNo hope 👀\nSam Altman (@sama)\nThis is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\nTo be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI. On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases.\nThe American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world. In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate. That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.\nHere are our principles:\n1. Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.\n2. It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them (this could include a general measure of model intelligence, a measurement of specific capabilities, confidence in the model’s alignment, and security of data centers). It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators.\n3. Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases). We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work.\n4. We firmly believe that a national framework is better than a state-by-state approach. In the absence of a federal framework to engage with and given the importance of this moment, we will continue to engage with California and other states to develop workable approaches that respect federal authority over key sectors of the U.S. economy and matters of national security.\n5. Eventually, this federal agency should lead the development of international standards to promote safety, security, and the broad benefits of superintelligence.\n— https://x.com/sama/status/2135841878721589325",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaQPMkjWcAAhc0k.jpg?name=small",
+            "https://pbs.twimg.com/media/HaQPMkQWYAEWo3M.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2135848837579452799",
+          "domain": "x.com",
+          "published": "2026-12-24T06:23:39+09:00",
+          "published_label": "2026/12/24(木) 06:23",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "OPENAI 🔥: サム・アルトマン氏は、米国連邦AI機関に辺境研究所を規制することを提案しており、同社はすでに安全性を重視するために独自の能力成長を遅らせていると述べた。\n> 同庁は、壊滅的な危害を引き起こす可能性のあるシステムに限定され、最先端のモデルを構築する少数の企業グループのみを監督することになる。\n> 共有能力のしきい値を設定し、安全性に関するケースの前進を要求し、研究室の開発を検査し、最終的には AI の知能を人間と比較して制限することになるでしょう。\n> アルトマン氏は、州ごとの規則よりも単一の国家的枠組みを支持しているが、今のところカリフォルニア州やその他の州と引き続き関与しており、後にこの機関が世界標準を主導することになる。\n希望はありません👀\nサム・アルトマン (@sama)\n今は AI にとって緊急の瞬間です。モデルは現在、いくつかの重要な点で人間よりも賢くなっており、これは連邦政府の注意を必要とする質的変化です。\n明確にしておきますが、OpenAI の安全性への取り組みは、政府が AI を規制するかどうか、またはどのように規制するかには依存しません。私たちは独自の取り組みで、安全性とセキュリティに重点を置くために能力向上の速度を大幅に遅らせてきました。OpenAI および業界全体で、ますますインテリジェントなモデルを推進できるかどうかは、主に安全ケースに対する信頼に依存している、というのが私たちの見解です。\nスーパーインテリジェンスが世界に登場するにつれて、アメリカ国民と私たちの業界全体が連邦政府からの明確な指示から恩恵を受けることになるでしょう。特に、安全基準を共有することは、意思決定とリスク管理の指針となるでしょう。"
+        },
+        {
           "title": "ANTHROPIC 🔥: Claude Code Projects can now message each other on Pro, Max and Ultra plans.\n> Each project keeps separate context, so users can ask Claude to query another project and return the answer to the active chat.\n> Claude previews the first outgoing message before sending, and messaging can be turned off per project in settings.\nIMO, Projects should have been Bots from the beginning.",
           "summary": "",
           "images": [
@@ -1491,7 +1541,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "ANTHROPIC 🔥: クロード コード プロジェクトは、Pro、Max、Ultra プランで相互にメッセージを送信できるようになりました。\n> 各プロジェクトは個別のコンテキストを保持するため、ユーザーはクロードに別のプロジェクトをクエリし、アクティブなチャットに回答を返すように依頼できます。\n> クロードは送信前に最初の送信メッセージをプレビューします。メッセージングは​​設定でプロジェクトごとにオフにできます。\nIMO、プロジェクトは最初からボットであるべきでした。"
         },
         {
@@ -1510,7 +1560,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "文書化されました 🗞️"
         },
         {
@@ -1529,7 +1579,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "SPACEXSI 🔥: Grok Bot は、プロアクティブなタスク チェック、Web ページの変更追跡、拡張された電話通話をサポートするようになりました。\n> プロアクティブなタスク チェック: 接続されているツールをスキャンして保留中の作業がないか確認し、アクションを起こす前にユーザーに質問します。\n> 電話通話の拡張: 米国 50 州すべて、カナダ、英国をカバーし、予約、保留、ユーザー独自の番号でのダイヤルを含みます。\n> Web ページ追跡: 値下げ、再入荷、予約枠の空きなどの変更がないか URL を監視します。\nドイツに電話が必要です 👀"
         },
         {
@@ -1548,7 +1598,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "SPACEXSI 🔥: Linear Bots のサポートが Grok Bot の開発中に発見されました。\n> Slack と Microsoft Teams の隣のチャネルの下にリストされ、各チーム公開ボットに独自の Linear アプリと @ ハンドルが与えられるため、チームメイトは問題を割り当てたり、コメントで言及したりできます。\n20 台のボット全体のタスク管理は、私が解決したい最大の問題の 1 つです。個人のボットに対するソリューションも必要です。\n今はリニアが必要なようです 👀"
         },
         {
@@ -1567,7 +1617,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Google は、専用の /stats コマンドとともにアカウント アクティビティの統計に取り組んでいます。\n> アクティビティ指標には、セッション、アクティブな日数、現在および最高の連続記録、トークンの使用状況、およびキャッシュされたトークンの割合が含まれます。\n> セッション/トークンの切り替えと、個々の日または選択した期間を検査する機能を備えたコントリビューション スタイルのヒートマップと日次バー。\n> リズムの構築 - 時間別、平日別のアクティビティ、ピーク作業時間帯、トップワークスペース、最長作業時間。\n> 内訳: モデル、サーフェス、ワークフローごとにグループ化されたアクティビティ。\nもうすぐ👀"
         },
         {
@@ -1587,7 +1637,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "Google は、Antigravity の休日使用量を無料でリセットする準備をしています。\n現在の最大の課題は、休暇中にすべてのサブスクリプションにわたってすべてのリセットと無料割り当てを利用することです。\nもうすぐ👀\nビデオ\nアレックス (@alexmichael)\n🚨 Google は、「Gemini の使用制限がリセットされました!」と開くサンタ帽である Antigravity にホリデー ギフトを隠しています。\nまだスイッチが入っていない\n— https://x.com/alexmichael/status/2135577521642996217"
         },
         {
@@ -1688,65 +1738,6 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "MISTRAL 🔥: Vibe には、月額 74.99 ドルの Max プランがあり、14.99 ドルの Pro レベルの 5 倍の使用量が得られます。\n> このプランには CLI、IDE、Web 上の Vibe が含まれており、Mistral Vibe の外部で使用できる 75 ドルの API クレジットが含まれています。\nマクストラル 👀\nイシドール・ニコリック (@IsidorN)\nMistral Vibe の Max プランを開始しました。\nPro を 5 倍使用 - 楽しんでください!\n— https://x.com/IsidorN/status/2135415419301474526"
-        },
-        {
-          "title": "OPENAI 🔥: Dots can now take notes, answer private mid-call questions and start on action items during live meetings.\nRolling out to eligible Business and Enterprise users on Mac.\n> Today's update also brings a redesigned activity view on web and desktop to inspect task messages and files, alongside weekend task-completion updates.\nThis one is nice! 👀\nsamir (@_samirism)\na few dots updates\nfirst off, your dot can now take notes and work during meetings\nyou can ask questions privately as the meeting unfolds, and your dot can even get a head start on action items without you having to ask\nout to eligible business + enterprise users on mac\nVideo\n— https://x.com/_samirism/status/2135518574274134515",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaLtDKuWQAAGbaK.jpg?name=small",
-            "https://pbs.twimg.com/media/HaLtDLbWUAEPcDw.jpg?name=small",
-            "https://pbs.twimg.com/amplify_video_thumb/2135511575268413440/img/acS5_HtMz3omgXZo.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2135529818183651538",
-          "domain": "x.com",
-          "published": "2026-12-23T09:15:59+09:00",
-          "published_label": "2026/12/23(水) 09:15",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "OPENAI 🔥: ドットは、ライブ会議中にメモを取ったり、通話中のプライベートな質問に答えたり、アクションアイテムを開始したりできるようになりました。\nMac 上の対象となる Business および Enterprise ユーザーに展開します。\n> 今日のアップデートでは、週末のタスク完了アップデートに加えて、Web とデスクトップ上でタスク メッセージとファイルを検査するための再設計されたアクティビティ ビューも提供されます。\nこれはいいですね！ 👀\nサミール (@_samirism)\nいくつかの点の更新\nまず、ドットは会議中にメモを取ったり仕事をしたりできるようになりました\n会議の進行中に非公開で質問することができ、質問することなくアクションアイテムを有利にスタートさせることもできます。\nMac 上の対象となるビジネスおよびエンタープライズ ユーザーに提供\nビデオ\n— https://x.com/_samirism/status/2135518574274134515"
-        },
-        {
-          "title": "SPACEXSI 🔥: Grok Bot doubled weekly usage limits for individual plans through January 4!\n> The 2x boost runs through the holiday window, following Anthropic's 2x Claude usage promotion running through January 3.\nWe've got tokens to burn 👀",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaLKs_BWAAAA-d0.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2135517223166820646",
-          "domain": "x.com",
-          "published": "2026-12-23T08:25:56+09:00",
-          "published_label": "2026/12/23(水) 08:25",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "SPACEXSI 🔥: Grok Bot は 1 月 4 日まで、個々のプランの週ごとの使用制限を 2 倍にしました!\n> 2 倍ブーストは、1 月 3 日まで実施される Anthropic の 2 倍クロード使用プロモーションに続き、ホリデー期間中も実施されます。\n燃やすトークンがあります 👀"
-        },
-        {
-          "title": "OPENAI 🔥: ChatGPT for Financial Services received an update running on GPT-6.3 Astra.\n> The release adds Company Screeners, a rebuilt financial search index for filings and footnotes, Email with ChatGPT, earnings call audio jump links, updated Office add-ins, plus LSEG I/B/E/S consensus estimates and Grata Intelligence private company data.\n> On 56 internal investment banking tasks, GPT-6.3 Astra averaged 50.9% versus 46.8% for Claude Fable 5.2 at roughly 70% lower cost per task.\nThe new experience is available today for financial institutions and ChatGPT Enterprise accounts on request.\nChatGPT Terminal 👀",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135466045414731776/img/iKkuAukdqBciQkEv.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2135480059469197765",
-          "domain": "x.com",
-          "published": "2026-12-23T05:58:16+09:00",
-          "published_label": "2026/12/23(水) 05:58",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "OPENAI 🔥: 金融サービス用 ChatGPT は、GPT-6.3 Astra で実行されるアップデートを受け取りました。\n> このリリースでは、Company Screeners、ファイリングと脚注の再構築された財務検索インデックス、ChatGPT を使用した電子メール、決算発表の音声ジャンプ リンク、最新の Office アドインに加え、LSEG I/B/E/S コンセンサス推定値と Grata Intelligence の非公開企業データが追加されています。\n> 56 の社内投資銀行業務タスクにおいて、GPT-6.3 Astra は平均 50.9% であるのに対し、Claude Fable 5.2 では 46.8% となり、タスクあたりのコストは約 70% 低くなりました。\n新しいエクスペリエンスは、リクエストに応じて金融機関および ChatGPT Enterprise アカウントで現在利用可能です。\nChatGPT ターミナル 👀"
         }
       ],
       "elapsed": 0.1
