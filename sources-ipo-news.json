@@ -10,10 +10,46 @@
     "translate": true,
     "translate_max_per_run": 20,
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
-    "item_count": 18,
-    "auto_added": []
+    "item_count": 19,
+    "auto_added": [
+      "GMO サイバーセキュリティ by イエラエ"
+    ]
   },
   "sources": [
+    {
+      "id": "ipon_19",
+      "type": "google_news",
+      "name": "GMO サイバーセキュリティ by イエラエ",
+      "company": "GMO サイバーセキュリティ by イエラエ",
+      "query": "\"GMO サイバーセキュリティ by イエラエ\"",
+      "must_match": [
+        "GMO サイバーセキュリティ by イエラエ"
+      ],
+      "limit": 5,
+      "enabled": true,
+      "exclude_match": [
+        "株価・株式情報",
+        "株価・株主優待",
+        "株式情報",
+        "掲示板",
+        "売買内訳",
+        "決算情報",
+        "リアルタイム相場",
+        "値動きの背景",
+        "適時開示情報",
+        "株価時系列",
+        "信用残時系列",
+        "株つぶやき",
+        "配当情報",
+        "株価チャート",
+        "株主優待",
+        "板気配",
+        "Research Memo",
+        "インパクト銘柄"
+      ],
+      "note": "自動追加（archive の新しい新規承認から生成）",
+      "auto": true
+    },
     {
       "id": "ipon_18",
       "type": "google_news",

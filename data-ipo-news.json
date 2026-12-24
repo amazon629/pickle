@@ -1,9 +1,70 @@
 {
-  "generated_at": "2026-12-24T19:11:22+09:00",
-  "generated_at_label": "2026/12/24 19:11 JST",
+  "generated_at": "2026-12-25T02:42:44+09:00",
+  "generated_at_label": "2026/12/25 02:42 JST",
   "title": "IPO新規承認銘柄 ニュース監視",
-  "total": 90,
+  "total": 93,
   "sources": [
+    {
+      "id": "ipon_19",
+      "type": "google_news",
+      "name": "GMO サイバーセキュリティ by イエラエ",
+      "handle": "",
+      "status": "ok",
+      "error": null,
+      "via": "https://news.google.com/rss/search?q=%22GMO%20%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%20by%20%E3%82%A4%E3%82%A8%E3%83%A9%E3%82%A8%22&hl=ja&gl=JP&ceid=JP:ja",
+      "count": 3,
+      "items": [
+        {
+          "title": "ＩＰＯ＝ＧＭＯ サイバーセキュリティ ｂｙ イエラエの新規上場を承認(ウエルスアドバイザー)",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX0xmbGp2YUFHSW0tVGxKWHRlN2JFTkcxMi1fanBwU3E1SGhGaDBqTEt5cnhTLVhtampQelRSR1Zud19oZWx6SnBIeGtNR1NaR3ZTaHM3QVNOWl9vczgzdWVudXRZdzhFVHZZR05sOXZZSTZ4ZTRMQWRWdlVYYi1sRWZMSEFDY0E?oc=5",
+          "domain": "finance.yahoo.co.jp",
+          "published": "2026-12-24T16:11:18+09:00",
+          "published_label": "2026/12/24(木) 16:11",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "GMO サイバーセキュリティ by イエラエ、「ネットde診断 ASM」に自社メールアドレスの漏えい検知オプション追加",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53OE1TWUo2a2Q4OGJhcGcyMmh5UzJPblhNbWNDRldFNFYzMmc0X3lObl9LR1g0enYySU15cGUzTFJfbF9aN0lfTlRnQ2FidnpLVk16NFlKLVpTd0NlcGpwempFamtQa3BOLVVTMw?oc=5",
+          "domain": "scan.netsecurity.ne.jp",
+          "published": "2026-10-22T16:00:00+09:00",
+          "published_label": "2026/10/22(木) 16:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "マクニカとGMO サイバーセキュリティ by イエラエ、中小製造業の製品セキュリティを一貫支援するプラットフォーム「monosec360」を提供開始",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tQWV2UVp4TzlwVmU2UFJtMGRUNTRRMXVCYkhpYVN0SFdMS2Nzb2JtSFpNMGpnWmZsaVNRV3N5dWNlekF2NFhnTHhmTnJxdjQwVThST1lXaTZ1UQ?oc=5",
+          "domain": "hokkaido-np.co.jp",
+          "published": "2026-09-29T16:00:00+09:00",
+          "published_label": "2026/9/29(火) 16:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        }
+      ],
+      "elapsed": 0.4
+    },
     {
       "id": "ipon_18",
       "type": "google_news",
@@ -28,7 +89,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "SBIFS合同会社とSBI Ventures Two株式会社がFOLIOホールディングス株式会社＜677A＞株式の大量保有報告書を提出",
@@ -44,7 +105,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "IPO社長会見 FOLIOホールディングス 「AI×資産運用におけるパイオニア」として成長を追求",
@@ -95,7 +156,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.4
     },
     {
       "id": "ipon_17",
@@ -172,23 +233,23 @@
           "is_new": false
         },
         {
-          "title": "スマートニュース(株)【676A】：業績・財務・キャッシュフロー[通期・四半期]・アナリスト予想",
+          "title": "「スマートニュース」上場初日の株価は大幅下落。企業価値の向上が当面の課題に／ダイバーシティニュース マオ・ジトン【1/31までの限定公開】",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56MS1VcUQ0cTZGN285cHdhWjhMRWZyV29tWVU1M2doSHZyMGIyR29FRzBiVmRqWXBTVEt0UHNIekRFMkVKZVNMNlQ1WGRCUmp4TnJ2UUxOblk5bjRrbEZvTE9n?oc=5",
-          "domain": "finance.yahoo.co.jp",
-          "published": "2026-12-22T04:29:18+09:00",
-          "published_label": "2026/12/22(火) 04:29",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zbFIzUFNJWVJZUHBfenNaTWVSMF9qQW91VUJ5YkxkZjNtNnNraHV2eld2Q0VOWFhEbkRDLUk5ekQ4Rkh5NE50Zkd4NDlucm8?oc=5",
+          "domain": "globis.jp",
+          "published": "2026-12-21T19:57:23+09:00",
+          "published_label": "2026/12/21(月) 19:57",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.4
     },
     {
       "id": "ipon_16",
@@ -214,7 +275,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "高級ホテルのNOTAが建設会社設立、社長は日建設計出身",
@@ -230,7 +291,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "NOT A HOTELをはじめとする建築施工を手がけるNOT A CONSTRUCTION株式会社を設立、施工事業を本格始動",
@@ -246,7 +307,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "NOTA株式会社、施工事業を本格始動 新卒採用も開始",
@@ -262,7 +323,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "シェア別荘NOTA、建築施工の新会社設立 コスト削減で安定開発",
@@ -278,10 +339,10 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.5
     },
     {
       "id": "ipon_15",
@@ -293,6 +354,22 @@
       "via": "https://news.google.com/rss/search?q=%22TOKIUM%22&hl=ja&gl=JP&ceid=JP:ja",
       "count": 5,
       "items": [
+        {
+          "title": "アイフルがTOKIUMの請求書受領・明細入力サービスを導入",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1LcDJibkNkRjFRTHFEenJrTGVnRW5JOW4zZGdmUXVNZ0lFNHozbi16eDZqcEE5UU5QUDltMXQ5VWhxQy1Oblpn?oc=5",
+          "domain": "news.dellows.jp",
+          "published": "2026-12-24T20:25:25+09:00",
+          "published_label": "2026/12/24(木) 20:25",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
         {
           "title": "JR西日本ITソリューションズ、月約900件の請求書処理をペーパーレス化へ TOKIUM製品導入",
           "summary": "",
@@ -307,7 +384,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "JR西日本ITソリューションズ、TOKIUM導入で請求書処理をペーパーレス化へ",
@@ -323,7 +400,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "JR西日本ITソリューションズ、TOKIUMの3サービスを導入",
@@ -339,7 +416,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "請求書受領クラウド【TOKIUMインボイス】請求書明細データを一括でインポートできる機能をリリース",
@@ -356,25 +433,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "永谷園ホールディングス、TOKIUM導入で請求書の仕訳入力をAIで自動化へ",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DX3NhcWZzSEFYX29PcHh0X05rSGdXYndMNnhaX2szLVdFRTgxZ2hxZjVUQ0NmWVljZjBiWE5UY2RKb2F5V0lpVzBWd1lMbkpoY2ctNFRLOTdDdko4c2lpa2NFekJfeE9aWC1n?oc=5",
-          "domain": "prtimes.com",
-          "published": "2026-12-23T11:00:02+09:00",
-          "published_label": "2026/12/23(水) 11:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 0.2
+      "elapsed": 0.1
     },
     {
       "id": "ipon_14",
@@ -390,7 +451,7 @@
           "title": "株式会社RECEPTIONIST、2026年10月期決算説明会の動画と書き起こし記事を公開",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LUlhaa1d1SE1qRVBMWExfWEJpbDRXcDVuNDFuTGNGaFp3dDdJWUZ4a2xMYlAzNk9ONmp3b1hna2pRYXYzQWRCaVlSVldVY1Z2THl3bnQ2QVZCekZ2RHlOam9YcG5yLVpYMUdwaWdvNURJT1A4Znc?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aUVN0YnVYSHozRmRxQlhVYWZvbVZKcEJYYmE5UGtNbUtFOGNjZFpRQnl3UkJGdE5TTjNETFhIR3BHcWtBY2JmSFg0MVRhV0tqMUs4bnZ3Yko4T1dDSGFTTV96SGMwb3djX01VRmt3?oc=5",
           "domain": "news.nicovideo.jp",
           "published": "2026-12-24T16:15:29+09:00",
           "published_label": "2026/12/24(木) 16:15",
@@ -435,22 +496,6 @@
           "is_new": false
         },
         {
-          "title": "RECEPTIONIST、上場企業のIR記事を届ける「IR noteマガジン」に参画",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5MZ1RlbXFmTzVNM1JnUkJSQnZkV2c3eENtaUY3dGRzcnE1RVBtQTkwNDRHNk9BNXljTkRCcHJzWmwtRjlwZ1Z3?oc=5",
-          "domain": "news.dellows.jp",
-          "published": "2026-12-23T16:00:02+09:00",
-          "published_label": "2026/12/23(水) 16:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
           "title": "RECEPTIONIST、2026年10月期決算説明会の動画と書き起こしを公開",
           "summary": "",
           "images": [],
@@ -465,9 +510,25 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "RECEPTIONIST、上場企業のIR記事を届ける「IR noteマガジン」に参画",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5MZ1RlbXFmTzVNM1JnUkJSQnZkV2c3eENtaUY3dGRzcnE1RVBtQTkwNDRHNk9BNXljTkRCcHJzWmwtRjlwZ1Z3?oc=5",
+          "domain": "news.dellows.jp",
+          "published": "2026-12-23T16:00:02+09:00",
+          "published_label": "2026/12/23(水) 16:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.4
     },
     {
       "id": "ipon_13",
@@ -493,7 +554,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "《24日のストップ高・ストップ安銘柄》：estieがストップ高(フィスコ)",
@@ -509,14 +570,14 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
-          "title": "新興市場銘柄ダイジェスト:バーチャレクが急騰、estieがストップ高",
+          "title": "新興市場銘柄ダイジェスト:バーチャレクが急騰、estieがストップ高(フィスコ)",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzaHdOQ3dXRGh0UXYyMTlmcnVuVE4yVlQ0RWZxV0ZfamRnd2V1bkZfNUx2UXF4VVV0MVZUS1dNVmVRQWNEeWVKci10dnI0alZhdHJuY0VkOXpXd2NtUENnd0JB?oc=5",
-          "domain": "kabutan.jp",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ1o5czMzUjR1OTNfYU41LTNGcC1ITXhCNU82TjF0c015V1VTRm5jejAta1NJVmF5eDJEX2hzQmlpX3hTNklDc3pmYW43WkYtSDRxMW1xbHhmeWROSWxDeGc3LVdTS1ZXQUszelJEcWtIQm5nWFc5MUVydHZ4N0NlM1ZEVUdoUVE?oc=5",
+          "domain": "finance.yahoo.co.jp",
           "published": "2026-12-24T15:48:50+09:00",
           "published_label": "2026/12/24(木) 15:48",
           "badge": "JP",
@@ -541,16 +602,16 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
-          "title": "ｅｓｔｉｅ---ストップ高、26年12月期通期業績予想を上方修正",
+          "title": "ｅｓｔｉｅ---ストップ高、26年12月期通期業績予想を上方修正 執筆 Fisco",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uXzhzVTBYV2l0dV9RWTV1U2JBdC1ucGtNTTAzNmc1NDlZZlBRTklwSldiX3IzYWVhWnhCOTU4alZaS0x5LVZ0Y1lqaC1fRzB3dnBINFJCX2xUMWJTTWxCVA?oc=5",
-          "domain": "kabutan.jp",
-          "published": "2026-12-24T13:52:05+09:00",
-          "published_label": "2026/12/24(木) 13:52",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FbGJKSHNRSG83M0VFWUVLX3J0YUplbjlxNEsxQUpqb1I2NWk4TmFVMklfS3BhTzlKRFE2eVA3TWNYM293czdxOENmUlVMZy04WXdKV0RVV0Q0YzZ0N1dpSlZHVzhGMzFMbmR0MkZEMzI?oc=5",
+          "domain": "jp.investing.com",
+          "published": "2026-12-24T14:00:00+09:00",
+          "published_label": "2026/12/24(木) 14:00",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
@@ -586,7 +647,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "ＬＴＶ－Ｘ[655A]：「LTV-Lab」が「デジタル化・AI導入補助金2026」の対象ツールに登録されました 2026年12月22日(適時開示) ：日経会社情報DIGITAL",
@@ -653,7 +714,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.3
     },
     {
       "id": "ipon_11",
@@ -679,7 +740,7 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "東京上場のAllganize、共同代表体制へ移行…韓国売上93%急増、2027年は「グループの半分」狙う",
@@ -884,6 +945,22 @@
           "is_new": false
         },
         {
+          "title": "トグルホールディングス[652A]：第７期定時株主総会その他の電子提供措置事項（交付書面省略事項） 2026年12月2日(適時開示) ：日経会社情報DIGITAL",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VSTlSRzY4aGt3Q3hSNzZobEF3cVRnS2xNRS04N214enZJWGVWZ29FZ0hqcUFhRzlCN3kyRTNIT3pHel9rUDhPSWNNU0V2cHFNOGlzSUI2SGE3bGZRdk1oR3RZSHlITU5pN3c?oc=5",
+          "domain": "nikkei.com",
+          "published": "2026-12-02T17:00:00+09:00",
+          "published_label": "2026/12/2(水) 17:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "【注目銘柄】トグルＨＤは３連騰、２期連続の３ケタ増益を手掛かりに直近ＩＰＯ株の評価見直しへ",
           "summary": "",
           "images": [],
@@ -914,25 +991,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "【決算速報】トグルＨＤ、今期経常は2.3倍増で4期連続最高益更新へ(株探ニュース)",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaS1FTkQzM3QzNVVxSjRZWWp3NExlZURBTWhOQ3c5X0l2M2pSZkxBa054TWxiZlNxRzJWcHYxWnA5ZFNoa1dtWDFMdzVVa3lyYUZlTHlLQnVSM2JudUU2bnZ2XzN1azBxTW9lbXBBanRodVVQMVN1dFlpb3pmQ3lxMEVKbUVGRkU?oc=5",
-          "domain": "finance.yahoo.co.jp",
-          "published": "2026-11-13T17:00:00+09:00",
-          "published_label": "2026/11/13(金) 17:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.4
     },
     {
       "id": "ipon_08",
@@ -1025,7 +1086,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.3
     },
     {
       "id": "ipon_07",
@@ -1086,22 +1147,6 @@
           "is_new": false
         },
         {
-          "title": "ティアフォー、CES 2027に出展 自動運転ソリューションを発表",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sTlh2OHJmU1RLUVEyRThFankxNVBmQkIwZVJYYmt2YzItVWhMN1AzbWoyWWlzRmZBZFJzLXU4Z295eXlsakF3?oc=5",
-          "domain": "news.dellows.jp",
-          "published": "2026-12-18T11:33:41+09:00",
-          "published_label": "2026/12/18(金) 11:33",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
           "title": "ティアフォー、鈴与グループと港湾・内陸拠点を結ぶ幹線輸送の自動運転実証実験へ",
           "summary": "",
           "images": [],
@@ -1116,6 +1161,22 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "ティアフォー、鈴与／高速道路と一般道をつなぐ自動運転の実証実験を開始",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mdlhXMkh5V2xKdnFsQ0JIa0RoYnJHb0FPNnhOeHZUWWRSOGk0WXZNYlBvRnpJeXpaR0pHLWMzXzk0OXZvV2lhV0ZZZkkwblljam1Veg?oc=5",
+          "domain": "trucknews.biz",
+          "published": "2026-12-09T17:00:00+09:00",
+          "published_label": "2026/12/9(水) 17:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
       "elapsed": 0.5
@@ -1224,20 +1285,20 @@
       "count": 5,
       "items": [
         {
-          "title": "前日に動いた銘柄 part2サンリツ、ユニテックフーズ、ビーエイブルなど",
+          "title": "前日に動いた銘柄 part2サンリツ、ユニテックフーズ、ビーエイブルなど 執筆 Fisco",
           "summary": "",
           "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mLTdoSkFHM0RVSS1PbnRDRXk0d0p0Rm9nYUJvMXJOUWRUTlNxUjNFT0FTS0swaE1sUmVWV29LSkNFaHkyejJKZFdhQW0yWkMzd3RJN3ktM2JPVTlYZTB5aw?oc=5",
-          "domain": "kabutan.jp",
-          "published": "2026-12-24T07:32:00+09:00",
-          "published_label": "2026/12/24(木) 07:32",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WcGZjdFJ3SllfT25KaGloWUFDUTd2NjJvamIzU05scTlEbUYzOW1XVWNrMU9JY1BsX0JTaHc5R1ZwTUhJeGhmd0xlbUxTRl9MdDVBcXRXaFVvei0xYm9VbVhCM2o3UkJEX3ZaTXp2ZTY?oc=5",
+          "domain": "jp.investing.com",
+          "published": "2026-12-24T07:45:00+09:00",
+          "published_label": "2026/12/24(木) 07:45",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": false
+          "is_new": true
         },
         {
           "title": "ビーエイブル株が大幅反発、前日比8.01%高の1133円で取引終了",
@@ -1272,6 +1333,22 @@
           "is_new": false
         },
         {
+          "title": "【初動銘柄】東証スタンダード／ＤＷＴＩやビーエイブルが上にブレイク",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZWJyTm9fZTREMXJUbXZXSHg4djJVa3poUzlQLVpISENVNTJZbWM1cjRZQmxMUUZaODV5cEpYd3hzN0tqS2FVdjhPR0syUmtHSWY2X0tsT0JNcENjNDItamtXYVN2TlIzN19KeGx6Tmh6LWdJVHhJdkMzX2pKdDRuckQxNzQzWkc5MDlN?oc=5",
+          "domain": "moomoo.com",
+          "published": "2026-12-22T16:20:00+09:00",
+          "published_label": "2026/12/22(火) 16:20",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "動いた株・出来た株（前場）part3：リニカル、ビーエイブルなど14社(フィスコ)",
           "summary": "",
           "images": [],
@@ -1286,25 +1363,9 @@
           "origin": "",
           "priority": 0,
           "is_new": false
-        },
-        {
-          "title": "ビーエイブルが急速に切り返す、木原官房長官の廃炉工程改定指示で受注拡大の思惑",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GdzFHT2ZaVE5ZaXUzdnRBNFJJTlIwM1RmZ1hZTWVwRDlmZ3VMRmNnMlVhRmJHbXpMOWNuLVlMVU5OSFhJaDI4Rjc4aU5NOFFQanh6cVpQb1Z0RFktNGc?oc=5",
-          "domain": "news.livedoor.com",
-          "published": "2026-12-22T12:32:23+09:00",
-          "published_label": "2026/12/22(火) 12:32",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.4
     },
     {
       "id": "ipon_04",
@@ -1394,10 +1455,10 @@
           "type": "google_news",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.4
     },
     {
       "id": "ipon_03",
@@ -1583,7 +1644,7 @@
           "is_new": false
         }
       ],
-      "elapsed": 0.5
+      "elapsed": 0.4
     },
     {
       "id": "ipon_01",
@@ -1612,22 +1673,6 @@
           "is_new": false
         },
         {
-          "title": "２０２７年国際園芸博覧会への協賛が決定 GOの「タクシー待ち通知」機能を全国初導入し来場者のスムーズな移動をサポート",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVNUQ1SlUyNjhSeDEyWG1oWmZrd3MxdjhYYXBZTFJ4R1ZjdGRjekFicEctcGMtX2FjTUFaUnJYY09sYXA0Sks3bGVPcGIyLS1NcldNbFhpRGpFazFMdFZfOFB6ZXd3UHhzcERF?oc=5",
-          "domain": "goinc.jp",
-          "published": "2026-12-22T11:03:18+09:00",
-          "published_label": "2026/12/22(火) 11:03",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
           "title": "GREEN×EXPO 2027に神奈川県タクシー協会とGOが協賛",
           "summary": "",
           "images": [],
@@ -1635,22 +1680,6 @@
           "domain": "news.dellows.jp",
           "published": "2026-12-22T11:00:02+09:00",
           "published_label": "2026/12/22(火) 11:00",
-          "badge": "JP",
-          "badge_class": "badge-news",
-          "pinned": false,
-          "type": "google_news",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "No.1タクシーアプリ『GO』の新TVCM「GOする！寒い夜」篇が公開（GO株式会社 プレスリリース）",
-          "summary": "",
-          "images": [],
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96Nnc1Skd5am9mY0tnZU5sNXZDWS1kRzQyUXFvRGIyeXZ6UEVaMEI5V3JLWFlyWmRPQkw3NkFrV1hJWTNKcC1TNE5wcGdqcDZVWXdrRQ?oc=5",
-          "domain": "zaikei.co.jp",
-          "published": "2026-12-19T11:50:16+09:00",
-          "published_label": "2026/12/19(土) 11:50",
           "badge": "JP",
           "badge_class": "badge-news",
           "pinned": false,
@@ -1674,9 +1703,41 @@
           "origin": "",
           "priority": 0,
           "is_new": false
+        },
+        {
+          "title": "タクシーアプリ『GO』、「大型ワゴン」指定機能を千葉県成田市内で開始…首都圏初",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02NG9ZeU1zcFVDQ2ZWVXZUYlZkTDloZDlfa0tSM05DVnRSeGk2aGRTb1V0Mi14SjQtakJZdXlISUdTSjVNREZTQ0ZfVWVOMWozUGpXUXY4cjJGbFd1MDIw?oc=5",
+          "domain": "response.jp",
+          "published": "2026-11-30T17:00:00+09:00",
+          "published_label": "2026/11/30(月) 17:00",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "タクシーアプリ「GO」、成田空港で大型ワゴンの指定が可能に。最大5人乗車とスーツケース約4個",
+          "summary": "",
+          "images": [],
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vajZ0cGtENTRzQ0dXT05lcTFxY1ZHSnRyMzRqelprN19FTi1ORjJSTjJfOW96MUpTclNxVkI2ZE5FRkxNYmdueDUyNXVGZw?oc=5",
+          "domain": "airline.ikaros.jp",
+          "published": "2026-11-30T09:03:59+09:00",
+          "published_label": "2026/11/30(月) 09:03",
+          "badge": "JP",
+          "badge_class": "badge-news",
+          "pinned": false,
+          "type": "google_news",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
         }
       ],
-      "elapsed": 0.6
+      "elapsed": 0.4
     }
   ]
 }
