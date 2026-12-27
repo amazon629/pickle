@@ -2481,6 +2481,22 @@
     {
       "id": "uc_84",
       "type": "google_news",
+      "company": "MEGAROBO",
+      "name": "MEGAROBO｜2,080億円",
+      "query": "\"MEGAROBO\"",
+      "must_match": [
+        "MEGAROBO"
+      ],
+      "limit": 5,
+      "enabled": true,
+      "feeds": [
+        "https://news.google.com/rss/search?q=%22MEGAROBO%22&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=%22MEGAROBO%22&hl=ja&gl=JP&ceid=JP:ja"
+      ]
+    },
+    {
+      "id": "uc_85",
+      "type": "google_news",
       "company": "Wabi",
       "name": "Wabi｜1,956億円",
       "query": "\"Wabi\" (startup OR funding OR valuation OR AI OR raises)",
@@ -2507,7 +2523,7 @@
       ]
     },
     {
-      "id": "uc_85",
+      "id": "uc_86",
       "type": "google_news",
       "company": "Doppel",
       "name": "Doppel｜1,950億円",
@@ -2523,7 +2539,7 @@
       ]
     },
     {
-      "id": "uc_86",
+      "id": "uc_87",
       "type": "google_news",
       "company": "Warhound",
       "name": "Warhound｜1,878億円",
@@ -2575,7 +2591,7 @@
       ]
     },
     {
-      "id": "uc_87",
+      "id": "uc_88",
       "type": "google_news",
       "company": "TMRW Sports",
       "name": "TMRW Sports｜1,878億円",
@@ -2591,7 +2607,7 @@
       ]
     },
     {
-      "id": "uc_88",
+      "id": "uc_89",
       "type": "google_news",
       "company": "Glow",
       "name": "Glow｜1,872億円",
@@ -2627,7 +2643,7 @@
       ]
     },
     {
-      "id": "uc_89",
+      "id": "uc_90",
       "type": "google_news",
       "company": "Norm Ai",
       "name": "Norm Ai｜1,800億円",
@@ -2644,7 +2660,7 @@
       ]
     },
     {
-      "id": "uc_90",
+      "id": "uc_91",
       "type": "google_news",
       "company": "Enter",
       "name": "Enter｜1,800億円",
@@ -2692,7 +2708,7 @@
       ]
     },
     {
-      "id": "uc_91",
+      "id": "uc_92",
       "type": "google_news",
       "company": "Marlowe",
       "name": "Marlowe｜1,794億円",
@@ -2708,7 +2724,7 @@
       ]
     },
     {
-      "id": "uc_92",
+      "id": "uc_93",
       "type": "google_news",
       "company": "Skyroot",
       "name": "Skyroot（スカイルート）｜1,716億円",
@@ -2761,7 +2777,7 @@
       ]
     },
     {
-      "id": "uc_93",
+      "id": "uc_94",
       "type": "google_news",
       "company": "Datology",
       "name": "Datology｜1,560億円",
@@ -2777,7 +2793,7 @@
       ]
     },
     {
-      "id": "uc_94",
+      "id": "uc_95",
       "type": "google_news",
       "company": "DatologyAI",
       "name": "DatologyAI｜1,560億円",
@@ -2793,7 +2809,7 @@
       ]
     },
     {
-      "id": "uc_95",
+      "id": "uc_96",
       "type": "google_news",
       "company": "All Purpose",
       "name": "All Purpose｜1,560億円",
@@ -2809,7 +2825,7 @@
       ]
     },
     {
-      "id": "uc_96",
+      "id": "uc_97",
       "type": "google_news",
       "company": "Blacksmith",
       "name": "Blacksmith｜1,500億円",
@@ -2838,7 +2854,7 @@
       ]
     },
     {
-      "id": "uc_97",
+      "id": "uc_98",
       "type": "google_news",
       "company": "Reliable Robotics",
       "name": "Reliable Robotics｜1,500億円",
@@ -2890,7 +2906,7 @@
       ]
     },
     {
-      "id": "uc_98",
+      "id": "uc_99",
       "type": "google_news",
       "company": "Town",
       "name": "Town｜1,500億円",
@@ -2937,7 +2953,7 @@
       ]
     },
     {
-      "id": "uc_99",
+      "id": "uc_100",
       "type": "google_news",
       "company": "Blank Street Coffee",
       "name": "Blank Street Coffee｜1,500億円",
@@ -2989,7 +3005,7 @@
       ]
     },
     {
-      "id": "uc_100",
+      "id": "uc_101",
       "type": "google_news",
       "company": "Nominal",
       "name": "Nominal｜1,500億円",
@@ -3029,7 +3045,7 @@
       ]
     },
     {
-      "id": "uc_101",
+      "id": "uc_102",
       "type": "google_news",
       "company": "Corma",
       "name": "Corma｜1,500億円",
