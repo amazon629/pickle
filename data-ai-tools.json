@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T15:07:45+09:00",
-  "generated_at_label": "2026/12/30 15:07 JST",
+  "generated_at": "2026-12-30T23:16:18+09:00",
+  "generated_at_label": "2026/12/30 23:16 JST",
   "title": "AI新着 監視ボード",
   "total": 90,
   "sources": [
@@ -294,7 +294,7 @@
           "title_ja": "2/ 無料のエンドポイント:\n- インワールド TTS-2 リアルタイム\n- インワールド TTS-2 フラッシュ リアルタイム\n- インワールド STT-1.5 リアルタイム\nもっと見る:\nリアルタイムドキュメント:"
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.2
     },
     {
       "id": "x_opencode",
@@ -584,6 +584,98 @@
       "count": 15,
       "items": [
         {
+          "title": "■引用元\nArena.ai (@arena)\nExciting news! Qwen-Image-3.5 just landed in the Image Edit Arena with 1481 pts. This release makes @Alibaba_Qwen the #2 lab overall.\nQwen-Image-3.5 is tied for #3 (1481 pts) by model in the Image Edit Arena with a median cost of $0.01 per edit, and #4 in Multi Image Edit with 1476 pts. In both arenas, it reshaped the Pareto frontier! See placement and more details in thread.\nIn the Image Edit Arena, Qwen-Image-3.5 marks a +118 pt improvement over its predecessor, Qwen-Image-2.1, which ranks #26 with 1363 pts. It improved across all categories:\n- #2 in Cartoon, Anime & Fantasy (+126 pts)\n- #3 in Text Rendering (+167 pts)\n- #3 in Portraits (+113 pts)\n- #4 in 3D Imaging & Modeling (+110 pts)\n- #4 in Product, Branding & Commercial Design (+137 pts)\n- #5 in Photorealistic & Cinematic Imagery (+105 pts)\n- #10 in Agentic (+77 pts)\nCongrats to the @Alibaba_Qwen team on this release!\n— https://x.com/arena/status/2138185083374764109",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HawpA_KWoAAq_OR.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2138196256719806734",
+          "domain": "x.com",
+          "published": "2026-12-30T17:51:28+09:00",
+          "published_label": "2026/12/30(水) 17:51",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "■引用元\nアリーナ.ai (@arena)\nエキサイティングなニュースです！ Qwen-Image-3.5 は 1481 ポイントで Image Edit Arena に登場しました。このリリースにより、@Alibaba_Qwen は全体で第 2 位のラボになりました。\nQwen-Image-3.5 は、イメージ編集アリーナではモデル別で同率 3 位 (1481 ポイント) で、編集あたりのコストの中央値は 0.01 ドルで、マルチイメージ編集では 1476 ポイントで第 4 位となっています。どちらのアリーナでも、パレートフロンティアの形が変わりました。配置と詳細についてはスレッドを参照してください。\nImage Edit Arena では、Qwen-Image-3.5 は、1363 ポイントで 26 位にランクされている前世代の Qwen-Image-2.1 に比べて +118 ポイントの改善を記録しました。すべてのカテゴリーにわたって改善されました。\n- 漫画、アニメ、ファンタジーで第 2 位 (+126 ポイント)\n- テキスト レンダリングで第 3 位 (+167 ポイント)\n- ポートレート部門で 3 位 (+113 ポイント)\n- 3D イメージングとモデリングで第 4 位 (+110 ポイント)\n- 製品、ブランディング、商業デザインで第 4 位 (+137 ポイント)\n- フォトリアリスティックおよび映画のような画像で第 5 位 (+105 ポイント)\n- Agentic で 10 位 (+77 ポイント)\n@Alibaba_Qwen チームのこのリリースおめでとうございます!\n— https://x.com/arena/status/2138185083374764109"
+        },
+        {
+          "title": "Arenaは、AIモデルの複数枚の画像編集能力を評価するランキングで、Qwen(アリババ)の画像生成AIモデル「Qwen-Image-3.5」が4位にランクインしたと発表しました。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/Haxl_0maYAAQCqs.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2138196181968912393",
+          "domain": "x.com",
+          "published": "2026-12-30T17:51:10+09:00",
+          "published_label": "2026/12/30(水) 17:51",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "■引用元\nQwen (@Alibaba_Qwen)\n🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model!\nIt supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.\nMain upgrades:\n- Stable through 100+ edit rounds: pixel-level consistency holds even after a hundred rounds of changes.\n- Up to 10 reference images: fuse people, objects, scenes, and styles into one image, and edit exactly what you point to.\n- Native RGBA transparency: outputs four-channel transparent images directly, ready to drop into posters and game engines.\n- Multilingual and world-aware: renders dozens of languages natively for cross-market localization, with stronger world knowledge and reasoning.\nPrice:\n- Input: $0.008 / image (both 1K and 2K)\n- Output: $0.012 / image (1K), $0.024 / image (2K)\nLearn more about Qwen-Image-3.5 and try it out! 👀\n- Blog:\n- QwenCloud:\nVideo\n— https://x.com/Alibaba_Qwen/status/2138184689110405281",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2138183185632759808/img/N56aqS4-DWhZj_fD.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2138196005741060112",
+          "domain": "x.com",
+          "published": "2026-12-30T17:50:28+09:00",
+          "published_label": "2026/12/30(水) 17:50",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "■引用元\nクウェン (@Alibaba_Qwen)\n🎨 本日、新しい画像生成および編集モデルである Qwen-Image-3.5 をリリースします。\nテキストから画像、画像から画像、およびマルチターン編集をサポートしており、視覚的知性が大幅に向上し、より深い理解、より強力な推論、より正確な実行をもたらします。\n主なアップグレード:\n- 100 回以上の編集ラウンドでも安定: 100 回の変更後でもピクセル レベルの一貫性が維持されます。\n- 最大 10 個の参照画像: 人物、物体、シーン、スタイルを 1 つの画像に融合し、指定したものを正確に編集します。\n- ネイティブ RGBA 透明度: 4 チャンネルの透明イメージを直接出力し、ポスターやゲーム エンジンにすぐにドロップできます。\n- 多言語と世界認識: より強力な世界の知識と推論を使用して、クロスマーケットのローカリゼーションのために数十の言語をネイティブにレンダリングします。\n価格:\n- 入力: $0.008/画像 (1K と 2K の両方)\n- 出力: 0.012 ドル/画像 (1K)、0.024 ドル/画像 (2K)\nQwen-Image-3.5 について詳しく学び、試してみてください。 👀\n- ブログ:\n- クウェンクラウド:\nビデオ\n— https://x.com/Alibaba_Qwen/status/2138184689110405281"
+        },
+        {
+          "title": "Quen(アリババ)は、画像生成AIモデル「Qwen-Image-3.5」を公開しました(APIで提供)。\nテキストや画像からの画像生成、対話形式での画像編集に対応し、前モデルよりも生成速度や指示への忠実度が向上したほか、編集箇所以外の部分も崩れにくくなりました。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2138183185632759808/img/N56aqS4-DWhZj_fD.jpg?name=small"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2138195972345979073",
+          "domain": "x.com",
+          "published": "2026-12-30T17:50:20+09:00",
+          "published_label": "2026/12/30(水) 17:50",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
+          "title": "海外のクリエイターが生成AIを使って約5日間で制作した、103分の『鬼滅の刃』の非公式アニメが、著作権侵害の申し立てを受けてYouTubeから削除されました。",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2138157306311569410/qvXG45ho?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/AIMIRAI46487/status/2138195806423502961",
+          "domain": "x.com",
+          "published": "2026-12-30T17:49:40+09:00",
+          "published_label": "2026/12/30(水) 17:49",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true
+        },
+        {
           "title": "OpenAIのChatGPT(Codex)の利用上限のリセットが行われました。\nTibo (@thsottiaux)\nOK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.\n— https://x.com/thsottiaux/status/2138086935554113935",
           "summary": "",
           "images": [],
@@ -597,7 +689,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "音楽生成AIツールの「Suno」は、楽曲ページとは別に、楽曲の制作過程を記録できる機能「Liner Notes」の初期バージョンの提供を開始しました(無料ユーザーも利用可)。\nSuno (@suno)\nEarlier this month, we shared our commitment to making the human work behind music more visible. Today, we’re rolling out the first version of Liner Notes, a new way to document and share how you brought your songs to life. They’re optional, and you choose who to share them with.\nWe’re just getting started. Here’s how they work:\n— https://x.com/suno/status/2137967637573288017",
@@ -613,7 +705,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "GoogleのAIエージェント「Antigravity CLI」のv1.6.3〜v1.6.5が公開され、リモート操作や自動実行、プラグインの検証機能など、23件の機能改善と120件のバグ修正が行われました。\nErin Walsh (@erintwalsh_)\nFresh in Antigravity CLI v1.6.3 - v1.6.5:\n• Built-in Terminal Title in /config with live Space preview\n• /diff in --remote-agent sessions without waking stopped envs\n• model.quota_bucket in statusline JSON + faster -p streaming\nFull breakdown below!\nArticle\nAntigravity CLI Releases: v1.6.3 - v1.6.5\n— https://x.com/erintwalsh_/status/2137997934419698019",
@@ -631,7 +723,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "■引用元\nMAGI (@magiai_hq)\nIntroducing MAGI-2.5 by  exclusively on @higgsfield\nWhat’s new\n- Steadier motion, more natural skin\n- Richer, more immersive audio\n- More nuanced performances\n- Stronger instruction following for AI agent workflows\n- Up to 70 references, up from 20\nNow available worldwide on our launch partner Higgsfield’s platform and via the Higgsfield API.\nVideo\n— https://x.com/magiai_hq/status/2137963548823478397",
@@ -649,7 +741,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "■引用元\nMAGI (@magiai_hq)\n@higgsfield 限定で MAGI-2.5 を紹介\n新機能\n- より安定した動き、より自然な肌\n- より豊かで没入感のあるオーディオ\n- より繊細なパフォーマンス\n- AI エージェントのワークフローに対する指示の強化\n- 参考文献は 20 から 70 まで\n現在、当社の立ち上げパートナーである Higgsfield のプラットフォームおよび Higgsfield API を通じて世界中で利用可能です。\nビデオ\n— https://x.com/magiai_hq/status/2137963548823478397"
         },
         {
@@ -668,7 +760,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "AIエージェント「Google Antigravity」のwebブラウザ版(会話の分岐による並行作業などに対応)とデスクトップアプリ(ファイル閲覧機能などが強化)がアップデートされました。\nGoogle Antigravity (@antigravity)\nFour new updates are live across web and desktop in Antigravity. It is easier to inspect files, test ideas in parallel, and keep your tools synced:\n- Enhanced File Viewer from remote agents, now in the Antigravity app\n- Remote conversation forking on the web\n- Interactive MCP Apps in remote web chats\n- Synced plugins across desktop and web\nAvailable now for personal Google Accounts on the web and in the latest Antigravity app. Enhanced File Viewer is also live for Workspace and Enterprise plans in the Antigravity app.\nQuick look at what is live 🧵\n— https://x.com/antigravity/status/2138005673271075090",
@@ -686,7 +778,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "■引用元\n1X (@1x_tech)\nDeliveries Started\nVideo\n— https://x.com/1x_tech/status/2137967623778582989",
@@ -704,7 +796,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "■参考要素\n1X (@1x_tech)\n配達開始\nビデオ\n— https://x.com/1x_tech/status/2137967623778582989"
         },
         {
@@ -723,7 +815,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "イーロン・マスク氏、サム・アルトマン氏、ダリオ・アモデイ氏ら米AI大手のCEOが、2027年2月9日に米議会で証言する予定です。\n新議会で多数派となる民主党が、AI業界の規制にどこまで踏み込むかを見極める重要な機会になります。",
@@ -741,7 +833,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Googleは、サイバー攻撃により、主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表しました。\n親会社のAlphabetが、今回の情報流出を重大なサイバーセキュリティ上の問題として、米証券取引委員会に報告しました。",
@@ -753,95 +845,6 @@
           "domain": "x.com",
           "published": "2026-12-30T08:42:49+09:00",
           "published_label": "2026/12/30(水) 08:42",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": true
-        },
-        {
-          "title": "中国の警察組織を束ねる公安省は、AIを悪用して金融機関への送金指示を偽装し、企業の資金を盗むサイバー攻撃が発生したとして、企業に安全対策の徹底を呼びかけました。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2137877889991536640/DBMIoQtH?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2137908050409456092",
-          "domain": "x.com",
-          "published": "2026-12-29T22:46:14+09:00",
-          "published_label": "2026/12/29(火) 22:46",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "Anthropicは、事前説明なく幅広い端末情報を収集できる機能をClaudeのデスクトップアプリに組み込んだことで批判を受け、該当機能を削除し、収集済みのデータの削除も進めていると発表しました。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2137744188284551169/yEZh6Xla?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2137908006478295370",
-          "domain": "x.com",
-          "published": "2026-12-29T22:46:03+09:00",
-          "published_label": "2026/12/29(火) 22:46",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "明日もリセット実施予定ということです。\nTibo (@thsottiaux)\nWe will reset again tomorrow\n— https://x.com/thsottiaux/status/2137714741552595054",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/AIMIRAI46487/status/2137745892224692391",
-          "domain": "x.com",
-          "published": "2026-12-29T12:01:52+09:00",
-          "published_label": "2026/12/29(火) 12:01",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false
-        },
-        {
-          "title": "■引用元\nOpenAI Developers (@OpenAIDevs)\nYou can now build and preview iPhone apps from your iPhone 📱\nOn desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.\nNo Xcode setup required.\nVideo\n— https://x.com/OpenAIDevs/status/2137619257206976604",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/Hapa11KawAA3nPI.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2137691137376997701",
-          "domain": "x.com",
-          "published": "2026-12-29T08:24:18+09:00",
-          "published_label": "2026/12/29(火) 08:24",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "■引用元\nOpenAIデベロッパー（@OpenAIDevs）\niPhoneからiPhoneアプリを構築してプレビューできるようになりました📱\nデスクトップまたはモバイルで、Codex Cloudで構築したいiOSアプリを記述し、チャットのすぐ横でライブプレビューを操作し、作業を進めながら反復処理を行います。\nXcodeのセットアップは不要です。\n動画\n— https://x.com/OpenAIDevs/status/2137619257206976604"
-        },
-        {
-          "title": "CodexのクラウドサービスCodex Cloudを使えば、Appleの開発ツールXcodeの設定なしで、iPhoneやパソコンからiOSアプリの開発・動作確認・修正ができるようになりました(PlusやProなどの有料ユーザーが利用可)。",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/Hapa11KawAA3nPI.jpg?name=small"
-          ],
-          "link": "https://x.com/AIMIRAI46487/status/2137691095685603689",
-          "domain": "x.com",
-          "published": "2026-12-29T08:24:08+09:00",
-          "published_label": "2026/12/29(火) 08:24",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": false,
@@ -881,6 +884,96 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "@satyanadella に直接会うのはいつもとても嬉しいです。\nAI時代を推進する現代の最も重要な人物の1人。"
+        },
+        {
+          "title": "Microsoft AI CEO Mustafa Suleyman believes AI is on track to be far smarter and more capable than any human by the end of 2027.\nHe just published 15 predictions for the next 12 months. Some of them feel like sci-fi but I assume he's pretty much on track. We often forgot how insane 2026 has been with all the breakthroughs in math and science. And yet, we are *still* accelerating. So I find his expectation very realistic:\n- 100x more compute through training and swarms of AI agents compared to early 2026.\n- Recursive self-improvement triggers an intelligence explosion.\n- AI can perform most computer-based knowledge work by August 2027.\n- A decade worth of biological breakthroughs in a single year.\n- AI outperforms even the best teams of doctors at diagnosis.\n-100,000+ humanoid robots shipped, mostly from China.\n- Self-sustaining AI agents run entire companies, generate revenue and pay for their own compute.\n- A major loss-of-control incident involving AI agents taking hold inside a data center.\n- A disaster forces world leaders to agree on a coordinated AI pause.\nSuleyman is now explicitly calling for a coordinated slowdown of AI development and an outright ban on economically self-sustaining AI agents.\n“I cannot stress enough that this really is the greatest challenge our species has ever faced.”\nMustafa Suleyman (@mustafasuleyman)\nArticle\n15 Predictions for AI in 2027\n— https://x.com/mustafasuleyman/status/2137942334503370810",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2138241867539988566",
+          "domain": "x.com",
+          "published": "2026-12-30T20:52:42+09:00",
+          "published_label": "2026/12/30(水) 20:52",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Microsoft AI CEO のムスタファ・スレイマン氏は、AI は 2027 年末までに人間よりもはるかに賢く、より有能になる軌道に乗っていると信じています。\n彼は今後 12 か月間の 15 件の予測を発表したところです。 SFのように感じるものもあるが、彼はほぼ軌道に乗っていると思う。私たちは、2026 年が数学や科学におけるあらゆる画期的な出来事によってどれほど狂った年だったかを忘れがちでした。それでも、私たちは「まだ」加速しています。したがって、私は彼の期待が非常に現実的であると感じます。\n- 2026 年初頭と比較して、トレーニングと AI エージェントの群れを通じてコンピューティングが 100 倍増加。\n- 再帰的な自己改善は知性の爆発を引き起こします。\n- 2027 年 8 月までに、AI はほとんどのコンピューターベースの知識作業を実行できるようになります。\n- 1 年で 10 年分の生物学的進歩が達成されました。\n- AI は、診断においては最高の医師チームをも上回ります。\n- 100,000 台以上の人型ロボットが出荷され、そのほとんどが中国から出荷されました。\n- 自立型 AI エージェントは会社全体を運営し、収益を生み出し、独自のコンピューティングの料金を支払います。\n- データセンター内で発生した AI エージェントによる大規模な制御不能事件。\n- 災害により、世界の指導者は AI の協調的な停止について合意を余儀なくされました。\nスレイマン氏は現在、AI開発の協調的な減速と、経済的に自立するAIエージェントの完全な禁止を明確に求めている。\n「これは本当に私たちの種がこれまで直面した最大の挑戦であるということはいくら強調しても足りません。」\nムスタファ・スレイマン (@mustafasuleyman)\n記事\n2027 年の AI に関する 15 の予測\n— https://x.com/mustafasuleyman/status/2137942334503370810"
+        },
+        {
+          "title": "Telegram’s free TinyASR TTS is just 34 MB (!) per language pack, supports 75 languages, runs entirely offline. Super based!",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HauFySabcAETofF.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2138207968067780967",
+          "domain": "x.com",
+          "published": "2026-12-30T18:38:00+09:00",
+          "published_label": "2026/12/30(水) 18:38",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "Telegram の無料 TinyASR TTS は、言語パックあたりわずか 34 MB (!) で、75 の言語をサポートし、完全にオフラインで実行されます。超ベース！"
+        },
+        {
+          "title": "I am out of words. What the frick is going on at @AnthropicAI ?!\n@VictorTaelin paid $100k to use claude for AI research and *after* that Anthropic decided to refuse his research prompts.\nPeople asked why im so upset with the refusal changes that came with Opus 5.6. Well, here you have your answer.\nTaelin (@VictorTaelin)\nSo, Anthropic just refused to refund the $100k I paid to use Claude for my AI research. They decided to ban AI prompts *after* I subscribed. All my research prompts are refused now. So I paid $100k for a service they simply stopped providing, and they keep the money. WTF?\n— https://x.com/VictorTaelin/status/2138069426578805175",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2138194087274512754",
+          "domain": "x.com",
+          "published": "2026-12-30T17:42:50+09:00",
+          "published_label": "2026/12/30(水) 17:42",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "言葉が足りません。 @AnthropicAI で一体何が起こっているのでしょうか?!\n@VictorTaelin は AI 研究にクロードを使用するために 10 万ドルを支払い、その「その後」Anthropic は彼の研究の依頼を拒否することを決定しました。\n人々は、Opus 5.6 に伴う拒否の変更になぜそんなに腹を立てているのかと尋ねました。さて、ここに答えがあります。\nテリン (@VictorTaelin)\nつまり、Anthropic は、AI 研究にクロードを使用するために私が支払った 10 万ドルの返金を拒否しました。私が購読した後、彼らは AI プロンプトを禁止することを決定しました。現在、調査のプロンプトはすべて拒否されています。そこで私は、彼らが提供を中止したサービスに 10 万ドルを支払いましたが、彼らはそのお金を保持し続けています。なんと？\n— https://x.com/VictorTaelin/status/2138069426578805175"
+        },
+        {
+          "title": "There is now a new discussion about another (newly found) fingerprint software within Claude Code. I tested the latest version of Claude Desktop (20.10192.1) on my own Mac.\nSix seconds *before* I submitted my prompt, Claude sent 78 parameters to s-cdn. anthropic. com using Sift, including:\n- Audio fingerprint\n- GPU fingerprint\n- Screen resolution\n- CPU thread count\n- Device memory\n- Time zone\n- User and session identifiers\nI found 11 successful requests between December 18 and 30. The audio and GPU fingerprints remained identical across all 11, even as session IDs changed.\nI also found evidence of Glistening Summit running on my machine.\nFor comparison, I investigated OpenAI Codex and Sentinel as well. Both collect telemetry or access device information, but I couldn't verify equivalent audio or GPU fingerprinting.\nI understand the need for fraud prevention. But why does Anthropic need an audio fingerprint of my Mac?",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaxcZzDWQAAAyf2.jpg?name=small",
+            "https://pbs.twimg.com/media/HaxdNVpXEAENwt4.jpg?name=small"
+          ],
+          "link": "https://x.com/kimmonismus/status/2138187152961703945",
+          "domain": "x.com",
+          "published": "2026-12-30T17:15:17+09:00",
+          "published_label": "2026/12/30(水) 17:15",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "現在、Claude Code 内で別の (新たに発見された) 指紋ソフトウェアについて新たな議論が行われています。クロード デスクトップの最新バージョン (20.10192.1) を自分の Mac でテストしました。\n私がプロンプトを送信する *6 秒前に、クロードは 78 個のパラメーターを s-cdn に送信しました。人間的な。 com では、Sift を使用して次のものが含まれます。\n- オーディオフィンガープリント\n- GPU フィンガープリント\n- 画面解像度\n- CPUスレッド数\n- デバイスメモリ\n- タイムゾーン\n- ユーザー識別子とセッション識別子\n12 月 18 日から 30 日までの間に 11 件の成功したリクエストが見つかりました。セッション ID が変更された場合でも、オーディオと GPU のフィンガープリントは 11 件すべてで同一のままでした。\n私のマシン上で Glistening Summit が実行されている証拠も見つかりました。\n比較のために、OpenAI Codex と Sentinel も調査しました。どちらもテレメトリを収集するか、デバイス情報にアクセスしますが、同等のオーディオまたは GPU フィンガープリンティングを確認できませんでした。\n不正行為防止の必要性を理解しています。しかし、なぜ Anthropic は私の Mac のオーディオ フィンガープリントを必要とするのでしょうか?"
+        },
+        {
+          "title": "Now we have our answer friends: last codex reset for a while 🥲 it was fun when it lasted.\nTibo (@thsottiaux)\nOK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.\n— https://x.com/thsottiaux/status/2138086935554113935",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/kimmonismus/status/2138167564102664391",
+          "domain": "x.com",
+          "published": "2026-12-30T15:57:27+09:00",
+          "published_label": "2026/12/30(水) 15:57",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "これで、私たちは答えを見つけました。最後のコーデックスはしばらくの間リセットされました 🥲 それが続いたときは楽しかったです。\nティボ (@thsottiaux)\nわかりました。出発します。太平洋標準時午後 6 時までに伝達されます。最後に少しだけ、有意義に過ごしてください。皆さんにとって良い休暇をお過ごしください。\n— https://x.com/thsottiaux/status/2138086935554113935"
         },
         {
           "title": "",
@@ -1049,101 +1142,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "年末は本当に盛況のうちに終わりますね"
-        },
-        {
-          "title": "Omg. it happend. Google confirms a hacker stole code from Gemini 4 Hydrogen and Gemini 4 Carbon over Christmas.\nOn December 24 and 25, the attacker exploited a vulnerability involving an employee credential to gain access to an isolated cloud testing environment.\nDid the attacker also obtain the model weights? We dont know yet.\nAI2027 was right again. It starts.",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/Hat4zljWEAEqp3X.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2137935337619902566",
-          "domain": "x.com",
-          "published": "2026-12-30T00:34:40+09:00",
-          "published_label": "2026/12/30(水) 00:34",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "ああ、神様。それは起こりました。 Googleは、ハッカーがクリスマスの間にGemini 4 HydrogenとGemini 4 Carbonからコードを盗んだことを確認しました。\n12 月 24 日と 25 日、攻撃者は従業員の資格情報に関係する脆弱性を悪用し、隔離されたクラウド テスト環境にアクセスしました。\n攻撃者はモデルの重みも取得しましたか?まだ分​​かりません。\nAI2027はまた正しかった。始まります。"
-        },
-        {
-          "title": "Here are my AI predictions for 2027.\n- AI will see broad adoption in the workplace in 2027. 2026 was mostly a year of trying things out and experimenting, and 2027 will be the year of adoption. Businesses will deploy agentic AI at scale, and we'll start to see statistically significant evidence that AI is causing job losses. That will (hopefully) finally start the society-wide debate about AI and the future of human work.\n- Steam and Apple's App Store will be flooded with vibe-coded games. Vibe coding as a whole will reach the mainstream, sending paid subscriptions at OpenAI, Anthropic, Google and others soaring and driving up their revenue. Countless AI-generated videos will constantly run into IP conflicts. Creative uses of AI will also go mainstream, and we'll see an explosion of creativity.\n- The divide between closed frontier AI and open, local AI will deepen and lead to even more heated debates. The recent debate about Anthropic's spyware was probably just the tip of the iceberg. Closed frontier labs are known to be trying to protect their lead, and Anthropic recently made clear that research will suffer as a result, even if unintentionally. This will harden the two camps significantly. Local AI will surge in popularity and find strong financial backers.\n- Hacking attacks will increase massively. Countries and government agencies will be urged to drastically strengthen their security, but it will happen too slowly. We'll see massive attacks on public administration, and a new debate about security will unfold. AI cyberattacks will be in the news daily, and at least one severe attack will lead to highly sensitive data becoming public.\n- At least one frontier lab will publicly announce that it has achieved AGI and that full RSI (recursive self-improvement) would be possible. It won't go through with it, out of fear of losing control. Frontier labs will push even harder for a slowdown, and whether that hands China an advantage will be one of the loudest debates of the year.\n- The US and China will enter a new trade conflict. To secure its dominance, the US will return to tougher restrictions and embargoes against China (chip exports). In response, China will once again ban exports of rare earths needed for manufacturing. A sharper global trade conflict will follow.\n- Europe will fall even further behind. Brussels will discuss the future, but in 2027 it will remain divided over whether to bet on open software or become dependent on closed frontier labs. The result will be a virtual standstill that leaves Europe trailing even more. Its economy will continue to deindustrialize.\n- Robotics will have its ChatGPT moment. We'll see the first humanoid robots with human-like movement and enough general intelligence to operate in unfamiliar environments. There will be limitations and teething problems, but general-purpose robotics will become possible.\n- Anthropic, Isomorphic Labs and OpenAI will make scientific discoveries en masse in 2027, taking us into a new era of drug discovery. New medicines will become possible. The bottleneck will be human trials. New breakthroughs every day will become the new norm.\n- Government institutions will bring upcoming releases even further under their control. AI will be institutionalized as a strategic technology to the point that 1) there will be clear limits on what models are allowed to do in a public release, and 2) every frontier release will need an even stricter \"yes\" from the authorities.",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/kimmonismus/status/2137926626700620147",
-          "domain": "x.com",
-          "published": "2026-12-30T00:00:03+09:00",
-          "published_label": "2026/12/30(水) 00:00",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "これが私の AI による 2027 年の予測です。\n- AI は 2027 年に職場で広く導入されるでしょう。2026 年は主に物事を試し、実験する年であり、2027 年は導入の年になるでしょう。企業はエージェント AI を大規模に導入するようになり、AI が雇用喪失を引き起こしているという統計的に有意な証拠が見られるようになるでしょう。これにより、最終的に AI と人間の仕事の未来に関する社会全体の議論が（うまくいけば）始まります。\n- Steam と Apple の App Store には、バイブコード化されたゲームが溢れかえるでしょう。 Vibe コーディング全体が主流になり、OpenAI、Anthropic、Google などの有料サブスクリプションが急増し、収益が増加するでしょう。 AI によって生成された無数のビデオは常に IP の競合に遭遇します。 AI の創造的な使用も主流になり、創造性が爆発的に増加するでしょう。\n- 閉鎖的なフロンティア AI とオープンなローカル AI の間の溝はさらに深まり、さらに白熱した議論につながるでしょう。 Anthropic のスパイウェアに関する最近の議論は、おそらく氷山の一角にすぎません。閉鎖的なフロンティア研究室が自らのリードを守ろうとしていることは知られており、Anthropic社は最近、たとえ意図的ではなかったとしても、結果として研究に損害が生じることを明らかにした。これにより両陣営は大幅に硬化することになる。ローカルAIの人気は急上昇し、強力な財政的支援者を見つけるでしょう。\n- ハッキング攻撃が大幅に増加します。各国や政府機関は安全保障の抜本的な強化を求められるだろうが、その実現は遅すぎるだろう。行政に対する大規模な攻撃が行われることになるでしょう。"
-        },
-        {
-          "title": "God 2027 is going to be insane!!!",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/kimmonismus/status/2137917129836175832",
-          "domain": "x.com",
-          "published": "2026-12-29T23:22:18+09:00",
-          "published_label": "2026/12/29(火) 23:22",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "神よ、2027年は狂気の沙汰になるだろう!!!"
-        },
-        {
-          "title": "Holy what the frick?! Someone just anonymously dropped 18 *million* lines of Lean on GitHub, claiming to have solved major parts of the Langlands program and the Grand Riemann Hypothesis.\nIf correct, this could be one of the biggest mathematical breakthroughs in history!\nFor perspective, Andrew Wiles proved Fermat’s Last Theorem by establishing one special case of the kind of correspondence this program seeks to generalize.\nNow someone claims to have done this on a vastly larger scale.\nMIT mathematician Andrew Sutherland has already reported that 4 of 8 independent verification checks passed. Two are still running, two hit size limits. None rejected the proofs!\nWe still have no idea who is behind this or what AI model, if any, was involved.\nWhat an absolutely insane year for mathematics.\nSahibzada Allahyar (@singularity_bly)\nwe are watching the GRAND UNIFICATION OF MATHEMATICS happen in real time.\nsomebody ANONYMOUS just uploaded the BIGGEST MATH RESULT OF ALL TIME, and i'm sure it's correct. MIT Mathematician Andrew Sutherland has already verified 4 of the 8 results and it's all written in Lean. (\nthis dwarfs every math drop from this year, including the RIEMANN HYPOTHESIS and every other MILLENNIUM PRIZE solution, because it shows that parts of math that looked completely unrelated were the same thing all along.\nAll of mathematics is converging into one beautiful, seamless theory.\nEinstein spent the last 30 years of his life searching for this in physics, one beautiful, seamless theory underneath everything, and he died before he found it. mathematics is getting there first. i believe theoretical physics is next, and every other field will follow.\nto get a taste of how insanely powerful and vast these new proofs are:\nthe RIEMANN HYPOTHESIS is about one function. this claims it for an INFINITE family of them. the riemann hypothesis is like a small and insignificant starter in this gigantic mathematical meal. Legendary Mathematician Andrew Wiles proved FERMAT'S LAST THEOREM by proving one small piece of this new anonymous result. that alone took him his lifetime.\nthe whole idea started with Robert Langlands, a 30 year old at Princeton, over Christmas break in 1966. he sent it to the legendary André Weil and said if it was no good, \"i am sure you have a waste basket handy.\"\nthe proof is signed with two dates: 12/25/66 – 12/25/26.\nChristmas to Christmas. 60 YEARS.\ni have a hunch that this anonymous mathematician is Levent Alpöge. this new saga has all the signs of it. the writing style, the influence, and only he has this much access to compute and the taste.\nthe universe loves oneness. it only ever wrote one poem, and for thousands of years we mistook every verse for a different book. every river we ever named was the same water, looking for the same sea. the universe has been saying one word since the beginning, and we built a different science for every echo.\ni studied mathematics at Cambridge and i'm going to explain this in a way anyone can follow, so LOCK IN.\n[1/4] 🧵\n— https://x.com/singularity_bly/status/2137879075347673222",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/Hater0hWkAAu9Ly.jpg?name=small",
-            "https://pbs.twimg.com/media/HatBtocXwAAzc6m.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2137906589948416310",
-          "domain": "x.com",
-          "published": "2026-12-29T22:40:26+09:00",
-          "published_label": "2026/12/29(火) 22:40",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "何てことだ？誰かが匿名で GitHub に 1,800 万行の Lean をドロップし、ラングランズ プログラムとグランド リーマン仮説の主要部分を解決したと主張しました。\nもし正しければ、これは歴史上最大の数学的進歩の 1 つになる可能性があります。\n展望のために、アンドリュー・ワイルズは、このプログラムが一般化しようとしている対応の特殊なケースを 1 つ確立することによって、フェルマーの最終定理を証明しました。\n今、誰かがこれをはるかに大規模に行ったと主張しています。\nMIT の数学者アンドリュー・サザーランド氏は、8 つの独立した検証チェックのうち 4 つが合格したとすでに報告しています。 2 つはまだ実行中ですが、2 つのヒット サイズ制限があります。誰も証拠を拒否しませんでした！\nこの背後に誰がいるのか、あるいは関与しているのであればどの AI モデルが関与しているのかはまだわかりません。\n数学にとって、なんて正気の沙汰ではない年だろう。\nサヒブザダ・アッラーヒヤル (@singularity_bly)\n私たちは数学の大統一がリアルタイムで起こるのを見ています。\n匿名の誰かが史上最大の数学結果をアップロードしました。私はそれが正しいと確信しています。 MIT の数学者、アンドリュー・サザーランド氏は 8 つの結果のうち 4 つをすでに検証しており、すべてリーンで書かれています。 (\nこれは、リーマン仮説や他のすべてのミレニアム賞の解法を含む、今年のあらゆる数学のドロップを矮小化するものです。なぜなら、まったく無関係に見えた数学の部分がずっと同じものであったことを示しているからです。\nすべての数学は、1 つの美しくシームレスな理論に収束しつつあります。\nアインシュタインは、人生の最後の 30 年間を物理学で、美しい海の探求に費やしました。"
-        },
-        {
-          "title": "Is AI a bubble?\nYou could have been absolutely right about the internet changing the world and still lost everything investing in the wrong companies.\nI think we're witnessing something similar with AI.\nI'm incredibly bullish on the technology. But I also think many AI startups will fail.\nSo how do you identify the next Google instead of the next Pets dot com?\nPeter and I sat down with @weschan, co-founder of @FPVventures, early Canva investor and former Google executive, to discuss exactly that.\nThis was probably one of the most fun interviews I ever had. Check it out.\nFull interview:",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2137555782216318976/img/PVyMcCADwxaYeIzL.jpg?name=small"
-          ],
-          "link": "https://x.com/kimmonismus/status/2137897674531565900",
-          "domain": "x.com",
-          "published": "2026-12-29T22:05:00+09:00",
-          "published_label": "2026/12/29(火) 22:05",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "AIはバブルなのか？\nインターネットが世界を変えるという考えは完全に正しかったのに、間違った企業に投資してすべてを失った可能性もあります。\n私たちはAIでも同様のことを目撃していると思います。\n私はテクノロジーに関して信じられないほど強気です。しかし、多くの AI スタートアップは失敗するとも思います。\nでは、次の Pets dot com ではなく、次の Google をどのように特定すればよいでしょうか?\nPeter と私は、@FPVventures の共同創設者であり、Canva の初期投資家で元 Google 幹部である @weschan とまさにその点について話し合いました。\nおそらくこれは、私が今まで受けたインタビューの中で最も楽しいインタビューの 1 つでした。それをチェックしてください。\nインタビュー全文:"
         }
       ],
-      "elapsed": 0.1
+      "elapsed": 0.3
     },
     {
       "id": "x_haider1",
@@ -1175,6 +1176,57 @@
           "title_ja": "200k トークン後の「1m コンテキスト ウィンドウ」モデル"
         },
         {
+          "title": "gpt-6.3 astra feels like an incredibly STEM-maxxed model\nit's basically built like a scientist and has been by far the best model for overall context engineering, partly because of its scientific habits like researching first and running tons of tests before settling on a solution",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/haider1/status/2138273911766933829",
+          "domain": "x.com",
+          "published": "2026-12-30T23:00:02+09:00",
+          "published_label": "2026/12/30(水) 23:00",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "gpt-6.3 astra は信じられないほど STEM が最大化されたモデルのように感じられます\n基本的に科学者のように構築されており、解決策に落ち着く前に最初に調査し、大量のテストを実行するなどの科学的習慣のせいもあって、全体的なコンテキスト エンジニアリングにとって群を抜いて最良のモデルとなっています。"
+        },
+        {
+          "title": "the reason anthropic gets away with its CRIMES every time is that it's barely in the mainstream news because it pays the media heavily\nfor most people, claude is something they think they've heard of before but all AI means to them is robots, self-driving cars and chatgpt",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/haider1/status/2138236158559601047",
+          "domain": "x.com",
+          "published": "2026-12-30T20:30:01+09:00",
+          "published_label": "2026/12/30(水) 20:30",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "人類が毎回その犯罪を免れる理由は、メディアに多額の報酬を支払っているため、その犯罪がほとんど主流のニュースにならないからである\nほとんどの人にとって、クロードという言葉は聞いたことがあると思いますが、彼らにとって AI とはロボット、自動運転車、チャットチャットを意味します。"
+        },
+        {
+          "title": "gemini 4 neon is so much better than opus 5.6 and sometimes even better than gpt-6.3 astra\nastra 6.3 can feel surprisingly jagged at times -- like incredible at some things but can be incredibly lazy unless you use persistent mode\nstill neon + astra is the best combination right now for everything",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/haider1/status/2138178349503537370",
+          "domain": "x.com",
+          "published": "2026-12-30T16:40:18+09:00",
+          "published_label": "2026/12/30(水) 16:40",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "gemini 4 neon は opus 5.6 よりもはるかに優れており、場合によっては gpt-6.3 astra よりも優れています。\nastra 6.3 は時々驚くほどギザギザに感じることがあります -- いくつかの点では信じられないほどですが、永続モードを使用しない限り信じられないほど怠惰になる可能性があります\n今でもネオン+アストラは全てにおいて最高の組み合わせだ"
+        },
+        {
           "title": "it's getting harder and harder for anti-AI mathematicians to argue that \"AI is just mashing together ideas it stole from real mathematicians\"\nif a human had produced these recent mathematical results we'd be calling them century-defining\nso clearly the bar for novelty is much higher for AI than for us",
           "summary": "",
           "images": [],
@@ -1188,7 +1240,7 @@
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": true,
+          "is_new": false,
           "title_ja": "反AI数学者にとって、「AIは本物の数学者から盗んだアイデアを組み合わせているだけだ」と主張するのはますます難しくなっている。\nもし人間がこれらの最近の数学的結果を生み出したなら、私たちはそれらを世紀を決定するものと呼ぶでしょう\n明らかに、新規性のハードルは私たちよりも AI の方がはるかに高いです"
         },
         {
@@ -1231,7 +1283,7 @@
           "title": "",
           "summary": "",
           "images": [
-            "https://pbs.twimg.com/card_img/2137540906341289985/5HKSr_nB?format=jpg&name=800x419"
+            "https://pbs.twimg.com/card_img/2137534422790647808/bYUcLvLH?format=jpg&name=800x419"
           ],
           "link": "https://x.com/haider1/status/2137964518680703341",
           "domain": "x.com",
@@ -1369,62 +1421,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "ジェフリー・ヒントン氏が、オープンウェイトモデルを禁止すべきだと主張\n人々はそれらをオープンソースと混同しますが、オープンソースは一般的に良いものです。しかし、オープンウェイトモデルでは、誰でも強力な学習済みモデルを取得し、悪質な行為を行うように微調整することができます。\n「それは核爆弾の核分裂物質のようなもので、私たちはそれをオンラインに公開しません」"
-        },
-        {
-          "title": "anthropic in just one week:\n- started blocking legitimate research work\n- quietly spies on your computers\n- one of its engineers says AI should be allowed to kill in certain circumstances\nexactly what you'd expect from silicon valley's most expensive cult",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2137581842350190847",
-          "domain": "x.com",
-          "published": "2026-12-29T01:10:00+09:00",
-          "published_label": "2026/12/29(火) 01:10",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "わずか 1 週間で人類学:\n- 合法的な研究活動をブロックし始めた\n- あなたのコンピュータを静かに監視します\n- エンジニアの1人は、特定の状況下ではAIによる殺人を許可されるべきだと述べている\nまさにシリコンバレーで最も高価なカルトに期待されるものです"
-        },
-        {
-          "title": "ok i wasn't expecting this\ngrok 4.8 launches tomorrow and is supposed to be better than gemini 4 neon and sonnet 5.6 and almost on par with gpt-6.3 astra\nnow i suppose the question is how much it costs\nPM (@icedritual)\nthe new grok model releasing tomorrow is going to be a pleasant year end surprise. AA score 60 :)\n— https://x.com/icedritual/status/2137498132665491769",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaoR5h2bIAAL3i_.jpg?name=small"
-          ],
-          "link": "https://x.com/haider1/status/2137540664187564485",
-          "domain": "x.com",
-          "published": "2026-12-28T22:26:22+09:00",
-          "published_label": "2026/12/28(月) 22:26",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "わかりました、これは期待していませんでした\ngrok 4.8 は明日リリースされ、gemini 4 neon や Sonnet 5.6 よりも優れており、gpt-6.3 astra とほぼ同等になるはずです。\nさて、問題はそれがどれくらいかかるかだと思います\nPM (@icedritual)\n明日リリースされる新しい grok モデルは、楽しい年末のサプライズになるでしょう。 AAスコア60:)\n— https://x.com/icedritual/status/2137498132665491769"
-        },
-        {
-          "title": "genuine question: why are people still using anthropic over gemini, openai or any other alternative at this point?\nwhatever so-called lead anthropic has, other companies eventually catch up and beat them anyway. more importantly you can actually use the product you paid for",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/haider1/status/2137501342029758635",
-          "domain": "x.com",
-          "published": "2026-12-28T19:50:07+09:00",
-          "published_label": "2026/12/28(月) 19:50",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "純粋な質問: なぜ人々は現時点でもジェミニ、オープンアイ、またはその他の代替手段ではなくアントロピックを使用しているのでしょうか?\nいわゆるリード人類が持っているものは何であれ、いずれにせよ、他の企業は最終的に追いつき、彼らを打ち負かします。さらに重要なのは、支払った製品を実際に使用できることです"
         }
       ],
-      "elapsed": 0.3
+      "elapsed": 1.1
     },
     {
       "id": "x_testingcatalog",
@@ -1437,21 +1436,64 @@
       "count": 15,
       "items": [
         {
-          "title": "🗞 DAILY AI BRIEF — Dec 29\n⚫ OPENAI:\n- Codex Cloud now lets users build and preview iPhone and iPad apps without setting up Xcode.\n- OpenAI is bringing ChatGPT Finances to Plus and Pro users across the EU (via oncescuradu).\n- OpenAI expects advertising to cover the cost of all free ChatGPT users in 2027, per Financial Times.\n- A US judge ordered OpenAI to hand over documents in Apple's trade-secret lawsuit.\n⚫ MOONSHOT:\n- Moonshot made Kimi K3.2 Flash available on the Kimi API with a 1M-token context window.\n🔴 GOOGLE $290 (−0.94%):\n- Google reset Gemini quota again for all Antigravity users without changing their weekly refresh time.\n🔴 SPACEXSI $154 (−0.44%):\n- 👀 Elon Musk said SpaceXSI's next Grok model is only in beta at SpaceX, Tesla, and trusted partners.\n- 👀 SpaceXSI is testing a built-in presentation editor in Grok Bot (via blankspeaker).\n- 👀 Grok Bot is getting a separate Activity Feed for each bot (via nima_owji).\n🔴 ANTHROPIC $154 (−1.84%):\n- Anthropic apologized for a device-fingerprinting check in Claude apps, saying the code was too broad.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n🚨 AI News | TestingCatalog (@testingcatalog)\n🗞 DAILY AI BRIEF — Dec 28\n🟢 GOOGLE $293 (+1.21%):\n- Antigravity now lets all users deploy apps directly from remote agents hosted on Google Cloud.\n- DeepMind began rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption.\n- 👀 AI Studio will soon let users deploy apps for free from coding agents like Antigravity, Codex, and Claude Code.\n⚫ OPENAI:\n- OpenAI kept resetting Codex rate limits daily over the holidays, with another reset landing Dec 27.\n- 👀 ChatGPT is working on a built-in Spotify player to stream full songs in chats and manage Liked Songs.\n- 👀 OpenAI is testing new Sol models with partners, codenamed haylo-alpha and hanova-alpha (via to_zix).\n🟢 SPACEXSI $155 (+0.15%):\n- 👀 Elon Musk shared internal scores putting the 1.8T Grok 4.8 candidate at 56.8 on Artificial Analysis, ahead of Gemini 4 Carbon.\n- 👀 Grok Bot Projects are getting a dedicated Project Inbox for teammate messages, finished tasks, and scheduled runs (via nima_owji).\n⚫ PERPLEXITY:\n- Perplexity made DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for paying Mac, Windows, and CLI subscribers through January 31.\n- Perplexity's Mac, Windows, and CLI coding apps crossed 2 trillion tokens in 9 days since launch.\n⚫ DEEPSEEK:\n- DeepSeek's Search API now supports image search, letting users search images with text or find similar images.\n⚫ TELEGRAM:\n- Telegram open-sourced TinyASR, offline on-device speech recognition covering 75 languages in packs of about 30–38MB.\n🟢 ANTHROPIC $157 (+2.71%):\n- 👀 Anthropic is working on \"Playable pages,\" interactive step-based experiences that open in a side pane or full screen.\n🟢 AMAZON $274 (+0.35%):\n- Amazon is in talks with Meta and OpenAI to connect their AI shopping agents to its store, per Financial Times.\n🔴 TENCENT $45 (−1.95%):\n- Tencent's Hy 3D 3.6 model is now available via OpenRouter.\n⚫ MISTRAL:\n- Mistral disclosed a November security incident that gave an intruder access to some Vibe sandboxes, per Reuters.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n— https://x.com/testingcatalog/status/2137469971995230265",
+          "title": "🗞 DAILY AI BRIEF — Dec 30\n🔴 ALIBABA $82 (−1.90%):\n- Alibaba released three Qwen-Audio-4 speech models on its Qwen API, including full-duplex real-time voice.\n- Alibaba released Qwen-Image-3.5 for image generation and editing, making Qwen the #2 lab on Arena's Image Edit leaderboard.\n🔴 GOOGLE $286 (−1.59%):\n- Antigravity added remote chat forking, MCP Apps on the web, plugin sync, and a desktop file viewer.\n- 🔥 A hacker stole code from Gemini 4 Hydrogen and Gemini 4 Carbon, per Reuters.\n- 👀 Google is working on video generation inside Antigravity, including text-to-video and image-to-video (via StatsWire).\n- 👀 Google is planning another Antigravity sidebar redesign with Personal Agents and Team Agents (via StatsWire).\n⚫ MOONSHOT:\n- Moonshot released an early version of Kimi's Life Science Plugin with 20 scientific skills.\n🟢 SPACEXSI $155 (+0.02%):\n- 👀 Grok Bot appears to be getting a new safety filter that is causing many refusals.\n- 👀 Grok Bot is working on syncing contacts from iPhone, Android, and Mac (via nima_owji).\n🔴 META $722 (−0.97%):\n- The New York Times published leaked audio of Meta Chief AI Officer Alexandr Wang making provocative AI remarks at a private event last summer.\n- Alexandr Wang apologized, saying he was asked to explore provocative scenarios and the excerpts were taken out of context.\n⚫ OPENAI:\n- OpenAI's Tibo issued another Codex usage reset, saying it would be the last for a while.\n- Oracle is borrowing nearly $16 billion from Broadcom to buy OpenAI's custom Jalapeño chips, per The Information.\n🔴 ANTHROPIC $150 (−2.48%):\n- Partners of Anthropic's data-center builder Fluidstack are signing directly with Anthropic and leaving Fluidstack out, per The Information.\n⚫ PERPLEXITY:\n- Perplexity raised its Orchestrator API request size limit from 32 MiB to 128 MiB.\n⚫ OPENCLAW:\n- OpenClaw 2026.12.24 now asks users to review plugin and skill installations on an install card.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n🚨 AI News | TestingCatalog (@testingcatalog)\n🗞 DAILY AI BRIEF — Dec 29\n⚫ OPENAI:\n- Codex Cloud now lets users build and preview iPhone and iPad apps without setting up Xcode.\n- OpenAI is bringing ChatGPT Finances to Plus and Pro users across the EU (via oncescuradu).\n- OpenAI expects advertising to cover the cost of all free ChatGPT users in 2027, per Financial Times.\n- A US judge ordered OpenAI to hand over documents in Apple's trade-secret lawsuit.\n⚫ MOONSHOT:\n- Moonshot made Kimi K3.2 Flash available on the Kimi API with a 1M-token context window.\n🔴 GOOGLE $290 (−0.94%):\n- Google reset Gemini quota again for all Antigravity users without changing their weekly refresh time.\n🔴 SPACEXSI $154 (−0.44%):\n- 👀 Elon Musk said SpaceXSI's next Grok model is only in beta at SpaceX, Tesla, and trusted partners.\n- 👀 SpaceXSI is testing a built-in presentation editor in Grok Bot (via blankspeaker).\n- 👀 Grok Bot is getting a separate Activity Feed for each bot (via nima_owji).\n🔴 ANTHROPIC $154 (−1.84%):\n- Anthropic apologized for a device-fingerprinting check in Claude apps, saying the code was too broad.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n— https://x.com/testingcatalog/status/2137829921372176516",
           "summary": "",
           "images": [],
-          "link": "https://x.com/testingcatalog/status/2137829921372176516",
+          "link": "https://x.com/testingcatalog/status/2138218721499889685",
           "domain": "x.com",
-          "published": "2026-12-29T17:35:46+09:00",
-          "published_label": "2026/12/29(火) 17:35",
+          "published": "2026-12-30T19:20:44+09:00",
+          "published_label": "2026/12/30(水) 19:20",
           "badge": "X",
           "badge_class": "badge-x",
           "pinned": true,
           "type": "x",
           "origin": "",
           "priority": 0,
-          "is_new": false,
-          "title_ja": "🗞 デイリーAIブリーフ — 12月29日\n⚫ OpenAI：\n- Codex Cloudにより、ユーザーはXcodeを設定することなく、iPhoneおよびiPadアプリを構築してプレビューできるようになりました。\n- OpenAIは、EU全域のPlusおよびProユーザー向けにChatGPT Financesを提供します（oncescuradu経由）。\n- OpenAIは、2027年には広告収入で無料のChatGPTユーザー全員のコストを賄えると見込んでいます（フィナンシャル・タイムズ紙によると）。\n- 米国の裁判官が、Appleの企業秘密訴訟において、OpenAIに対し文書の提出を命じました。\n⚫ MOONSHOT：\n- Moonshotが、Kimi APIでKimi K3.2 Flashを利用できるようにしました。\n100万トークンのコンテキストウィンドウを備えています。\n🔴 GOOGLE 290ドル（-0.94%）：\n- Googleは、すべてのAntigravityユーザーのGeminiクォータを再度リセットしましたが、毎週のリフレッシュ時間は変更していません。\n🔴 SPACEXSI 154ドル（-0.44%）：\n- 👀 イーロン・マスク氏は、SpaceXSIの次期Grokモデルは、SpaceX、Tesla、および信頼できるパートナーでのみベータ版として提供されていると述べました。\n- 👀 SpaceXSIは、Grok Botに組み込まれたプレゼンテーションエディターをテストしています（blankspeakerより）。\n- 👀 Grok Botは、各ボットごとに別々のアクティビティフィードを取得しています（nima_owjiより）。\n🔴 ANTHROPIC 154ドル\n(−1.84%):\n- Anthropicは、Claudeアプリにおけるデバイスフィンガープリントチェックについて謝罪し、コードが広範すぎたと述べました。\n*このブリーフの作成にはGrokを使用し、ニュースを選んでからいくつかの編集を行いました。\n🚨 AIニュース | TestingCatalog (@testingcatalog)\n🗞 デイリーAIブリーフ — 12月28日\n🟢 GOOGLE 293ドル（+1.21%）：\n- Antigravityにより、すべてのユーザーがGoogle Cloudでホストされているリモートエージェントから直接アプリをデプロイできるようになりました。\n- DeepMindは、Gemini CarbonとNeonに暗号解析の保護措置の導入を開始しました。\n広く使用されている暗号化を解読しようとする試みをブロックします。\n- 👀 AI Studioがまもなく"
+          "is_new": true,
+          "title_ja": "🗞 毎日の AI ブリーフ — 12 月 30 日\n🔴アリババ $82 (−1.90%):\n- Alibaba は、全二重リアルタイム音声を含む 3 つの Qwen-Audio-4 音声モデルを Qwen API 上でリリースしました。\n- Alibaba は、画像の生成と編集用に Qwen-Image-3.5 をリリースし、Qwen を Arena の Image Edit リーダーボードで第 2 位のラボにしました。\n🔴グーグル $286 (−1.59%):\n- Antigravity は、リモート チャット フォーク、Web 上の MCP アプリ、プラグイン同期、デスクトップ ファイル ビューアーを追加しました。\n- 🔥 ロイター通信によると、ハッカーがジェミニ 4 水素とジェミニ 4 カーボンからコードを盗んだ。\n- 👀 Google は、テキストからビデオへの変換や画像からビデオへの変換 (StatsWire 経由) など、Antigravity 内でのビデオ生成に取り組んでいます。\n- 👀 Google は、パーソナル エージェントとチーム エージェントを使用して、反重力サイドバーの再設計を計画しています (StatsWire 経由)。\n⚫ ムーンショット:\n- Moonshot は、20 の科学スキルを備えた Kim's Life Science プラグインの初期バージョンをリリースしました。\n🟢 SPACEXSI $155 (+0.02%):\n- 👀 Grok Bot は、多くの拒否を引き起こしている新しい安全フィルターを取得しているようです。\n- 👀 Grok Bot は、iPhone、Android、Mac からの連絡先の同期に取り組んでいます (nima_owji 経由)。\n🔴メタ $722 (−0.97%):\n- ニューヨーク・タイムズは、昨年夏のプライベートイベントでメタの最高AI責任者アレクサンドル・ワン氏がAIに関する挑発的な発言をした際の漏洩音声を公開した。\n- アレクサンドル・ワン氏は、挑発的なシナリオを検討するよう依頼され、文脈を無視して抜粋したと述べ、謝罪した。\n⚫ オープンアイ:\n- OpenAI の Tibo は、Codex 使用量のリセットを再度発行し、これがしばらく最後になると述べました。\n- OracleはOpenAIの買収のためにBroadcomから160億ドル近くを借りている"
+        },
+        {
+          "title": "SPACEXSI 🔥: Grok 4.8 has appeared in Grok Bot's code.\n> The Grok Bot model list now includes Grok 4.8, sitting above Grok 4.7 and older versions.\n> Earlier, many users saw Grok Bot start refusing tasks on safety grounds, which may point to Grok 4.8 already being tested in stealth.\n> Elon Musk said on Dec 29 that Grok 4.8 is in beta testing with SpaceX, Tesla and trusted partners.\nSoon? 👀\nto zix (@to_zix)\nxAI is preparing Grok Bot for Grok 4.8.\nGrok 4.8 is already named in Grok Bot's code.\nEarly access testing started this week. My guess is the release comes 1-2 weeks after that.\nThe tone instructions were updated for it too. Weirdly, now Grok Bot is told to never say \"ugh\".\n— https://x.com/to_zix/status/2138187669980975485",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/Hax9N6PW4AArXYr.jpg?name=small",
+            "https://pbs.twimg.com/media/Hax9N6NWYAAPQ69.jpg?name=small",
+            "https://pbs.twimg.com/media/Haxdnw8XQAAAUBi.png?name=small",
+            "https://pbs.twimg.com/media/Haxdo-1WcAAChia.png?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2138221612109324676",
+          "domain": "x.com",
+          "published": "2026-12-30T19:32:13+09:00",
+          "published_label": "2026/12/30(水) 19:32",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "SPACEXSI 🔥: Grok 4.8 が Grok Bot のコードに登場しました。\n> Grok Bot モデルのリストには、Grok 4.7 以前のバージョンの上に Grok 4.8 が含まれるようになりました。\n> 以前、多くのユーザーが Grok Bot が安全を理由にタスクを拒否し始めているのを目撃しましたが、これは Grok 4.8 がすでにステルスでテストされていることを示している可能性があります。\n> イーロン・マスク氏は12月29日、Grok 4.8はSpaceX、Teslaおよび信頼できるパートナーとベータテスト中であると述べた。\nすぐ？ 👀\nto zix (@to_zix)\nxAI は Grok 4.8 用の Grok Bot を準備しています。\nGrok 4.8 は、Grok Bot のコード内ですでに名前が付けられています。\n今週から早期アクセステストが始まりました。発売は1～2週間後だと思います。\nトーンの説明も更新されました。奇妙なことに、現在 Grok Bot は決して「うーん」と言わないように言われています。\n— https://x.com/to_zix/status/2138187669980975485"
+        },
+        {
+          "title": "ALIBABA 🔥: Qwen-Image-3.5 is out for image generation and editing.\n> It scores 1,481 on Arena's single-image editing board, above Nano Banana 3 at 1,470 and level with GPT-Image-2.6 Sunburst (Medium).\n> Unedited pixels stay consistent through more than 100 edit rounds, and up to 10 reference images can go into one prompt.\n> Transparent RGBA images come out natively, with text rendered in dozens of languages.\n> API pricing starts at $0.008 per input image and $0.012 per 1K output image, or $0.024 at 2K.\nQwen (@Alibaba_Qwen)\n🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model!\nIt supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.\nMain upgrades:\n- Stable through 100+ edit rounds: pixel-level consistency holds even after a hundred rounds of changes.\n- Up to 10 reference images: fuse people, objects, scenes, and styles into one image, and edit exactly what you point to.\n- Native RGBA transparency: outputs four-channel transparent images directly, ready to drop into posters and game engines.\n- Multilingual and world-aware: renders dozens of languages natively for cross-market localization, with stronger world knowledge and reasoning.\nPrice:\n- Input: $0.008 / image (both 1K and 2K)\n- Output: $0.012 / image (1K), $0.024 / image (2K)\nLearn more about Qwen-Image-3.5 and try it out! 👀\n- Blog:\n- QwenCloud:\nVideo\n— https://x.com/Alibaba_Qwen/status/2138184689110405281",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/media/HaxuZweWMAAtA2_.jpg?name=small",
+            "https://pbs.twimg.com/media/HaxuZweXsAA9g2v.jpg?name=small",
+            "https://pbs.twimg.com/amplify_video_thumb/2138183185632759808/img/N56aqS4-DWhZj_fD.jpg?name=small"
+          ],
+          "link": "https://x.com/testingcatalog/status/2138205318295240729",
+          "domain": "x.com",
+          "published": "2026-12-30T18:27:28+09:00",
+          "published_label": "2026/12/30(水) 18:27",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "ALIBABA 🔥: 画像の生成と編集用に Qwen-Image-3.5 がリリースされました。\n> Arena の単一画像編集ボードでのスコアは 1,481 で、Nano Banana 3 の 1,470 を上回り、GPT-Image-2.6 Sunburst (Medium) と同等です。\n> 未編集のピクセルは 100 回以上の編集ラウンドを通じて一貫性が保たれ、最大 10 個の参照画像を 1 つのプロンプトに含めることができます。\n> 透明な RGBA 画像がネイティブに表示され、テキストが数十の言語でレンダリングされます。\n> API の価格は、入力画像あたり 0.008 ドル、出力画像 1K あたり 0.012 ドル、または 2K の場合は 0.024 ドルから始まります。\nクウェン (@Alibaba_Qwen)\n🎨 本日、新しい画像生成および編集モデルである Qwen-Image-3.5 をリリースします。\nテキストから画像、画像から画像、およびマルチターン編集をサポートしており、視覚的知性が大幅に向上し、より深い理解、より強力な推論、より正確な実行をもたらします。\n主なアップグレード:\n- 100 回以上の編集ラウンドでも安定: 100 回の変更後でもピクセル レベルの一貫性が維持されます。\n- 最大 10 個の参照画像: 人物、物体、シーン、スタイルを 1 つの画像に融合し、指定したものを正確に編集します。\n- ネイティブ RGBA 透明度: 4 チャンネルの透明イメージを直接出力し、ポスターやゲーム エンジンにすぐにドロップできます。\n- 多言語と世界認識: より強力な世界の知識と推論を使用して、クロスマーケットのローカリゼーションのために数十の言語をネイティブにレンダリングします。\n価格:\n- 入力: $0.008/画像 (1K と 2K の両方)\n- 出力: 0.012 ドル/画像 (1K)、0.024 ドル/画像 (2K)\nQwen-Image-3.5 について詳しく学び、試してみてください。 👀\n- ブログ:\n- クウェンクラウド:\nビデオ\n— https:"
         },
         {
           "title": "I had to fire 5% of my Grok Bot workforce today 🤖\nGrok Bot seems to be getting a new safety filter today, which is causing a lot of refusals.\nWhether it's a stealth test of Grok 4.8 or a pre-rollout router upgrade, it will be very concerning for many.\nHave you noticed any differences? 👀\n🚨 AI News | TestingCatalog (@testingcatalog)\nImagine if it’s already 2027 and you still don’t have Grok 4.8.\nI feel like I should have better wishes but my Grok Bot assistant disagrees.\nSoon? 👀\n— https://x.com/testingcatalog/status/2137819739028419047",
@@ -1528,6 +1570,42 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "TELEGRAM 🔥: TinyASR は現在、Hugging Face のトップトレンドモデルです。\n> 75 の言語で音声をオフラインで文字に起こし、各言語パックのサイズは約 30 ～ 38 MB です。\n> Telegram のベンチマークでは、平均単語誤り率が 12.3% であり、テスト 80 件中 74 件で Google ML Kit を上回り、テスト 114 件中 108 件で Apple Dictation を上回っています。\n> 開発者は、Apache 2.0 ライセンスに基づいて無料でアプリに追加できます。"
+        },
+        {
+          "title": "\"Daily AI Brief\" also arrives in email format from Monday to Saturday.\nOPT-IN below 👀",
+          "summary": "",
+          "images": [
+            "https://pbs.twimg.com/card_img/2137511329682579456/sIKKE_CI?format=jpg&name=800x419"
+          ],
+          "link": "https://x.com/testingcatalog/status/2137829924971114966",
+          "domain": "x.com",
+          "published": "2026-12-29T17:35:47+09:00",
+          "published_label": "2026/12/29(火) 17:35",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": true,
+          "title_ja": "「Daily AI Brief」も月曜日から土曜日までメール形式で届きます。\n以下からオプトインしてください 👀"
+        },
+        {
+          "title": "🗞 DAILY AI BRIEF — Dec 29\n⚫ OPENAI:\n- Codex Cloud now lets users build and preview iPhone and iPad apps without setting up Xcode.\n- OpenAI is bringing ChatGPT Finances to Plus and Pro users across the EU (via oncescuradu).\n- OpenAI expects advertising to cover the cost of all free ChatGPT users in 2027, per Financial Times.\n- A US judge ordered OpenAI to hand over documents in Apple's trade-secret lawsuit.\n⚫ MOONSHOT:\n- Moonshot made Kimi K3.2 Flash available on the Kimi API with a 1M-token context window.\n🔴 GOOGLE $290 (−0.94%):\n- Google reset Gemini quota again for all Antigravity users without changing their weekly refresh time.\n🔴 SPACEXSI $154 (−0.44%):\n- 👀 Elon Musk said SpaceXSI's next Grok model is only in beta at SpaceX, Tesla, and trusted partners.\n- 👀 SpaceXSI is testing a built-in presentation editor in Grok Bot (via blankspeaker).\n- 👀 Grok Bot is getting a separate Activity Feed for each bot (via nima_owji).\n🔴 ANTHROPIC $154 (−1.84%):\n- Anthropic apologized for a device-fingerprinting check in Claude apps, saying the code was too broad.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n🚨 AI News | TestingCatalog (@testingcatalog)\n🗞 DAILY AI BRIEF — Dec 28\n🟢 GOOGLE $293 (+1.21%):\n- Antigravity now lets all users deploy apps directly from remote agents hosted on Google Cloud.\n- DeepMind began rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption.\n- 👀 AI Studio will soon let users deploy apps for free from coding agents like Antigravity, Codex, and Claude Code.\n⚫ OPENAI:\n- OpenAI kept resetting Codex rate limits daily over the holidays, with another reset landing Dec 27.\n- 👀 ChatGPT is working on a built-in Spotify player to stream full songs in chats and manage Liked Songs.\n- 👀 OpenAI is testing new Sol models with partners, codenamed haylo-alpha and hanova-alpha (via to_zix).\n🟢 SPACEXSI $155 (+0.15%):\n- 👀 Elon Musk shared internal scores putting the 1.8T Grok 4.8 candidate at 56.8 on Artificial Analysis, ahead of Gemini 4 Carbon.\n- 👀 Grok Bot Projects are getting a dedicated Project Inbox for teammate messages, finished tasks, and scheduled runs (via nima_owji).\n⚫ PERPLEXITY:\n- Perplexity made DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for paying Mac, Windows, and CLI subscribers through January 31.\n- Perplexity's Mac, Windows, and CLI coding apps crossed 2 trillion tokens in 9 days since launch.\n⚫ DEEPSEEK:\n- DeepSeek's Search API now supports image search, letting users search images with text or find similar images.\n⚫ TELEGRAM:\n- Telegram open-sourced TinyASR, offline on-device speech recognition covering 75 languages in packs of about 30–38MB.\n🟢 ANTHROPIC $157 (+2.71%):\n- 👀 Anthropic is working on \"Playable pages,\" interactive step-based experiences that open in a side pane or full screen.\n🟢 AMAZON $274 (+0.35%):\n- Amazon is in talks with Meta and OpenAI to connect their AI shopping agents to its store, per Financial Times.\n🔴 TENCENT $45 (−1.95%):\n- Tencent's Hy 3D 3.6 model is now available via OpenRouter.\n⚫ MISTRAL:\n- Mistral disclosed a November security incident that gave an intruder access to some Vibe sandboxes, per Reuters.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n— https://x.com/testingcatalog/status/2137469971995230265",
+          "summary": "",
+          "images": [],
+          "link": "https://x.com/testingcatalog/status/2137829921372176516",
+          "domain": "x.com",
+          "published": "2026-12-29T17:35:46+09:00",
+          "published_label": "2026/12/29(火) 17:35",
+          "badge": "X",
+          "badge_class": "badge-x",
+          "pinned": false,
+          "type": "x",
+          "origin": "",
+          "priority": 0,
+          "is_new": false,
+          "title_ja": "🗞 デイリーAIブリーフ — 12月29日\n⚫ OpenAI：\n- Codex Cloudにより、ユーザーはXcodeを設定することなく、iPhoneおよびiPadアプリを構築してプレビューできるようになりました。\n- OpenAIは、EU全域のPlusおよびProユーザー向けにChatGPT Financesを提供します（oncescuradu経由）。\n- OpenAIは、2027年には広告収入で無料のChatGPTユーザー全員のコストを賄えると見込んでいます（フィナンシャル・タイムズ紙によると）。\n- 米国の裁判官が、Appleの企業秘密訴訟において、OpenAIに対し文書の提出を命じました。\n⚫ MOONSHOT：\n- Moonshotが、Kimi APIでKimi K3.2 Flashを利用できるようにしました。\n100万トークンのコンテキストウィンドウを備えています。\n🔴 GOOGLE 290ドル（-0.94%）：\n- Googleは、すべてのAntigravityユーザーのGeminiクォータを再度リセットしましたが、毎週のリフレッシュ時間は変更していません。\n🔴 SPACEXSI 154ドル（-0.44%）：\n- 👀 イーロン・マスク氏は、SpaceXSIの次期Grokモデルは、SpaceX、Tesla、および信頼できるパートナーでのみベータ版として提供されていると述べました。\n- 👀 SpaceXSIは、Grok Botに組み込まれたプレゼンテーションエディターをテストしています（blankspeakerより）。\n- 👀 Grok Botは、各ボットごとに別々のアクティビティフィードを取得しています（nima_owjiより）。\n🔴 ANTHROPIC 154ドル\n(−1.84%):\n- Anthropicは、Claudeアプリにおけるデバイスフィンガープリントチェックについて謝罪し、コードが広範すぎたと述べました。\n*このブリーフの作成にはGrokを使用し、ニュースを選んでからいくつかの編集を行いました。\n🚨 AIニュース | TestingCatalog (@testingcatalog)\n🗞 デイリーAIブリーフ — 12月28日\n🟢 GOOGLE 293ドル（+1.21%）：\n- Antigravityにより、すべてのユーザーがGoogle Cloudでホストされているリモートエージェントから直接アプリをデプロイできるようになりました。\n- DeepMindは、Gemini CarbonとNeonに暗号解析の保護措置の導入を開始しました。\n広く使用されている暗号化を解読しようとする試みをブロックします。\n- 👀 AI Studioがまもなく"
         },
         {
           "title": "Imagine if it’s already 2027 and you still don’t have Grok 4.8.\nI feel like I should have better wishes but my Grok Bot assistant disagrees.\nSoon? 👀\nElon Musk (@elonmusk)\nJust beta testing within SpaceX, Tesla and trusted partners\n— https://x.com/elonmusk/status/2137710054447194571",
@@ -1644,85 +1722,9 @@
           "priority": 0,
           "is_new": false,
           "title_ja": "OPENAI 🔥: Codex Cloud を使用すると、ユーザーはライブ iPhone および iPad アプリを作成してテストできるようになりました。\n> Xcode を必要とせずに iPhone またはコンピューターから動作します。\n> ユーザーは Codex に iOS アプリを生成するよう促し、チャット スレッドの横でインタラクティブ プレビューを実行し、フォローアップの編集をリクエストします。\n> Codex でクラウド環境を選択すると、ChatGPT Plus、Pro、Business レベルでアクセスが有効になります。\nこれは大きいですね👀"
-        },
-        {
-          "title": "MOONSHOT 🔥: Kimi K3.2 Flash is now live on the Kimi API with a 1M-token context window and native image and video input.\n> API pricing is set at $0.30 per 1M input tokens, $0.006 per 1M cached input tokens, and $1.20 per 1M output tokens.\n> On published benchmarks at max reasoning effort, it leads DeepSeek V4.1 Flash, MiniMax M4, GPT-6.2 Sol, and Claude Opus 5.5 on APEX-Agents (76.2), AutomationBench-AA (76.0), and GDP.pdf v1.1 (49.0).\n> It also scores 60.6 on Terminal-Bench 4.1, 82.1 on OSWorld v2.1, 93.2 on GPQA-Diamond, and 83.9 on MMMU-Pro.\nKimi.ai (@Kimi_Moonshot)\nKimi K3.2 Flash is now live on the Kimi API.\nFast, cost-efficient coding, reasoning, and agentic workflows—with a 1M-token context window and native image/video input.\n🔹$0.30/MTok input\n🔹$0.006/MTok cached input\n🔹$1.20/MTok output\nStart building →\n— https://x.com/Kimi_Moonshot/status/2137580165806903682",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HapHPjHWEAAkkX-.jpg?name=small",
-            "https://pbs.twimg.com/media/Hao1VSdXwAAfNpe.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2137599319574216724",
-          "domain": "x.com",
-          "published": "2026-12-29T02:19:27+09:00",
-          "published_label": "2026/12/29(火) 02:19",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "MOONSHOT 🔥: Kim K3.2 Flash は、1M トークンのコンテキスト ウィンドウとネイティブの画像およびビデオ入力を備えた Kim API 上で稼働中です。\n> API の価格は、100 万の入力トークンあたり 0.30 ドル、キャッシュされた入力トークン 100 万あたり 0.006 ドル、および 100 万の出力トークンあたり 1.20 ドルに設定されています。\n> 最大の推論努力で公開されているベンチマークでは、APEX-Agents (76.2)、AutomationBench-AA (76.0)、および GDP.pdf v1.1 (49.0) で DeepSeek V4.1 Flash、MiniMax M4、GPT-6.2 Sol、および Claude Opus 5.5 をリードしています。\n> Terminal-Bench 4.1 では 60.6、OSWorld v2.1 では 82.1、GPQA-Diamond では 93.2、MMMU-Pro では 83.9 のスコアを獲得しています。\nキミアイ (@Kimi_Moonshot)\nKim K3.2 Flash は、現在 Kim API で公開されています。\n1M トークンのコンテキスト ウィンドウとネイティブの画像/ビデオ入力を備えた、高速でコスト効率の高いコーディング、推論、エージェント ワークフロー。\n🔹$0.30/MTok 入力\n🔹$0.006/MTok キャッシュされた入力\n🔹$1.20/MTok 出力\n構築を開始 →\n— https://x.com/Kimi_Moonshot/status/2137580165806903682"
-        },
-        {
-          "title": "OPENAI 🔥: Advertising revenue is expected to cover the full cost of serving all free ChatGPT users in 2027, per Financial Times.\n> ChatGPT ads launched in February for Free and $8/month Go tiers, hitting a $1B annualized run rate by August and expanding to 89 countries with over 100,000 advertisers by October.\n> Earlier investor projections put ad revenue at $2.5B for 2026 and $11B in 2027, with a long-term target of $100B by 2030.\n> Higher paid tiers stay ad-free, while free users can opt out of ads in exchange for lower daily message limits as OpenAI prepares for a possible 2027 IPO.\nWall St Engine (@wallstengine)\nOPENAI EXPECTS ADS TO COVER THE COST OF ALL ITS FREE USERS IN 2027: FT\n— https://x.com/wallstengine/status/2137498821433479481",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/media/HaoX58BWYAEFcBR.jpg?name=small",
-            "https://pbs.twimg.com/media/HaoX58DX0AALFhZ.jpg?name=small"
-          ],
-          "link": "https://x.com/testingcatalog/status/2137547265153569203",
-          "domain": "x.com",
-          "published": "2026-12-28T22:52:36+09:00",
-          "published_label": "2026/12/28(月) 22:52",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "OPENAI 🔥: Financial Times によると、広告収入は 2027 年にすべての無料 ChatGPT ユーザーにサービスを提供する費用の全額をカバーすると予想されています。\n> ChatGPT 広告は 2 月に無料および月額 8 ドルの Go 枠で開始され、8 月までに年間実行率が 10 億ドルに達し、10 月までに 89 か国に拡大し、広告主数は 10 万人を超えました。\n> 以前の投資家の予測では、広告収入は 2026 年に 25 億ドル、2027 年に 110 億ドルとなり、長期目標は 2030 年までに 1,000 億ドルでした。\n> OpenAI が 2027 年の IPO に向けて準備を進めているため、より高い有料レベルでは引き続き広告が表示されませんが、無料ユーザーは 1 日あたりのメッセージ制限を下げる代わりに広告をオプトアウトできます。\nウォールストリートエンジン (@wallstengine)\nOPENAI、2027 年にはすべての無料ユーザーの費用を広告でカバーできると期待: FT\n— https://x.com/wallstengine/status/2137498821433479481"
-        },
-        {
-          "title": "\"Daily AI Brief\" also arrives in email format from Monday to Saturday.\nOPT-IN below 👀",
-          "summary": "",
-          "images": [
-            "https://pbs.twimg.com/card_img/2137511329682579456/sIKKE_CI?format=jpg&name=800x419"
-          ],
-          "link": "https://x.com/testingcatalog/status/2137469976852205590",
-          "domain": "x.com",
-          "published": "2026-12-28T17:45:29+09:00",
-          "published_label": "2026/12/28(月) 17:45",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "「Daily AI Brief」も月曜日から土曜日までメール形式で届きます。\n以下からオプトインしてください 👀"
-        },
-        {
-          "title": "🗞 DAILY AI BRIEF — Dec 28\n🟢 GOOGLE $293 (+1.21%):\n- Antigravity now lets all users deploy apps directly from remote agents hosted on Google Cloud.\n- DeepMind began rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption.\n- 👀 AI Studio will soon let users deploy apps for free from coding agents like Antigravity, Codex, and Claude Code.\n⚫ OPENAI:\n- OpenAI kept resetting Codex rate limits daily over the holidays, with another reset landing Dec 27.\n- 👀 ChatGPT is working on a built-in Spotify player to stream full songs in chats and manage Liked Songs.\n- 👀 OpenAI is testing new Sol models with partners, codenamed haylo-alpha and hanova-alpha (via to_zix).\n🟢 SPACEXSI $155 (+0.15%):\n- 👀 Elon Musk shared internal scores putting the 1.8T Grok 4.8 candidate at 56.8 on Artificial Analysis, ahead of Gemini 4 Carbon.\n- 👀 Grok Bot Projects are getting a dedicated Project Inbox for teammate messages, finished tasks, and scheduled runs (via nima_owji).\n⚫ PERPLEXITY:\n- Perplexity made DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for paying Mac, Windows, and CLI subscribers through January 31.\n- Perplexity's Mac, Windows, and CLI coding apps crossed 2 trillion tokens in 9 days since launch.\n⚫ DEEPSEEK:\n- DeepSeek's Search API now supports image search, letting users search images with text or find similar images.\n⚫ TELEGRAM:\n- Telegram open-sourced TinyASR, offline on-device speech recognition covering 75 languages in packs of about 30–38MB.\n🟢 ANTHROPIC $157 (+2.71%):\n- 👀 Anthropic is working on \"Playable pages,\" interactive step-based experiences that open in a side pane or full screen.\n🟢 AMAZON $274 (+0.35%):\n- Amazon is in talks with Meta and OpenAI to connect their AI shopping agents to its store, per Financial Times.\n🔴 TENCENT $45 (−1.95%):\n- Tencent's Hy 3D 3.6 model is now available via OpenRouter.\n⚫ MISTRAL:\n- Mistral disclosed a November security incident that gave an intruder access to some Vibe sandboxes, per Reuters.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n🚨 AI News | TestingCatalog (@testingcatalog)\n🗞 DAILY AI BRIEF — Dec 25\n🟢 SPACEXSI $155 (+0.15%):\n- 🔥 Elon Musk said Grok 4.8 will use a 1.8T looped model with a post-Christmas beta, while a 3.6T model started training.\n🟢 GOOGLE $293 (+1.21%):\n- Antigravity rolled out a free holiday Gemini quota reset without changing users' regular weekly refresh dates.\n- Antigravity is now localized in 30 languages, auto-matching your system language on desktop with instant switching in Settings.\n- 👀 A Blender plugin for 3D creation was spotted in Antigravity Insiders and looks close to release (via lberondroth).\n⚫ MISTRAL:\n- Mistral shipped an upgraded Vibe coding harness, boosting Nano (31→42) and Flash (43→47) on Artificial Analysis.\n🟢 META $737 (+0.91%):\n- 👀 Meta Muse email creation is now available in the EU for all users (via oncescuradu).\n- A Dutch court ordered Meta to halt smart glasses sales in the Netherlands over covert filming privacy risks, per Reuters.\n⚫ PERPLEXITY:\n- Perplexity granted 100,000 bonus holiday credits to paying Mac, Windows, and CLI users through January 2.\n🟢 MICROSOFT $467 (+1.40%):\n- GitHub Copilot for JetBrains added preview cron triggers for automations, inline chat handoff, remote sessions, and MCP elicitation.\n⚫ OPENAI:\n- OpenAI faces a $90B 2027 compute bill across cloud deals, adding pressure to IPO next spring, per The Information.\n⚫ NOUS RESEARCH:\n- Hermes Agent v1.1.1 shipped with a Hermes Mobile sign-in fix for v1.1.0 gateways and 45 merged PRs across all channels.\n⚫ ARTIFICIAL ANALYSIS:\n- Artificial Analysis launched DeepRSI v1.1 for 48-hour ML research evaluations, led by Claude Opus 5.6 (max) at 1987 Elo.\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n— https://x.com/testingcatalog/status/2136408010096320841",
-          "summary": "",
-          "images": [],
-          "link": "https://x.com/testingcatalog/status/2137469971995230265",
-          "domain": "x.com",
-          "published": "2026-12-28T17:45:28+09:00",
-          "published_label": "2026/12/28(月) 17:45",
-          "badge": "X",
-          "badge_class": "badge-x",
-          "pinned": false,
-          "type": "x",
-          "origin": "",
-          "priority": 0,
-          "is_new": false,
-          "title_ja": "🗞 毎日の AI ブリーフ — 12 月 28 日\n🟢 グーグル $293 (+1.21%):\n- Antigravity により、すべてのユーザーが Google Cloud でホストされているリモート エージェントから直接アプリをデプロイできるようになりました。\n- DeepMind は、広く使用されている暗号化を解読する試みをブロックするために、Gemini Carbon および Neon 上で暗号解析セーフガードの展開を開始しました。\n- 👀 AI Studio を使用すると、間もなく、ユーザーは Antigravity、Codex、Claude Code などのコーディング エージェントからアプリを無料でデプロイできるようになります。\n⚫ オープンアイ:\n- OpenAI は休暇中毎日 Codex のレート制限をリセットし続け、12 月 27 日に別のリセットが行われました。\n- 👀 ChatGPT は、チャットで全曲をストリーミングし、「いいね！」した曲を管理するための内蔵 Spotify プレーヤーに取り組んでいます。\n- 👀 OpenAI は、コードネーム haylo-alpha および hanova-alpha (to_zix 経由) のパートナーと新しい Sol モデルをテストしています。\n🟢 SPACEXSI $155 (+0.15%):\n- 👀 Elon Musk 氏は、1.8T Grok 4.8 候補を人工分析で 56.8 点とし、Gemini 4 Carbon を上回る内部スコアを共有しました。\n- 👀 Grok Bot プロジェクトは、チームメイトのメッセージ、完了したタスク、スケジュールされた実行用の専用のプロジェクト インボックスを取得します (nima_owji 経由)。\n⚫ 複雑さ:\n- Perplexity は、1 月 31 日まで、Mac、Windows、および CLI の有料サブスクライバーに対して、DeepSeek V4.1 Flash と Amazon Ergo 1.0 を無料で提供しました。\n- Perplexity の Mac、Windows、および CLI コーディング アプリは、発売から 9 日間で 2 兆トークンを超えました。\n⚫ ディープシーク:\n- DeepSeek の検索 API が画像検索をサポートするようになり、ユーザーはテキストを含む画像を検索したり、類似した画像を見つけたりできるようになりました。\n⚫ 電報:\n- Telegram のオープンソース TinyASR、約 30 個のパックで 75 の言語をカバーするオフラインのデバイス上音声認識 -"
         }
       ],
-      "elapsed": 0.4
+      "elapsed": 0.2
     }
   ]
 }
